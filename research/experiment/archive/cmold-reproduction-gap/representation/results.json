@@ -1,0 +1,7070 @@
+{
+  "protocol_sha256": "7dc7350f636921e1d0093981f934bc8a466856e6def2c74a9887bb81d9a4c6b8",
+  "script_sha256": "96c8f34b536e7ff1da83866dc13eb878d767842ed023dc510b9d5caac7f7d7d4",
+  "official_geometry_checks": {
+    "(9, 780, 1490.9295654296875, 932.0, 4.0)": {
+      "frame": "2023-09-20_174711_0472",
+      "official_pixels_equal": true,
+      "official_box_mask_equal": true
+    },
+    "(9, 780, 1490.9290771484375, 932.0, 4.0)": {
+      "frame": "2023-09-20_174711_0273",
+      "official_pixels_equal": true,
+      "official_box_mask_equal": true
+    },
+    "(9, 780, 1491.2838134765625, 932.0, 4.0)": {
+      "frame": "2023-09-20_174711_0604",
+      "official_pixels_equal": true,
+      "official_box_mask_equal": true
+    },
+    "(9, 780, 1491.2830810546875, 932.0, 4.0)": {
+      "frame": "2023-09-20_174711_0347",
+      "official_pixels_equal": true,
+      "official_box_mask_equal": true
+    },
+    "(9, 780, 1490.9306640625, 932.0, 4.0)": {
+      "frame": "2023-09-20_174711_0670",
+      "official_pixels_equal": true,
+      "official_box_mask_equal": true
+    },
+    "(9, 780, 1491.2841796875, 932.0, 4.0)": {
+      "frame": "2023-09-20_174711_0420",
+      "official_pixels_equal": true,
+      "official_box_mask_equal": true
+    },
+    "(9, 780, 1490.928955078125, 932.0, 4.0)": {
+      "frame": "2023-09-20_174711_0398",
+      "official_pixels_equal": true,
+      "official_box_mask_equal": true
+    },
+    "(9, 441, 1491.2774658203125, 932.0, 4.0)": {
+      "frame": "2023-09-21_105230_0419",
+      "official_pixels_equal": true,
+      "official_box_mask_equal": true
+    }
+  },
+  "recordings": {
+    "2023-09-20_174711": 8,
+    "2023-09-21_105230": 8,
+    "2023-09-21_123500": 8,
+    "2023-09-21_124915": 8
+  },
+  "geometry_medians": {
+    "raw": {
+      "image_area_fraction": 0.290625,
+      "capture_area_fraction": 0.290625,
+      "resized_box_area": 5894.21768707483,
+      "grids": {
+        "image": 2440.0,
+        "capture": 2440.0,
+        "reference_box": 128.5
+      }
+    },
+    "fan": {
+      "image_area_fraction": 0.540625,
+      "capture_area_fraction": 0.23217547473014885,
+      "resized_box_area": 6955.678070195171,
+      "grids": {
+        "image": 4540.0,
+        "capture": 1953.0,
+        "reference_box": 141.5
+      }
+    }
+  },
+  "metrics": {
+    "A": {
+      "raw": {
+        "mAP": 0.4647560113154172,
+        "AP50": 0.747029702970297,
+        "AP75": 0.5543729372937295,
+        "AR1": 0.5479166666666667,
+        "AR100": 0.5479166666666667
+      },
+      "fan": {
+        "mAP": 0.05339792798587446,
+        "AP50": 0.1842695727184176,
+        "AP75": 0.019761435603019763,
+        "AR1": 0.10625,
+        "AR100": 0.21458333333333332
+      },
+      "archived_raw": {
+        "mAP": 0.4647560113154172,
+        "AP50": 0.747029702970297,
+        "AP75": 0.5543729372937295,
+        "AR1": 0.5479166666666667,
+        "AR100": 0.5479166666666667
+      }
+    },
+    "CMOLD": {
+      "raw": {
+        "mAP": 0.5637890931950338,
+        "AP50": 0.9108910891089109,
+        "AP75": 0.6469275498978468,
+        "AR1": 0.6083333333333333,
+        "AR100": 0.6083333333333333
+      },
+      "fan": {
+        "mAP": 0.0426152352077313,
+        "AP50": 0.09988582191552488,
+        "AP75": 0.019901990199019903,
+        "AR1": 0.0625,
+        "AR100": 0.09166666666666666
+      },
+      "archived_raw": {
+        "mAP": 0.5637890931950338,
+        "AP50": 0.9108910891089109,
+        "AP75": 0.6469275498978468,
+        "AR1": 0.6083333333333333,
+        "AR100": 0.6083333333333333
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": 19,
+      "sample": "2023-09-20_174711_0472",
+      "recording": "2023-09-20_174711",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 780,
+        "SoundSpeed": 1490.9295654296875,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "0bf7077d0c82b7beb5dc59defbfe5145cd1704b392bdc5dde333daee20a429f1",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "124fa1fca5b732c0db15c8f8ba2b995364f47e3450ae3e1efdcf0daa78e7fade",
+      "raw": {
+        "resized_hw": [
+          640,
+          105
+        ],
+        "resized_box_wh": [
+          105.0,
+          37.743589743589745
+        ],
+        "resized_box_area": 3963.0769230769233,
+        "capture_area_fraction": 0.1640625,
+        "image_area_fraction": 0.1640625,
+        "grids": {
+          "8": {
+            "image": 1040,
+            "capture": 1040,
+            "reference_box": 65
+          },
+          "16": {
+            "image": 280,
+            "capture": 280,
+            "reference_box": 21
+          },
+          "32": {
+            "image": 60,
+            "capture": 60,
+            "reference_box": 3
+          }
+        },
+        "native_hw": [
+          780,
+          128
+        ],
+        "box_xywh": [
+          0,
+          179,
+          128,
+          46
+        ],
+        "gray_pixels_sha256": "a68330905f18f1adbc9bf8ae7e3cfb21ea5f49b34d4136adb962ce8248362c0a"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          151.09724770642202,
+          38.095238095238095
+        ],
+        "resized_box_area": 5756.085626911316,
+        "capture_area_fraction": 0.24995180566173972,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1603,
+            "reference_box": 95
+          },
+          "16": {
+            "image": 880,
+            "capture": 402,
+            "reference_box": 20
+          },
+          "32": {
+            "image": 220,
+            "capture": 101,
+            "reference_box": 5
+          }
+        },
+        "native_hw": [
+          3024,
+          1635
+        ],
+        "box_xywh": [
+          460,
+          1659,
+          714,
+          180
+        ],
+        "gray_pixels_sha256": "5f180a2668853751442b28c4c7b58479d8152857eebe2fc48f6cd71cf149f023"
+      }
+    },
+    {
+      "id": 8,
+      "sample": "2023-09-20_174711_0273",
+      "recording": "2023-09-20_174711",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 780,
+        "SoundSpeed": 1490.9290771484375,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "694812832b21a0d61d795d5bd4f0126811a05ffb3700856ba3e49e0709e6a89c",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "623e9cece0a3f1744b35b7f3f7023af1d41bc7db13bd0296b5a50ecde969ec18",
+      "raw": {
+        "resized_hw": [
+          640,
+          105
+        ],
+        "resized_box_wh": [
+          105.0,
+          93.53846153846153
+        ],
+        "resized_box_area": 9821.538461538461,
+        "capture_area_fraction": 0.1640625,
+        "image_area_fraction": 0.1640625,
+        "grids": {
+          "8": {
+            "image": 1040,
+            "capture": 1040,
+            "reference_box": 156
+          },
+          "16": {
+            "image": 280,
+            "capture": 280,
+            "reference_box": 42
+          },
+          "32": {
+            "image": 60,
+            "capture": 60,
+            "reference_box": 9
+          }
+        },
+        "native_hw": [
+          780,
+          128
+        ],
+        "box_xywh": [
+          0,
+          160,
+          128,
+          114
+        ],
+        "gray_pixels_sha256": "c2cb1ae5e8386d65dc064aa4b2f51347eb701f9bf031c63aa3e18b24e894e23e"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          167.39204892966362,
+          80.42328042328042
+        ],
+        "resized_box_area": 13462.217691697813,
+        "capture_area_fraction": 0.24995125893969544,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1603,
+            "reference_box": 210
+          },
+          "16": {
+            "image": 880,
+            "capture": 402,
+            "reference_box": 50
+          },
+          "32": {
+            "image": 220,
+            "capture": 101,
+            "reference_box": 15
+          }
+        },
+        "native_hw": [
+          3024,
+          1635
+        ],
+        "box_xywh": [
+          421,
+          1513,
+          791,
+          380
+        ],
+        "gray_pixels_sha256": "a8c90b98135a0cd763fd74f7c8d95e9cc8f3164a4a822c244860a27ea4f03789"
+      }
+    },
+    {
+      "id": 26,
+      "sample": "2023-09-20_174711_0604",
+      "recording": "2023-09-20_174711",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 780,
+        "SoundSpeed": 1491.2838134765625,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "b688e5a26015f0960d0a1292605dbb725e66bb6e292a6add2c3bd0ea45229276",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "db5ece60cb7a6ca2447a1303a0fae67a38d0615d03073838c0541754fb286719",
+      "raw": {
+        "resized_hw": [
+          640,
+          105
+        ],
+        "resized_box_wh": [
+          105.0,
+          63.179487179487175
+        ],
+        "resized_box_area": 6633.846153846153,
+        "capture_area_fraction": 0.1640625,
+        "image_area_fraction": 0.1640625,
+        "grids": {
+          "8": {
+            "image": 1040,
+            "capture": 1040,
+            "reference_box": 104
+          },
+          "16": {
+            "image": 280,
+            "capture": 280,
+            "reference_box": 28
+          },
+          "32": {
+            "image": 60,
+            "capture": 60,
+            "reference_box": 6
+          }
+        },
+        "native_hw": [
+          780,
+          128
+        ],
+        "box_xywh": [
+          0,
+          168,
+          128,
+          77
+        ],
+        "gray_pixels_sha256": "30c4e0a417df2df026908b584a57d02f9d32e459a9a3352dda56c5fd956ade2d"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          157.7726161369193,
+          57.33553719008264
+        ],
+        "resized_box_area": 9045.977700094969,
+        "capture_area_fraction": 0.2498278714714381,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1602,
+            "reference_box": 133
+          },
+          "16": {
+            "image": 880,
+            "capture": 402,
+            "reference_box": 40
+          },
+          "32": {
+            "image": 220,
+            "capture": 101,
+            "reference_box": 5
+          }
+        },
+        "native_hw": [
+          3025,
+          1636
+        ],
+        "box_xywh": [
+          444,
+          1600,
+          746,
+          271
+        ],
+        "gray_pixels_sha256": "c45ba7d8f7df764db0b08c55fd59222a9198ef54d974e9c3840606b823536877"
+      }
+    },
+    {
+      "id": 4,
+      "sample": "2023-09-20_174711_0199",
+      "recording": "2023-09-20_174711",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 780,
+        "SoundSpeed": 1490.9295654296875,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "af12128dea4449e91ba38a68c050b26f25cc7716fe0f40b68596b381dfb69e15",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "3cfa8a4e3d008022e1a0cb0fc8b90a605bf52cb46ace29264d3ff6143004379f",
+      "raw": {
+        "resized_hw": [
+          640,
+          105
+        ],
+        "resized_box_wh": [
+          105.0,
+          109.12820512820512
+        ],
+        "resized_box_area": 11458.461538461537,
+        "capture_area_fraction": 0.1640625,
+        "image_area_fraction": 0.1640625,
+        "grids": {
+          "8": {
+            "image": 1040,
+            "capture": 1040,
+            "reference_box": 169
+          },
+          "16": {
+            "image": 280,
+            "capture": 280,
+            "reference_box": 49
+          },
+          "32": {
+            "image": 60,
+            "capture": 60,
+            "reference_box": 9
+          }
+        },
+        "native_hw": [
+          780,
+          128
+        ],
+        "box_xywh": [
+          0,
+          143,
+          128,
+          133
+        ],
+        "gray_pixels_sha256": "fe19a470e703f3043411e4280ad3032a79bb8e9479083358a88f76286ab3b719"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          168.02691131498472,
+          92.06349206349206
+        ],
+        "resized_box_area": 15469.14421630018,
+        "capture_area_fraction": 0.24995180566173972,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1603,
+            "reference_box": 231
+          },
+          "16": {
+            "image": 880,
+            "capture": 402,
+            "reference_box": 60
+          },
+          "32": {
+            "image": 220,
+            "capture": 101,
+            "reference_box": 15
+          }
+        },
+        "native_hw": [
+          3024,
+          1635
+        ],
+        "box_xywh": [
+          420,
+          1507,
+          794,
+          435
+        ],
+        "gray_pixels_sha256": "54b000626497e74e043ef12022e4b92e852e180e7d80d1f8a75390ff3d573563"
+      }
+    },
+    {
+      "id": 12,
+      "sample": "2023-09-20_174711_0347",
+      "recording": "2023-09-20_174711",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 780,
+        "SoundSpeed": 1491.2830810546875,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "5ada71d53bfea94b299b8371bb97f4cfe875ccb764377037714053d27b1da3fe",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "96a5eb8e0ebf11ab1f9ea95bcd3824df58064f72bdcb5bf1f5edf99bcec1bb54",
+      "raw": {
+        "resized_hw": [
+          640,
+          105
+        ],
+        "resized_box_wh": [
+          105.0,
+          64.0
+        ],
+        "resized_box_area": 6720.0,
+        "capture_area_fraction": 0.1640625,
+        "image_area_fraction": 0.1640625,
+        "grids": {
+          "8": {
+            "image": 1040,
+            "capture": 1040,
+            "reference_box": 104
+          },
+          "16": {
+            "image": 280,
+            "capture": 280,
+            "reference_box": 28
+          },
+          "32": {
+            "image": 60,
+            "capture": 60,
+            "reference_box": 6
+          }
+        },
+        "native_hw": [
+          780,
+          128
+        ],
+        "box_xywh": [
+          0,
+          167,
+          128,
+          78
+        ],
+        "gray_pixels_sha256": "1aeb58f90d17507d9b97f879eaaefbac796740dcbc619e3ee5f3a6bf74371cbf"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          157.7726161369193,
+          57.970247933884295
+        ],
+        "resized_box_area": 9146.117674634766,
+        "capture_area_fraction": 0.2498275437470953,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1602,
+            "reference_box": 152
+          },
+          "16": {
+            "image": 880,
+            "capture": 402,
+            "reference_box": 40
+          },
+          "32": {
+            "image": 220,
+            "capture": 101,
+            "reference_box": 5
+          }
+        },
+        "native_hw": [
+          3025,
+          1636
+        ],
+        "box_xywh": [
+          444,
+          1600,
+          746,
+          274
+        ],
+        "gray_pixels_sha256": "976f97b4481d4bdd04285aef5db61c25bcaa3a8f7454757e967965a84bdd8708"
+      }
+    },
+    {
+      "id": 30,
+      "sample": "2023-09-20_174711_0670",
+      "recording": "2023-09-20_174711",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 780,
+        "SoundSpeed": 1490.9306640625,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "b4327172e822aa0027865a24788e7f519ccbedc9f419a8e4727b08334c721e26",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "2351b41ed0f4d65a83f0ffef0ef087577ef8a3d83c0edfd3fe5d42e848d0c36b",
+      "raw": {
+        "resized_hw": [
+          640,
+          105
+        ],
+        "resized_box_wh": [
+          105.0,
+          73.02564102564102
+        ],
+        "resized_box_area": 7667.692307692308,
+        "capture_area_fraction": 0.1640625,
+        "image_area_fraction": 0.1640625,
+        "grids": {
+          "8": {
+            "image": 1040,
+            "capture": 1040,
+            "reference_box": 117
+          },
+          "16": {
+            "image": 280,
+            "capture": 280,
+            "reference_box": 35
+          },
+          "32": {
+            "image": 60,
+            "capture": 60,
+            "reference_box": 6
+          }
+        },
+        "native_hw": [
+          780,
+          128
+        ],
+        "box_xywh": [
+          0,
+          159,
+          128,
+          89
+        ],
+        "gray_pixels_sha256": "866295dcf59852859810c2cc4b9b4194ed11e65933ed0ef8daa7750d2335abcf"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          158.71559633027522,
+          64.76190476190476
+        ],
+        "resized_box_area": 10278.724333770204,
+        "capture_area_fraction": 0.24995169631733088,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1603,
+            "reference_box": 160
+          },
+          "16": {
+            "image": 880,
+            "capture": 402,
+            "reference_box": 40
+          },
+          "32": {
+            "image": 220,
+            "capture": 101,
+            "reference_box": 10
+          }
+        },
+        "native_hw": [
+          3024,
+          1635
+        ],
+        "box_xywh": [
+          442,
+          1590,
+          750,
+          306
+        ],
+        "gray_pixels_sha256": "aebd0a260d57f21ebe159844d6d71ca708bf018c1736931821f617065e582e14"
+      }
+    },
+    {
+      "id": 16,
+      "sample": "2023-09-20_174711_0420",
+      "recording": "2023-09-20_174711",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 780,
+        "SoundSpeed": 1491.2841796875,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "facb8daa909345cf1d2879c7778289424f459886dbf0354e5fcaefb6a9ebbc7f",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "9e77f38885deb80a2719df368987f412643b5973140971bd131265287a2fb5ee",
+      "raw": {
+        "resized_hw": [
+          640,
+          105
+        ],
+        "resized_box_wh": [
+          105.0,
+          45.94871794871795
+        ],
+        "resized_box_area": 4824.615384615385,
+        "capture_area_fraction": 0.1640625,
+        "image_area_fraction": 0.1640625,
+        "grids": {
+          "8": {
+            "image": 1040,
+            "capture": 1040,
+            "reference_box": 78
+          },
+          "16": {
+            "image": 280,
+            "capture": 280,
+            "reference_box": 21
+          },
+          "32": {
+            "image": 60,
+            "capture": 60,
+            "reference_box": 6
+          }
+        },
+        "native_hw": [
+          780,
+          128
+        ],
+        "box_xywh": [
+          0,
+          175,
+          128,
+          56
+        ],
+        "gray_pixels_sha256": "2a1cb700156f6721d313771ba84213fcab92eaea5dbf56938a6b7790f8bffb9e"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          153.3312958435208,
+          44.21818181818182
+        ],
+        "resized_box_area": 6780.031118026229,
+        "capture_area_fraction": 0.2498278714714381,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1602,
+            "reference_box": 114
+          },
+          "16": {
+            "image": 880,
+            "capture": 402,
+            "reference_box": 20
+          },
+          "32": {
+            "image": 220,
+            "capture": 101,
+            "reference_box": 5
+          }
+        },
+        "native_hw": [
+          3025,
+          1636
+        ],
+        "box_xywh": [
+          455,
+          1642,
+          725,
+          209
+        ],
+        "gray_pixels_sha256": "26a9e86d39cc5b5a7ae68a936a298dcbbfcd4d378258e28e7ed682ae25a5ab41"
+      }
+    },
+    {
+      "id": 15,
+      "sample": "2023-09-20_174711_0398",
+      "recording": "2023-09-20_174711",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 780,
+        "SoundSpeed": 1490.928955078125,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "8325c6ffa927076e69dbd89664cb3449eca62f13f78357af6b867d6e5d1c776f",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "ba018b95997647a3e972c4f0d275d8418ba158336f46adb85ad214be49758541",
+      "raw": {
+        "resized_hw": [
+          640,
+          105
+        ],
+        "resized_box_wh": [
+          105.0,
+          51.69230769230769
+        ],
+        "resized_box_area": 5427.692307692308,
+        "capture_area_fraction": 0.1640625,
+        "image_area_fraction": 0.1640625,
+        "grids": {
+          "8": {
+            "image": 1040,
+            "capture": 1040,
+            "reference_box": 78
+          },
+          "16": {
+            "image": 280,
+            "capture": 280,
+            "reference_box": 21
+          },
+          "32": {
+            "image": 60,
+            "capture": 60,
+            "reference_box": 6
+          }
+        },
+        "native_hw": [
+          780,
+          128
+        ],
+        "box_xywh": [
+          0,
+          172,
+          128,
+          63
+        ],
+        "gray_pixels_sha256": "014c243d59ba74796398bdad445d4357cf9096b078afbb652dcdd3c848a5d1b9"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          154.48318042813455,
+          48.67724867724868
+        ],
+        "resized_box_area": 7519.816190152581,
+        "capture_area_fraction": 0.2499509309064689,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1603,
+            "reference_box": 114
+          },
+          "16": {
+            "image": 880,
+            "capture": 402,
+            "reference_box": 30
+          },
+          "32": {
+            "image": 220,
+            "capture": 101,
+            "reference_box": 5
+          }
+        },
+        "native_hw": [
+          3024,
+          1635
+        ],
+        "box_xywh": [
+          452,
+          1629,
+          730,
+          230
+        ],
+        "gray_pixels_sha256": "fba7ada4dc0081cecc4801cc2d60d9d5841e17307fbe30bbca6f76fcbfa1c4e7"
+      }
+    },
+    {
+      "id": 144,
+      "sample": "2023-09-21_105230_0419",
+      "recording": "2023-09-21_105230",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 441,
+        "SoundSpeed": 1491.2774658203125,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "fce310e866b61b96e3b96c385f147d33af3efa6467937d99b8f872ce7e669d10",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "eca82e1f181ae5d253c31410b46c5c46616c79530aef0672ef57b3b87fe90f7d",
+      "raw": {
+        "resized_hw": [
+          640,
+          186
+        ],
+        "resized_box_wh": [
+          49.40625,
+          74.01360544217687
+        ],
+        "resized_box_area": 3656.734693877551,
+        "capture_area_fraction": 0.290625,
+        "image_area_fraction": 0.290625,
+        "grids": {
+          "8": {
+            "image": 1840,
+            "capture": 1840,
+            "reference_box": 54
+          },
+          "16": {
+            "image": 480,
+            "capture": 480,
+            "reference_box": 12
+          },
+          "32": {
+            "image": 120,
+            "capture": 120,
+            "reference_box": 4
+          }
+        },
+        "native_hw": [
+          441,
+          128
+        ],
+        "box_xywh": [
+          25,
+          241,
+          34,
+          51
+        ],
+        "gray_pixels_sha256": "2ca899c1d4d25b1fcee27dd39e149f35c8e8709ed7503614fc1945c186254053"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          70.85215794306704,
+          54.02184707050645
+        ],
+        "resized_box_area": 3827.564441015737,
+        "capture_area_fraction": 0.23217547473014885,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1487,
+            "reference_box": 63
+          },
+          "16": {
+            "image": 880,
+            "capture": 372,
+            "reference_box": 15
+          },
+          "32": {
+            "image": 220,
+            "capture": 94,
+            "reference_box": 4
+          }
+        },
+        "native_hw": [
+          2014,
+          1089
+        ],
+        "box_xywh": [
+          574,
+          449,
+          223,
+          170
+        ],
+        "gray_pixels_sha256": "b519a925c469a80c7ec3dd2934dc78ecb725cc8424ea7ef2ed043580edba91b7"
+      }
+    },
+    {
+      "id": 69,
+      "sample": "2023-09-21_105230_0288",
+      "recording": "2023-09-21_105230",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 441,
+        "SoundSpeed": 1491.2774658203125,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "966d228fc753933aca2b07a39d950fee2a1faadabba78289bf59a1fe605ba657",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "f67e62901f2bdfd6f0e75cfc5181fe399d547266ca290b8f58bf21a581a05521",
+      "raw": {
+        "resized_hw": [
+          640,
+          186
+        ],
+        "resized_box_wh": [
+          72.65625,
+          92.87981859410431
+        ],
+        "resized_box_area": 6748.299319727891,
+        "capture_area_fraction": 0.290625,
+        "image_area_fraction": 0.290625,
+        "grids": {
+          "8": {
+            "image": 1840,
+            "capture": 1840,
+            "reference_box": 108
+          },
+          "16": {
+            "image": 480,
+            "capture": 480,
+            "reference_box": 30
+          },
+          "32": {
+            "image": 120,
+            "capture": 120,
+            "reference_box": 6
+          }
+        },
+        "native_hw": [
+          441,
+          128
+        ],
+        "box_xywh": [
+          16,
+          231,
+          50,
+          64
+        ],
+        "gray_pixels_sha256": "f52d0a95991f6b21b3897d2cd36d7887f7fbd437f7576393202f3036e6dd0fcd"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          102.94214876033058,
+          69.27507447864946
+        ],
+        "resized_box_area": 7131.3250223641135,
+        "capture_area_fraction": 0.23217547473014885,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1487,
+            "reference_box": 117
+          },
+          "16": {
+            "image": 880,
+            "capture": 372,
+            "reference_box": 24
+          },
+          "32": {
+            "image": 220,
+            "capture": 94,
+            "reference_box": 9
+          }
+        },
+        "native_hw": [
+          2014,
+          1089
+        ],
+        "box_xywh": [
+          532,
+          440,
+          324,
+          218
+        ],
+        "gray_pixels_sha256": "d886ae4db9ae7d383aeafe3764c0218ed7745b5e7c18e1d8e36cb2c43e7515f0"
+      }
+    },
+    {
+      "id": 136,
+      "sample": "2023-09-21_105230_0406",
+      "recording": "2023-09-21_105230",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 441,
+        "SoundSpeed": 1491.2774658203125,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "8a896e7055f407beb7a1e1b4e0b503c7edf605d6859ec1660a554b9e124e6076",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "3e829fdcb3761cc6a49c7d927331081c0a2231b3162e25e1c9925fae607457d1",
+      "raw": {
+        "resized_hw": [
+          640,
+          186
+        ],
+        "resized_box_wh": [
+          52.3125,
+          72.56235827664399
+        ],
+        "resized_box_area": 3795.918367346939,
+        "capture_area_fraction": 0.290625,
+        "image_area_fraction": 0.290625,
+        "grids": {
+          "8": {
+            "image": 1840,
+            "capture": 1840,
+            "reference_box": 63
+          },
+          "16": {
+            "image": 480,
+            "capture": 480,
+            "reference_box": 12
+          },
+          "32": {
+            "image": 120,
+            "capture": 120,
+            "reference_box": 4
+          }
+        },
+        "native_hw": [
+          441,
+          128
+        ],
+        "box_xywh": [
+          24,
+          242,
+          36,
+          50
+        ],
+        "gray_pixels_sha256": "019eb184eb78e27b28b31e54247fd90d52c871bfa2c794de60c089453fdd120b"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          74.66483011937558,
+          53.386295928500495
+        ],
+        "resized_box_area": 3986.0787162042016,
+        "capture_area_fraction": 0.23217547473014885,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1487,
+            "reference_box": 63
+          },
+          "16": {
+            "image": 880,
+            "capture": 372,
+            "reference_box": 15
+          },
+          "32": {
+            "image": 220,
+            "capture": 94,
+            "reference_box": 4
+          }
+        },
+        "native_hw": [
+          2014,
+          1089
+        ],
+        "box_xywh": [
+          569,
+          449,
+          235,
+          168
+        ],
+        "gray_pixels_sha256": "b7e8c42af818165d31528c2e09bfef032bb7a820b2667c51a4683a60f9bd8a93"
+      }
+    },
+    {
+      "id": 86,
+      "sample": "2023-09-21_105230_0322",
+      "recording": "2023-09-21_105230",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 441,
+        "SoundSpeed": 1491.2774658203125,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "1d971c3f64085c2be8e589efae954bf2323f66b352373a24278ea8f7d7694ea1",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "eefbc1efcb45154eb169d523cabf35163bb5954c82bb2425f79d41af5fca69ec",
+      "raw": {
+        "resized_hw": [
+          640,
+          186
+        ],
+        "resized_box_wh": [
+          59.578125,
+          68.20861678004535
+        ],
+        "resized_box_area": 4063.741496598639,
+        "capture_area_fraction": 0.290625,
+        "image_area_fraction": 0.290625,
+        "grids": {
+          "8": {
+            "image": 1840,
+            "capture": 1840,
+            "reference_box": 72
+          },
+          "16": {
+            "image": 480,
+            "capture": 480,
+            "reference_box": 16
+          },
+          "32": {
+            "image": 120,
+            "capture": 120,
+            "reference_box": 4
+          }
+        },
+        "native_hw": [
+          441,
+          128
+        ],
+        "box_xywh": [
+          24,
+          245,
+          41,
+          47
+        ],
+        "gray_pixels_sha256": "1fa5486450110fa0d509bae4185620bcba320e4775a87701cb9f63585c997cec"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          84.51423324150598,
+          50.526315789473685
+        ],
+        "resized_box_area": 4270.192837465565,
+        "capture_area_fraction": 0.23217547473014885,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1487,
+            "reference_box": 66
+          },
+          "16": {
+            "image": 880,
+            "capture": 372,
+            "reference_box": 15
+          },
+          "32": {
+            "image": 220,
+            "capture": 94,
+            "reference_box": 6
+          }
+        },
+        "native_hw": [
+          2014,
+          1089
+        ],
+        "box_xywh": [
+          538,
+          449,
+          266,
+          159
+        ],
+        "gray_pixels_sha256": "aa567f06e6d8c74518583815a363cb023c2c719db37f29d263b1c6c10b7fc8bd"
+      }
+    },
+    {
+      "id": 148,
+      "sample": "2023-09-21_105230_0425",
+      "recording": "2023-09-21_105230",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 441,
+        "SoundSpeed": 1491.2774658203125,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "0b8906488eb6e7f98b193ef7903edf19474696c18b8c824ebf4a89e588e7cb7b",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "483af70d181dcd64952f3fed54268b7a1e69734cff2d494ad4a978db691f58b2",
+      "raw": {
+        "resized_hw": [
+          640,
+          186
+        ],
+        "resized_box_wh": [
+          49.40625,
+          72.56235827664399
+        ],
+        "resized_box_area": 3585.0340136054424,
+        "capture_area_fraction": 0.290625,
+        "image_area_fraction": 0.290625,
+        "grids": {
+          "8": {
+            "image": 1840,
+            "capture": 1840,
+            "reference_box": 54
+          },
+          "16": {
+            "image": 480,
+            "capture": 480,
+            "reference_box": 12
+          },
+          "32": {
+            "image": 120,
+            "capture": 120,
+            "reference_box": 4
+          }
+        },
+        "native_hw": [
+          441,
+          128
+        ],
+        "box_xywh": [
+          23,
+          240,
+          34,
+          50
+        ],
+        "gray_pixels_sha256": "c7b2d0c466117f6d39b55e0e50ef8e224264bfa66502a4b9321106c3afa7bbfd"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          70.85215794306704,
+          53.70407149950348
+        ],
+        "resized_box_area": 3805.0493560685854,
+        "capture_area_fraction": 0.23217547473014885,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1487,
+            "reference_box": 63
+          },
+          "16": {
+            "image": 880,
+            "capture": 372,
+            "reference_box": 12
+          },
+          "32": {
+            "image": 220,
+            "capture": 94,
+            "reference_box": 2
+          }
+        },
+        "native_hw": [
+          2014,
+          1089
+        ],
+        "box_xywh": [
+          586,
+          455,
+          223,
+          169
+        ],
+        "gray_pixels_sha256": "05936e60658d9fef5491407317a20228acd0bb16d4dea3826068fe5c57ab80f9"
+      }
+    },
+    {
+      "id": 82,
+      "sample": "2023-09-21_105230_0314",
+      "recording": "2023-09-21_105230",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 441,
+        "SoundSpeed": 1491.2774658203125,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "af6b5531208389a89ea3f3ba99695b1719709a077f93a19e82ceb30f8d08076e",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "74455a7bf2dbdb13c62e17cb161f8417b430dc10e6108e747700611eee064f0a",
+      "raw": {
+        "resized_hw": [
+          640,
+          186
+        ],
+        "resized_box_wh": [
+          59.578125,
+          62.40362811791383
+        ],
+        "resized_box_area": 3717.891156462585,
+        "capture_area_fraction": 0.290625,
+        "image_area_fraction": 0.290625,
+        "grids": {
+          "8": {
+            "image": 1840,
+            "capture": 1840,
+            "reference_box": 56
+          },
+          "16": {
+            "image": 480,
+            "capture": 480,
+            "reference_box": 16
+          },
+          "32": {
+            "image": 120,
+            "capture": 120,
+            "reference_box": 4
+          }
+        },
+        "native_hw": [
+          441,
+          128
+        ],
+        "box_xywh": [
+          21,
+          243,
+          41,
+          43
+        ],
+        "gray_pixels_sha256": "3246c170eb3625885a799ce0dce7db86d0dcb4c602b5ab067f64fdd11788a60e"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          83.56106519742885,
+          47.666335650446875
+        ],
+        "resized_box_area": 3983.049781009518,
+        "capture_area_fraction": 0.23217547473014885,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1487,
+            "reference_box": 66
+          },
+          "16": {
+            "image": 880,
+            "capture": 372,
+            "reference_box": 15
+          },
+          "32": {
+            "image": 220,
+            "capture": 94,
+            "reference_box": 2
+          }
+        },
+        "native_hw": [
+          2014,
+          1089
+        ],
+        "box_xywh": [
+          557,
+          467,
+          263,
+          150
+        ],
+        "gray_pixels_sha256": "2a772c11135912c5476ff9f754f172432a2cd020efef046cb2bda73f188ca4a1"
+      }
+    },
+    {
+      "id": 68,
+      "sample": "2023-09-21_105230_0287",
+      "recording": "2023-09-21_105230",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 441,
+        "SoundSpeed": 1491.2774658203125,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "05d1a50d0177015dae49c7aeaaeaf5ebfc6a0b58715eefa0420ed864de3e7366",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "a6d13bcaad3ffcb2f283ce9ef0e8f8317a29122849218971d58401bab6d23c46",
+      "raw": {
+        "resized_hw": [
+          640,
+          186
+        ],
+        "resized_box_wh": [
+          65.390625,
+          89.97732426303855
+        ],
+        "resized_box_area": 5883.673469387755,
+        "capture_area_fraction": 0.290625,
+        "image_area_fraction": 0.290625,
+        "grids": {
+          "8": {
+            "image": 1840,
+            "capture": 1840,
+            "reference_box": 108
+          },
+          "16": {
+            "image": 480,
+            "capture": 480,
+            "reference_box": 24
+          },
+          "32": {
+            "image": 120,
+            "capture": 120,
+            "reference_box": 4
+          }
+        },
+        "native_hw": [
+          441,
+          128
+        ],
+        "box_xywh": [
+          19,
+          233,
+          45,
+          62
+        ],
+        "gray_pixels_sha256": "e482ab8ffd752379a040a68010003d8e1caab8755509605ea9b2e4b1258ce5f3"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          92.77502295684114,
+          66.41509433962264
+        ],
+        "resized_box_area": 6161.661902039261,
+        "capture_area_fraction": 0.23217547473014885,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1487,
+            "reference_box": 99
+          },
+          "16": {
+            "image": 880,
+            "capture": 372,
+            "reference_box": 24
+          },
+          "32": {
+            "image": 220,
+            "capture": 94,
+            "reference_box": 6
+          }
+        },
+        "native_hw": [
+          2014,
+          1089
+        ],
+        "box_xywh": [
+          545,
+          440,
+          292,
+          209
+        ],
+        "gray_pixels_sha256": "3b2d96649e20a6dd3b9ecd90d53c36837de8dbdce705080f006615ad632d935d"
+      }
+    },
+    {
+      "id": 99,
+      "sample": "2023-09-21_105230_0345",
+      "recording": "2023-09-21_105230",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 441,
+        "SoundSpeed": 1491.2774658203125,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "bf790d71bf3840876413b72204da153e63ddf36711f6d3e1bef921ed844f179e",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "e498b4e882e83c14a91d35b51d20dc359d7309f54af686473dce87a5bd715556",
+      "raw": {
+        "resized_hw": [
+          640,
+          186
+        ],
+        "resized_box_wh": [
+          50.859375,
+          49.342403628117914
+        ],
+        "resized_box_area": 2509.5238095238096,
+        "capture_area_fraction": 0.290625,
+        "image_area_fraction": 0.290625,
+        "grids": {
+          "8": {
+            "image": 1840,
+            "capture": 1840,
+            "reference_box": 36
+          },
+          "16": {
+            "image": 480,
+            "capture": 480,
+            "reference_box": 9
+          },
+          "32": {
+            "image": 120,
+            "capture": 120,
+            "reference_box": 4
+          }
+        },
+        "native_hw": [
+          441,
+          128
+        ],
+        "box_xywh": [
+          25,
+          247,
+          35,
+          34
+        ],
+        "gray_pixels_sha256": "48db2fa0149a63123c9008f1a80551512cd12b25ad98259b713f25e89f15e692"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          70.85215794306704,
+          38.1330685203575
+        ],
+        "resized_box_area": 2701.810193658167,
+        "capture_area_fraction": 0.23217547473014885,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1487,
+            "reference_box": 40
+          },
+          "16": {
+            "image": 880,
+            "capture": 372,
+            "reference_box": 10
+          },
+          "32": {
+            "image": 220,
+            "capture": 94,
+            "reference_box": 2
+          }
+        },
+        "native_hw": [
+          2014,
+          1089
+        ],
+        "box_xywh": [
+          569,
+          482,
+          223,
+          120
+        ],
+        "gray_pixels_sha256": "e9d61da9e2b7d5cb5179befb67820214e8422b2a790f92d053e9c8b27cbf3068"
+      }
+    },
+    {
+      "id": 409,
+      "sample": "2023-09-21_123500_0124",
+      "recording": "2023-09-21_123500",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 441,
+        "SoundSpeed": 1491.2774658203125,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "34cbf0b3bae10d9de9022876692cb3aaf4412f6880012797380369e6ecd7b8e6",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "29ec0edf51af4c400df4d788310b4229cc1b557b522cc720fb06afcd49527bc3",
+      "raw": {
+        "resized_hw": [
+          640,
+          186
+        ],
+        "resized_box_wh": [
+          69.75,
+          178.50340136054422
+        ],
+        "resized_box_area": 12450.612244897959,
+        "capture_area_fraction": 0.290625,
+        "image_area_fraction": 0.290625,
+        "grids": {
+          "8": {
+            "image": 1840,
+            "capture": 1840,
+            "reference_box": 198
+          },
+          "16": {
+            "image": 480,
+            "capture": 480,
+            "reference_box": 44
+          },
+          "32": {
+            "image": 120,
+            "capture": 120,
+            "reference_box": 10
+          }
+        },
+        "native_hw": [
+          441,
+          128
+        ],
+        "box_xywh": [
+          34,
+          232,
+          48,
+          123
+        ],
+        "gray_pixels_sha256": "239365326609619068028b589447ee95f581c828a3e6ab4faf4e7217ca1dd420"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          110.88521579430672,
+          119.80139026812314
+        ],
+        "resized_box_area": 13284.203012338792,
+        "capture_area_fraction": 0.23217547473014885,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1487,
+            "reference_box": 210
+          },
+          "16": {
+            "image": 880,
+            "capture": 372,
+            "reference_box": 56
+          },
+          "32": {
+            "image": 220,
+            "capture": 94,
+            "reference_box": 12
+          }
+        },
+        "native_hw": [
+          2014,
+          1089
+        ],
+        "box_xywh": [
+          414,
+          261,
+          349,
+          377
+        ],
+        "gray_pixels_sha256": "f5624bd5fecdcbb321043140e85fd9b33a029129a6da4161d8eb09de7063a088"
+      }
+    },
+    {
+      "id": 413,
+      "sample": "2023-09-21_123500_0197",
+      "recording": "2023-09-21_123500",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 441,
+        "SoundSpeed": 1491.2774658203125,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "c7823f8db158beb10992bc4c6c2f3f966fca0a530180d4e21dfe55740687b806",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "e23b562101968ba963ba91cf4bb90a7546e50cb22a97c5ecaaceedc92fb63bf7",
+      "raw": {
+        "resized_hw": [
+          640,
+          186
+        ],
+        "resized_box_wh": [
+          88.640625,
+          172.6984126984127
+        ],
+        "resized_box_area": 15308.095238095239,
+        "capture_area_fraction": 0.290625,
+        "image_area_fraction": 0.290625,
+        "grids": {
+          "8": {
+            "image": 1840,
+            "capture": 1840,
+            "reference_box": 242
+          },
+          "16": {
+            "image": 480,
+            "capture": 480,
+            "reference_box": 60
+          },
+          "32": {
+            "image": 120,
+            "capture": 120,
+            "reference_box": 15
+          }
+        },
+        "native_hw": [
+          441,
+          128
+        ],
+        "box_xywh": [
+          26,
+          238,
+          61,
+          119
+        ],
+        "gray_pixels_sha256": "ef7585b3c640915ca71a40d1f48cda7bea9ac1696c0e4ddeeb61414ae955360e"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          141.068870523416,
+          118.21251241310824
+        ],
+        "resized_box_area": 16676.105607852474,
+        "capture_area_fraction": 0.23217547473014885,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1487,
+            "reference_box": 270
+          },
+          "16": {
+            "image": 880,
+            "capture": 372,
+            "reference_box": 63
+          },
+          "32": {
+            "image": 220,
+            "capture": 94,
+            "reference_box": 12
+          }
+        },
+        "native_hw": [
+          2014,
+          1089
+        ],
+        "box_xywh": [
+          377,
+          255,
+          444,
+          372
+        ],
+        "gray_pixels_sha256": "943094e16ec14cb54e2bc73b2dfa5067e68bef78b27dae082b190629f1ab9cd1"
+      }
+    },
+    {
+      "id": 295,
+      "sample": "2023-09-21_123500_0799",
+      "recording": "2023-09-21_123500",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 441,
+        "SoundSpeed": 1491.2774658203125,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "552d5e55201345391173f8bad53caa05be78cb7416ac093907a71094a370a59c",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "ed12a598e6115b40c0c6ed5a653b19ead09aa93a0889fdb988c20d9d885d5ee9",
+      "raw": {
+        "resized_hw": [
+          640,
+          186
+        ],
+        "resized_box_wh": [
+          91.546875,
+          149.47845804988663
+        ],
+        "resized_box_area": 13684.285714285716,
+        "capture_area_fraction": 0.290625,
+        "image_area_fraction": 0.290625,
+        "grids": {
+          "8": {
+            "image": 1840,
+            "capture": 1840,
+            "reference_box": 228
+          },
+          "16": {
+            "image": 480,
+            "capture": 480,
+            "reference_box": 45
+          },
+          "32": {
+            "image": 120,
+            "capture": 120,
+            "reference_box": 15
+          }
+        },
+        "native_hw": [
+          441,
+          128
+        ],
+        "box_xywh": [
+          29,
+          221,
+          63,
+          103
+        ],
+        "gray_pixels_sha256": "8046aeb7d0f320a7ac2c632cc9c9dedacd2f99ec744788e5a63bf628ba417087"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          137.89164370982553,
+          102.32373386295929
+        ],
+        "resized_box_area": 14109.587852890192,
+        "capture_area_fraction": 0.23217547473014885,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1487,
+            "reference_box": 221
+          },
+          "16": {
+            "image": 880,
+            "capture": 372,
+            "reference_box": 54
+          },
+          "32": {
+            "image": 220,
+            "capture": 94,
+            "reference_box": 15
+          }
+        },
+        "native_hw": [
+          2014,
+          1089
+        ],
+        "box_xywh": [
+          352,
+          353,
+          434,
+          322
+        ],
+        "gray_pixels_sha256": "801aa4b9efdddcb4ad93e0ef633a895f7ad401ed50a59d64245f0e037baf11a5"
+      }
+    },
+    {
+      "id": 278,
+      "sample": "2023-09-21_123500_0681",
+      "recording": "2023-09-21_123500",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 441,
+        "SoundSpeed": 1491.2774658203125,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "3615028e5b3118e59d41a4ed11635b72e50712a24aebf0a345b1a3cba9396ef7",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "428d1a4bf97bf111b3e540c964da81c0ca2b41159ac57cb4204adf32d659e4d9",
+      "raw": {
+        "resized_hw": [
+          640,
+          186
+        ],
+        "resized_box_wh": [
+          122.0625,
+          117.55102040816327
+        ],
+        "resized_box_area": 14348.57142857143,
+        "capture_area_fraction": 0.290625,
+        "image_area_fraction": 0.290625,
+        "grids": {
+          "8": {
+            "image": 1840,
+            "capture": 1840,
+            "reference_box": 225
+          },
+          "16": {
+            "image": 480,
+            "capture": 480,
+            "reference_box": 56
+          },
+          "32": {
+            "image": 120,
+            "capture": 120,
+            "reference_box": 16
+          }
+        },
+        "native_hw": [
+          441,
+          128
+        ],
+        "box_xywh": [
+          21,
+          227,
+          84,
+          81
+        ],
+        "gray_pixels_sha256": "c0b280bcb2895426e4fab6e5582a10b46207ea14d86d15d5e0d1f020691c5039"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          177.60697887970616,
+          83.57497517378351
+        ],
+        "resized_box_area": 14843.498850562135,
+        "capture_area_fraction": 0.23217547473014885,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1487,
+            "reference_box": 220
+          },
+          "16": {
+            "image": 880,
+            "capture": 372,
+            "reference_box": 60
+          },
+          "32": {
+            "image": 220,
+            "capture": 94,
+            "reference_box": 15
+          }
+        },
+        "native_hw": [
+          2014,
+          1089
+        ],
+        "box_xywh": [
+          272,
+          401,
+          559,
+          263
+        ],
+        "gray_pixels_sha256": "1ef7c2e90cab9539dd4384aa331932e4f46bb353450e87d5ba2731d2f9c45085"
+      }
+    },
+    {
+      "id": 259,
+      "sample": "2023-09-21_123500_0564",
+      "recording": "2023-09-21_123500",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 441,
+        "SoundSpeed": 1491.2774658203125,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "031430e25ca11d6517d37dc8799bc9f69b0bfdd381d2a8dadf97c4dc6158d649",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "2c7080ef307363f5e769cfaafadf3646a23ede08e374624780caf89a5f1857d9",
+      "raw": {
+        "resized_hw": [
+          640,
+          186
+        ],
+        "resized_box_wh": [
+          135.140625,
+          84.17233560090703
+        ],
+        "resized_box_area": 11375.102040816328,
+        "capture_area_fraction": 0.290625,
+        "image_area_fraction": 0.290625,
+        "grids": {
+          "8": {
+            "image": 1840,
+            "capture": 1840,
+            "reference_box": 176
+          },
+          "16": {
+            "image": 480,
+            "capture": 480,
+            "reference_box": 45
+          },
+          "32": {
+            "image": 120,
+            "capture": 120,
+            "reference_box": 12
+          }
+        },
+        "native_hw": [
+          441,
+          128
+        ],
+        "box_xywh": [
+          14,
+          228,
+          93,
+          58
+        ],
+        "gray_pixels_sha256": "2aeb840a4c47756774b233f654bce6d9c8c2398eab86b564c3cc24eea1f2f76c"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          188.4095500459137,
+          64.19066534260179
+        ],
+        "resized_box_area": 12094.13437434743,
+        "capture_area_fraction": 0.23217547473014885,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1487,
+            "reference_box": 184
+          },
+          "16": {
+            "image": 880,
+            "capture": 372,
+            "reference_box": 48
+          },
+          "32": {
+            "image": 220,
+            "capture": 94,
+            "reference_box": 12
+          }
+        },
+        "native_hw": [
+          2014,
+          1089
+        ],
+        "box_xywh": [
+          270,
+          467,
+          593,
+          202
+        ],
+        "gray_pixels_sha256": "d374ff538e5ab5ab3100311c5b7ce61e6ac16fac9e23a149d70be571b63d8fde"
+      }
+    },
+    {
+      "id": 184,
+      "sample": "2023-09-21_123500_0150",
+      "recording": "2023-09-21_123500",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 441,
+        "SoundSpeed": 1491.2774658203125,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "d27274ca22556b4a22aa7735d9345c71d7596256768535fb9ea04acc23875f96",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "cc60486d230f74f23bddd2d0a235890774d0d6ddb05dac67bfc707d45390dfbf",
+      "raw": {
+        "resized_hw": [
+          640,
+          186
+        ],
+        "resized_box_wh": [
+          79.921875,
+          162.53968253968253
+        ],
+        "resized_box_area": 12990.476190476189,
+        "capture_area_fraction": 0.290625,
+        "image_area_fraction": 0.290625,
+        "grids": {
+          "8": {
+            "image": 1840,
+            "capture": 1840,
+            "reference_box": 200
+          },
+          "16": {
+            "image": 480,
+            "capture": 480,
+            "reference_box": 50
+          },
+          "32": {
+            "image": 120,
+            "capture": 120,
+            "reference_box": 15
+          }
+        },
+        "native_hw": [
+          441,
+          128
+        ],
+        "box_xywh": [
+          29,
+          240,
+          55,
+          112
+        ],
+        "gray_pixels_sha256": "83a6f6225302ef39268793aef1ca1759767633518fba639757145f1f15f8b040"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          126.45362718089991,
+          110.90367428003972
+        ],
+        "resized_box_area": 14024.171880400101,
+        "capture_area_fraction": 0.23217547473014885,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1487,
+            "reference_box": 224
+          },
+          "16": {
+            "image": 880,
+            "capture": 372,
+            "reference_box": 56
+          },
+          "32": {
+            "image": 220,
+            "capture": 94,
+            "reference_box": 12
+          }
+        },
+        "native_hw": [
+          2014,
+          1089
+        ],
+        "box_xywh": [
+          400,
+          270,
+          398,
+          349
+        ],
+        "gray_pixels_sha256": "db4d9b2c4de97422897a77731a4b1d3a09f8de87c663ef05f170d6aee979d40a"
+      }
+    },
+    {
+      "id": 193,
+      "sample": "2023-09-21_123500_0202",
+      "recording": "2023-09-21_123500",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 441,
+        "SoundSpeed": 1491.2774658203125,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "dbe1ff549f8af6d66f2e8d03ff5ed4cc0dc4a2e42902c51953373c06d354caec",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "ed7c25f677ce558b077f4f456e0e34592e55da0876a68cb952e9d26c9aba5986",
+      "raw": {
+        "resized_hw": [
+          640,
+          186
+        ],
+        "resized_box_wh": [
+          88.640625,
+          172.6984126984127
+        ],
+        "resized_box_area": 15308.095238095239,
+        "capture_area_fraction": 0.290625,
+        "image_area_fraction": 0.290625,
+        "grids": {
+          "8": {
+            "image": 1840,
+            "capture": 1840,
+            "reference_box": 242
+          },
+          "16": {
+            "image": 480,
+            "capture": 480,
+            "reference_box": 60
+          },
+          "32": {
+            "image": 120,
+            "capture": 120,
+            "reference_box": 15
+          }
+        },
+        "native_hw": [
+          441,
+          128
+        ],
+        "box_xywh": [
+          25,
+          239,
+          61,
+          119
+        ],
+        "gray_pixels_sha256": "94e4479ac8b58f960a2f71da1900fe8655e28cd424e412f7044f01b0c5497f16"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          141.38659320477504,
+          118.53028798411123
+        ],
+        "resized_box_area": 16758.59360965437,
+        "capture_area_fraction": 0.23217547473014885,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1487,
+            "reference_box": 270
+          },
+          "16": {
+            "image": 880,
+            "capture": 372,
+            "reference_box": 56
+          },
+          "32": {
+            "image": 220,
+            "capture": 94,
+            "reference_box": 12
+          }
+        },
+        "native_hw": [
+          2014,
+          1089
+        ],
+        "box_xywh": [
+          384,
+          252,
+          445,
+          373
+        ],
+        "gray_pixels_sha256": "fdcfe11dd95748d1fbad50a0d6eaca78df86fe15ee94337030f20d11ab1274b7"
+      }
+    },
+    {
+      "id": 289,
+      "sample": "2023-09-21_123500_0755",
+      "recording": "2023-09-21_123500",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 441,
+        "SoundSpeed": 1491.2774658203125,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "70e7c130de5288fef263275f8c7c5e371f933e01afbcc4a0f6b9c444a50cd387",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "ff555630567303dd852537dcd7f93f0098a535a8266b8929603708a5550b6597",
+      "raw": {
+        "resized_hw": [
+          640,
+          186
+        ],
+        "resized_box_wh": [
+          101.71875,
+          132.06349206349205
+        ],
+        "resized_box_area": 13433.333333333332,
+        "capture_area_fraction": 0.290625,
+        "image_area_fraction": 0.290625,
+        "grids": {
+          "8": {
+            "image": 1840,
+            "capture": 1840,
+            "reference_box": 221
+          },
+          "16": {
+            "image": 480,
+            "capture": 480,
+            "reference_box": 54
+          },
+          "32": {
+            "image": 120,
+            "capture": 120,
+            "reference_box": 12
+          }
+        },
+        "native_hw": [
+          441,
+          128
+        ],
+        "box_xywh": [
+          21,
+          226,
+          70,
+          91
+        ],
+        "gray_pixels_sha256": "881c0910cf67ff758e079eae966dd0b38237732064f4beb4ab5c12a53b721750"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          150.91827364554638,
+          93.10824230387288
+        ],
+        "resized_box_area": 14051.735190671725,
+        "capture_area_fraction": 0.23217547473014885,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1487,
+            "reference_box": 209
+          },
+          "16": {
+            "image": 880,
+            "capture": 372,
+            "reference_box": 60
+          },
+          "32": {
+            "image": 220,
+            "capture": 94,
+            "reference_box": 12
+          }
+        },
+        "native_hw": [
+          2014,
+          1089
+        ],
+        "box_xywh": [
+          361,
+          374,
+          475,
+          293
+        ],
+        "gray_pixels_sha256": "986f5e171aa8ec143ef47553b64dd11abaa499522261d37aa59acd3254a2320f"
+      }
+    },
+    {
+      "id": 314,
+      "sample": "2023-09-21_124915_0078",
+      "recording": "2023-09-21_124915",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 441,
+        "SoundSpeed": 1491.2774658203125,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "d9a960d4a14c7d5855975bf2522fd177c9f30a9fea517e9482420e94d9363c27",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "9840edd4264fced915492f40e9fff39f1b2f319220db552fb75ce65e0e2065b6",
+      "raw": {
+        "resized_hw": [
+          640,
+          186
+        ],
+        "resized_box_wh": [
+          53.765625,
+          72.56235827664399
+        ],
+        "resized_box_area": 3901.360544217687,
+        "capture_area_fraction": 0.290625,
+        "image_area_fraction": 0.290625,
+        "grids": {
+          "8": {
+            "image": 1840,
+            "capture": 1840,
+            "reference_box": 63
+          },
+          "16": {
+            "image": 480,
+            "capture": 480,
+            "reference_box": 20
+          },
+          "32": {
+            "image": 120,
+            "capture": 120,
+            "reference_box": 2
+          }
+        },
+        "native_hw": [
+          441,
+          128
+        ],
+        "box_xywh": [
+          35,
+          221,
+          37,
+          50
+        ],
+        "gray_pixels_sha256": "f2b6292ef7adc2460c4b7d6fb467eb5008ed135c342e3cb65eda219769a47cbf"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          73.3939393939394,
+          50.526315789473685
+        ],
+        "resized_box_area": 3708.3253588516754,
+        "capture_area_fraction": 0.23217547473014885,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1487,
+            "reference_box": 63
+          },
+          "16": {
+            "image": 880,
+            "capture": 372,
+            "reference_box": 12
+          },
+          "32": {
+            "image": 220,
+            "capture": 94,
+            "reference_box": 4
+          }
+        },
+        "native_hw": [
+          2014,
+          1089
+        ],
+        "box_xywh": [
+          495,
+          511,
+          231,
+          159
+        ],
+        "gray_pixels_sha256": "43e363eb6e9d0bfc39b4361cc1e59ef2d2d5f88baeb7436b6a0bfc82b2c6e9c3"
+      }
+    },
+    {
+      "id": 394,
+      "sample": "2023-09-21_124915_0158",
+      "recording": "2023-09-21_124915",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 441,
+        "SoundSpeed": 1491.2774658203125,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "89f3b7f90dcf2452f9c8df992448790856774b10541c6b6a9094582065a53f5e",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "6c724f18d37b736e168e07f7ee26cc11db0af01f959507fb0157609b23c7a0f2",
+      "raw": {
+        "resized_hw": [
+          640,
+          186
+        ],
+        "resized_box_wh": [
+          68.296875,
+          120.45351473922902
+        ],
+        "resized_box_area": 8226.598639455782,
+        "capture_area_fraction": 0.290625,
+        "image_area_fraction": 0.290625,
+        "grids": {
+          "8": {
+            "image": 1840,
+            "capture": 1840,
+            "reference_box": 135
+          },
+          "16": {
+            "image": 480,
+            "capture": 480,
+            "reference_box": 28
+          },
+          "32": {
+            "image": 120,
+            "capture": 120,
+            "reference_box": 8
+          }
+        },
+        "native_hw": [
+          441,
+          128
+        ],
+        "box_xywh": [
+          30,
+          161,
+          47,
+          83
+        ],
+        "gray_pixels_sha256": "61f5faafb1b3a69c8e82ebbfb0de7ca415e76b1036cfd48a23a2f2a22eb14eb9"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          88.00918273645547,
+          82.3038728897716
+        ],
+        "resized_box_area": 7243.496589073912,
+        "capture_area_fraction": 0.23217547473014885,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1487,
+            "reference_box": 110
+          },
+          "16": {
+            "image": 880,
+            "capture": 372,
+            "reference_box": 30
+          },
+          "32": {
+            "image": 220,
+            "capture": 94,
+            "reference_box": 4
+          }
+        },
+        "native_hw": [
+          2014,
+          1089
+        ],
+        "box_xywh": [
+          468,
+          592,
+          277,
+          259
+        ],
+        "gray_pixels_sha256": "bdb6554c491622d7edd9b5205b720c8ace5e31f1fc9b9ee3d9f586410bbe66e1"
+      }
+    },
+    {
+      "id": 320,
+      "sample": "2023-09-21_124915_0084",
+      "recording": "2023-09-21_124915",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 441,
+        "SoundSpeed": 1491.2774658203125,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "d9ba516f92f83cf6a0972ef1ac77ac8672b012f07b2f2aa3a85d5ca56500cbe1",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "5e3670dac3d65736af3788a5bc434982331d803d118493172b2dddaf33677bec",
+      "raw": {
+        "resized_hw": [
+          640,
+          186
+        ],
+        "resized_box_wh": [
+          53.765625,
+          85.62358276643991
+        ],
+        "resized_box_area": 4603.60544217687,
+        "capture_area_fraction": 0.290625,
+        "image_area_fraction": 0.290625,
+        "grids": {
+          "8": {
+            "image": 1840,
+            "capture": 1840,
+            "reference_box": 77
+          },
+          "16": {
+            "image": 480,
+            "capture": 480,
+            "reference_box": 24
+          },
+          "32": {
+            "image": 120,
+            "capture": 120,
+            "reference_box": 2
+          }
+        },
+        "native_hw": [
+          441,
+          128
+        ],
+        "box_xywh": [
+          35,
+          214,
+          37,
+          59
+        ],
+        "gray_pixels_sha256": "743c12899a6895778d49ea2003fa516b2e417d7394789d50cdae9c0d66a40354"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          73.3939393939394,
+          59.10625620655412
+        ],
+        "resized_box_area": 4338.040985826488,
+        "capture_area_fraction": 0.23217547473014885,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1487,
+            "reference_box": 63
+          },
+          "16": {
+            "image": 880,
+            "capture": 372,
+            "reference_box": 16
+          },
+          "32": {
+            "image": 220,
+            "capture": 94,
+            "reference_box": 4
+          }
+        },
+        "native_hw": [
+          2014,
+          1089
+        ],
+        "box_xywh": [
+          495,
+          505,
+          231,
+          186
+        ],
+        "gray_pixels_sha256": "b46f056806b9fb79e56a50e5b7e7628873fc15b3ae5648a13f6297ca9aba0545"
+      }
+    },
+    {
+      "id": 344,
+      "sample": "2023-09-21_124915_0108",
+      "recording": "2023-09-21_124915",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 441,
+        "SoundSpeed": 1491.2774658203125,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "d6298a5f72a78a673fa916fac5691bdf1bc6e5874bd25af9a97c14f232dfafd7",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "3d4e8102ee97dbd2886c700aa081f7f8a08ed7e5c53cabbc81a06d375a54cf15",
+      "raw": {
+        "resized_hw": [
+          640,
+          186
+        ],
+        "resized_box_wh": [
+          53.765625,
+          85.62358276643991
+        ],
+        "resized_box_area": 4603.60544217687,
+        "capture_area_fraction": 0.290625,
+        "image_area_fraction": 0.290625,
+        "grids": {
+          "8": {
+            "image": 1840,
+            "capture": 1840,
+            "reference_box": 70
+          },
+          "16": {
+            "image": 480,
+            "capture": 480,
+            "reference_box": 15
+          },
+          "32": {
+            "image": 120,
+            "capture": 120,
+            "reference_box": 3
+          }
+        },
+        "native_hw": [
+          441,
+          128
+        ],
+        "box_xywh": [
+          34,
+          197,
+          37,
+          59
+        ],
+        "gray_pixels_sha256": "9b6a9ca86847651ad20e513acf6c18c0b0909d09e6d70c14085091527b38bca1"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          71.16988062442609,
+          59.10625620655412
+        ],
+        "resized_box_area": 4206.5851983772,
+        "capture_area_fraction": 0.23217547473014885,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1487,
+            "reference_box": 63
+          },
+          "16": {
+            "image": 880,
+            "capture": 372,
+            "reference_box": 16
+          },
+          "32": {
+            "image": 220,
+            "capture": 94,
+            "reference_box": 2
+          }
+        },
+        "native_hw": [
+          2014,
+          1089
+        ],
+        "box_xywh": [
+          502,
+          556,
+          224,
+          186
+        ],
+        "gray_pixels_sha256": "5f56e990e55da7b14df4556e1c74d4b7cfee98e7f57e2fe8fa50094b96dd67f3"
+      }
+    },
+    {
+      "id": 355,
+      "sample": "2023-09-21_124915_0119",
+      "recording": "2023-09-21_124915",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 441,
+        "SoundSpeed": 1491.2774658203125,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "0fd92e38911ebbf73f5a64ab86dec05a84660757253c1226745a9f972e8e4b2c",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "200115e8c85d61c441c12756b359db41f4b94fa68e9421f0481a1d25a33e7968",
+      "raw": {
+        "resized_hw": [
+          640,
+          186
+        ],
+        "resized_box_wh": [
+          58.125,
+          98.68480725623583
+        ],
+        "resized_box_area": 5736.0544217687075,
+        "capture_area_fraction": 0.290625,
+        "image_area_fraction": 0.290625,
+        "grids": {
+          "8": {
+            "image": 1840,
+            "capture": 1840,
+            "reference_box": 91
+          },
+          "16": {
+            "image": 480,
+            "capture": 480,
+            "reference_box": 24
+          },
+          "32": {
+            "image": 120,
+            "capture": 120,
+            "reference_box": 6
+          }
+        },
+        "native_hw": [
+          441,
+          128
+        ],
+        "box_xywh": [
+          33,
+          189,
+          40,
+          68
+        ],
+        "gray_pixels_sha256": "4b74d556584bfdd9c21478cafc1ded6f156d2fa44d15afd6a5b4e0f2bcd0296a"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          77.20661157024794,
+          67.68619662363456
+        ],
+        "resized_box_area": 5225.821891388381,
+        "capture_area_fraction": 0.23217547473014885,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1487,
+            "reference_box": 80
+          },
+          "16": {
+            "image": 880,
+            "capture": 372,
+            "reference_box": 20
+          },
+          "32": {
+            "image": 220,
+            "capture": 94,
+            "reference_box": 6
+          }
+        },
+        "native_hw": [
+          2014,
+          1089
+        ],
+        "box_xywh": [
+          490,
+          553,
+          243,
+          213
+        ],
+        "gray_pixels_sha256": "556af55356c66a4bcca6439260f0458aaae837e0cac76b52e218d9ed1ed4991f"
+      }
+    },
+    {
+      "id": 364,
+      "sample": "2023-09-21_124915_0128",
+      "recording": "2023-09-21_124915",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 441,
+        "SoundSpeed": 1491.2774658203125,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "c71c63f5a5944e35c4a3ce2252f7e7ffc9402310c1695dc2fd09ecf32b4d9f51",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "5a0ce0c9468ecdb9a959cff1143031ea1b18fe0fa37f5567259a6de183535560",
+      "raw": {
+        "resized_hw": [
+          640,
+          186
+        ],
+        "resized_box_wh": [
+          58.125,
+          101.58730158730158
+        ],
+        "resized_box_area": 5904.761904761905,
+        "capture_area_fraction": 0.290625,
+        "image_area_fraction": 0.290625,
+        "grids": {
+          "8": {
+            "image": 1840,
+            "capture": 1840,
+            "reference_box": 91
+          },
+          "16": {
+            "image": 480,
+            "capture": 480,
+            "reference_box": 24
+          },
+          "32": {
+            "image": 120,
+            "capture": 120,
+            "reference_box": 6
+          }
+        },
+        "native_hw": [
+          441,
+          128
+        ],
+        "box_xywh": [
+          33,
+          183,
+          40,
+          70
+        ],
+        "gray_pixels_sha256": "a32f4012ac3fe4e1c919ff186654b11695d7984dc8eb74df99df3ced3a7b26e9"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          76.2534435261708,
+          69.59285004965244
+        ],
+        "resized_box_area": 5306.694461086445,
+        "capture_area_fraction": 0.23217547473014885,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1487,
+            "reference_box": 81
+          },
+          "16": {
+            "image": 880,
+            "capture": 372,
+            "reference_box": 25
+          },
+          "32": {
+            "image": 220,
+            "capture": 94,
+            "reference_box": 4
+          }
+        },
+        "native_hw": [
+          2014,
+          1089
+        ],
+        "box_xywh": [
+          491,
+          565,
+          240,
+          219
+        ],
+        "gray_pixels_sha256": "18f53b0fe8232a369a9cf9f61e02668e06dc2ef388c745a125a3d5e37cbc1189"
+      }
+    },
+    {
+      "id": 327,
+      "sample": "2023-09-21_124915_0091",
+      "recording": "2023-09-21_124915",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 441,
+        "SoundSpeed": 1491.2774658203125,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "d207572bb244c5040a750fcd1a95957d4d8da4badd87b04fa56caf25d11c09f1",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "56e19432e9a756c1789d66b384578fcc8f17837022c1983066061a2f20ed0375",
+      "raw": {
+        "resized_hw": [
+          640,
+          186
+        ],
+        "resized_box_wh": [
+          55.21875,
+          88.52607709750566
+        ],
+        "resized_box_area": 4888.299319727891,
+        "capture_area_fraction": 0.290625,
+        "image_area_fraction": 0.290625,
+        "grids": {
+          "8": {
+            "image": 1840,
+            "capture": 1840,
+            "reference_box": 77
+          },
+          "16": {
+            "image": 480,
+            "capture": 480,
+            "reference_box": 20
+          },
+          "32": {
+            "image": 120,
+            "capture": 120,
+            "reference_box": 3
+          }
+        },
+        "native_hw": [
+          441,
+          128
+        ],
+        "box_xywh": [
+          34,
+          208,
+          38,
+          61
+        ],
+        "gray_pixels_sha256": "fafe9509cd45640a4fe92674895446f047f30192520b37669eb81074241e9582"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          74.98255280073462,
+          61.012909632572
+        ],
+        "resized_box_area": 4574.90371805078,
+        "capture_area_fraction": 0.23217547473014885,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1487,
+            "reference_box": 63
+          },
+          "16": {
+            "image": 880,
+            "capture": 372,
+            "reference_box": 20
+          },
+          "32": {
+            "image": 220,
+            "capture": 94,
+            "reference_box": 4
+          }
+        },
+        "native_hw": [
+          2014,
+          1089
+        ],
+        "box_xywh": [
+          495,
+          517,
+          236,
+          192
+        ],
+        "gray_pixels_sha256": "c6f703f7cf5f3f2e9740d1ddbf713e767201aa83031457d3ff483fe61d4da586"
+      }
+    },
+    {
+      "id": 339,
+      "sample": "2023-09-21_124915_0103",
+      "recording": "2023-09-21_124915",
+      "metadata": {
+        "PingMode": 9,
+        "SamplesPerBeam": 441,
+        "SoundSpeed": 1491.2774658203125,
+        "SampleStartDelay": 932.0,
+        "SamplePeriod": 4.0
+      },
+      "pgm_sha256": "a7f6d014cd278b250a8fe76518074dbca63c333484fb8b26394f945810118cc8",
+      "pgm_equals_frozen_png": true,
+      "mask_sha256": "734cc87da6f5affdbf5ee7643bd5ce6c70d93d78b30f090a954ef35f85e348ac",
+      "raw": {
+        "resized_hw": [
+          640,
+          186
+        ],
+        "resized_box_wh": [
+          56.671875,
+          100.1360544217687
+        ],
+        "resized_box_area": 5674.897959183673,
+        "capture_area_fraction": 0.290625,
+        "image_area_fraction": 0.290625,
+        "grids": {
+          "8": {
+            "image": 1840,
+            "capture": 1840,
+            "reference_box": 91
+          },
+          "16": {
+            "image": 480,
+            "capture": 480,
+            "reference_box": 24
+          },
+          "32": {
+            "image": 120,
+            "capture": 120,
+            "reference_box": 6
+          }
+        },
+        "native_hw": [
+          441,
+          128
+        ],
+        "box_xywh": [
+          33,
+          199,
+          39,
+          69
+        ],
+        "gray_pixels_sha256": "10aa45bb31656b06cb2fc59f5c7419e664dbb494034febc270e4fb4ad241d85d"
+      },
+      "fan": {
+        "resized_hw": [
+          640,
+          346
+        ],
+        "resized_box_wh": [
+          76.8888888888889,
+          68.95729890764648
+        ],
+        "resized_box_area": 5302.05009378793,
+        "capture_area_fraction": 0.23217547473014885,
+        "image_area_fraction": 0.540625,
+        "grids": {
+          "8": {
+            "image": 3440,
+            "capture": 1487,
+            "reference_box": 72
+          },
+          "16": {
+            "image": 880,
+            "capture": 372,
+            "reference_box": 25
+          },
+          "32": {
+            "image": 220,
+            "capture": 94,
+            "reference_box": 4
+          }
+        },
+        "native_hw": [
+          2014,
+          1089
+        ],
+        "box_xywh": [
+          495,
+          520,
+          242,
+          217
+        ],
+        "gray_pixels_sha256": "90b87a91d54d415266865d7f24b5a212567aa4b1161b1c69d1ae21db69558869"
+      }
+    }
+  ],
+  "predictions": {
+    "A": {
+      "raw": [
+        {
+          "image_id": 19,
+          "category_id": 1,
+          "score": 0.9884962439537048,
+          "bbox": [
+            0.5799851417541504,
+            176.67779541015625,
+            128.29254293441772,
+            111.281982421875
+          ]
+        },
+        {
+          "image_id": 8,
+          "category_id": 1,
+          "score": 0.9906161427497864,
+          "bbox": [
+            0.3906714916229248,
+            155.18199157714844,
+            127.84417653083801,
+            128.97230529785156
+          ]
+        },
+        {
+          "image_id": 26,
+          "category_id": 1,
+          "score": 0.9856168627738953,
+          "bbox": [
+            0.54150390625,
+            165.80856323242188,
+            128.08596801757812,
+            96.95437622070312
+          ]
+        },
+        {
+          "image_id": 4,
+          "category_id": 1,
+          "score": 0.9932926297187805,
+          "bbox": [
+            -0.5391043424606323,
+            140.27975463867188,
+            128.66955173015594,
+            147.0240478515625
+          ]
+        },
+        {
+          "image_id": 4,
+          "category_id": 1,
+          "score": 0.014005133882164955,
+          "bbox": [
+            33.13226318359375,
+            416.2187805175781,
+            59.94300842285156,
+            131.15585327148438
+          ]
+        },
+        {
+          "image_id": 12,
+          "category_id": 1,
+          "score": 0.9840489029884338,
+          "bbox": [
+            -0.4199683666229248,
+            163.9104766845703,
+            127.88072276115417,
+            110.60862731933594
+          ]
+        },
+        {
+          "image_id": 30,
+          "category_id": 1,
+          "score": 0.9897137880325317,
+          "bbox": [
+            -0.4047665596008301,
+            156.56138610839844,
+            128.82426118850708,
+            114.15266418457031
+          ]
+        },
+        {
+          "image_id": 16,
+          "category_id": 1,
+          "score": 0.9849694967269897,
+          "bbox": [
+            0.5189173817634583,
+            172.0697021484375,
+            126.48970383405685,
+            105.9744873046875
+          ]
+        },
+        {
+          "image_id": 15,
+          "category_id": 1,
+          "score": 0.9827457666397095,
+          "bbox": [
+            1.047121524810791,
+            169.08795166015625,
+            125.94196081161499,
+            107.74179077148438
+          ]
+        },
+        {
+          "image_id": 144,
+          "category_id": 2,
+          "score": 0.984725832939148,
+          "bbox": [
+            24.709367752075195,
+            241.26675415039062,
+            35.179006576538086,
+            51.715484619140625
+          ]
+        },
+        {
+          "image_id": 69,
+          "category_id": 2,
+          "score": 0.9869159460067749,
+          "bbox": [
+            18.423816680908203,
+            237.64404296875,
+            47.7755012512207,
+            75.95794677734375
+          ]
+        },
+        {
+          "image_id": 136,
+          "category_id": 2,
+          "score": 0.9849205613136292,
+          "bbox": [
+            22.66233253479004,
+            242.38409423828125,
+            37.83824348449707,
+            49.062591552734375
+          ]
+        },
+        {
+          "image_id": 86,
+          "category_id": 2,
+          "score": 0.9840477108955383,
+          "bbox": [
+            21.66886329650879,
+            245.96527099609375,
+            42.62893486022949,
+            43.903594970703125
+          ]
+        },
+        {
+          "image_id": 148,
+          "category_id": 3,
+          "score": 0.9312160611152649,
+          "bbox": [
+            22.481487274169922,
+            240.70654296875,
+            35.92739486694336,
+            50.268310546875
+          ]
+        },
+        {
+          "image_id": 82,
+          "category_id": 2,
+          "score": 0.979648232460022,
+          "bbox": [
+            20.012239456176758,
+            243.2581024169922,
+            44.22717094421387,
+            43.34986877441406
+          ]
+        },
+        {
+          "image_id": 68,
+          "category_id": 2,
+          "score": 0.9849787950515747,
+          "bbox": [
+            17.359764099121094,
+            241.203369140625,
+            46.88468933105469,
+            48.846099853515625
+          ]
+        },
+        {
+          "image_id": 99,
+          "category_id": 2,
+          "score": 0.9885368943214417,
+          "bbox": [
+            25.10940170288086,
+            247.3227996826172,
+            42.04484939575195,
+            57.41123962402344
+          ]
+        },
+        {
+          "image_id": 409,
+          "category_id": 3,
+          "score": 0.968349814414978,
+          "bbox": [
+            36.45038604736328,
+            240.30722045898438,
+            45.290489196777344,
+            103.18655395507812
+          ]
+        },
+        {
+          "image_id": 413,
+          "category_id": 3,
+          "score": 0.9517850279808044,
+          "bbox": [
+            28.038854598999023,
+            238.57545471191406,
+            54.91214179992676,
+            103.32518005371094
+          ]
+        },
+        {
+          "image_id": 413,
+          "category_id": 2,
+          "score": 0.8490597605705261,
+          "bbox": [
+            29.448305130004883,
+            238.7433319091797,
+            53.62499809265137,
+            102.72825622558594
+          ]
+        },
+        {
+          "image_id": 295,
+          "category_id": 3,
+          "score": 0.9915354251861572,
+          "bbox": [
+            27.61444091796875,
+            222.5146484375,
+            65.4637451171875,
+            96.17300415039062
+          ]
+        },
+        {
+          "image_id": 278,
+          "category_id": 3,
+          "score": 0.9891610145568848,
+          "bbox": [
+            17.611364364624023,
+            228.27194213867188,
+            86.07058906555176,
+            72.08041381835938
+          ]
+        },
+        {
+          "image_id": 259,
+          "category_id": 2,
+          "score": 0.9862414002418518,
+          "bbox": [
+            12.500052452087402,
+            231.09645080566406,
+            96.29568576812744,
+            55.68205261230469
+          ]
+        },
+        {
+          "image_id": 184,
+          "category_id": 2,
+          "score": 0.9339760541915894,
+          "bbox": [
+            34.503963470458984,
+            240.71180725097656,
+            44.698368072509766,
+            96.68959045410156
+          ]
+        },
+        {
+          "image_id": 193,
+          "category_id": 3,
+          "score": 0.8579464554786682,
+          "bbox": [
+            27.04344367980957,
+            238.5867919921875,
+            52.51674461364746,
+            111.8651123046875
+          ]
+        },
+        {
+          "image_id": 193,
+          "category_id": 2,
+          "score": 0.6406176090240479,
+          "bbox": [
+            28.1110897064209,
+            239.323486328125,
+            51.776376724243164,
+            107.71307373046875
+          ]
+        },
+        {
+          "image_id": 289,
+          "category_id": 3,
+          "score": 0.9901103973388672,
+          "bbox": [
+            18.635387420654297,
+            227.64474487304688,
+            71.94198989868164,
+            87.2518310546875
+          ]
+        },
+        {
+          "image_id": 314,
+          "category_id": 3,
+          "score": 0.9890011548995972,
+          "bbox": [
+            33.3165283203125,
+            219.8543701171875,
+            37.67871856689453,
+            56.883453369140625
+          ]
+        },
+        {
+          "image_id": 394,
+          "category_id": 3,
+          "score": 0.9893897175788879,
+          "bbox": [
+            29.581645965576172,
+            161.5824737548828,
+            47.02836990356445,
+            91.58761596679688
+          ]
+        },
+        {
+          "image_id": 320,
+          "category_id": 3,
+          "score": 0.9877985715866089,
+          "bbox": [
+            33.139076232910156,
+            213.73924255371094,
+            38.86128234863281,
+            59.07899475097656
+          ]
+        },
+        {
+          "image_id": 344,
+          "category_id": 3,
+          "score": 0.9812337756156921,
+          "bbox": [
+            32.24551773071289,
+            197.3343048095703,
+            41.995723724365234,
+            70.70481872558594
+          ]
+        },
+        {
+          "image_id": 355,
+          "category_id": 3,
+          "score": 0.9899645447731018,
+          "bbox": [
+            30.25234603881836,
+            189.42120361328125,
+            47.05442428588867,
+            74.67108154296875
+          ]
+        },
+        {
+          "image_id": 364,
+          "category_id": 3,
+          "score": 0.9815551042556763,
+          "bbox": [
+            29.704553604125977,
+            181.7212677001953,
+            46.20269584655762,
+            75.12370300292969
+          ]
+        },
+        {
+          "image_id": 327,
+          "category_id": 3,
+          "score": 0.9861817359924316,
+          "bbox": [
+            30.559690475463867,
+            209.6033477783203,
+            43.52966499328613,
+            59.27622985839844
+          ]
+        },
+        {
+          "image_id": 339,
+          "category_id": 3,
+          "score": 0.984894335269928,
+          "bbox": [
+            29.99460220336914,
+            200.93728637695312,
+            43.77182388305664,
+            65.10601806640625
+          ]
+        }
+      ],
+      "fan": [
+        {
+          "image_id": 19,
+          "category_id": 2,
+          "score": 0.9184979200363159,
+          "bbox": [
+            577.083740234375,
+            1460.7974853515625,
+            616.4676513671875,
+            408.2227783203125
+          ]
+        },
+        {
+          "image_id": 19,
+          "category_id": 2,
+          "score": 0.6776612997055054,
+          "bbox": [
+            429.8592834472656,
+            1540.773193359375,
+            554.1736145019531,
+            329.9107666015625
+          ]
+        },
+        {
+          "image_id": 19,
+          "category_id": 2,
+          "score": 0.012350884266197681,
+          "bbox": [
+            2714.330078125,
+            801.0121459960938,
+            257.312255859375,
+            857.4075317382812
+          ]
+        },
+        {
+          "image_id": 8,
+          "category_id": 2,
+          "score": 0.9466093182563782,
+          "bbox": [
+            677.2471313476562,
+            1394.6717529296875,
+            541.1289672851562,
+            520.3746337890625
+          ]
+        },
+        {
+          "image_id": 8,
+          "category_id": 3,
+          "score": 0.8300773501396179,
+          "bbox": [
+            705.7478637695312,
+            1456.24609375,
+            527.5144653320312,
+            456.3363037109375
+          ]
+        },
+        {
+          "image_id": 8,
+          "category_id": 2,
+          "score": 0.08351247012615204,
+          "bbox": [
+            498.8826904296875,
+            1476.9251708984375,
+            636.4796142578125,
+            400.8096923828125
+          ]
+        },
+        {
+          "image_id": 8,
+          "category_id": 2,
+          "score": 0.07041168957948685,
+          "bbox": [
+            425.0688781738281,
+            1552.60791015625,
+            513.1120300292969,
+            351.4874267578125
+          ]
+        },
+        {
+          "image_id": 8,
+          "category_id": 2,
+          "score": 0.012349414639174938,
+          "bbox": [
+            2713.820556640625,
+            800.1869506835938,
+            258.641357421875,
+            861.1185913085938
+          ]
+        },
+        {
+          "image_id": 26,
+          "category_id": 2,
+          "score": 0.9485703110694885,
+          "bbox": [
+            452.4658508300781,
+            1442.791748046875,
+            703.6972351074219,
+            459.9832763671875
+          ]
+        },
+        {
+          "image_id": 26,
+          "category_id": 2,
+          "score": 0.1120741218328476,
+          "bbox": [
+            653.2352905273438,
+            1540.230712890625,
+            526.9916381835938,
+            374.8310546875
+          ]
+        },
+        {
+          "image_id": 26,
+          "category_id": 2,
+          "score": 0.0506887286901474,
+          "bbox": [
+            423.9870300292969,
+            1565.3646240234375,
+            333.3415832519531,
+            324.8551025390625
+          ]
+        },
+        {
+          "image_id": 26,
+          "category_id": 2,
+          "score": 0.012763842940330505,
+          "bbox": [
+            2715.25927734375,
+            799.7503051757812,
+            258.8994140625,
+            862.2678833007812
+          ]
+        },
+        {
+          "image_id": 4,
+          "category_id": 3,
+          "score": 0.9249200224876404,
+          "bbox": [
+            809.4093017578125,
+            1411.134521484375,
+            424.1585693359375,
+            550.6820068359375
+          ]
+        },
+        {
+          "image_id": 4,
+          "category_id": 2,
+          "score": 0.8307188153266907,
+          "bbox": [
+            820.7953491210938,
+            1365.1947021484375,
+            392.57244873046875,
+            595.09765625
+          ]
+        },
+        {
+          "image_id": 4,
+          "category_id": 3,
+          "score": 0.6980946063995361,
+          "bbox": [
+            606.0198974609375,
+            485.71820068359375,
+            540.553955078125,
+            591.6815795898438
+          ]
+        },
+        {
+          "image_id": 4,
+          "category_id": 3,
+          "score": 0.12220585346221924,
+          "bbox": [
+            484.1960754394531,
+            423.29034423828125,
+            602.6663513183594,
+            534.500244140625
+          ]
+        },
+        {
+          "image_id": 4,
+          "category_id": 2,
+          "score": 0.05350184068083763,
+          "bbox": [
+            476.02276611328125,
+            1728.4254150390625,
+            448.62689208984375,
+            242.87353515625
+          ]
+        },
+        {
+          "image_id": 4,
+          "category_id": 2,
+          "score": 0.035191331058740616,
+          "bbox": [
+            527.3256225585938,
+            1634.468017578125,
+            470.505126953125,
+            308.9041748046875
+          ]
+        },
+        {
+          "image_id": 4,
+          "category_id": 2,
+          "score": 0.013814084231853485,
+          "bbox": [
+            2713.18359375,
+            798.4794311523438,
+            259.96630859375,
+            865.4684448242188
+          ]
+        },
+        {
+          "image_id": 12,
+          "category_id": 2,
+          "score": 0.9641789793968201,
+          "bbox": [
+            567.6880493164062,
+            1421.808837890625,
+            638.6889038085938,
+            470.982177734375
+          ]
+        },
+        {
+          "image_id": 12,
+          "category_id": 2,
+          "score": 0.6569917798042297,
+          "bbox": [
+            434.2241516113281,
+            1572.77001953125,
+            585.3205261230469,
+            318.207275390625
+          ]
+        },
+        {
+          "image_id": 12,
+          "category_id": 2,
+          "score": 0.11125361919403076,
+          "bbox": [
+            672.9542236328125,
+            1325.134033203125,
+            496.299560546875,
+            547.7216796875
+          ]
+        },
+        {
+          "image_id": 12,
+          "category_id": 2,
+          "score": 0.02171505242586136,
+          "bbox": [
+            433.0695495605469,
+            1666.6051025390625,
+            486.4961242675781,
+            240.3929443359375
+          ]
+        },
+        {
+          "image_id": 12,
+          "category_id": 2,
+          "score": 0.012728526256978512,
+          "bbox": [
+            2715.569580078125,
+            801.2630004882812,
+            257.873046875,
+            858.5932006835938
+          ]
+        },
+        {
+          "image_id": 30,
+          "category_id": 2,
+          "score": 0.8940531015396118,
+          "bbox": [
+            410.3620910644531,
+            1482.5823974609375,
+            608.3508605957031,
+            442.6607666015625
+          ]
+        },
+        {
+          "image_id": 30,
+          "category_id": 3,
+          "score": 0.2945723235607147,
+          "bbox": [
+            1048.2330322265625,
+            917.5722045898438,
+            313.68310546875,
+            413.05303955078125
+          ]
+        },
+        {
+          "image_id": 30,
+          "category_id": 3,
+          "score": 0.2822262644767761,
+          "bbox": [
+            413.00341796875,
+            1547.7523193359375,
+            509.41253662109375,
+            373.9549560546875
+          ]
+        },
+        {
+          "image_id": 30,
+          "category_id": 2,
+          "score": 0.20111273229122162,
+          "bbox": [
+            551.437255859375,
+            1423.4742431640625,
+            556.28857421875,
+            490.957275390625
+          ]
+        },
+        {
+          "image_id": 30,
+          "category_id": 2,
+          "score": 0.13465085625648499,
+          "bbox": [
+            691.9641723632812,
+            1576.920166015625,
+            480.70513916015625,
+            357.9219970703125
+          ]
+        },
+        {
+          "image_id": 30,
+          "category_id": 1,
+          "score": 0.03509388864040375,
+          "bbox": [
+            1150.5399169921875,
+            921.7949829101562,
+            198.084716796875,
+            372.04010009765625
+          ]
+        },
+        {
+          "image_id": 30,
+          "category_id": 2,
+          "score": 0.012808641418814659,
+          "bbox": [
+            2713.755126953125,
+            798.9443359375,
+            258.892822265625,
+            862.638427734375
+          ]
+        },
+        {
+          "image_id": 16,
+          "category_id": 2,
+          "score": 0.9237992763519287,
+          "bbox": [
+            512.464111328125,
+            1434.806640625,
+            673.9857177734375,
+            431.6949462890625
+          ]
+        },
+        {
+          "image_id": 16,
+          "category_id": 2,
+          "score": 0.6821998357772827,
+          "bbox": [
+            422.7894592285156,
+            1504.933837890625,
+            570.0229187011719,
+            363.1517333984375
+          ]
+        },
+        {
+          "image_id": 16,
+          "category_id": 2,
+          "score": 0.016871362924575806,
+          "bbox": [
+            2715.494140625,
+            793.7706909179688,
+            262.22119140625,
+            874.3618774414062
+          ]
+        },
+        {
+          "image_id": 15,
+          "category_id": 2,
+          "score": 0.9439843893051147,
+          "bbox": [
+            499.8245544433594,
+            1460.7843017578125,
+            699.4981994628906,
+            412.078369140625
+          ]
+        },
+        {
+          "image_id": 15,
+          "category_id": 2,
+          "score": 0.7696031332015991,
+          "bbox": [
+            428.73095703125,
+            1544.9481201171875,
+            606.2843017578125,
+            326.740478515625
+          ]
+        },
+        {
+          "image_id": 15,
+          "category_id": 3,
+          "score": 0.17278066277503967,
+          "bbox": [
+            416.3737487792969,
+            1638.4832763671875,
+            488.0429382324219,
+            248.861328125
+          ]
+        },
+        {
+          "image_id": 15,
+          "category_id": 3,
+          "score": 0.05650312453508377,
+          "bbox": [
+            930.0226440429688,
+            1483.8760986328125,
+            283.89727783203125,
+            394.9049072265625
+          ]
+        },
+        {
+          "image_id": 15,
+          "category_id": 2,
+          "score": 0.015902243554592133,
+          "bbox": [
+            2713.79052734375,
+            791.1962890625,
+            263.40185546875,
+            878.653564453125
+          ]
+        },
+        {
+          "image_id": 144,
+          "category_id": 2,
+          "score": 0.01683906465768814,
+          "bbox": [
+            95.35169219970703,
+            400.8771667480469,
+            154.3045425415039,
+            316.2215881347656
+          ]
+        },
+        {
+          "image_id": 144,
+          "category_id": 2,
+          "score": 0.01658397540450096,
+          "bbox": [
+            293.1712646484375,
+            1140.6622314453125,
+            180.38107299804688,
+            239.2109375
+          ]
+        },
+        {
+          "image_id": 69,
+          "category_id": 2,
+          "score": 0.8500943779945374,
+          "bbox": [
+            488.1730041503906,
+            393.6098327636719,
+            323.0973205566406,
+            292.8770446777344
+          ]
+        },
+        {
+          "image_id": 69,
+          "category_id": 3,
+          "score": 0.3091390132904053,
+          "bbox": [
+            503.4823913574219,
+            401.5810546875,
+            324.7451477050781,
+            285.33245849609375
+          ]
+        },
+        {
+          "image_id": 69,
+          "category_id": 2,
+          "score": 0.041536323726177216,
+          "bbox": [
+            106.04000854492188,
+            480.2584228515625,
+            146.1698455810547,
+            301.69268798828125
+          ]
+        },
+        {
+          "image_id": 136,
+          "category_id": 2,
+          "score": 0.107761912047863,
+          "bbox": [
+            289.8658447265625,
+            1126.596923828125,
+            172.04751586914062,
+            247.3734130859375
+          ]
+        },
+        {
+          "image_id": 136,
+          "category_id": 2,
+          "score": 0.021776940673589706,
+          "bbox": [
+            288.603515625,
+            1195.088623046875,
+            176.8502197265625,
+            225.8988037109375
+          ]
+        },
+        {
+          "image_id": 136,
+          "category_id": 2,
+          "score": 0.010979256592690945,
+          "bbox": [
+            1809.6160888671875,
+            532.9563598632812,
+            170.2718505859375,
+            569.4874877929688
+          ]
+        },
+        {
+          "image_id": 86,
+          "category_id": 2,
+          "score": 0.21511374413967133,
+          "bbox": [
+            290.7994079589844,
+            1127.13427734375,
+            179.56695556640625,
+            236.9534912109375
+          ]
+        },
+        {
+          "image_id": 86,
+          "category_id": 2,
+          "score": 0.021252447739243507,
+          "bbox": [
+            291.02130126953125,
+            1190.7442626953125,
+            184.10443115234375,
+            214.97607421875
+          ]
+        },
+        {
+          "image_id": 86,
+          "category_id": 2,
+          "score": 0.019463535398244858,
+          "bbox": [
+            546.3865356445312,
+            457.323486328125,
+            216.9495849609375,
+            148.7867431640625
+          ]
+        },
+        {
+          "image_id": 86,
+          "category_id": 2,
+          "score": 0.012961914762854576,
+          "bbox": [
+            1809.20361328125,
+            528.3857421875,
+            173.3531494140625,
+            579.2698974609375
+          ]
+        },
+        {
+          "image_id": 148,
+          "category_id": 3,
+          "score": 0.2776508629322052,
+          "bbox": [
+            565.371826171875,
+            459.0004577636719,
+            203.881591796875,
+            192.88723754882812
+          ]
+        },
+        {
+          "image_id": 148,
+          "category_id": 2,
+          "score": 0.21711194515228271,
+          "bbox": [
+            579.7813720703125,
+            453.07537841796875,
+            209.56231689453125,
+            179.11785888671875
+          ]
+        },
+        {
+          "image_id": 148,
+          "category_id": 2,
+          "score": 0.11437617242336273,
+          "bbox": [
+            270.0904235839844,
+            1091.229248046875,
+            169.74530029296875,
+            270.9156494140625
+          ]
+        },
+        {
+          "image_id": 148,
+          "category_id": 2,
+          "score": 0.02875773422420025,
+          "bbox": [
+            260.224853515625,
+            1030.816162109375,
+            160.71096801757812,
+            304.458251953125
+          ]
+        },
+        {
+          "image_id": 148,
+          "category_id": 2,
+          "score": 0.01696022041141987,
+          "bbox": [
+            88.60745239257812,
+            392.42437744140625,
+            156.500244140625,
+            319.4423828125
+          ]
+        },
+        {
+          "image_id": 148,
+          "category_id": 3,
+          "score": 0.01240185834467411,
+          "bbox": [
+            604.609375,
+            469.2912292480469,
+            186.7646484375,
+            139.13320922851562
+          ]
+        },
+        {
+          "image_id": 148,
+          "category_id": 2,
+          "score": 0.010092183947563171,
+          "bbox": [
+            1810.3564453125,
+            539.3663940429688,
+            165.771728515625,
+            555.2015991210938
+          ]
+        },
+        {
+          "image_id": 82,
+          "category_id": 2,
+          "score": 0.13258875906467438,
+          "bbox": [
+            296.4302062988281,
+            1130.3729248046875,
+            180.59384155273438,
+            243.7041015625
+          ]
+        },
+        {
+          "image_id": 82,
+          "category_id": 2,
+          "score": 0.04496080428361893,
+          "bbox": [
+            537.935791015625,
+            472.5680847167969,
+            229.1336669921875,
+            219.22573852539062
+          ]
+        },
+        {
+          "image_id": 82,
+          "category_id": 2,
+          "score": 0.02416364848613739,
+          "bbox": [
+            105.06333923339844,
+            454.052490234375,
+            142.2805938720703,
+            314.61517333984375
+          ]
+        },
+        {
+          "image_id": 82,
+          "category_id": 2,
+          "score": 0.02238519676029682,
+          "bbox": [
+            294.20172119140625,
+            1194.12451171875,
+            185.14761352539062,
+            221.894287109375
+          ]
+        },
+        {
+          "image_id": 82,
+          "category_id": 2,
+          "score": 0.012822821736335754,
+          "bbox": [
+            554.7608642578125,
+            475.2358703613281,
+            206.84893798828125,
+            144.74691772460938
+          ]
+        },
+        {
+          "image_id": 68,
+          "category_id": 2,
+          "score": 0.18605099618434906,
+          "bbox": [
+            294.008544921875,
+            1125.81982421875,
+            182.51690673828125,
+            235.35107421875
+          ]
+        },
+        {
+          "image_id": 68,
+          "category_id": 2,
+          "score": 0.05681084841489792,
+          "bbox": [
+            529.0715942382812,
+            442.0725402832031,
+            246.910400390625,
+            182.25222778320312
+          ]
+        },
+        {
+          "image_id": 68,
+          "category_id": 2,
+          "score": 0.036950353533029556,
+          "bbox": [
+            499.78515625,
+            403.41131591796875,
+            304.59881591796875,
+            289.51361083984375
+          ]
+        },
+        {
+          "image_id": 68,
+          "category_id": 2,
+          "score": 0.018616650253534317,
+          "bbox": [
+            294.67938232421875,
+            1192.2503662109375,
+            186.70541381835938,
+            209.472900390625
+          ]
+        },
+        {
+          "image_id": 68,
+          "category_id": 2,
+          "score": 0.010092861019074917,
+          "bbox": [
+            1809.741455078125,
+            532.7525634765625,
+            170.7672119140625,
+            570.3426513671875
+          ]
+        },
+        {
+          "image_id": 99,
+          "category_id": 2,
+          "score": 0.37061333656311035,
+          "bbox": [
+            512.1340942382812,
+            417.83416748046875,
+            234.57464599609375,
+            192.66497802734375
+          ]
+        },
+        {
+          "image_id": 99,
+          "category_id": 3,
+          "score": 0.36906328797340393,
+          "bbox": [
+            514.5516967773438,
+            418.29974365234375,
+            229.4302978515625,
+            213.3023681640625
+          ]
+        },
+        {
+          "image_id": 99,
+          "category_id": 2,
+          "score": 0.010244189761579037,
+          "bbox": [
+            1810.2095947265625,
+            535.9022827148438,
+            168.1514892578125,
+            562.5557250976562
+          ]
+        },
+        {
+          "image_id": 409,
+          "category_id": 3,
+          "score": 0.613126277923584,
+          "bbox": [
+            443.9864501953125,
+            366.3987121582031,
+            257.18438720703125,
+            247.54202270507812
+          ]
+        },
+        {
+          "image_id": 409,
+          "category_id": 2,
+          "score": 0.42979052662849426,
+          "bbox": [
+            442.4293212890625,
+            348.782958984375,
+            240.5308837890625,
+            277.62884521484375
+          ]
+        },
+        {
+          "image_id": 409,
+          "category_id": 1,
+          "score": 0.17363137006759644,
+          "bbox": [
+            446.16802978515625,
+            338.61004638671875,
+            231.34759521484375,
+            287.18902587890625
+          ]
+        },
+        {
+          "image_id": 409,
+          "category_id": 2,
+          "score": 0.11933779716491699,
+          "bbox": [
+            289.5708312988281,
+            1129.2227783203125,
+            174.67227172851562,
+            237.4801025390625
+          ]
+        },
+        {
+          "image_id": 409,
+          "category_id": 2,
+          "score": 0.02223501168191433,
+          "bbox": [
+            290.8095397949219,
+            1195.58837890625,
+            179.03814697265625,
+            215.5220947265625
+          ]
+        },
+        {
+          "image_id": 409,
+          "category_id": 1,
+          "score": 0.014781317673623562,
+          "bbox": [
+            70.61587524414062,
+            319.8623046875,
+            167.2866973876953,
+            315.41009521484375
+          ]
+        },
+        {
+          "image_id": 409,
+          "category_id": 2,
+          "score": 0.01108314748853445,
+          "bbox": [
+            1809.66064453125,
+            531.159423828125,
+            171.6326904296875,
+            573.3765869140625
+          ]
+        },
+        {
+          "image_id": 413,
+          "category_id": 2,
+          "score": 0.7972216606140137,
+          "bbox": [
+            421.1707763671875,
+            300.7337341308594,
+            386.17413330078125,
+            354.9942932128906
+          ]
+        },
+        {
+          "image_id": 413,
+          "category_id": 2,
+          "score": 0.05934891849756241,
+          "bbox": [
+            287.8391418457031,
+            1128.930908203125,
+            179.05987548828125,
+            241.10986328125
+          ]
+        },
+        {
+          "image_id": 413,
+          "category_id": 2,
+          "score": 0.011558174155652523,
+          "bbox": [
+            1809.6976318359375,
+            532.1295166015625,
+            170.874755859375,
+            571.037841796875
+          ]
+        },
+        {
+          "image_id": 413,
+          "category_id": 2,
+          "score": 0.010524233803153038,
+          "bbox": [
+            625.1050415039062,
+            1210.7603759765625,
+            187.9609375,
+            218.4832763671875
+          ]
+        },
+        {
+          "image_id": 295,
+          "category_id": 2,
+          "score": 0.9500117301940918,
+          "bbox": [
+            383.41845703125,
+            375.7701110839844,
+            320.1978759765625,
+            337.9325866699219
+          ]
+        },
+        {
+          "image_id": 295,
+          "category_id": 2,
+          "score": 0.10142571479082108,
+          "bbox": [
+            306.9717102050781,
+            1146.8126220703125,
+            205.91287231445312,
+            215.7535400390625
+          ]
+        },
+        {
+          "image_id": 295,
+          "category_id": 2,
+          "score": 0.04677401855587959,
+          "bbox": [
+            504.87451171875,
+            1212.736572265625,
+            235.3839111328125,
+            183.99365234375
+          ]
+        },
+        {
+          "image_id": 295,
+          "category_id": 2,
+          "score": 0.0389452800154686,
+          "bbox": [
+            594.1907348632812,
+            1215.1707763671875,
+            210.33697509765625,
+            199.5968017578125
+          ]
+        },
+        {
+          "image_id": 295,
+          "category_id": 2,
+          "score": 0.03245382755994797,
+          "bbox": [
+            422.9617004394531,
+            1211.70751953125,
+            248.10775756835938,
+            169.852294921875
+          ]
+        },
+        {
+          "image_id": 295,
+          "category_id": 2,
+          "score": 0.016692236065864563,
+          "bbox": [
+            607.7612915039062,
+            1150.046630859375,
+            202.74273681640625,
+            211.1573486328125
+          ]
+        },
+        {
+          "image_id": 295,
+          "category_id": 2,
+          "score": 0.011120972223579884,
+          "bbox": [
+            1809.3516845703125,
+            530.4339599609375,
+            172.56787109375,
+            575.9281005859375
+          ]
+        },
+        {
+          "image_id": 278,
+          "category_id": 3,
+          "score": 0.9027435779571533,
+          "bbox": [
+            270.5150451660156,
+            452.2041931152344,
+            509.8599548339844,
+            257.9823913574219
+          ]
+        },
+        {
+          "image_id": 278,
+          "category_id": 2,
+          "score": 0.7457876205444336,
+          "bbox": [
+            253.6786651611328,
+            428.5546569824219,
+            485.7853240966797,
+            299.2168273925781
+          ]
+        },
+        {
+          "image_id": 278,
+          "category_id": 2,
+          "score": 0.02637726254761219,
+          "bbox": [
+            640.3112182617188,
+            1127.3570556640625,
+            187.76849365234375,
+            251.019287109375
+          ]
+        },
+        {
+          "image_id": 278,
+          "category_id": 2,
+          "score": 0.02210383675992489,
+          "bbox": [
+            274.4784851074219,
+            1142.76904296875,
+            166.547119140625,
+            240.2335205078125
+          ]
+        },
+        {
+          "image_id": 278,
+          "category_id": 2,
+          "score": 0.020739082247018814,
+          "bbox": [
+            634.3526000976562,
+            1204.6080322265625,
+            182.30517578125,
+            232.046875
+          ]
+        },
+        {
+          "image_id": 259,
+          "category_id": 3,
+          "score": 0.9516719579696655,
+          "bbox": [
+            272.31689453125,
+            512.8096923828125,
+            507.49005126953125,
+            202.23516845703125
+          ]
+        },
+        {
+          "image_id": 259,
+          "category_id": 2,
+          "score": 0.10757379233837128,
+          "bbox": [
+            281.7000427246094,
+            1117.2864990234375,
+            187.89474487304688,
+            250.0364990234375
+          ]
+        },
+        {
+          "image_id": 259,
+          "category_id": 2,
+          "score": 0.015300576575100422,
+          "bbox": [
+            269.88153076171875,
+            1055.3258056640625,
+            176.037841796875,
+            289.1199951171875
+          ]
+        },
+        {
+          "image_id": 259,
+          "category_id": 2,
+          "score": 0.010571537539362907,
+          "bbox": [
+            1809.459716796875,
+            529.4099731445312,
+            173.0108642578125,
+            577.0214233398438
+          ]
+        },
+        {
+          "image_id": 184,
+          "category_id": 3,
+          "score": 0.7437718510627747,
+          "bbox": [
+            451.6986083984375,
+            303.4183044433594,
+            345.49444580078125,
+            307.7231750488281
+          ]
+        },
+        {
+          "image_id": 184,
+          "category_id": 2,
+          "score": 0.6877959370613098,
+          "bbox": [
+            708.8313598632812,
+            861.095947265625,
+            201.91973876953125,
+            459.939697265625
+          ]
+        },
+        {
+          "image_id": 184,
+          "category_id": 1,
+          "score": 0.18334177136421204,
+          "bbox": [
+            427.76788330078125,
+            341.3421630859375,
+            292.8414306640625,
+            266.10540771484375
+          ]
+        },
+        {
+          "image_id": 184,
+          "category_id": 2,
+          "score": 0.12546731531620026,
+          "bbox": [
+            667.076171875,
+            983.636474609375,
+            195.90960693359375,
+            367.531494140625
+          ]
+        },
+        {
+          "image_id": 184,
+          "category_id": 2,
+          "score": 0.047685831785202026,
+          "bbox": [
+            427.5208435058594,
+            357.4097595214844,
+            295.8245544433594,
+            257.1507873535156
+          ]
+        },
+        {
+          "image_id": 184,
+          "category_id": 3,
+          "score": 0.015284458175301552,
+          "bbox": [
+            440.9860534667969,
+            381.0819091796875,
+            269.6954040527344,
+            224.310791015625
+          ]
+        },
+        {
+          "image_id": 193,
+          "category_id": 3,
+          "score": 0.7620735168457031,
+          "bbox": [
+            457.5342712402344,
+            279.7857360839844,
+            366.4852600097656,
+            377.5195617675781
+          ]
+        },
+        {
+          "image_id": 193,
+          "category_id": 2,
+          "score": 0.402103990316391,
+          "bbox": [
+            405.2389831542969,
+            339.9279479980469,
+            352.1894226074219,
+            302.9143371582031
+          ]
+        },
+        {
+          "image_id": 193,
+          "category_id": 2,
+          "score": 0.20271341502666473,
+          "bbox": [
+            305.401123046875,
+            1130.7591552734375,
+            185.38351440429688,
+            243.613525390625
+          ]
+        },
+        {
+          "image_id": 193,
+          "category_id": 3,
+          "score": 0.02672259882092476,
+          "bbox": [
+            412.0339660644531,
+            410.4483642578125,
+            264.4020690917969,
+            224.55059814453125
+          ]
+        },
+        {
+          "image_id": 193,
+          "category_id": 2,
+          "score": 0.019696883857250214,
+          "bbox": [
+            524.6778564453125,
+            1232.4326171875,
+            206.43231201171875,
+            178.2862548828125
+          ]
+        },
+        {
+          "image_id": 193,
+          "category_id": 2,
+          "score": 0.011483713053166866,
+          "bbox": [
+            1809.5164794921875,
+            530.8972778320312,
+            172.06005859375,
+            574.6961059570312
+          ]
+        },
+        {
+          "image_id": 289,
+          "category_id": 3,
+          "score": 0.7808672189712524,
+          "bbox": [
+            359.466796875,
+            379.4771423339844,
+            390.2828369140625,
+            320.6556701660156
+          ]
+        },
+        {
+          "image_id": 289,
+          "category_id": 2,
+          "score": 0.6811118721961975,
+          "bbox": [
+            363.0868225097656,
+            377.2867126464844,
+            389.0244445800781,
+            322.0617370605469
+          ]
+        },
+        {
+          "image_id": 289,
+          "category_id": 2,
+          "score": 0.5881673097610474,
+          "bbox": [
+            300.345458984375,
+            1116.561767578125,
+            196.39044189453125,
+            241.2332763671875
+          ]
+        },
+        {
+          "image_id": 289,
+          "category_id": 2,
+          "score": 0.09346625208854675,
+          "bbox": [
+            510.1492004394531,
+            1216.5302734375,
+            228.21444702148438,
+            181.060791015625
+          ]
+        },
+        {
+          "image_id": 289,
+          "category_id": 2,
+          "score": 0.0703338161110878,
+          "bbox": [
+            286.1664733886719,
+            1058.2589111328125,
+            177.54495239257812,
+            288.8009033203125
+          ]
+        },
+        {
+          "image_id": 289,
+          "category_id": 2,
+          "score": 0.06010618060827255,
+          "bbox": [
+            588.7373657226562,
+            1217.7774658203125,
+            209.138916015625,
+            199.307373046875
+          ]
+        },
+        {
+          "image_id": 289,
+          "category_id": 2,
+          "score": 0.03139485791325569,
+          "bbox": [
+            596.3329467773438,
+            1160.2581787109375,
+            206.7828369140625,
+            206.447021484375
+          ]
+        },
+        {
+          "image_id": 289,
+          "category_id": 2,
+          "score": 0.02756025455892086,
+          "bbox": [
+            517.833740234375,
+            1174.8734130859375,
+            227.17279052734375,
+            190.2222900390625
+          ]
+        },
+        {
+          "image_id": 289,
+          "category_id": 2,
+          "score": 0.018859747797250748,
+          "bbox": [
+            429.580322265625,
+            1211.3592529296875,
+            239.72906494140625,
+            164.4788818359375
+          ]
+        },
+        {
+          "image_id": 289,
+          "category_id": 2,
+          "score": 0.010431318543851376,
+          "bbox": [
+            1809.616455078125,
+            533.8240966796875,
+            170.167724609375,
+            568.2379150390625
+          ]
+        },
+        {
+          "image_id": 314,
+          "category_id": 3,
+          "score": 0.6409058570861816,
+          "bbox": [
+            477.1825256347656,
+            436.1186218261719,
+            240.95516967773438,
+            248.43948364257812
+          ]
+        },
+        {
+          "image_id": 314,
+          "category_id": 3,
+          "score": 0.044145915657281876,
+          "bbox": [
+            471.0601806640625,
+            250.53707885742188,
+            242.70733642578125,
+            319.3562316894531
+          ]
+        },
+        {
+          "image_id": 314,
+          "category_id": 3,
+          "score": 0.03831879794597626,
+          "bbox": [
+            473.80499267578125,
+            355.78314208984375,
+            245.8909912109375,
+            278.4791259765625
+          ]
+        },
+        {
+          "image_id": 314,
+          "category_id": 2,
+          "score": 0.010926698334515095,
+          "bbox": [
+            1807.0985107421875,
+            536.7501831054688,
+            170.3756103515625,
+            566.8684692382812
+          ]
+        },
+        {
+          "image_id": 394,
+          "category_id": 2,
+          "score": 0.7018634080886841,
+          "bbox": [
+            480.9150085449219,
+            593.2313232421875,
+            242.39852905273438,
+            260.9693603515625
+          ]
+        },
+        {
+          "image_id": 394,
+          "category_id": 3,
+          "score": 0.300933301448822,
+          "bbox": [
+            482.7436828613281,
+            474.69281005859375,
+            254.43698120117188,
+            373.2872314453125
+          ]
+        },
+        {
+          "image_id": 394,
+          "category_id": 2,
+          "score": 0.03431575372815132,
+          "bbox": [
+            486.9563293457031,
+            427.7852783203125,
+            248.64669799804688,
+            388.718505859375
+          ]
+        },
+        {
+          "image_id": 394,
+          "category_id": 3,
+          "score": 0.015024807304143906,
+          "bbox": [
+            486.2272033691406,
+            587.6026611328125,
+            234.13796997070312,
+            252.5771484375
+          ]
+        },
+        {
+          "image_id": 320,
+          "category_id": 3,
+          "score": 0.7887061834335327,
+          "bbox": [
+            460.086181640625,
+            438.5516052246094,
+            288.69744873046875,
+            266.5430603027344
+          ]
+        },
+        {
+          "image_id": 320,
+          "category_id": 3,
+          "score": 0.31455403566360474,
+          "bbox": [
+            492.4588623046875,
+            495.9192810058594,
+            236.65069580078125,
+            201.32308959960938
+          ]
+        },
+        {
+          "image_id": 320,
+          "category_id": 2,
+          "score": 0.2529047727584839,
+          "bbox": [
+            490.7030029296875,
+            512.6178588867188,
+            243.702392578125,
+            189.75
+          ]
+        },
+        {
+          "image_id": 320,
+          "category_id": 2,
+          "score": 0.011092137545347214,
+          "bbox": [
+            1807.071044921875,
+            536.3707275390625,
+            170.6373291015625,
+            567.7314453125
+          ]
+        },
+        {
+          "image_id": 344,
+          "category_id": 3,
+          "score": 0.8007714748382568,
+          "bbox": [
+            470.1524963378906,
+            409.671630859375,
+            270.5502014160156,
+            337.66326904296875
+          ]
+        },
+        {
+          "image_id": 344,
+          "category_id": 2,
+          "score": 0.010511348955333233,
+          "bbox": [
+            1807.1181640625,
+            538.2264404296875,
+            169.5853271484375,
+            563.9049072265625
+          ]
+        },
+        {
+          "image_id": 355,
+          "category_id": 3,
+          "score": 0.593819260597229,
+          "bbox": [
+            468.0218505859375,
+            438.2243347167969,
+            274.403564453125,
+            331.1633605957031
+          ]
+        },
+        {
+          "image_id": 355,
+          "category_id": 1,
+          "score": 0.02843393199145794,
+          "bbox": [
+            468.3140869140625,
+            -43.2862663269043,
+            312.43121337890625,
+            308.5662956237793
+          ]
+        },
+        {
+          "image_id": 355,
+          "category_id": 3,
+          "score": 0.016689375042915344,
+          "bbox": [
+            428.2165832519531,
+            397.21112060546875,
+            276.5588684082031,
+            352.32562255859375
+          ]
+        },
+        {
+          "image_id": 355,
+          "category_id": 2,
+          "score": 0.011325927451252937,
+          "bbox": [
+            1807.567626953125,
+            538.1029052734375,
+            168.9556884765625,
+            562.6351318359375
+          ]
+        },
+        {
+          "image_id": 364,
+          "category_id": 2,
+          "score": 0.727382242679596,
+          "bbox": [
+            477.0386962890625,
+            461.477294921875,
+            268.52569580078125,
+            346.9638671875
+          ]
+        },
+        {
+          "image_id": 364,
+          "category_id": 2,
+          "score": 0.12006472796201706,
+          "bbox": [
+            479.3860778808594,
+            552.7818603515625,
+            241.04757690429688,
+            244.4295654296875
+          ]
+        },
+        {
+          "image_id": 364,
+          "category_id": 2,
+          "score": 0.06458595395088196,
+          "bbox": [
+            439.10223388671875,
+            395.1846618652344,
+            280.91436767578125,
+            388.4893493652344
+          ]
+        },
+        {
+          "image_id": 364,
+          "category_id": 2,
+          "score": 0.011371294036507607,
+          "bbox": [
+            1808.161865234375,
+            539.7903442382812,
+            167.0311279296875,
+            557.8452758789062
+          ]
+        },
+        {
+          "image_id": 327,
+          "category_id": 3,
+          "score": 0.9110429286956787,
+          "bbox": [
+            464.8562927246094,
+            430.76837158203125,
+            262.7936706542969,
+            285.227783203125
+          ]
+        },
+        {
+          "image_id": 327,
+          "category_id": 3,
+          "score": 0.3422850966453552,
+          "bbox": [
+            486.8809509277344,
+            508.4599914550781,
+            232.62203979492188,
+            210.17654418945312
+          ]
+        },
+        {
+          "image_id": 327,
+          "category_id": 2,
+          "score": 0.010136663913726807,
+          "bbox": [
+            1807.123291015625,
+            538.6565551757812,
+            169.2879638671875,
+            562.8765258789062
+          ]
+        },
+        {
+          "image_id": 339,
+          "category_id": 3,
+          "score": 0.824596643447876,
+          "bbox": [
+            474.92431640625,
+            381.1224365234375,
+            268.02520751953125,
+            361.69903564453125
+          ]
+        },
+        {
+          "image_id": 339,
+          "category_id": 3,
+          "score": 0.01950783096253872,
+          "bbox": [
+            491.5669250488281,
+            508.61004638671875,
+            239.15640258789062,
+            232.0927734375
+          ]
+        },
+        {
+          "image_id": 339,
+          "category_id": 2,
+          "score": 0.015648968517780304,
+          "bbox": [
+            486.3227844238281,
+            551.8128051757812,
+            245.60574340820312,
+            198.97845458984375
+          ]
+        },
+        {
+          "image_id": 339,
+          "category_id": 2,
+          "score": 0.011368992738425732,
+          "bbox": [
+            1807.151611328125,
+            535.8195190429688,
+            170.8216552734375,
+            568.5525512695312
+          ]
+        }
+      ]
+    },
+    "CMOLD": {
+      "raw": [
+        {
+          "image_id": 19,
+          "category_id": 1,
+          "score": 0.9731888771057129,
+          "bbox": [
+            1.193954586982727,
+            178.078857421875,
+            126.35127246379852,
+            100.09130859375
+          ]
+        },
+        {
+          "image_id": 8,
+          "category_id": 1,
+          "score": 0.990180492401123,
+          "bbox": [
+            1.0257301330566406,
+            156.7621612548828,
+            127.75498580932617,
+            133.35182189941406
+          ]
+        },
+        {
+          "image_id": 26,
+          "category_id": 1,
+          "score": 0.9850365519523621,
+          "bbox": [
+            -0.6117327213287354,
+            164.72116088867188,
+            128.8032305240631,
+            98.84429931640625
+          ]
+        },
+        {
+          "image_id": 4,
+          "category_id": 1,
+          "score": 0.9917822480201721,
+          "bbox": [
+            -0.7245768308639526,
+            140.93150329589844,
+            128.36266887187958,
+            148.43531799316406
+          ]
+        },
+        {
+          "image_id": 12,
+          "category_id": 1,
+          "score": 0.9866883754730225,
+          "bbox": [
+            0.4999953508377075,
+            164.5286407470703,
+            127.7620438337326,
+            128.05479431152344
+          ]
+        },
+        {
+          "image_id": 30,
+          "category_id": 1,
+          "score": 0.9868061542510986,
+          "bbox": [
+            0.2699776887893677,
+            156.5911865234375,
+            128.02811801433563,
+            112.88848876953125
+          ]
+        },
+        {
+          "image_id": 16,
+          "category_id": 1,
+          "score": 0.9801346063613892,
+          "bbox": [
+            0.9007161259651184,
+            172.25514221191406,
+            127.25211590528488,
+            106.83741760253906
+          ]
+        },
+        {
+          "image_id": 15,
+          "category_id": 1,
+          "score": 0.9819971323013306,
+          "bbox": [
+            -0.09508463740348816,
+            169.57192993164062,
+            127.83128306269646,
+            108.767822265625
+          ]
+        },
+        {
+          "image_id": 144,
+          "category_id": 2,
+          "score": 0.9866697788238525,
+          "bbox": [
+            23.217103958129883,
+            240.43287658691406,
+            37.18527030944824,
+            52.42179870605469
+          ]
+        },
+        {
+          "image_id": 69,
+          "category_id": 2,
+          "score": 0.9883528351783752,
+          "bbox": [
+            14.260453224182129,
+            227.47940063476562,
+            50.007758140563965,
+            63.48968505859375
+          ]
+        },
+        {
+          "image_id": 136,
+          "category_id": 2,
+          "score": 0.9841340184211731,
+          "bbox": [
+            22.650402069091797,
+            241.75462341308594,
+            37.43302536010742,
+            52.66584777832031
+          ]
+        },
+        {
+          "image_id": 86,
+          "category_id": 2,
+          "score": 0.9849777221679688,
+          "bbox": [
+            21.784509658813477,
+            245.85592651367188,
+            40.66111183166504,
+            42.084869384765625
+          ]
+        },
+        {
+          "image_id": 148,
+          "category_id": 2,
+          "score": 0.9689512252807617,
+          "bbox": [
+            22.76228141784668,
+            241.0143585205078,
+            34.87961006164551,
+            49.69593811035156
+          ]
+        },
+        {
+          "image_id": 82,
+          "category_id": 2,
+          "score": 0.9875606298446655,
+          "bbox": [
+            20.159679412841797,
+            244.5679931640625,
+            42.733428955078125,
+            42.254150390625
+          ]
+        },
+        {
+          "image_id": 68,
+          "category_id": 2,
+          "score": 0.9850994348526001,
+          "bbox": [
+            18.360248565673828,
+            232.13980102539062,
+            44.77518844604492,
+            57.127532958984375
+          ]
+        },
+        {
+          "image_id": 99,
+          "category_id": 2,
+          "score": 0.979495644569397,
+          "bbox": [
+            26.46833038330078,
+            248.55043029785156,
+            38.21344757080078,
+            51.17778015136719
+          ]
+        },
+        {
+          "image_id": 409,
+          "category_id": 3,
+          "score": 0.9804933667182922,
+          "bbox": [
+            37.71124267578125,
+            241.07273864746094,
+            44.872093200683594,
+            96.15168762207031
+          ]
+        },
+        {
+          "image_id": 413,
+          "category_id": 3,
+          "score": 0.9771943688392639,
+          "bbox": [
+            27.970718383789062,
+            240.0115509033203,
+            53.144866943359375,
+            100.19871520996094
+          ]
+        },
+        {
+          "image_id": 295,
+          "category_id": 3,
+          "score": 0.988240659236908,
+          "bbox": [
+            27.695247650146484,
+            223.2517852783203,
+            66.01794052124023,
+            98.50779724121094
+          ]
+        },
+        {
+          "image_id": 278,
+          "category_id": 3,
+          "score": 0.977812647819519,
+          "bbox": [
+            17.654909133911133,
+            228.08067321777344,
+            85.46196556091309,
+            73.67808532714844
+          ]
+        },
+        {
+          "image_id": 259,
+          "category_id": 2,
+          "score": 0.9863491058349609,
+          "bbox": [
+            11.968645095825195,
+            231.63246154785156,
+            98.59559440612793,
+            48.10643005371094
+          ]
+        },
+        {
+          "image_id": 184,
+          "category_id": 3,
+          "score": 0.9805070757865906,
+          "bbox": [
+            31.42500877380371,
+            242.16246032714844,
+            46.68173408508301,
+            97.34873962402344
+          ]
+        },
+        {
+          "image_id": 193,
+          "category_id": 3,
+          "score": 0.9810832142829895,
+          "bbox": [
+            27.603710174560547,
+            239.8775177001953,
+            52.635501861572266,
+            98.95265197753906
+          ]
+        },
+        {
+          "image_id": 289,
+          "category_id": 3,
+          "score": 0.9905708432197571,
+          "bbox": [
+            18.62990379333496,
+            226.96527099609375,
+            73.68021583557129,
+            90.07327270507812
+          ]
+        },
+        {
+          "image_id": 314,
+          "category_id": 3,
+          "score": 0.9906914234161377,
+          "bbox": [
+            34.754844665527344,
+            219.29534912109375,
+            36.91270446777344,
+            57.564056396484375
+          ]
+        },
+        {
+          "image_id": 394,
+          "category_id": 3,
+          "score": 0.9903216361999512,
+          "bbox": [
+            30.359390258789062,
+            161.3333282470703,
+            46.13154602050781,
+            90.17955017089844
+          ]
+        },
+        {
+          "image_id": 320,
+          "category_id": 3,
+          "score": 0.9896111488342285,
+          "bbox": [
+            34.42533493041992,
+            214.77320861816406,
+            38.08046340942383,
+            57.13548278808594
+          ]
+        },
+        {
+          "image_id": 344,
+          "category_id": 3,
+          "score": 0.9911162853240967,
+          "bbox": [
+            33.29360580444336,
+            197.34544372558594,
+            40.39522171020508,
+            61.55934143066406
+          ]
+        },
+        {
+          "image_id": 355,
+          "category_id": 3,
+          "score": 0.9853413701057434,
+          "bbox": [
+            32.49961853027344,
+            189.5565643310547,
+            43.187347412109375,
+            68.29066467285156
+          ]
+        },
+        {
+          "image_id": 364,
+          "category_id": 3,
+          "score": 0.9840972423553467,
+          "bbox": [
+            28.984834671020508,
+            182.4001007080078,
+            46.607343673706055,
+            77.45582580566406
+          ]
+        },
+        {
+          "image_id": 364,
+          "category_id": 3,
+          "score": 0.03900306299328804,
+          "bbox": [
+            31.35056495666504,
+            6.538851737976074,
+            33.577863693237305,
+            46.46094989776611
+          ]
+        },
+        {
+          "image_id": 364,
+          "category_id": 3,
+          "score": 0.01884201541543007,
+          "bbox": [
+            34.47883987426758,
+            0.9635319709777832,
+            31.86087417602539,
+            43.534873485565186
+          ]
+        },
+        {
+          "image_id": 327,
+          "category_id": 3,
+          "score": 0.9889545440673828,
+          "bbox": [
+            33.71613311767578,
+            209.693359375,
+            38.48063659667969,
+            57.729400634765625
+          ]
+        },
+        {
+          "image_id": 339,
+          "category_id": 3,
+          "score": 0.9883304238319397,
+          "bbox": [
+            33.43344497680664,
+            201.01112365722656,
+            40.76278305053711,
+            59.08403015136719
+          ]
+        }
+      ],
+      "fan": [
+        {
+          "image_id": 19,
+          "category_id": 2,
+          "score": 0.8651198744773865,
+          "bbox": [
+            491.0077819824219,
+            1517.143798828125,
+            663.8542785644531,
+            359.118408203125
+          ]
+        },
+        {
+          "image_id": 19,
+          "category_id": 3,
+          "score": 0.7456008195877075,
+          "bbox": [
+            672.0416259765625,
+            1486.422607421875,
+            517.279296875,
+            421.6678466796875
+          ]
+        },
+        {
+          "image_id": 19,
+          "category_id": 2,
+          "score": 0.7398316860198975,
+          "bbox": [
+            455.0182800292969,
+            1547.4747314453125,
+            547.0119934082031,
+            313.8935546875
+          ]
+        },
+        {
+          "image_id": 8,
+          "category_id": 2,
+          "score": 0.9762988686561584,
+          "bbox": [
+            880.76611328125,
+            1443.0316162109375,
+            348.38134765625,
+            472.315673828125
+          ]
+        },
+        {
+          "image_id": 8,
+          "category_id": 2,
+          "score": 0.8895552158355713,
+          "bbox": [
+            782.60107421875,
+            1486.81396484375,
+            420.75537109375,
+            450.6595458984375
+          ]
+        },
+        {
+          "image_id": 8,
+          "category_id": 2,
+          "score": 0.06917218863964081,
+          "bbox": [
+            413.14520263671875,
+            1624.9720458984375,
+            231.31231689453125,
+            323.9365234375
+          ]
+        },
+        {
+          "image_id": 8,
+          "category_id": 2,
+          "score": 0.05799024552106857,
+          "bbox": [
+            433.8545837402344,
+            1647.239501953125,
+            314.8902893066406,
+            272.70458984375
+          ]
+        },
+        {
+          "image_id": 8,
+          "category_id": 2,
+          "score": 0.0530112124979496,
+          "bbox": [
+            427.001708984375,
+            1587.6795654296875,
+            292.10455322265625,
+            279.13525390625
+          ]
+        },
+        {
+          "image_id": 8,
+          "category_id": 2,
+          "score": 0.020718896761536598,
+          "bbox": [
+            681.0697021484375,
+            1544.7501220703125,
+            446.148193359375,
+            373.04541015625
+          ]
+        },
+        {
+          "image_id": 8,
+          "category_id": 2,
+          "score": 0.012328650802373886,
+          "bbox": [
+            965.2257690429688,
+            1471.8402099609375,
+            270.67877197265625,
+            410.52392578125
+          ]
+        },
+        {
+          "image_id": 26,
+          "category_id": 2,
+          "score": 0.8245878219604492,
+          "bbox": [
+            416.7858581542969,
+            1559.6744384765625,
+            252.01669311523438,
+            326.6558837890625
+          ]
+        },
+        {
+          "image_id": 26,
+          "category_id": 2,
+          "score": 0.82441246509552,
+          "bbox": [
+            740.669677734375,
+            1591.7508544921875,
+            387.513916015625,
+            313.1724853515625
+          ]
+        },
+        {
+          "image_id": 26,
+          "category_id": 2,
+          "score": 0.7591965198516846,
+          "bbox": [
+            429.8951416015625,
+            1580.173828125,
+            347.572509765625,
+            288.7322998046875
+          ]
+        },
+        {
+          "image_id": 26,
+          "category_id": 2,
+          "score": 0.6898564100265503,
+          "bbox": [
+            601.7493286132812,
+            1605.7684326171875,
+            463.92230224609375,
+            283.59716796875
+          ]
+        },
+        {
+          "image_id": 26,
+          "category_id": 2,
+          "score": 0.421429306268692,
+          "bbox": [
+            841.2632446289062,
+            1571.1533203125,
+            336.76812744140625,
+            343.55712890625
+          ]
+        },
+        {
+          "image_id": 4,
+          "category_id": 2,
+          "score": 0.9670053124427795,
+          "bbox": [
+            888.0869140625,
+            1436.3355712890625,
+            346.58203125,
+            506.7891845703125
+          ]
+        },
+        {
+          "image_id": 4,
+          "category_id": 2,
+          "score": 0.7871657609939575,
+          "bbox": [
+            545.8886108398438,
+            502.39788818359375,
+            576.6216430664062,
+            627.9898071289062
+          ]
+        },
+        {
+          "image_id": 4,
+          "category_id": 2,
+          "score": 0.5921536087989807,
+          "bbox": [
+            183.94631958007812,
+            214.52496337890625,
+            473.9607849121094,
+            426.93487548828125
+          ]
+        },
+        {
+          "image_id": 4,
+          "category_id": 2,
+          "score": 0.3136451840400696,
+          "bbox": [
+            147.5426788330078,
+            156.9891815185547,
+            416.01646423339844,
+            405.16542053222656
+          ]
+        },
+        {
+          "image_id": 12,
+          "category_id": 2,
+          "score": 0.9721865057945251,
+          "bbox": [
+            838.8470458984375,
+            1528.6446533203125,
+            358.336181640625,
+            382.82763671875
+          ]
+        },
+        {
+          "image_id": 12,
+          "category_id": 2,
+          "score": 0.8289474248886108,
+          "bbox": [
+            667.4633178710938,
+            1541.4952392578125,
+            438.56561279296875,
+            333.8748779296875
+          ]
+        },
+        {
+          "image_id": 12,
+          "category_id": 2,
+          "score": 0.010186512023210526,
+          "bbox": [
+            561.7705078125,
+            1570.7706298828125,
+            411.2088623046875,
+            279.6732177734375
+          ]
+        },
+        {
+          "image_id": 30,
+          "category_id": 2,
+          "score": 0.8010432720184326,
+          "bbox": [
+            1138.044677734375,
+            923.5447387695312,
+            223.41552734375,
+            371.80010986328125
+          ]
+        },
+        {
+          "image_id": 30,
+          "category_id": 3,
+          "score": 0.3618234395980835,
+          "bbox": [
+            698.2490234375,
+            1634.183349609375,
+            433.7025146484375,
+            323.804443359375
+          ]
+        },
+        {
+          "image_id": 30,
+          "category_id": 3,
+          "score": 0.34274664521217346,
+          "bbox": [
+            1093.9307861328125,
+            905.29736328125,
+            264.248779296875,
+            394.9161376953125
+          ]
+        },
+        {
+          "image_id": 30,
+          "category_id": 2,
+          "score": 0.3304027318954468,
+          "bbox": [
+            713.7055053710938,
+            1604.02880859375,
+            402.48052978515625,
+            327.35302734375
+          ]
+        },
+        {
+          "image_id": 30,
+          "category_id": 2,
+          "score": 0.26666396856307983,
+          "bbox": [
+            410.14862060546875,
+            1540.18798828125,
+            401.53106689453125,
+            357.1273193359375
+          ]
+        },
+        {
+          "image_id": 30,
+          "category_id": 2,
+          "score": 0.2545976936817169,
+          "bbox": [
+            544.6572875976562,
+            1586.990966796875,
+            497.23944091796875,
+            333.7896728515625
+          ]
+        },
+        {
+          "image_id": 30,
+          "category_id": 3,
+          "score": 0.16771458089351654,
+          "bbox": [
+            808.2263793945312,
+            1653.726806640625,
+            378.00567626953125,
+            326.302734375
+          ]
+        },
+        {
+          "image_id": 30,
+          "category_id": 1,
+          "score": 0.012052557431161404,
+          "bbox": [
+            1161.631591796875,
+            930.1078491210938,
+            200.4808349609375,
+            363.89385986328125
+          ]
+        },
+        {
+          "image_id": 16,
+          "category_id": 2,
+          "score": 0.9799451231956482,
+          "bbox": [
+            594.8212890625,
+            1447.4912109375,
+            609.709716796875,
+            458.4144287109375
+          ]
+        },
+        {
+          "image_id": 16,
+          "category_id": 2,
+          "score": 0.4670935571193695,
+          "bbox": [
+            471.2111511230469,
+            1503.0888671875,
+            584.2359924316406,
+            338.45947265625
+          ]
+        },
+        {
+          "image_id": 15,
+          "category_id": 2,
+          "score": 0.9690773487091064,
+          "bbox": [
+            650.1229248046875,
+            1527.57861328125,
+            543.6676025390625,
+            381.07373046875
+          ]
+        },
+        {
+          "image_id": 15,
+          "category_id": 2,
+          "score": 0.9353658556938171,
+          "bbox": [
+            510.5530090332031,
+            1561.7861328125,
+            638.0777282714844,
+            321.7989501953125
+          ]
+        },
+        {
+          "image_id": 144,
+          "category_id": 2,
+          "score": 0.31634747982025146,
+          "bbox": [
+            632.70556640625,
+            1102.5211181640625,
+            181.7806396484375,
+            239.9931640625
+          ]
+        },
+        {
+          "image_id": 144,
+          "category_id": 2,
+          "score": 0.052023109048604965,
+          "bbox": [
+            579.25439453125,
+            1119.207275390625,
+            186.47589111328125,
+            220.205810546875
+          ]
+        },
+        {
+          "image_id": 69,
+          "category_id": 3,
+          "score": 0.6119435429573059,
+          "bbox": [
+            498.2019958496094,
+            454.3472595214844,
+            297.8222351074219,
+            219.75869750976562
+          ]
+        },
+        {
+          "image_id": 69,
+          "category_id": 2,
+          "score": 0.37593525648117065,
+          "bbox": [
+            629.9856567382812,
+            1105.47802734375,
+            183.28521728515625,
+            237.706787109375
+          ]
+        },
+        {
+          "image_id": 69,
+          "category_id": 2,
+          "score": 0.07027214765548706,
+          "bbox": [
+            574.2977294921875,
+            1122.12890625,
+            190.95989990234375,
+            217.313720703125
+          ]
+        },
+        {
+          "image_id": 69,
+          "category_id": 2,
+          "score": 0.03367070108652115,
+          "bbox": [
+            480.4888916015625,
+            476.20001220703125,
+            286.1806640625,
+            206.9990234375
+          ]
+        },
+        {
+          "image_id": 136,
+          "category_id": 2,
+          "score": 0.1347898691892624,
+          "bbox": [
+            632.1040649414062,
+            1113.2664794921875,
+            181.8763427734375,
+            223.811279296875
+          ]
+        },
+        {
+          "image_id": 136,
+          "category_id": 2,
+          "score": 0.05798619985580444,
+          "bbox": [
+            284.4652099609375,
+            1142.3851318359375,
+            158.15768432617188,
+            185.639892578125
+          ]
+        },
+        {
+          "image_id": 136,
+          "category_id": 2,
+          "score": 0.037933774292469025,
+          "bbox": [
+            742.1779174804688,
+            721.5853881835938,
+            174.72967529296875,
+            259.55841064453125
+          ]
+        },
+        {
+          "image_id": 136,
+          "category_id": 2,
+          "score": 0.028644124045968056,
+          "bbox": [
+            573.3858642578125,
+            1131.8177490234375,
+            185.72833251953125,
+            204.17822265625
+          ]
+        },
+        {
+          "image_id": 86,
+          "category_id": 2,
+          "score": 0.637548565864563,
+          "bbox": [
+            625.7064819335938,
+            1101.5203857421875,
+            185.5330810546875,
+            244.57275390625
+          ]
+        },
+        {
+          "image_id": 86,
+          "category_id": 2,
+          "score": 0.3888699412345886,
+          "bbox": [
+            578.1587524414062,
+            1116.761474609375,
+            191.61529541015625,
+            226.12646484375
+          ]
+        },
+        {
+          "image_id": 148,
+          "category_id": 2,
+          "score": 0.7352392673492432,
+          "bbox": [
+            626.7383422851562,
+            1090.4752197265625,
+            186.862060546875,
+            256.2567138671875
+          ]
+        },
+        {
+          "image_id": 148,
+          "category_id": 2,
+          "score": 0.16846036911010742,
+          "bbox": [
+            575.6279907226562,
+            1115.2486572265625,
+            197.0078125,
+            229.0350341796875
+          ]
+        },
+        {
+          "image_id": 148,
+          "category_id": 2,
+          "score": 0.01464720256626606,
+          "bbox": [
+            747.1730346679688,
+            704.7557373046875,
+            177.2235107421875,
+            265.3280029296875
+          ]
+        },
+        {
+          "image_id": 82,
+          "category_id": 3,
+          "score": 0.18627382814884186,
+          "bbox": [
+            535.90771484375,
+            465.7776794433594,
+            234.54827880859375,
+            184.68124389648438
+          ]
+        },
+        {
+          "image_id": 82,
+          "category_id": 2,
+          "score": 0.09747249633073807,
+          "bbox": [
+            632.6978149414062,
+            1106.27099609375,
+            176.2620849609375,
+            232.971923828125
+          ]
+        },
+        {
+          "image_id": 82,
+          "category_id": 2,
+          "score": 0.018624795600771904,
+          "bbox": [
+            579.7005615234375,
+            1125.0445556640625,
+            180.91058349609375,
+            212.275634765625
+          ]
+        },
+        {
+          "image_id": 82,
+          "category_id": 1,
+          "score": 0.013260855339467525,
+          "bbox": [
+            543.6354370117188,
+            474.15447998046875,
+            237.4150390625,
+            178.62152099609375
+          ]
+        },
+        {
+          "image_id": 68,
+          "category_id": 2,
+          "score": 0.6350474953651428,
+          "bbox": [
+            616.369384765625,
+            1110.78369140625,
+            188.4310302734375,
+            238.898193359375
+          ]
+        },
+        {
+          "image_id": 68,
+          "category_id": 3,
+          "score": 0.4761539101600647,
+          "bbox": [
+            522.0178833007812,
+            457.6063537597656,
+            254.57086181640625,
+            207.08596801757812
+          ]
+        },
+        {
+          "image_id": 68,
+          "category_id": 2,
+          "score": 0.33373793959617615,
+          "bbox": [
+            565.3064575195312,
+            1126.2884521484375,
+            198.3072509765625,
+            220.1201171875
+          ]
+        },
+        {
+          "image_id": 68,
+          "category_id": 2,
+          "score": 0.014059921726584435,
+          "bbox": [
+            287.3003234863281,
+            1148.843505859375,
+            156.82818603515625,
+            179.8497314453125
+          ]
+        },
+        {
+          "image_id": 99,
+          "category_id": 2,
+          "score": 0.4721667468547821,
+          "bbox": [
+            628.8948974609375,
+            1090.010986328125,
+            188.546875,
+            251.5548095703125
+          ]
+        },
+        {
+          "image_id": 99,
+          "category_id": 2,
+          "score": 0.10626660287380219,
+          "bbox": [
+            575.3438720703125,
+            1110.7374267578125,
+            195.49884033203125,
+            227.5323486328125
+          ]
+        },
+        {
+          "image_id": 409,
+          "category_id": 2,
+          "score": 0.5374755263328552,
+          "bbox": [
+            633.622802734375,
+            1095.1650390625,
+            181.77117919921875,
+            248.398681640625
+          ]
+        },
+        {
+          "image_id": 409,
+          "category_id": 2,
+          "score": 0.2691683769226074,
+          "bbox": [
+            461.16790771484375,
+            349.89215087890625,
+            251.29351806640625,
+            254.87139892578125
+          ]
+        },
+        {
+          "image_id": 409,
+          "category_id": 3,
+          "score": 0.2375211864709854,
+          "bbox": [
+            482.33062744140625,
+            362.9593811035156,
+            258.573974609375,
+            242.87155151367188
+          ]
+        },
+        {
+          "image_id": 409,
+          "category_id": 2,
+          "score": 0.05836402252316475,
+          "bbox": [
+            585.0324096679688,
+            1114.772705078125,
+            186.74810791015625,
+            225.7530517578125
+          ]
+        },
+        {
+          "image_id": 413,
+          "category_id": 2,
+          "score": 0.8652411103248596,
+          "bbox": [
+            402.72259521484375,
+            355.30084228515625,
+            134.67626953125,
+            263.46484375
+          ]
+        },
+        {
+          "image_id": 413,
+          "category_id": 2,
+          "score": 0.8003064393997192,
+          "bbox": [
+            425.7862243652344,
+            338.6405944824219,
+            196.74826049804688,
+            263.0815734863281
+          ]
+        },
+        {
+          "image_id": 413,
+          "category_id": 2,
+          "score": 0.4787241220474243,
+          "bbox": [
+            627.2314453125,
+            1120.59521484375,
+            177.53204345703125,
+            228.9117431640625
+          ]
+        },
+        {
+          "image_id": 413,
+          "category_id": 2,
+          "score": 0.18560399115085602,
+          "bbox": [
+            576.6537475585938,
+            1135.05126953125,
+            184.61077880859375,
+            211.88134765625
+          ]
+        },
+        {
+          "image_id": 413,
+          "category_id": 3,
+          "score": 0.10958558320999146,
+          "bbox": [
+            580.5895385742188,
+            365.9798278808594,
+            252.39703369140625,
+            250.12222290039062
+          ]
+        },
+        {
+          "image_id": 413,
+          "category_id": 2,
+          "score": 0.10557542741298676,
+          "bbox": [
+            513.8009033203125,
+            348.47418212890625,
+            280.24493408203125,
+            256.57525634765625
+          ]
+        },
+        {
+          "image_id": 295,
+          "category_id": 2,
+          "score": 0.7000766396522522,
+          "bbox": [
+            390.3044128417969,
+            410.4518737792969,
+            246.37979125976562,
+            270.1961975097656
+          ]
+        },
+        {
+          "image_id": 295,
+          "category_id": 2,
+          "score": 0.1771727353334427,
+          "bbox": [
+            626.4556274414062,
+            1124.51708984375,
+            176.415283203125,
+            219.501708984375
+          ]
+        },
+        {
+          "image_id": 295,
+          "category_id": 2,
+          "score": 0.0760338306427002,
+          "bbox": [
+            570.7839965820312,
+            1137.3350830078125,
+            182.09332275390625,
+            205.0518798828125
+          ]
+        },
+        {
+          "image_id": 295,
+          "category_id": 3,
+          "score": 0.013499085791409016,
+          "bbox": [
+            441.75018310546875,
+            479.5733642578125,
+            268.62493896484375,
+            213.09918212890625
+          ]
+        },
+        {
+          "image_id": 278,
+          "category_id": 2,
+          "score": 0.963559627532959,
+          "bbox": [
+            254.26272583007812,
+            428.126953125,
+            456.9015197753906,
+            279.27593994140625
+          ]
+        },
+        {
+          "image_id": 278,
+          "category_id": 2,
+          "score": 0.7728985548019409,
+          "bbox": [
+            618.6329956054688,
+            1108.264892578125,
+            184.6883544921875,
+            249.08251953125
+          ]
+        },
+        {
+          "image_id": 278,
+          "category_id": 3,
+          "score": 0.6321498155593872,
+          "bbox": [
+            272.5761413574219,
+            455.7163391113281,
+            483.0276794433594,
+            239.44772338867188
+          ]
+        },
+        {
+          "image_id": 278,
+          "category_id": 2,
+          "score": 0.3555860221385956,
+          "bbox": [
+            575.7523193359375,
+            1125.070068359375,
+            193.45880126953125,
+            227.937255859375
+          ]
+        },
+        {
+          "image_id": 278,
+          "category_id": 2,
+          "score": 0.029509441927075386,
+          "bbox": [
+            292.2063293457031,
+            1150.615234375,
+            148.28448486328125,
+            179.915283203125
+          ]
+        },
+        {
+          "image_id": 278,
+          "category_id": 2,
+          "score": 0.01618449203670025,
+          "bbox": [
+            564.7828979492188,
+            1168.4053955078125,
+            193.88970947265625,
+            219.09130859375
+          ]
+        },
+        {
+          "image_id": 278,
+          "category_id": 2,
+          "score": 0.013726857490837574,
+          "bbox": [
+            290.748779296875,
+            1206.859130859375,
+            149.28497314453125,
+            178.861083984375
+          ]
+        },
+        {
+          "image_id": 259,
+          "category_id": 2,
+          "score": 0.9087768197059631,
+          "bbox": [
+            261.61676025390625,
+            486.74969482421875,
+            364.9127197265625,
+            214.4481201171875
+          ]
+        },
+        {
+          "image_id": 259,
+          "category_id": 2,
+          "score": 0.09614735841751099,
+          "bbox": [
+            630.6747436523438,
+            1113.8756103515625,
+            182.13140869140625,
+            227.85205078125
+          ]
+        },
+        {
+          "image_id": 259,
+          "category_id": 2,
+          "score": 0.013780471868813038,
+          "bbox": [
+            573.5391235351562,
+            1130.399169921875,
+            187.26922607421875,
+            209.9140625
+          ]
+        },
+        {
+          "image_id": 184,
+          "category_id": 2,
+          "score": 0.30367985367774963,
+          "bbox": [
+            633.7284545898438,
+            1098.2305908203125,
+            190.649658203125,
+            242.1883544921875
+          ]
+        },
+        {
+          "image_id": 184,
+          "category_id": 2,
+          "score": 0.07590197771787643,
+          "bbox": [
+            467.2247619628906,
+            371.8559875488281,
+            216.86373901367188,
+            226.85482788085938
+          ]
+        },
+        {
+          "image_id": 184,
+          "category_id": 2,
+          "score": 0.07157262414693832,
+          "bbox": [
+            425.0670471191406,
+            381.9954833984375,
+            194.39498901367188,
+            224.43157958984375
+          ]
+        },
+        {
+          "image_id": 184,
+          "category_id": 3,
+          "score": 0.04214231297373772,
+          "bbox": [
+            515.8692016601562,
+            381.40655517578125,
+            234.96746826171875,
+            216.8642578125
+          ]
+        },
+        {
+          "image_id": 184,
+          "category_id": 2,
+          "score": 0.014294417575001717,
+          "bbox": [
+            577.4622802734375,
+            1118.8240966796875,
+            192.512451171875,
+            216.152099609375
+          ]
+        },
+        {
+          "image_id": 193,
+          "category_id": 2,
+          "score": 0.6504728198051453,
+          "bbox": [
+            422.83270263671875,
+            348.36260986328125,
+            229.14349365234375,
+            270.5389404296875
+          ]
+        },
+        {
+          "image_id": 193,
+          "category_id": 2,
+          "score": 0.3367520868778229,
+          "bbox": [
+            620.15185546875,
+            1117.4559326171875,
+            189.5604248046875,
+            230.8345947265625
+          ]
+        },
+        {
+          "image_id": 193,
+          "category_id": 2,
+          "score": 0.1396942138671875,
+          "bbox": [
+            561.8510131835938,
+            1131.8319091796875,
+            198.53955078125,
+            212.785400390625
+          ]
+        },
+        {
+          "image_id": 193,
+          "category_id": 2,
+          "score": 0.09729412943124771,
+          "bbox": [
+            491.4092102050781,
+            348.85516357421875,
+            303.1690979003906,
+            286.91961669921875
+          ]
+        },
+        {
+          "image_id": 193,
+          "category_id": 3,
+          "score": 0.09262118488550186,
+          "bbox": [
+            551.2123413085938,
+            359.17864990234375,
+            270.07427978515625,
+            278.260498046875
+          ]
+        },
+        {
+          "image_id": 193,
+          "category_id": 2,
+          "score": 0.06988189369440079,
+          "bbox": [
+            401.2803955078125,
+            370.1856994628906,
+            132.72314453125,
+            258.1858825683594
+          ]
+        },
+        {
+          "image_id": 289,
+          "category_id": 2,
+          "score": 0.8684080243110657,
+          "bbox": [
+            380.09503173828125,
+            375.8721618652344,
+            322.70501708984375,
+            336.0320129394531
+          ]
+        },
+        {
+          "image_id": 289,
+          "category_id": 3,
+          "score": 0.5311055779457092,
+          "bbox": [
+            381.86199951171875,
+            405.30169677734375,
+            363.8851318359375,
+            291.146240234375
+          ]
+        },
+        {
+          "image_id": 289,
+          "category_id": 2,
+          "score": 0.0954350084066391,
+          "bbox": [
+            552.7951049804688,
+            1133.348388671875,
+            197.7401123046875,
+            204.1219482421875
+          ]
+        },
+        {
+          "image_id": 289,
+          "category_id": 2,
+          "score": 0.056239183992147446,
+          "bbox": [
+            616.6074829101562,
+            1123.6373291015625,
+            188.9642333984375,
+            217.9029541015625
+          ]
+        },
+        {
+          "image_id": 314,
+          "category_id": 3,
+          "score": 0.8915390968322754,
+          "bbox": [
+            496.0961608886719,
+            473.0704345703125,
+            218.36917114257812,
+            222.36407470703125
+          ]
+        },
+        {
+          "image_id": 314,
+          "category_id": 3,
+          "score": 0.4196448028087616,
+          "bbox": [
+            449.2164611816406,
+            455.8692626953125,
+            244.50491333007812,
+            213.36676025390625
+          ]
+        },
+        {
+          "image_id": 394,
+          "category_id": 2,
+          "score": 0.9087677001953125,
+          "bbox": [
+            496.9902038574219,
+            475.6201171875,
+            241.47921752929688,
+            367.63616943359375
+          ]
+        },
+        {
+          "image_id": 394,
+          "category_id": 2,
+          "score": 0.014027247205376625,
+          "bbox": [
+            478.22467041015625,
+            425.7213439941406,
+            222.64764404296875,
+            369.7827453613281
+          ]
+        },
+        {
+          "image_id": 320,
+          "category_id": 3,
+          "score": 0.7964112758636475,
+          "bbox": [
+            502.2581787109375,
+            490.3926086425781,
+            215.3692626953125,
+            207.50619506835938
+          ]
+        },
+        {
+          "image_id": 320,
+          "category_id": 3,
+          "score": 0.09449205547571182,
+          "bbox": [
+            469.2742614746094,
+            461.9677429199219,
+            227.89633178710938,
+            205.26663208007812
+          ]
+        },
+        {
+          "image_id": 344,
+          "category_id": 3,
+          "score": 0.14867526292800903,
+          "bbox": [
+            503.7180480957031,
+            552.7742309570312,
+            209.51077270507812,
+            204.37896728515625
+          ]
+        },
+        {
+          "image_id": 344,
+          "category_id": 3,
+          "score": 0.09056094288825989,
+          "bbox": [
+            545.9702758789062,
+            325.8108825683594,
+            166.23065185546875,
+            204.82693481445312
+          ]
+        },
+        {
+          "image_id": 344,
+          "category_id": 2,
+          "score": 0.07298292964696884,
+          "bbox": [
+            494.3468933105469,
+            1119.239990234375,
+            133.15646362304688,
+            175.3470458984375
+          ]
+        },
+        {
+          "image_id": 344,
+          "category_id": 3,
+          "score": 0.023184923455119133,
+          "bbox": [
+            512.3533935546875,
+            506.1497802734375,
+            203.57086181640625,
+            212.44720458984375
+          ]
+        },
+        {
+          "image_id": 344,
+          "category_id": 2,
+          "score": 0.020140085369348526,
+          "bbox": [
+            527.4151611328125,
+            1110.766845703125,
+            128.13287353515625,
+            187.5531005859375
+          ]
+        },
+        {
+          "image_id": 355,
+          "category_id": 3,
+          "score": 0.5384510159492493,
+          "bbox": [
+            539.690185546875,
+            313.8354797363281,
+            185.21875,
+            247.93704223632812
+          ]
+        },
+        {
+          "image_id": 355,
+          "category_id": 3,
+          "score": 0.3282887637615204,
+          "bbox": [
+            506.1968994140625,
+            482.31158447265625,
+            209.1533203125,
+            248.17694091796875
+          ]
+        },
+        {
+          "image_id": 355,
+          "category_id": 3,
+          "score": 0.21448342502117157,
+          "bbox": [
+            494.02178955078125,
+            563.8878784179688,
+            229.0638427734375,
+            206.83807373046875
+          ]
+        },
+        {
+          "image_id": 355,
+          "category_id": 2,
+          "score": 0.15733039379119873,
+          "bbox": [
+            467.2337646484375,
+            552.4032592773438,
+            226.47235107421875,
+            209.6646728515625
+          ]
+        },
+        {
+          "image_id": 355,
+          "category_id": 3,
+          "score": 0.09619513899087906,
+          "bbox": [
+            523.7448120117188,
+            390.1974182128906,
+            196.83441162109375,
+            278.9243469238281
+          ]
+        },
+        {
+          "image_id": 355,
+          "category_id": 2,
+          "score": 0.013865583576261997,
+          "bbox": [
+            476.60357666015625,
+            1135.93896484375,
+            144.8492431640625,
+            165.423583984375
+          ]
+        },
+        {
+          "image_id": 355,
+          "category_id": 2,
+          "score": 0.013703444972634315,
+          "bbox": [
+            501.4993591308594,
+            1147.9825439453125,
+            134.73397827148438,
+            171.8724365234375
+          ]
+        },
+        {
+          "image_id": 364,
+          "category_id": 2,
+          "score": 0.21070535480976105,
+          "bbox": [
+            524.7907104492188,
+            517.7362670898438,
+            187.099853515625,
+            225.773193359375
+          ]
+        },
+        {
+          "image_id": 364,
+          "category_id": 2,
+          "score": 0.1734415888786316,
+          "bbox": [
+            474.10101318359375,
+            569.482666015625,
+            205.019775390625,
+            207.71734619140625
+          ]
+        },
+        {
+          "image_id": 364,
+          "category_id": 2,
+          "score": 0.04838414490222931,
+          "bbox": [
+            486.14068603515625,
+            1152.28662109375,
+            138.03045654296875,
+            189.37060546875
+          ]
+        },
+        {
+          "image_id": 364,
+          "category_id": 1,
+          "score": 0.013650595210492611,
+          "bbox": [
+            341.3296203613281,
+            -24.68118667602539,
+            294.1809387207031,
+            172.56061172485352
+          ]
+        },
+        {
+          "image_id": 327,
+          "category_id": 3,
+          "score": 0.4574395418167114,
+          "bbox": [
+            507.3413391113281,
+            488.1397705078125,
+            206.14828491210938,
+            214.64141845703125
+          ]
+        },
+        {
+          "image_id": 327,
+          "category_id": 3,
+          "score": 0.29908353090286255,
+          "bbox": [
+            526.2628784179688,
+            336.6085510253906,
+            181.5059814453125,
+            233.23434448242188
+          ]
+        },
+        {
+          "image_id": 339,
+          "category_id": 3,
+          "score": 0.8619371056556702,
+          "bbox": [
+            535.8202514648438,
+            283.9532165527344,
+            199.60528564453125,
+            266.8969421386719
+          ]
+        },
+        {
+          "image_id": 339,
+          "category_id": 3,
+          "score": 0.5303559899330139,
+          "bbox": [
+            497.01123046875,
+            536.0226440429688,
+            207.8048095703125,
+            201.02581787109375
+          ]
+        },
+        {
+          "image_id": 339,
+          "category_id": 3,
+          "score": 0.37431997060775757,
+          "bbox": [
+            529.7158203125,
+            225.64398193359375,
+            203.26043701171875,
+            275.99163818359375
+          ]
+        },
+        {
+          "image_id": 339,
+          "category_id": 2,
+          "score": 0.25059640407562256,
+          "bbox": [
+            494.5160827636719,
+            547.81640625,
+            225.89126586914062,
+            202.2205810546875
+          ]
+        },
+        {
+          "image_id": 339,
+          "category_id": 3,
+          "score": 0.08221178501844406,
+          "bbox": [
+            507.7906494140625,
+            461.41888427734375,
+            208.73919677734375,
+            237.417724609375
+          ]
+        },
+        {
+          "image_id": 339,
+          "category_id": 3,
+          "score": 0.06697321683168411,
+          "bbox": [
+            517.2645874023438,
+            526.6013793945312,
+            165.25018310546875,
+            163.49188232421875
+          ]
+        },
+        {
+          "image_id": 339,
+          "category_id": 3,
+          "score": 0.029757292941212654,
+          "bbox": [
+            462.7176208496094,
+            484.3661804199219,
+            225.77816772460938,
+            220.45169067382812
+          ]
+        },
+        {
+          "image_id": 339,
+          "category_id": 2,
+          "score": 0.02213640697300434,
+          "bbox": [
+            462.4236755371094,
+            1069.3707275390625,
+            144.41897583007812,
+            206.6793212890625
+          ]
+        }
+      ]
+    }
+  }
+}

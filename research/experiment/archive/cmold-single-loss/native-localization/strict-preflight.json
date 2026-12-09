@@ -1,0 +1,36 @@
+{
+  "a": {
+    "images": 8,
+    "grids": 8400,
+    "rows": 8,
+    "archived_rows": 8,
+    "row_order_and_class_parity": true,
+    "max_bbox_error": 0.00464041531085968,
+    "max_score_error": 3.039836883544922e-06,
+    "cpu_only": true
+  },
+  "c": {
+    "images": 8,
+    "grids": 8400,
+    "rows": 8,
+    "archived_rows": 8,
+    "row_order_and_class_parity": true,
+    "max_bbox_error": 0.005950927734375,
+    "max_score_error": 4.351139068603516e-06,
+    "cpu_only": true
+  },
+  "new_pairs_available": {
+    "0": false,
+    "1": false
+  },
+  "description": "First eight Val725 images at original non-deterministic seed 0 endpoints. Strict CPU inference entry check, separate from strict endpoint results.",
+  "dispatch_verification": {
+    "pending_waits": true,
+    "tested_seeds": [
+      0,
+      1
+    ],
+    "accepted_retry_attempt": "attempt-02",
+    "reject_non_strict": true
+  }
+}

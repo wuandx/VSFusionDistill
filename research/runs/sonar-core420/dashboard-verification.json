@@ -1,0 +1,21 @@
+{
+  "verified_at": "2026-12-05T20:44:51+08:00",
+  "monitor_url": "http://dashboard.example.invalid:8420/#sonar_core420",
+  "validation_url": "http://dashboard.example.invalid:8420/#sonar_core420/validation",
+  "id": "sonar_core420",
+  "verified": [
+    "public health and overview",
+    "public run API",
+    "browser history entry",
+    "browser training chart",
+    "browser Val725 final AP50, AP75 and mAP"
+  ],
+  "updates": 550,
+  "scalar_records": 41,
+  "pooled": {
+    "mAP": 0.47450962608987707,
+    "AP50": 0.9212074791139131,
+    "AP75": 0.3892451019177837
+  },
+  "deployment": "The existing Windows scheduled task restored the dashboard. Linux monitor files were copied to the dashboard host after training; the public verification covered the stored curve and final validation."
+}

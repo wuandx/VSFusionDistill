@@ -12,7 +12,7 @@
 
 ## 2026-11-27 · Test 来源隔离可行性
 
-固定本组 20 条 Train、6 条 Val 和第 50 轮 actual raw，仅使用录音归属和 Test 成员索引核对能否换成三类完整的来源隔离 Test。来源按采集日期和 GoPro 原录像号归组，合并连续分段及已登记重复采集。候选从工作流已冻结配对的录音索引统计，排除原研究留出及来源推定录音。未按任何模型结果筛选，未读取测试图像或框，也未执行测试推理。 [本组清单](../../../ARTIFACTS.md#workflow-local-artifacts) · [冻结来源索引](../../../ARTIFACTS.md#workflow-local-artifacts) · [来源规则](../../../ARTIFACTS.md#workflow-local-artifacts)
+固定本组 20 条 Train、6 条 Val 和第 50 轮 actual raw，仅使用录音归属和 Test 成员索引核对能否换成三类完整的来源隔离 Test。来源按采集日期和 GoPro 原录像号归组，合并连续分段及已登记重复采集。候选从工作流已冻结配对的录音索引统计，排除原研究留出及来源推定录音。未按任何模型结果筛选，未读取测试图像或框，也未执行测试推理。 [本组清单](../../../ARTIFACTS.md#workflow-local-artifacts) · [冻结来源索引](../../../ARTIFACTS.md#workflow-local-artifacts) · [来源规则](../../../DataSet/reviews/uxo_capture_split/README.md)
 
 | 类别 | 本组 Train/Val 使用的连续录像 | 其余已知来源与可用配对 |
 | --- | --- | --- |

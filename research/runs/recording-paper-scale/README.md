@@ -15,7 +15,7 @@
 
 每组双端 1,800 对、每类 600。同用现有 Val1045 与事前确定的 Val600。`uniform` 为均匀组，`optical-quality` 为相机可辨识筛选组，`quality-coverage` 为相机筛选并尽量保留场景组。三组分别覆盖 34、15、15 条 Train 录音与 8、3、7 种场景。
 
-[数据清单](../../ARTIFACTS.md#workflow-local-artifacts) · [旧划分与相机教师审计](../../ARTIFACTS.md#workflow-local-artifacts) · [预登记](../../experiment/plans/recording-paper-scale.md)
+[数据清单](../../ARTIFACTS.md#workflow-local-artifacts) · [旧划分与相机教师审计](../../experiment/archive/recording-paper-scale/old-split-audit.md) · [预登记](../../experiment/plans/recording-paper-scale.md)
 
 固定第 10、20 轮读取 actual raw。选一组筛选清单与均匀组续到第 50 轮，教师通过门槛后做同卡声呐 A/B。当前比较针对开发 Val，并保存各组日志、固定节点结果、权重身份和逐录音复算。
 

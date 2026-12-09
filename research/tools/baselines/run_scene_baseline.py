@@ -77,7 +77,15 @@ def configure(args):
     return cfg, loader
 
 
-def stratified_batch(dataset):
+def loader_with_class_count(loader, class_count):
+    def configure(role, shuffle):
+        spec = loader(role, shuffle)
+        spec['dataset']['num_classes'] = class_count
+        return spec
+    return configure
+
+
+def stratified_batch(dataset, *, expand=False):
     from torch.utils.data import DataLoader, Subset
     from mmengine.dataset import pseudo_collate
     selected, seen = [], set()
@@ -86,9 +94,14 @@ def stratified_batch(dataset):
         key = (tuple(row.get('labels_camera') or row.get('labels_sonar')), row['width'], row['height'])
         if key not in seen:
             seen.add(key); selected.append(i)
-    assert len(selected) <= 8, 'Increase explicit preflight coverage if data changes'
-    selected += [i for i in range(len(dataset)) if i not in selected][:8 - len(selected)]
-    return next(iter(DataLoader(Subset(dataset, selected), batch_size=8, collate_fn=pseudo_collate))), sorted(seen)
+    assert expand or len(selected) <= 8, 'Increase explicit preflight coverage if data changes'
+    n_fill = (-len(selected)) % 8
+    filler = [i for i in range(len(dataset)) if i not in selected]
+    selected += (filler or selected)[:n_fill]
+    if len(selected) % 8:
+        selected += (selected * 8)[:(-len(selected)) % 8]
+    batches = DataLoader(Subset(dataset, selected), batch_size=8, collate_fn=pseudo_collate)
+    return (list(batches) if expand else next(iter(batches))), sorted(seen)
 
 
 def preflight(runner, loader_spec, args, checkpoint, out, camera_scale=(1., 1.)):
@@ -105,47 +118,49 @@ def preflight(runner, loader_spec, args, checkpoint, out, camera_scale=(1., 1.))
     runner.call_hook('before_run')
     branch = 'camera' if args.modality == 'camera' else 'sonar_uncoupled'
     covers, geometry_error = {}, 0.
+    expanded = getattr(args, 'expand_preflight', False)
     for role in ['train', 'val']:
         spec = loader_spec(role, False)
         spec['num_workers'] = 0; spec['persistent_workers'] = False
         loader = Runner.build_dataloader(spec, seed=0)
         assert len(loader.dataset) == COUNTS[role]
-        batch, covers[role] = stratified_batch(loader.dataset)
-        processed = runner.model.data_preprocessor(batch, training=role == 'train')
-        assert tuple(processed['inputs'][args.modality].shape) == (8, 3, 640, 640)
-        assert processed['inputs']['sonar' if args.modality == 'camera' else 'camera'] is None
+        batches, covers[role] = stratified_batch(loader.dataset, expand=expanded)
         rows = {r['sample_id']: r for r in json.loads((args.data / f'{args.modality}-{role}-dataset.json').read_text())}
-        for ds in processed['data_samples'][args.modality]:
-            row = rows[ds.metainfo['sample_id']]
-            b = torch.tensor(row[f'boxes_{args.modality}'], dtype=torch.float32, device=ds.gt_instances.bboxes.device)
-            b[:, 2:] += b[:, :2]
-            sx, sy = ds.metainfo['scale_factor']
-            restored = ds.gt_instances.bboxes / ds.gt_instances.bboxes.new_tensor([sx, sy, sx, sy])
-            geometry_error = max(geometry_error, float((restored - b).abs().max()))
-            assert torch.allclose(restored, b, atol=1e-3, rtol=1e-5)
-            assert ds.gt_instances.labels.tolist() == row[f'labels_{args.modality}']
-            if args.modality == 'camera':
-                assert (sx, sy) == camera_scale
-        if role == 'train':
-            runner.model.train()
-            loss, _ = runner.model.parse_losses(runner.model(**processed, mode='loss'))
-            assert torch.isfinite(loss)
-            loss.backward()
-            active = getattr(runner.model, f'{args.modality}_backbone')
-            assert any(p.grad is not None and torch.isfinite(p.grad).all() for p in active.parameters())
-            if args.modality == 'camera':
-                assert all(p.grad is None for p in runner.model.sonar_backbone.parameters())
-            runner.model.zero_grad(set_to_none=True)
-            loss_value = float(loss.detach())
-        else:
-            runner.model.eval()
-            install_nms_cpu_fallback()
-            with torch.no_grad():
-                predictions = runner.model.test_step(batch)[branch]
-            assert len(predictions) == 8
-            for ds in predictions:
-                assert torch.isfinite(ds.pred_instances.bboxes).all()
-                assert torch.isfinite(ds.pred_instances.scores).all()
+        for batch in (batches if expanded else [batches]):
+            processed = runner.model.data_preprocessor(batch, training=role == 'train')
+            assert tuple(processed['inputs'][args.modality].shape) == (8, 3, 640, 640)
+            assert processed['inputs']['sonar' if args.modality == 'camera' else 'camera'] is None
+            for ds in processed['data_samples'][args.modality]:
+                row = rows[ds.metainfo['sample_id']]
+                b = torch.tensor(row[f'boxes_{args.modality}'], dtype=torch.float32, device=ds.gt_instances.bboxes.device)
+                b[:, 2:] += b[:, :2]
+                sx, sy = ds.metainfo['scale_factor']
+                restored = ds.gt_instances.bboxes / ds.gt_instances.bboxes.new_tensor([sx, sy, sx, sy])
+                geometry_error = max(geometry_error, float((restored - b).abs().max()))
+                assert torch.allclose(restored, b, atol=1e-3, rtol=1e-5)
+                assert ds.gt_instances.labels.tolist() == row[f'labels_{args.modality}']
+                if args.modality == 'camera' and camera_scale is not None:
+                    assert (sx, sy) == camera_scale
+            if role == 'train':
+                runner.model.train()
+                loss, _ = runner.model.parse_losses(runner.model(**processed, mode='loss'))
+                assert torch.isfinite(loss)
+                loss.backward()
+                active = getattr(runner.model, f'{args.modality}_backbone')
+                assert any(p.grad is not None and torch.isfinite(p.grad).all() for p in active.parameters())
+                if args.modality == 'camera':
+                    assert all(p.grad is None for p in runner.model.sonar_backbone.parameters())
+                runner.model.zero_grad(set_to_none=True)
+                loss_value = float(loss.detach())
+            else:
+                runner.model.eval()
+                install_nms_cpu_fallback()
+                with torch.no_grad():
+                    predictions = runner.model.test_step(batch)[branch]
+                assert len(predictions) == 8
+                for ds in predictions:
+                    assert torch.isfinite(ds.pred_instances.bboxes).all()
+                    assert torch.isfinite(ds.pred_instances.scores).all()
     # Make raw/EMA distinct in this disposable preflight model, then exercise actual save hooks.
     with torch.no_grad():
         next(getattr(runner.model, f'{args.modality}_backbone').parameters()).add_(.001)

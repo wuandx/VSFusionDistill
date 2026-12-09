@@ -8,6 +8,10 @@
 
 迁移改变了代码路径和文件hash；旧run的implementation_sha256保持历史身份，不能更新旧hash绕过检查。若需恢复旧执行环境，先使用历史代码包对应版本；未来新run须重新预检并冻结当前实现。整理后的代码未执行训练或远端部署验收。
 
+## CMOLD 独立复现的本机入口
+
+在具有 Windows/5090 网络路由的 Linux 终端运行 `bash tools/baselines/start_cmold_independent.sh`。默认从 `~/cmold-independent-main` 启动干净主会话，也可用 `CMOLD_WORK_DIR` 指定独立目录。启动输入为原论文副本，并关闭子 agent 功能。主会话负责原始数据接入、只读清点、标注和后续实验。同一命令末尾加 `--resume` 可恢复这个独立会话。正式训练以用户确认冻结方案为前提。
+
 [返回工具入口](../README.md)
 
 - [run_sonar_teacher_cmold_2655.py](run_sonar_teacher_cmold_2655.py) · 6:2:2 版声呐 YOLOX 训练，B 使用 [同模态响应 KD](sonar_response_kd_runtime.py)

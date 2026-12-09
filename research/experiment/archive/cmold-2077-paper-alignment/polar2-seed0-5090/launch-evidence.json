@@ -1,0 +1,43 @@
+{
+  "observed": "2026-12-05T02:40:22+08:00",
+  "host": "AMHS (workstation.example.invalid)",
+  "gpu": "NVIDIA GeForce RTX 5090 D v2",
+  "task": "CMOLD2077Polar2Seed0",
+  "run_dir": "/root/wzl/cmold-2077-polar2-seed0",
+  "train": 2077,
+  "val": 725,
+  "seed": 0,
+  "batches_per_epoch": 260,
+  "epochs_per_arm": 200,
+  "archive_sha256": {
+    "data": "75913c945ccee0390eb9c2e96232a6621987b10e9924cc1dc43f67778023b6cc",
+    "code": "f7d77251160b3970d67f26b049c7b0cb41741011ac0083851d986da08955aa71"
+  },
+  "inputs_sha256": "125051a951de54ad81463e0d321e07bc94b23a2d5e16b312fee951c81cb8cc33",
+  "protocol_sha256": "89cc6eb4696d0e4efae31028f8765f42341bcb0f4ca9198a8cdc25ef6bf784eb",
+  "preflight": {
+    "paired_loader": "passed",
+    "class_conflicts_preserved": 85,
+    "fixed_batch_pairs": 72,
+    "max_abs_gradient_error": 3.725290298461914e-09
+  },
+  "polar2": {
+    "a": {
+      "epochs": 2,
+      "updates": 520,
+      "first_epoch_matches_raw_seed0": true
+    },
+    "c": {
+      "status": "queued after A acceptance"
+    }
+  },
+  "local": {
+    "task": "CMOLD2077LocalResume",
+    "arm": "a-1",
+    "attempt": "attempt-02",
+    "restored_epoch": 130,
+    "epochs": 131,
+    "updates": 34060,
+    "checkpoint_sha256": "7e587c7820020a73c9223e00efad232170e3dd5167dec4fdc9b6c0b222a3d485"
+  }
+}

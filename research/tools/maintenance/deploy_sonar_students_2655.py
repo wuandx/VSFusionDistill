@@ -25,13 +25,14 @@ EVALUATOR = LIBRARY / 'evaluate_sonar_test885.py'
 TASK = 'UXOSonarStudents2655'
 
 
-def install(payload, install_script):
+def install(payload, install_script, *, transfer_timeout=300):
     with TemporaryDirectory() as temporary:
         archive = Path(temporary) / f'uxo-sonar-2655-{uuid4().hex[:12]}.tar'
         with tarfile.open(archive, 'w') as stream:
             for name, path in payload.items():
                 stream.add(path, arcname=name)
-        subprocess.run(['scp', '-F', str(CONFIG), str(archive), f'{HOST}:./{archive.name}'], check=True, timeout=300)
+        subprocess.run(['scp', '-F', str(CONFIG), str(archive), f'{HOST}:./{archive.name}'], check=True,
+                       timeout=transfer_timeout)
         bash(f'''set -euo pipefail
 incoming=/mnt/c/Users/Administrator/{archive.name}
 test "$(sha256sum "$incoming" | cut -d ' ' -f1)" = {sha(archive)}

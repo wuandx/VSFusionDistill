@@ -21,6 +21,7 @@
     <div id="network-error" role="alert" hidden></div>
     <div id="monitor-view">
       <section class="page-intro"><div><h1>运行与排队</h1></div><div class="intro-note"><span class="live-dot"></span>本地约每 5 秒 · 远端约每 60 秒</div></section>
+      <section id="cmold-2077-overview" class="detail-section comparison-section" aria-label="CMOLD Train2077 进度" hidden></section>
       <section id="sonar-combination-overview" class="detail-section comparison-section" aria-label="Train2655 组合队列" hidden></section>
       <section id="current-cards" class="current-cards" aria-label="运行与排队概览"><div class="empty-panel">正在读取本地与远端的训练记录…</div></section>
       <section class="detail-section" aria-label="选中实验详情">
@@ -31,7 +32,10 @@
       <footer>进度来自训练迭代。验证页显示已落盘的 actual raw 指标与对应轮次。</footer>
     </div>
     <div id="comparison-view" hidden>
-      <section class="page-intro"><h1>实验对比</h1></section>
+      <section class="page-intro comparison-intro">
+        <h1>实验对比</h1>
+        <label for="comparison-index">查看实验 <select id="comparison-index" disabled><option value="">选择实验</option></select></label>
+      </section>
       <div id="comparison-content"></div>
     </div>
   </main>

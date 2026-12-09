@@ -36,7 +36,7 @@ SONAR_2655_RUNS={'sonar_2655_t':'sonar-teacher-cmold-2655/t',
                 'sonar_2655_c':'sonar-teacher-cmold-2655/c',
                 'sonar_2655_a':'sonar-students-2655/a',
                 'sonar_2655_b':'sonar-students-2655/b'}
-LOCAL_CURRENT={'camera_s':CAMERA_S_DIR,'kd_clear':KD_CLEAR,'recording_a':NEW_A,**CMOLD_RUNS}
+LOCAL_CURRENT={'sonar_core420':'sonar-core420','camera_s':CAMERA_S_DIR,'kd_clear':KD_CLEAR,'recording_a':NEW_A,**CMOLD_RUNS}
 CAMERA_HISTORY={
     'camera-first-paired-1800': '相机 M · Train1800 整录音留出',
     'camera-first-paired-temporal': '相机 M · Train1800 同录音分时段',
@@ -50,9 +50,11 @@ BUDGET_HISTORY={
                            'obj':'仅 objectness','gt-query':'框内选点'},
     'objectness-confirm-seed1-1': {'a':'纯声呐','obj':'仅 objectness'},
 }
-REMOTE_CURRENT={**SONAR_2655_RUNS,**FLAT_RUNS,'recording_teacher':NEW_TEACHER,'recording_b':NEW_B,
+CORE_PAIRED_RUNS={'sonar_a_core210':'core210','sonar_a_core420':'core420',
+                  'sonar_core420_merged':'core420-merged-finetune'}
+REMOTE_CURRENT={**CORE_PAIRED_RUNS,**SONAR_2655_RUNS,**FLAT_RUNS,'recording_teacher':NEW_TEACHER,'recording_b':NEW_B,
                 'camera_teacher':REMOTE_RUN,'sonar_student':SONAR_RUN,'camera_l':CAMERA_L_RUN,'kd_blur':KD_BLUR}
-CURRENT_ORDER=(*SONAR_2655_RUNS,*CMOLD_RUNS,*FLAT_RUNS,'recording_a','recording_b','recording_teacher',
+CURRENT_ORDER=(*CORE_PAIRED_RUNS,'sonar_core420',*SONAR_2655_RUNS,*CMOLD_RUNS,*FLAT_RUNS,'recording_a','recording_b','recording_teacher',
                'kd_clear','kd_blur','camera_teacher','sonar_student','camera_s','camera_l')
 REMOTE_HISTORY=(
     ('cmhd50_camera_grenade_recordings_4661','remote-cmhd50_camera_grenade_recordings_4661.json','相机 M · 燃烧弹录音扩充 · 4,661 train'),
@@ -68,6 +70,8 @@ LOCAL_RUN='compact_sonar_s_student'
 CAMERA_HOST='workstation.example.invalid · WSL'
 
 def remote_run_path(name):
+    if name in CORE_PAIRED_RUNS.values():
+        return f'/root/wzl/sonar-core420-paired-a/board/{name}'
     if name in SONAR_2655_RUNS.values():
         return f'/root/wzl/{name}'
     if name in (NEW_TEACHER,NEW_B,*FLAT_RUNS.values()):
@@ -80,7 +84,9 @@ def remote_run_path(name):
         return f'/root/wzl/compact_camera_m_teacher/runs/{name}'
     return f'/root/wzl/{name}/runs/{name}'
 
-TITLES={'sonar_student':'第 1 组 · 纯声呐 YOLOX-S 基线','camera_teacher':'相机教师 · 燃烧弹双端配对扩充 · 4,787 train',
+TITLES={'sonar_core420_merged':'Core420 · 2,074 张合并续训',
+        'sonar_a_core210':'纯声呐 A · Core210 框','sonar_a_core420':'纯声呐 A · Core420 框',
+        'sonar_core420':'Core420 · 纯声呐 YOLOX-S','sonar_student':'第 1 组 · 纯声呐 YOLOX-S 基线','camera_teacher':'相机教师 · 燃烧弹双端配对扩充 · 4,787 train',
         'sonar_2655_t':'Train2655 T · 纯声呐教师',
         'sonar_2655_c':'Train2655 C · CMOLD 蒸馏学生',
         'sonar_2655_a':'Train2655 A · 纯声呐学生',
@@ -96,7 +102,7 @@ TITLES={'sonar_student':'第 1 组 · 纯声呐 YOLOX-S 基线','camera_teacher'
         'recording_a':'新划分 A · 纯声呐 YOLOX-S · 5060 Ti',
         'recording_b':'新划分 B · 清晰相机 Top-1 KD · 5090',
         'recording_teacher':'新划分 · camera-M 教师 · 5090'}
-LOCAL_HOSTS={'recording_a':'本地 5060 Ti · WSL','recording_b':'5090 · WSL','recording_teacher':'5090 · WSL'}
+LOCAL_HOSTS={'sonar_core420':'RTX 5060 · Linux','recording_a':'本地 5060 Ti · WSL','recording_b':'5090 · WSL','recording_teacher':'5090 · WSL'}
 
 def read_json(path,default=None):
     try:return json.loads(Path(path).read_text(encoding='utf-8'))
@@ -217,7 +223,7 @@ def order_history(views):
     unknown=sorted((v for v in views if v['timing']['started_at'] is None),key=lambda v:v['id'])
     return list(reversed(known))+unknown
 
-def collect_files(base, *, flat=False, status_name='status.json'):
+def collect_files(base, *, flat=False, status_name='status.json', archived_weights=False):
     """Works both here and in the identical standard-library remote probe."""
     base=Path(base);train=base if flat else base/'train'
     status=read_json(train/status_name,{})
@@ -277,12 +283,15 @@ def collect_files(base, *, flat=False, status_name='status.json'):
     if freeze is None:freeze=read_json(base/'data/dataset-freeze.json')
     if freeze is None and base.name in ('run','s','l'):
         freeze=read_json(base.parent/'data/dataset-freeze.json',{})
+    verified = (archived_weights and status.get('status') == 'completed'
+                and bool(re.fullmatch(r'[0-9a-f]{64}', status.get('raw_sha256') or ''))
+                and any(result['final'] for result in results))
     return dict(status=status,freeze=freeze or {},launch=launch,
         config_text=cfg,rows=sample_rows(rows),record_count=len(rows),last=rows[-1] if rows else None,
         speed=statistics.median([r['time'] for r in rows[-30:] if isinstance(r.get('time'),(int,float)) and math.isfinite(r['time'])]) if any(isinstance(r.get('time'),(int,float)) and math.isfinite(r['time']) for r in rows[-30:]) else None,
         results=results,logs=logs,log_age=log_age,timing=timing,run_path=str(base),log_path=str(logfile),
-        captured_at=time.time(),final_checkpoint_present=(train/f'epoch_{final_epoch}.pth').is_file(),
-        raw_export_present=(train/f'raw_epoch_{final_epoch}.pth').is_file(),ema_export_present=(train/f'ema_epoch_{final_epoch}.pth').is_file())
+        captured_at=time.time(),final_checkpoint_present=verified or (train/f'epoch_{final_epoch}.pth').is_file(),
+        raw_export_present=verified or (train/f'raw_epoch_{final_epoch}.pth').is_file(),ema_export_present=(train/f'ema_epoch_{final_epoch}.pth').is_file())
 
 def gpu_probe():
     try:
@@ -354,7 +363,8 @@ def build_view(raw,identity,now=None):
         source_protocol_sha256=freeze.get('source_protocol_sha256'),
         distillation=meta.get('distillation',bool(model.get('cmold') or model.get('distillation') or cfg.get('rank_kd'))),
         legacy=declared=='archived',
-        checkpoint_selection=meta.get('checkpoint_selection'),
+        checkpoint_selection=meta.get('checkpoint_selection'),validation_cadence=meta.get('validation_cadence'),
+        initialization_label=meta.get('initialization_label'),
         resumed_updates=meta.get('resumed_updates'),
         test_cfg=model.get('test_cfg'),heads=dict(camera=model.get('camera_head') is not None,sonar=head is not None),
         augmentation=meta.get('augmentation',freeze.get('augmentation',(cfg.get('known_deviations') or {}).get('augmentation'))),
@@ -424,15 +434,19 @@ class Monitor:
                     base=self.root/'runs'/name
                     if key in CMOLD_RUNS and not base.is_dir():
                         continue
-                    raw=collect_files(base)
+                    core420=key=='sonar_core420'
+                    if core420 and not (base/'train/status.json').is_file():
+                        continue
+                    raw=collect_files(base,archived_weights=core420)
                     if key=='cmold_topk_a' and not raw['status']:
                         ready=read_json(base/'preflight/status.json',{}) or {}
                         other=read_json(base.parent/'b-cmold/train/status.json',{}) or {}
                         raw['status']={**ready,'status':('queued' if other.get('status')!='failed' else 'blocked'),
                                        'distillation':False} if ready.get('status')=='preflight_passed' else {}
                         raw['config_text']=read_text(base/'preflight/resolved_config.py')
-                    raw['gpu']=local_gpu
-                    view=build_view(raw,dict(id=key,title=TITLES[key],host='本地 · WSL',scope='current',connected=True))
+                    raw['gpu']=(dict(name=raw['status'].get('gpu_name')) if core420 else local_gpu)
+                    host=LOCAL_HOSTS[key] if core420 else '本地 · WSL'
+                    view=build_view(raw,dict(id=key,title=TITLES[key],host=host,scope='current',connected=True))
                     with self.lock:self.items[key]=view
                 if not self.remote_enabled:
                     raw=collect_files(self.root/'runs'/LOCAL_RUN);raw['gpu']=local_gpu
@@ -601,6 +615,10 @@ print(json.dumps(raw))
                 current.append(compact(items[key]))
             elif key in CMOLD_RUNS and not (self.root/'runs'/CMOLD_RUNS[key]).is_dir():
                 continue
+            elif key=='sonar_core420' and not (self.root/'runs/sonar-core420/train/status.json').is_file():
+                continue
+            elif key in CORE_PAIRED_RUNS:
+                continue
             elif key in ('camera_teacher',*LOCAL_CURRENT) or self.remote_enabled:
                 current.append(dict(id=key,title=TITLES[key],host=LOCAL_HOSTS.get(key,'本地 · WSL' if key in ('camera_s','kd_clear') else CAMERA_HOST),scope='current',
                     state='offline' if key in errors else 'connecting',connected=False,error=errors.get(key)))
@@ -614,13 +632,16 @@ print(json.dumps(raw))
                           for r in (items.get(key,{}).get('results') or [])}
                     for key in runs}
         from recent_results import recent_comparisons
+        from research_results import load_research
+        research_progress, research_comparisons = load_research(self.root)
         return clean(dict(now=time.time(),current=current,history=[compact(items[k]) for k in history if k in items],
             camera_scale_m_val445=m_reference,polling=dict(local=5,remote=60),remote_enabled=self.remote_enabled,
             repartition_results=repartition_results(self.root),
             sonar_2655_test=sonar_2655_test_results(self.root, items),
             sonar_2655_combinations=combos,
             resume_val=pooled_val(RESUME_RUNS),half_val=pooled_val(HALF_RUNS),
-            cmold_val=pooled_val(CMOLD_RUNS),recent_comparisons=recent_comparisons(self.root)))
+            cmold_val=pooled_val(CMOLD_RUNS),recent_comparisons=recent_comparisons(self.root),
+            cmold_2077_progress=research_progress,research_comparisons=research_comparisons))
 
     def detail(self,key):
         with self.lock:view=copy.deepcopy(self.items.get(key))

@@ -78,6 +78,8 @@ F＋镜像相对同块 A＋镜像，seed 0 的 mAP / AP75 高 1.30 / 8.26 个百
 
 基于冻结 Val885 存档预测复算，三组缺相机时输出逐条等于各自原声呐预测。真配增益与置换回落均是双输入推理的读数。 [完整指标与原预测指纹](paired-score-fusion/summary.json)
 
+2026-12-07 沿用固定规则，在 Test885 对照纯声呐 A 与真配相机后融合。mAP 从 50.11% 到 52.07%，置换相机为 45.70%。 [Test885 对照及证据](paired-score-fusion-test885/README.md)
+
 ## 运行和回收
 
 5090 队列位于 `/root/wzl/sonar-2655-combinations`，Windows 任务 `UXOSonar2655Combinations` 持久运行。每个学生按 `seed-*/组名/train` 保存权重和 Val885 每十轮指标。每批结束后，队列生成 `seed-0-comparisons.json` 或 `seed-1-comparisons.json`。 [部署指纹](deployment.json)

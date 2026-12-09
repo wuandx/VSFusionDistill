@@ -94,7 +94,7 @@ def stage(source, target):
     return verify_data(target)
 
 
-def verify_data(data, *, counts=COUNTS, recording_counts=RECORDINGS):
+def verify_data(data, *, counts=COUNTS, recording_counts=RECORDINGS, class_names=CLASSES):
     frozen = read(data / 'dataset-freeze.json')
     assert frozen['counts'] == counts and frozen['recordings'] == recording_counts
     assert frozen['test_content_read'] is False and frozen['modalities'] == ['camera']
@@ -105,7 +105,7 @@ def verify_data(data, *, counts=COUNTS, recording_counts=RECORDINGS):
         dataset, coco = (read(data / f'camera-{role}-{kind}.json') for kind in ('dataset', 'coco'))
         annotations = {a['image_id']: a for a in coco['annotations']}
         assert len(dataset) == len(annotations) == len(coco['images']) == count
-        assert [c['name'] for c in coco['categories']] == CLASSES
+        assert [c['name'] for c in coco['categories']] == class_names
         assert [r['sample_id'] for r in dataset] == frozen['membership'][role]
         assert len(set(frozen['membership'][role])) == count and not seen.intersection(frozen['membership'][role])
         seen.update(frozen['membership'][role])
@@ -131,7 +131,7 @@ def verify_data(data, *, counts=COUNTS, recording_counts=RECORDINGS):
     return frozen
 
 
-def run(args, *, counts=COUNTS, recording_counts=RECORDINGS, name=NAME):
+def run(args, *, counts=COUNTS, recording_counts=RECORDINGS, name=NAME, class_names=CLASSES, expected_gpu=GPU):
     import torch
     from mmengine.runner import Runner
     from mmengine.hooks import Hook
@@ -144,18 +144,27 @@ def run(args, *, counts=COUNTS, recording_counts=RECORDINGS, name=NAME):
     from scene_stratified_camera_runtime import SceneStratifiedLearningRateHook
     from weak_coverage_teacher_runtime import WeakCoverageTeacherValHook
 
-    assert torch.cuda.is_available() and torch.cuda.get_device_name(0) == GPU
+    assert torch.cuda.is_available() and torch.cuda.get_device_name(0) == expected_gpu
     assert sha(args.checkpoint) == M_SHA
     torch.set_num_threads(4)
-    frozen = verify_data(args.data, counts=counts, recording_counts=recording_counts)
+    frozen = verify_data(args.data, counts=counts, recording_counts=recording_counts, class_names=class_names)
     steps = math.ceil(counts['train'] / BATCH)
     tail = counts['train'] - (steps - 1) * BATCH
     recipe.DATA, recipe.COUNTS, baseline.COUNTS = args.data, counts, counts
     args.modality = 'camera'
     cfg, loader = recipe.configure(args)
+    cfg.model.camera_head.num_classes = len(class_names)
+    if len(class_names) != 3:
+        cfg.train_dataloader.dataset.num_classes = len(class_names)
+        loader = baseline.loader_with_class_count(loader, len(class_names))
     cfg.experiment_name = name
-    cfg.known_deviations.update(data=f"frozen 6:2:2 paired release, camera Train{counts['train']} Val{counts['val']}",
-                                development_history='recording holdout within shared GoPro sources')
+    cfg.known_deviations.update(data=getattr(args, 'data_description',
+                                f"frozen 6:2:2 paired release, camera Train{counts['train']} Val{counts['val']}"),
+                                development_history=getattr(args, 'development_history',
+                                'recording holdout within shared GoPro sources'))
+    if hasattr(args, 'image_description'):
+        cfg.known_deviations.geometry = args.image_description
+        cfg.known_deviations.initialization = f'fresh COCO-M backbone/neck; random {len(class_names)}-class head'
     cfg.train_dataloader.update(num_workers=0, persistent_workers=False)
     cfg.custom_hooks = [h for h in cfg.custom_hooks if h['type'] not in
                         ('CMHD50LearningRateHook', 'WeakCoverageTeacherValHook')]
@@ -176,7 +185,7 @@ def run(args, *, counts=COUNTS, recording_counts=RECORDINGS, name=NAME):
                                        for module in DEPENDENCIES},
                     repo_sha256={p.relative_to(args.repo).as_posix(): sha(p) for folder in ('configs', 'aodet')
                                  for p in sorted((args.repo / folder).rglob('*.py'))},
-                    gpu=GPU, torch=str(torch.__version__), cuda=torch.version.cuda, seed=0,
+                    gpu=expected_gpu, torch=str(torch.__version__), cuda=torch.version.cuda, seed=0,
                     counts=counts, batch=BATCH, steps_per_epoch=steps, total_updates=steps*EPOCHS,
                     sonar_input=False, test_content_read=False)
     args.work_dir.mkdir()
@@ -226,7 +235,8 @@ def run(args, *, counts=COUNTS, recording_counts=RECORDINGS, name=NAME):
                 batches = list(runner.train_dataloader.batch_sampler)
                 assert [len(batch) for batch in batches] == [BATCH]*(steps-1) + [tail]
                 assert sorted(i for batch in batches for i in batch) == list(range(counts['train']))
-                proof = baseline.preflight(runner, loader, args, args.checkpoint, args.work_dir)
+                scale = None if getattr(args, 'expand_preflight', False) else (1., 1.)
+                proof = baseline.preflight(runner, loader, args, args.checkpoint, args.work_dir, camera_scale=scale)
                 status.update(status='preflight_passed', proof=proof, tail_batch=tail)
             else:
                 previous = read(args.work_dir.parent / 'preflight/status.json')

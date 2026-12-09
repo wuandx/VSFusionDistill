@@ -1,0 +1,382 @@
+{
+  "archive_sha256": "f2fac5f77c5a40293e517e1d9b30910a7e2c7260ddabc91a788efe38043f50a2",
+  "arms": {
+    "deterministic-eq21-1": {
+      "seed": 0,
+      "epochs": 2,
+      "raw_sha256": "9c89c96af5c6f65158bd44bb7a1f501c8acb4293f24ea15f2ea256aff869c0f5",
+      "initial_student_sha256": "34266e53ba1d59c304f99c77fbe784811bb97039000e77a2c354d429a8d8016e",
+      "order_sha256": "688d9c379e92472d2197d6178383e57ca3b9af2b528792efbaa3ec9c4fa0f910",
+      "updates": 524,
+      "lr": 0.001249708126162834,
+      "evaluations": {
+        "2": {
+          "pooled": {
+            "mAP": 0.0010202108218962634,
+            "AP50": 0.006239892871789643,
+            "AP75": 1.0163941401615903e-05,
+            "APsmall": -1.0,
+            "APmedium": 0.0002527619370153981,
+            "APlarge": 0.03490050982498522,
+            "AR1": 0.003933747412008281,
+            "AR10": 0.015942028985507246,
+            "AR100": 0.05073404856013551,
+            "ARsmall": -1.0,
+            "ARmedium": 0.009178063824081522,
+            "ARlarge": 0.08439412484700123
+          },
+          "archive_max_error": 0.0,
+          "counts": {
+            "images": 725,
+            "gt": 725,
+            "predictions": 260887
+          }
+        }
+      },
+      "kd_epochs": [
+        {
+          "epoch": 1,
+          "images": 2091,
+          "pairs": 13884,
+          "active": 1551,
+          "student_candidates": 64963,
+          "with_teacher": 2091,
+          "teacher_candidates": 18858,
+          "mean_soft_obj": 0.009898451249573345,
+          "mean_soft_cls": 0.760288240971001
+        },
+        {
+          "epoch": 2,
+          "images": 2091,
+          "pairs": 18835,
+          "active": 2090,
+          "student_candidates": 109666,
+          "with_teacher": 2091,
+          "teacher_candidates": 18858,
+          "mean_soft_obj": 0.005629230530987032,
+          "mean_soft_cls": 0.8042614575660297
+        }
+      ],
+      "active": 3641,
+      "images": 4182,
+      "first_active_step": 66
+    },
+    "deterministic-eq21-2": {
+      "seed": 0,
+      "epochs": 2,
+      "raw_sha256": "9c89c96af5c6f65158bd44bb7a1f501c8acb4293f24ea15f2ea256aff869c0f5",
+      "initial_student_sha256": "34266e53ba1d59c304f99c77fbe784811bb97039000e77a2c354d429a8d8016e",
+      "order_sha256": "688d9c379e92472d2197d6178383e57ca3b9af2b528792efbaa3ec9c4fa0f910",
+      "updates": 524,
+      "lr": 0.001249708126162834,
+      "evaluations": {
+        "2": {
+          "pooled": {
+            "mAP": 0.0010202108218962634,
+            "AP50": 0.006239892871789643,
+            "AP75": 1.0163941401615903e-05,
+            "APsmall": -1.0,
+            "APmedium": 0.0002527619370153981,
+            "APlarge": 0.03490050982498522,
+            "AR1": 0.003933747412008281,
+            "AR10": 0.015942028985507246,
+            "AR100": 0.05073404856013551,
+            "ARsmall": -1.0,
+            "ARmedium": 0.009178063824081522,
+            "ARlarge": 0.08439412484700123
+          },
+          "archive_max_error": 0.0,
+          "counts": {
+            "images": 725,
+            "gt": 725,
+            "predictions": 260887
+          }
+        }
+      },
+      "kd_epochs": [
+        {
+          "epoch": 1,
+          "images": 2091,
+          "pairs": 13884,
+          "active": 1551,
+          "student_candidates": 64963,
+          "with_teacher": 2091,
+          "teacher_candidates": 18858,
+          "mean_soft_obj": 0.009898451249573345,
+          "mean_soft_cls": 0.760288240971001
+        },
+        {
+          "epoch": 2,
+          "images": 2091,
+          "pairs": 18835,
+          "active": 2090,
+          "student_candidates": 109666,
+          "with_teacher": 2091,
+          "teacher_candidates": 18858,
+          "mean_soft_obj": 0.005629230530987032,
+          "mean_soft_cls": 0.8042614575660297
+        }
+      ],
+      "active": 3641,
+      "images": 4182,
+      "first_active_step": 66
+    },
+    "deterministic-eq21_23-1": {
+      "seed": 0,
+      "epochs": 2,
+      "raw_sha256": "eee3e3a0629669b4951b381b71ed286193920f2edde248fb93cdfad6d2f35cf1",
+      "initial_student_sha256": "34266e53ba1d59c304f99c77fbe784811bb97039000e77a2c354d429a8d8016e",
+      "order_sha256": "688d9c379e92472d2197d6178383e57ca3b9af2b528792efbaa3ec9c4fa0f910",
+      "updates": 524,
+      "lr": 0.001249708126162834,
+      "evaluations": {
+        "2": {
+          "pooled": {
+            "mAP": 0.00013918590234290653,
+            "AP50": 0.000890697304780258,
+            "AP75": 1.2250668273954343e-06,
+            "APsmall": -1.0,
+            "APmedium": 0.0002222181573321725,
+            "APlarge": 0.00010914076594379037,
+            "AR1": 0.0,
+            "AR10": 0.0,
+            "AR100": 0.01763085399449036,
+            "ARsmall": -1.0,
+            "ARmedium": 0.03126843657817109,
+            "ARlarge": 0.005684754521963824
+          },
+          "archive_max_error": 0.0,
+          "counts": {
+            "images": 725,
+            "gt": 725,
+            "predictions": 386837
+          }
+        }
+      },
+      "kd_epochs": [
+        {
+          "epoch": 1,
+          "images": 2091,
+          "pairs": 13751,
+          "active": 1547,
+          "student_candidates": 161874,
+          "with_teacher": 2091,
+          "teacher_candidates": 18858,
+          "mean_soft_obj": 0.015566707006944108,
+          "mean_soft_cls": 0.6647863193185551
+        },
+        {
+          "epoch": 2,
+          "images": 2091,
+          "pairs": 18850,
+          "active": 2091,
+          "student_candidates": 269246,
+          "with_teacher": 2091,
+          "teacher_candidates": 18858,
+          "mean_soft_obj": 0.008288691007733906,
+          "mean_soft_cls": 0.6325219922293802
+        }
+      ],
+      "active": 3638,
+      "images": 4182,
+      "first_active_step": 30
+    },
+    "deterministic-eq21_23-2": {
+      "seed": 0,
+      "epochs": 2,
+      "raw_sha256": "eee3e3a0629669b4951b381b71ed286193920f2edde248fb93cdfad6d2f35cf1",
+      "initial_student_sha256": "34266e53ba1d59c304f99c77fbe784811bb97039000e77a2c354d429a8d8016e",
+      "order_sha256": "688d9c379e92472d2197d6178383e57ca3b9af2b528792efbaa3ec9c4fa0f910",
+      "updates": 524,
+      "lr": 0.001249708126162834,
+      "evaluations": {
+        "2": {
+          "pooled": {
+            "mAP": 0.00013918590234290653,
+            "AP50": 0.000890697304780258,
+            "AP75": 1.2250668273954343e-06,
+            "APsmall": -1.0,
+            "APmedium": 0.0002222181573321725,
+            "APlarge": 0.00010914076594379037,
+            "AR1": 0.0,
+            "AR10": 0.0,
+            "AR100": 0.01763085399449036,
+            "ARsmall": -1.0,
+            "ARmedium": 0.03126843657817109,
+            "ARlarge": 0.005684754521963824
+          },
+          "archive_max_error": 0.0,
+          "counts": {
+            "images": 725,
+            "gt": 725,
+            "predictions": 386837
+          }
+        }
+      },
+      "kd_epochs": [
+        {
+          "epoch": 1,
+          "images": 2091,
+          "pairs": 13751,
+          "active": 1547,
+          "student_candidates": 161874,
+          "with_teacher": 2091,
+          "teacher_candidates": 18858,
+          "mean_soft_obj": 0.015566707006944108,
+          "mean_soft_cls": 0.6647863193185551
+        },
+        {
+          "epoch": 2,
+          "images": 2091,
+          "pairs": 18850,
+          "active": 2091,
+          "student_candidates": 269246,
+          "with_teacher": 2091,
+          "teacher_candidates": 18858,
+          "mean_soft_obj": 0.008288691007733906,
+          "mean_soft_cls": 0.6325219922293802
+        }
+      ],
+      "active": 3638,
+      "images": 4182,
+      "first_active_step": 30
+    },
+    "deterministic-native-1": {
+      "seed": 0,
+      "epochs": 2,
+      "raw_sha256": "464c5c4cbde952d6a4166a4602f92fb0cd2dcf0b749b81c6424be6957ccb59be",
+      "initial_student_sha256": "34266e53ba1d59c304f99c77fbe784811bb97039000e77a2c354d429a8d8016e",
+      "order_sha256": "688d9c379e92472d2197d6178383e57ca3b9af2b528792efbaa3ec9c4fa0f910",
+      "updates": 524,
+      "lr": 0.001249708126162834,
+      "evaluations": {
+        "2": {
+          "pooled": {
+            "mAP": 0.10195946606558492,
+            "AP50": 0.3540122195627475,
+            "AP75": 0.015133028563625483,
+            "APsmall": -1.0,
+            "APmedium": 0.11126189555679136,
+            "APlarge": 0.11071657071146047,
+            "AR1": 0.1453476036479989,
+            "AR10": 0.17630255120373697,
+            "AR100": 0.18613691973375765,
+            "ARsmall": -1.0,
+            "ARmedium": 0.20275096093680164,
+            "ARlarge": 0.16863321093431252
+          },
+          "archive_max_error": 0.0,
+          "counts": {
+            "images": 725,
+            "gt": 725,
+            "predictions": 61702
+          }
+        }
+      },
+      "kd_epochs": [
+        {
+          "epoch": 1,
+          "images": 2091,
+          "pairs": 16640,
+          "active": 1997,
+          "student_candidates": 20797,
+          "with_teacher": 2091,
+          "teacher_candidates": 18858,
+          "mean_soft_obj": 0.1383384086248529,
+          "mean_soft_cls": 0.6399552213340884
+        },
+        {
+          "epoch": 2,
+          "images": 2091,
+          "pairs": 18342,
+          "active": 2090,
+          "student_candidates": 21766,
+          "with_teacher": 2091,
+          "teacher_candidates": 18858,
+          "mean_soft_obj": 0.0657611463275802,
+          "mean_soft_cls": 0.21753575648572154
+        }
+      ],
+      "active": 4087,
+      "images": 4182,
+      "first_active_step": 10
+    },
+    "deterministic-native-2": {
+      "seed": 0,
+      "epochs": 2,
+      "raw_sha256": "464c5c4cbde952d6a4166a4602f92fb0cd2dcf0b749b81c6424be6957ccb59be",
+      "initial_student_sha256": "34266e53ba1d59c304f99c77fbe784811bb97039000e77a2c354d429a8d8016e",
+      "order_sha256": "688d9c379e92472d2197d6178383e57ca3b9af2b528792efbaa3ec9c4fa0f910",
+      "updates": 524,
+      "lr": 0.001249708126162834,
+      "evaluations": {
+        "2": {
+          "pooled": {
+            "mAP": 0.10195946606558492,
+            "AP50": 0.3540122195627475,
+            "AP75": 0.015133028563625483,
+            "APsmall": -1.0,
+            "APmedium": 0.11126189555679136,
+            "APlarge": 0.11071657071146047,
+            "AR1": 0.1453476036479989,
+            "AR10": 0.17630255120373697,
+            "AR100": 0.18613691973375765,
+            "ARsmall": -1.0,
+            "ARmedium": 0.20275096093680164,
+            "ARlarge": 0.16863321093431252
+          },
+          "archive_max_error": 0.0,
+          "counts": {
+            "images": 725,
+            "gt": 725,
+            "predictions": 61702
+          }
+        }
+      },
+      "kd_epochs": [
+        {
+          "epoch": 1,
+          "images": 2091,
+          "pairs": 16640,
+          "active": 1997,
+          "student_candidates": 20797,
+          "with_teacher": 2091,
+          "teacher_candidates": 18858,
+          "mean_soft_obj": 0.1383384086248529,
+          "mean_soft_cls": 0.6399552213340884
+        },
+        {
+          "epoch": 2,
+          "images": 2091,
+          "pairs": 18342,
+          "active": 2090,
+          "student_candidates": 21766,
+          "with_teacher": 2091,
+          "teacher_candidates": 18858,
+          "mean_soft_obj": 0.0657611463275802,
+          "mean_soft_cls": 0.21753575648572154
+        }
+      ],
+      "active": 4087,
+      "images": 4182,
+      "first_active_step": 10
+    }
+  },
+  "comparisons": {
+    "native": {
+      "raw_bytes_identical": true,
+      "every_kd_batch_identical": true,
+      "prediction_bytes_identical": true
+    },
+    "eq21": {
+      "raw_bytes_identical": true,
+      "every_kd_batch_identical": true,
+      "prediction_bytes_identical": true
+    },
+    "eq21_23": {
+      "raw_bytes_identical": true,
+      "every_kd_batch_identical": true,
+      "prediction_bytes_identical": true
+    }
+  }
+}

@@ -24,11 +24,11 @@
 
 2026-11-28 02:00，B 完成 50 轮、29,950 步。Val445 actual raw 第 10/20/30/40/50 轮 mAP 为 39.45% / 45.45% / 46.89% / 45.91% / 45.03%。第 50 轮 AP50 75.53%、AP75 49.30%。 [末轮](b-cmold/train/monitor_val_actual_raw_epoch050/metrics.json)
 
-A 首次启动时指纹核对失败，优化器尚未更新。两份实际配置仅工作目录不同。两次检查之间工具目录新增每录音框标定和尺寸标定脚本，基线入口对整个目录的 Python 文件取指纹。保留首次失败配置和日志后重新预检，以 B 已完成训练的配置重新核对 A，再由 WSL 用户服务 `cmold-topk-4787-control.service` 运行 A 和结果汇总。 [失败日志](../../ARTIFACTS.md#workflow-local-artifacts) · [A 状态](a-sonar/train/status.json)
+A 首次启动时指纹核对失败，优化器尚未更新。两份实际配置仅工作目录不同。两次检查之间工具目录新增每录音框标定和尺寸标定脚本，基线入口对整个目录的 Python 文件取指纹。保留首次失败配置和日志后重新预检，以 B 已完成训练的配置重新核对 A，再由 WSL 用户服务 `cmold-topk-4787-control.service` 运行 A 和结果汇总。 [失败日志](a-sonar/attempts/fingerprint-mismatch/train.log) · [A 状态](a-sonar/train/status.json)
 
 沿用 4,787 对训练及 445 对验证的冻结划分。camera-only YOLOX-M 使用 seed 0 第 50 轮 actual raw，Val445 mAP 为 96.57%。A 为纯声呐 YOLOX-S，B 在相同训练上加入 CMOLD 算法 1 的变长 K 蒸馏。 [协议](../../experiment/plans/cmold-topk-4787.md) · [数据划分](../../ARTIFACTS.md#workflow-local-artifacts)
 
-北京时间 2026-11-27 23:45 开跑。两臂通过 RTX 5060 Ti 预检，配置核对确认学生、初始化、训练采样、优化器及学习率日程匹配。B 第 1 轮第 20 步日志中的平均 K 为 5.25，87.5% 的配对有至少一个蒸馏候选，两项损失及学生梯度范数有限。WSL 用户服务 `cmold-topk-4787-run.service` 先跑 B，完成后在同卡跑 A。两臂各 50 轮、29,950 步。 [B 预检](b-cmold/preflight/status.json) · [多候选预检](b-cmold/preflight/cmold-checks.json) · [A 预检](a-sonar/preflight/status.json) · [B 实时状态](b-cmold/train/status.json) · [B 日志](../../ARTIFACTS.md#workflow-local-artifacts)
+北京时间 2026-11-27 23:45 开跑。两臂通过 RTX 5060 Ti 预检，配置核对确认学生、初始化、训练采样、优化器及学习率日程匹配。B 第 1 轮第 20 步日志中的平均 K 为 5.25，87.5% 的配对有至少一个蒸馏候选，两项损失及学生梯度范数有限。WSL 用户服务 `cmold-topk-4787-run.service` 先跑 B，完成后在同卡跑 A。两臂各 50 轮、29,950 步。 [B 预检](b-cmold/preflight/status.json) · [多候选预检](b-cmold/preflight/cmold-checks.json) · [A 预检](a-sonar/preflight/status.json) · [B 实时状态](b-cmold/train/status.json) · [B 日志](b-cmold/train.log)
 
 首次调度在两臂预检完成后，读取配置比较时尝试导入项目模块失败，尚未启动优化器。改为静态读取配置，沿用原预检，通过两臂配置对照后启动。首次记录保留在 WSL 用户服务 `cmold-topk-4787.service` 日志。 [调度入口](../../tools/baselines/run_cmold_topk_4787.sh)
 

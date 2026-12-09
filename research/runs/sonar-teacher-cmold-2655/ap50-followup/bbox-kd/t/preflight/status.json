@@ -1,0 +1,132 @@
+{
+  "status": "preflight_passed",
+  "name": "sonar-m-teacher-2655",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "counts": {
+    "train": 2315,
+    "val": 725
+  },
+  "steps_per_epoch": 290,
+  "total_updates": 14500,
+  "dataset_sha256": "f7ec6379c0a87f56e99acb6c338c8541965817578b988bbb7b76fbd107a74787",
+  "source_freeze_sha256": "aeb465d7064a4ae2f17fbd5a36661c663ff53e810d4d6e109a82f7f08b2655e3",
+  "checkpoint_sha256": "eaab1cad97fa5f3b404db01e75e7cd7931b6d81a21b4c0fbee7be4eefea11488",
+  "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8",
+  "precision": "FP32",
+  "seed": 0,
+  "batch": 8,
+  "epochs": 50,
+  "run_sha256": "f132869093785bd5f2e5c92c81c5e3969ccea563170142f93bbd8c2709a94f32",
+  "updates": 0,
+  "completed_epochs": 0,
+  "checks": {
+    "initialization_strict_match": true,
+    "input_shape": [
+      8,
+      3,
+      640,
+      640
+    ],
+    "coverage": {
+      "train": [
+        [
+          [
+            0
+          ],
+          128,
+          603
+        ],
+        [
+          [
+            0
+          ],
+          128,
+          771
+        ],
+        [
+          [
+            0
+          ],
+          128,
+          780
+        ],
+        [
+          [
+            1
+          ],
+          128,
+          441
+        ],
+        [
+          [
+            2
+          ],
+          128,
+          441
+        ]
+      ],
+      "val": [
+        [
+          [
+            0
+          ],
+          128,
+          603
+        ],
+        [
+          [
+            0
+          ],
+          128,
+          780
+        ],
+        [
+          [
+            1
+          ],
+          128,
+          441
+        ],
+        [
+          [
+            2
+          ],
+          128,
+          441
+        ]
+      ]
+    },
+    "loss": 102.25300598144531,
+    "geometry_max_abs_error": 3.0517578125e-05,
+    "inference_passed": true,
+    "checkpoint_roundtrip": {
+      "raw_field": "ema_state_dict",
+      "ema_field": "state_dict",
+      "verified_against_live_models": true,
+      "raw_equals_ema": false
+    },
+    "formal_training": false,
+    "first_epoch_sampler_sha256": "707dd169ee929aa7709c3801c95872db029c6fbf51b1f0346912df4752661a3e",
+    "full_loss": 101.72802734375,
+    "full_hard_losses": {
+      "uncoupled_sonar/loss_cls": 0.6879124641418457,
+      "uncoupled_sonar/loss_bbox": 4.869915008544922,
+      "uncoupled_sonar/loss_obj": 96.17019653320312
+    },
+    "full_kd_losses": {},
+    "full_kd_diagnostics": {},
+    "tail_loss": 102.18341827392578,
+    "tail_hard_losses": {
+      "uncoupled_sonar/loss_cls": 0.4538588523864746,
+      "uncoupled_sonar/loss_bbox": 4.947449207305908,
+      "uncoupled_sonar/loss_obj": 96.78211212158203
+    },
+    "tail_kd_losses": {},
+    "tail_kd_diagnostics": {},
+    "peak_cuda_mib": 7252,
+    "reserved_cuda_mib": 7290,
+    "tail_batch": 3
+  }
+}

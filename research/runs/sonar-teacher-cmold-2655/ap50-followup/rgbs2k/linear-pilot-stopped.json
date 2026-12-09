@@ -1,0 +1,103 @@
+{
+  "stopped_at": "2026-12-01T02:19:41.635541+00:00",
+  "study": "linear sonars development pilot",
+  "reason": "verified low-intensity quantization",
+  "brass_freeze_sha256": "1b0fb1257a6a1585d3c0e77712df37cdc646edc4ba0f33b3bde4024584584497",
+  "states": {
+    "seed-0/a/train/status.json": {
+      "status": "training",
+      "name": "rgbs2k-a",
+      "gpu": "NVIDIA GeForce RTX 5090 D v2",
+      "counts": {
+        "train": 856,
+        "val": 210
+      },
+      "steps_per_epoch": 107,
+      "total_updates": 5350,
+      "dataset_sha256": "cab236bf5310c1eaf405b21c7a4ddb7d3f11bd9994b3b944f572f4236aba4943",
+      "source_freeze_sha256": "d2d691ef915f445ec6b16c98e8f97a91ca285312838d208ff5295eafd753c22d",
+      "checkpoint_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+      "camera_config_sha256": "44525daa86fbd7cd44408880b00422f1a8ae944738ebccd6418369a97dbc9ec1",
+      "torch": "2.7.1+cu128",
+      "cuda": "12.8",
+      "precision": "FP32",
+      "seed": 0,
+      "batch": 8,
+      "epochs": 50,
+      "run_sha256": "43140771b9d63930a08e7b2035bb20cecb634502325fe791d81ca09df71b920e",
+      "updates": 2675,
+      "completed_epochs": 25,
+      "started_at": "2026-12-01T02:04:45.498706+00:00",
+      "current_epoch": 25
+    },
+    "seed-1/a/train/status.json": {
+      "status": "training",
+      "name": "rgbs2k-a",
+      "gpu": "NVIDIA GeForce RTX 5090 D v2",
+      "counts": {
+        "train": 856,
+        "val": 210
+      },
+      "steps_per_epoch": 107,
+      "total_updates": 5350,
+      "dataset_sha256": "cab236bf5310c1eaf405b21c7a4ddb7d3f11bd9994b3b944f572f4236aba4943",
+      "source_freeze_sha256": "d2d691ef915f445ec6b16c98e8f97a91ca285312838d208ff5295eafd753c22d",
+      "checkpoint_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+      "camera_config_sha256": "44525daa86fbd7cd44408880b00422f1a8ae944738ebccd6418369a97dbc9ec1",
+      "torch": "2.7.1+cu128",
+      "cuda": "12.8",
+      "precision": "FP32",
+      "seed": 1,
+      "batch": 8,
+      "epochs": 50,
+      "run_sha256": "bc70bcec960032c69af2116c5271a455a7ba347a481a7e6c7c5f81f569b0cd62",
+      "updates": 2600,
+      "completed_epochs": 24,
+      "started_at": "2026-12-01T02:04:45.516614+00:00",
+      "current_epoch": 25
+    },
+    "seed-0/c/train/status.json": {
+      "status": "training",
+      "name": "rgbs2k-c",
+      "gpu": "NVIDIA GeForce RTX 5090 D v2",
+      "counts": {
+        "train": 856,
+        "val": 210
+      },
+      "steps_per_epoch": 107,
+      "total_updates": 5350,
+      "dataset_sha256": "cab236bf5310c1eaf405b21c7a4ddb7d3f11bd9994b3b944f572f4236aba4943",
+      "source_freeze_sha256": "d2d691ef915f445ec6b16c98e8f97a91ca285312838d208ff5295eafd753c22d",
+      "checkpoint_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+      "camera_config_sha256": "44525daa86fbd7cd44408880b00422f1a8ae944738ebccd6418369a97dbc9ec1",
+      "torch": "2.7.1+cu128",
+      "cuda": "12.8",
+      "precision": "FP32",
+      "seed": 0,
+      "batch": 8,
+      "epochs": 50,
+      "teacher_sha256": "cdb6eae5554ba250269cc33103e15d63a5acb6f36002c83d0555287f7d01e713",
+      "camera_data_sha256": "886eb6f5f6b060dd9d6c00792c6be75196fb71f5b4bd3471df4a0fe402614c3e",
+      "run_sha256": "0dd1742cffd3963fec520e0b9fb803c2131e42e0d9d5d8e5eebb9aab82957c94",
+      "updates": 1060,
+      "completed_epochs": 9,
+      "started_at": "2026-12-01T02:07:12.207712+00:00",
+      "current_epoch": 10
+    }
+  },
+  "scheduled_tasks": [
+    {
+      "TaskName": "UXOSonarAP50RGBS2KStudents",
+      "State": 3
+    },
+    {
+      "TaskName": "UXOSonarAP50RGBS2KBaselines",
+      "State": 3
+    }
+  ],
+  "linux_workers": {
+    "terminated": [],
+    "remaining": []
+  },
+  "official_test_read": false
+}

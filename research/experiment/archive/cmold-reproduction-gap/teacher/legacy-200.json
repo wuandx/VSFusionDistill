@@ -1,0 +1,310 @@
+{
+  "receipts": {
+    "r2": {
+      "root": "/root/wzl/VSFusionDistill",
+      "input_sha256": {
+        "results/repro_cmold/r2/eval_val/ap_summary.json": "0c6ff310a4ba797154d63a2b6570b7f2ef9bb59b391102921d9e1e1c60edb71f",
+        "work_dirs/repro_cmold/r2/r2_cmold_yoloxs.py": "263f64b01463ddf4cbf25a8e5abeb0c48613631857b46f778bca27caa7d473be",
+        "work_dirs/repro_cmold/r2/20261109_104550/20261109_104550.log": "6a7b898e12e74c3db31221bd9f71968364af169d31c69302a7fb130e6f470775",
+        "work_dirs/repro_cmold/r2/run_meta.txt": "d0a33a954e2d88f2190ecc200ab45854e27dd66ae254a0b093647b8fcbdcccdd"
+      },
+      "meta": [
+        "config=configs/repro_cmold/r2_cmold_yoloxs.py",
+        "seed=0",
+        "git=07c1a12044e0b5eeb13c1269dd0b32897155435a",
+        "python=3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]"
+      ],
+      "final_checkpoint": "/root/wzl/VSFusionDistill/work_dirs/repro_cmold/r2/epoch_200.pth",
+      "last_logged_epoch_step": [
+        "400",
+        "416"
+      ],
+      "results": [
+        {
+          "branch": "sonar_uncoupled",
+          "level": "d0",
+          "gt": "all",
+          "AP": 0.5136745545296434,
+          "AP50": 0.7150823336561302,
+          "AP75": 0.5432769292000907,
+          "AP_small": 0.38899140125753917,
+          "AP_medium": 0.5670039090915275,
+          "AP_large": -1.0,
+          "AR@100": 0.6110393107135642
+        },
+        {
+          "branch": "sonar_uncoupled",
+          "level": "d0",
+          "gt": "blob",
+          "AP": 0.38389997495398037,
+          "AP50": 0.6771697816001421,
+          "AP75": 0.39136698536501746,
+          "AP_small": 0.40928109722350936,
+          "AP_medium": 0.28002427169045124,
+          "AP_large": -1.0,
+          "AR@100": 0.5148954552859901
+        }
+      ],
+      "device_info": [
+        "GPU 0: NVIDIA GeForce RTX 5090 D v2"
+      ]
+    },
+    "r0_s1": {
+      "root": "/root/wzl/VSFusionDistill",
+      "input_sha256": {
+        "results/repro_cmold/r0_s1/eval_val/ap_summary.json": "60286ff11eb27bf5c156dde203daf0eb26677a205254d1827dbb56dd44fdb9a8",
+        "work_dirs/repro_cmold/r0_s1/r0_baseline_yoloxs.py": "6e9bd73b77e547751e1f052def5e827bf0b6b5c487904ed8e8bfbda3c0f7abe0",
+        "work_dirs/repro_cmold/r0_s1/20261109_171828/20261109_171828.log": "a808916725ffb9897e27b65471e13cd3fc16c6d7649b7d60b4bb13fdf89068a0",
+        "work_dirs/repro_cmold/r0_s1/run_meta.txt": "dbe4c1b3ef7ea5a0270d8e196a6a4ca6ea13735492004e3ee7480aacfb8eaced"
+      },
+      "meta": [
+        "config=configs/repro_cmold/r0_baseline_yoloxs.py",
+        "seed=1",
+        "git=07c1a12044e0b5eeb13c1269dd0b32897155435a",
+        "python=3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]"
+      ],
+      "final_checkpoint": "/root/wzl/VSFusionDistill/work_dirs/repro_cmold/r0_s1/epoch_200.pth",
+      "last_logged_epoch_step": [
+        "400",
+        "416"
+      ],
+      "results": [
+        {
+          "branch": "sonar_uncoupled",
+          "level": "d0",
+          "gt": "all",
+          "AP": 0.5388964240156824,
+          "AP50": 0.7412387570880996,
+          "AP75": 0.5748382479097974,
+          "AP_small": 0.3979160249750346,
+          "AP_medium": 0.6006620292110358,
+          "AP_large": -1.0,
+          "AR@100": 0.6229769244696945
+        },
+        {
+          "branch": "sonar_uncoupled",
+          "level": "d0",
+          "gt": "blob",
+          "AP": 0.40793312874409504,
+          "AP50": 0.7026326834299539,
+          "AP75": 0.4121734093514761,
+          "AP_small": 0.42520087008241825,
+          "AP_medium": 0.29067676575737045,
+          "AP_large": -1.0,
+          "AR@100": 0.5340460988113931
+        }
+      ],
+      "device_info": [
+        "GPU 0: NVIDIA GeForce RTX 5090 D v2"
+      ]
+    },
+    "r2_s1": {
+      "root": "/root/wzl/VSFusionDistill",
+      "input_sha256": {
+        "results/repro_cmold/r2_s1/eval_val/ap_summary.json": "c56839b36bffed4afc616aaf027adb66601812d1a553dbe78bb104fa28b1210d",
+        "work_dirs/repro_cmold/r2_s1/r2_cmold_yoloxs.py": "5a8ab63535ae7c355a453296c9fe164642c33bd7c9a108d94b4f6ec52da8344f",
+        "work_dirs/repro_cmold/r2_s1/20261109_171828/20261109_171828.log": "213e4c49d5eaff10afa36653a0e81ff8beae5d2aa7a0bc7d0b03fd9d6e30d370",
+        "work_dirs/repro_cmold/r2_s1/run_meta.txt": "0d4cf3d21fbbdc4ceca1d9d4c1c430206b5c63d8934963f637cfe709471f78a8"
+      },
+      "meta": [
+        "config=configs/repro_cmold/r2_cmold_yoloxs.py",
+        "seed=1",
+        "git=07c1a12044e0b5eeb13c1269dd0b32897155435a",
+        "python=3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]"
+      ],
+      "final_checkpoint": "/root/wzl/VSFusionDistill/work_dirs/repro_cmold/r2_s1/epoch_200.pth",
+      "last_logged_epoch_step": [
+        "400",
+        "416"
+      ],
+      "results": [
+        {
+          "branch": "sonar_uncoupled",
+          "level": "d0",
+          "gt": "all",
+          "AP": 0.5332097643233502,
+          "AP50": 0.7242195279696694,
+          "AP75": 0.568267933696043,
+          "AP_small": 0.3920263674267489,
+          "AP_medium": 0.6015649184268038,
+          "AP_large": -1.0,
+          "AR@100": 0.6277941059467997
+        },
+        {
+          "branch": "sonar_uncoupled",
+          "level": "d0",
+          "gt": "blob",
+          "AP": 0.40035453331003007,
+          "AP50": 0.6871004386027372,
+          "AP75": 0.42532420712301083,
+          "AP_small": 0.41195886429265927,
+          "AP_medium": 0.2951255701180208,
+          "AP_large": -1.0,
+          "AR@100": 0.5330309821171693
+        }
+      ],
+      "device_info": [
+        "GPU 0: NVIDIA GeForce RTX 5090 D v2"
+      ]
+    },
+    "r0_s2": {
+      "root": "/root/wzl/VSFusionDistill",
+      "input_sha256": {
+        "results/repro_cmold/r0_s2/eval_val/ap_summary.json": "1ed2db87d783cfc2b5323da6847c3c8fee23373278a308ca484a9e34c929b283",
+        "work_dirs/repro_cmold/r0_s2/r0_baseline_yoloxs.py": "9cb4182e8ee66f4112a73c9f1934bc049875c36bf86ddbb41624c1ea6b58a432",
+        "work_dirs/repro_cmold/r0_s2/20261109_232332/20261109_232332.log": "d89e8fc2d62c132c45c5047875da01afe385409686503cc1d90de24c65598229",
+        "work_dirs/repro_cmold/r0_s2/run_meta.txt": "df8f9597cbe4cd63087079f67e329894616da6462c5c76063d827ddc47d5d311"
+      },
+      "meta": [
+        "config=configs/repro_cmold/r0_baseline_yoloxs.py",
+        "seed=2",
+        "git=07c1a12044e0b5eeb13c1269dd0b32897155435a",
+        "python=3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]"
+      ],
+      "final_checkpoint": "/root/wzl/VSFusionDistill/work_dirs/repro_cmold/r0_s2/epoch_200.pth",
+      "last_logged_epoch_step": [
+        "400",
+        "416"
+      ],
+      "results": [
+        {
+          "branch": "sonar_uncoupled",
+          "level": "d0",
+          "gt": "all",
+          "AP": 0.5469649107618333,
+          "AP50": 0.7453871102311203,
+          "AP75": 0.5874715861940685,
+          "AP_small": 0.4058645518107975,
+          "AP_medium": 0.6105080454192159,
+          "AP_large": -1.0,
+          "AR@100": 0.6309219833077457
+        },
+        {
+          "branch": "sonar_uncoupled",
+          "level": "d0",
+          "gt": "blob",
+          "AP": 0.40579617316356453,
+          "AP50": 0.6988393002718559,
+          "AP75": 0.4393894882550451,
+          "AP_small": 0.4284809585483029,
+          "AP_medium": 0.2864823776327264,
+          "AP_large": -1.0,
+          "AR@100": 0.5267479002665613
+        }
+      ],
+      "device_info": [
+        "GPU 0: NVIDIA GeForce RTX 5090 D v2"
+      ]
+    },
+    "r2_s2": {
+      "root": "/root/wzl/VSFusionDistill",
+      "input_sha256": {
+        "results/repro_cmold/r2_s2/eval_val/ap_summary.json": "96b01fa556c7f0eb9ea9ab1274041f3f155dc7010d03b302a527c7029eda7533",
+        "work_dirs/repro_cmold/r2_s2/r2_cmold_yoloxs.py": "daeee1ba5314fab76f78f882da08ed9df20e3fc3ee8b4e5659dc45f4ea7106c4",
+        "work_dirs/repro_cmold/r2_s2/20261109_232332/20261109_232332.log": "609b7e99160ffb57e656de9a1a5b0d0bcf776a7dd60e6b270654f5ddc8c1dab9",
+        "work_dirs/repro_cmold/r2_s2/run_meta.txt": "aaa2b97ffb3e580e97bd74442252ac226dbafd06e454ce1fa182002911442d07"
+      },
+      "meta": [
+        "config=configs/repro_cmold/r2_cmold_yoloxs.py",
+        "seed=2",
+        "git=07c1a12044e0b5eeb13c1269dd0b32897155435a",
+        "python=3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]"
+      ],
+      "final_checkpoint": "/root/wzl/VSFusionDistill/work_dirs/repro_cmold/r2_s2/epoch_200.pth",
+      "last_logged_epoch_step": [
+        "400",
+        "416"
+      ],
+      "results": [
+        {
+          "branch": "sonar_uncoupled",
+          "level": "d0",
+          "gt": "all",
+          "AP": 0.5225224998873612,
+          "AP50": 0.7236396072915289,
+          "AP75": 0.5564973035909343,
+          "AP_small": 0.39632689883429956,
+          "AP_medium": 0.5800736233182974,
+          "AP_large": -1.0,
+          "AR@100": 0.61749381759271
+        },
+        {
+          "branch": "sonar_uncoupled",
+          "level": "d0",
+          "gt": "blob",
+          "AP": 0.390465620147519,
+          "AP50": 0.696641453419674,
+          "AP75": 0.40083828657919984,
+          "AP_small": 0.4154960995269423,
+          "AP_medium": 0.25554470043523675,
+          "AP_large": -1.0,
+          "AR@100": 0.5186869343371844
+        }
+      ],
+      "device_info": [
+        "GPU 0: NVIDIA GeForce RTX 5090 D v2"
+      ]
+    },
+    "r0": {
+      "root": "D:\\agent_workspace\\水下\\声呐目标检测\\code\\VSFusionDistill",
+      "input_sha256": {
+        "results\\repro_cmold\\r0\\eval_val\\ap_summary.json": "c9ad2ab0e094e35e0864fee742a3ea99faf93afb9ac4410f4a973e21b72229b1",
+        "work_dirs\\repro_cmold\\r0\\r0_baseline_yoloxs.py": "63f69924e81c28b6fab0042faf7435194a1bdbb412169e4f9a11eafbed45437e",
+        "work_dirs\\repro_cmold\\r0\\20261108_220411\\20261108_220411.log": "51ce8e333b3c2f47012f6f9e61aad563b1a773b6a8f0eaf6c82fed7e75ef7df7",
+        "work_dirs\\repro_cmold\\r0\\run_meta.txt": "22b5ae7959e31ab74718731d38929e36160ecf3fcd419f99914b3195ff273b92"
+      },
+      "meta": [
+        "config=configs/repro_cmold/r0_baseline_yoloxs.py",
+        "seed=0",
+        "git=b33e788862d19cd91c0b1626bf3deab4d7a906f8",
+        "python=3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]"
+      ],
+      "final_checkpoint": "/mnt/d/agent_workspace/水下/声呐目标检测/code/VSFusionDistill/work_dirs/repro_cmold/r0/epoch_200.pth",
+      "last_logged_epoch_step": [
+        "400",
+        "416"
+      ],
+      "results": [
+        {
+          "branch": "sonar_uncoupled",
+          "level": "d0",
+          "gt": "all",
+          "AP": 0.534748010664961,
+          "AP50": 0.7428958109731073,
+          "AP75": 0.5697117876595731,
+          "AP_small": 0.3960845186761168,
+          "AP_medium": 0.6073071300313814,
+          "AP_large": -1.0,
+          "AR@100": 0.6163109601074707
+        },
+        {
+          "branch": "sonar_uncoupled",
+          "level": "d0",
+          "gt": "blob",
+          "AP": 0.39886749641326974,
+          "AP50": 0.6979079439350935,
+          "AP75": 0.42725387417323085,
+          "AP_small": 0.4150004727374226,
+          "AP_medium": 0.28375350091958546,
+          "AP_large": -1.0,
+          "AR@100": 0.5200145412823365
+        }
+      ],
+      "device_info": [
+        "GPU 0: NVIDIA GeForce RTX 5060 Ti"
+      ]
+    }
+  },
+  "delta_mAP_pp": {
+    "all": [
+      -2.1073456135317636,
+      -0.5686659692332174,
+      -2.4442410874472076
+    ],
+    "blob": [
+      -1.4967521459289368,
+      -0.7578595434064972,
+      -1.5330553016045523
+    ]
+  }
+}

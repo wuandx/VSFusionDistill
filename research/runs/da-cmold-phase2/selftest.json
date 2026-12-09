@@ -1,0 +1,90 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "frozen_ckpts_sha256_verified": {
+    "coco_s": "4592a793b95f18f6",
+    "b0_sonar": "2c4fb40c04a288ea",
+    "bcam_deg": "8ed6f7c39d4678a0",
+    "bcam_m": "4754fc17f04537f3"
+  },
+  "bcam_m_cache_parity_max_diff": 0.0,
+  "zscore_desaturation_check": {
+    "raw_tau2_frac_ge_099": 1.0,
+    "zscore_tau2_max_p_mean": 0.5895764231681824,
+    "zscore_tau2_frac_ge_099": 0.0,
+    "zscore_tau2_norm_ent": 0.8746680021286011
+  },
+  "zero_poisoning_gate": {
+    "dinf_max_diff": 0.0,
+    "dinf_gate_max": 0.0,
+    "camera_valid_false_max_diff": 0.0,
+    "camera_valid_false_gate_max": 0.0
+  },
+  "tadf_order_preserving_gate": {
+    "active_cls_max_diff": 0.9658324718475342,
+    "active_obj_max_diff": 0.0
+  },
+  "smoke_losses": {
+    "det_total": 0.8615643978118896,
+    "path_a_obj": 0.012387746945023537,
+    "path_a_cls_zscore": 0.0018829163163900375,
+    "path_a_mean_pairs": 9.0,
+    "path_b_feat_mse": 0.13256727159023285,
+    "path_b_feat_cos": 0.21187059581279755,
+    "path_b_resp_cls": 0.0008935708901844919,
+    "path_b_total": 0.11934063583612442,
+    "dqe": 0.08988489210605621,
+    "total": 1.0401182174682617
+  },
+  "trainable_grad_norms": {
+    "dqe": 0.10947624945052736,
+    "film": 0.7367559905749174,
+    "tadf": 0.21630278120993054,
+    "sonar_neck": 16.018612734898916,
+    "sonar_head": 11.991201419801218
+  },
+  "frozen_immutability": {
+    "cam_m": {
+      "any_grad": false,
+      "max_param_delta": 0.0
+    },
+    "t_clear": {
+      "any_grad": false,
+      "max_param_delta": 0.0
+    },
+    "stu_cam": {
+      "any_grad": false,
+      "max_param_delta": 0.0
+    },
+    "stu_son_bb": {
+      "any_grad": false,
+      "max_param_delta": 0.0
+    }
+  },
+  "ood_stress_sanity": {
+    "ood_d5_veil": {
+      "min": 24,
+      "max": 100,
+      "mean": 60.40765335648148
+    },
+    "ood_marine_snow": {
+      "min": 0,
+      "max": 254,
+      "mean": 59.89736255787037
+    },
+    "ood_mud_occlude": {
+      "min": 8,
+      "max": 47,
+      "mean": 28.001453993055556
+    }
+  },
+  "student_params": {
+    "total": 18129172,
+    "trainable_fusion": 252260,
+    "trainable_sonar_neck_head": 4725784
+  },
+  "t_clear_params": {
+    "total": 34468883
+  },
+  "test_content_read": false,
+  "passed": true
+}

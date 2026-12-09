@@ -20,6 +20,6 @@
 | `110229` | 迫击炮 | 74 | 88.89% | 75.76% |
 | `110411` | 迫击炮 | 74 | 83.94% | 42.85% |
 
-候选来自历史 3,372 张相机训练候选包，其原框曾逐图目视复核。历史记录显示该队列在预检阶段停止，可查运行未发现这些候选进入正式训练或评分的记录。五条在当前 Train2655、Val885、Test885 的录音 ID、样本 ID、图像文件和解码像素均无重叠。候选仍可与当前数据同 GoPro 母片，且声呐配对未完成准入。冻结 Test885 对应原完整 885 张，所选相机组用于构成诊断。 [候选历史交接](../../../handoff-2026-11-30.md#2026-11-14-用户纠正扩充目标为双模态配对camera-only队列已停止) · [候选相机图及框核验](../../../ARTIFACTS.md#workflow-local-artifacts) · [双端准入记录](../../../ARTIFACTS.md#workflow-local-artifacts)
+候选来自历史 3,372 张相机训练候选包，其原框曾逐图目视复核。历史记录显示该队列在预检阶段停止，可查运行未发现这些候选进入正式训练或评分的记录。五条在当前 Train2655、Val885、Test885 的录音 ID、样本 ID、图像文件和解码像素均无重叠。候选仍可与当前数据同 GoPro 母片，且声呐配对未完成准入。冻结 Test885 对应原完整 885 张，所选相机组用于构成诊断。 [候选历史交接](../../../handoff-2026-12-09.md#2026-11-14-用户纠正扩充目标为双模态配对camera-only队列已停止) · [候选相机图及框核验](../../../ARTIFACTS.md#workflow-local-artifacts) · [双端准入记录](../../../ARTIFACTS.md#workflow-local-artifacts)
 
 固定同一份第 50 轮 actual raw 与配置，在原 5090 D v2 上对 370 张候选各推理一次。候选池与完整 Test885 的总体指标已独立复算。最高分组的 COCO 图像路径相对于工作流根目录，885 张文件均存在，两份预测合并后复算与该组各指标一致。 [冻结指纹](freeze.json) · [运行验收](result/completion.json) · [最高分组 COCO](selected-camera-coco.json) · [最高分组预测](selected-predictions.json) · [执行脚本](../../../tools/maintenance/evaluate_camera_test885_replacements.py)

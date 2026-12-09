@@ -1,0 +1,131 @@
+{
+  "old_freeze_sha256": "a19150531a37cbaec8f005f31d59154e4db923a0344fff92c1eef51438b37be5",
+  "current_inputs_sha256": "17d7a1eab89585b73b9723b643dd0f42d03c611d9c373d920ab0d46958c40b56",
+  "rgb_image_sha256_class_box_and_dimensions_match": true,
+  "roles": {
+    "train": {
+      "current": 2077,
+      "historical": 2091,
+      "matching": 2077,
+      "historical_only": [
+        "2023-09-20_175905_0203",
+        "2023-09-21_103728_0114",
+        "2023-09-21_103728_0128",
+        "2023-09-21_103728_0139",
+        "2023-09-21_103728_0163",
+        "2023-09-21_103728_0316",
+        "2023-09-21_103728_0323",
+        "2023-09-21_103927_0097",
+        "2023-09-21_103927_0109",
+        "2023-09-21_103927_0119",
+        "2023-09-21_105230_0204",
+        "2023-09-21_123500_0132",
+        "2023-09-21_124440_0378",
+        "2023-09-21_124915_0062"
+      ],
+      "historical_only_recordings": [
+        "2023-09-20_175905",
+        "2023-09-21_103728",
+        "2023-09-21_103927",
+        "2023-09-21_105230",
+        "2023-09-21_123500",
+        "2023-09-21_124440",
+        "2023-09-21_124915"
+      ],
+      "current_manifest_sha256": "63fecebd4ebe7aa01291089c5568437cdb377202aeca5c23c97c3cf50e98ee62"
+    },
+    "val": {
+      "current": 725,
+      "historical": 725,
+      "matching": 725,
+      "historical_only": [],
+      "historical_only_recordings": [],
+      "current_manifest_sha256": "98bef7f2528030cf71c84a15e2c2c0733bc288ebd1c75628565f9afc621a6dc2"
+    }
+  },
+  "historical_train_current_val_sample_overlap": 0,
+  "historical_train_current_val_recording_overlap": 0,
+  "old": {
+    "epochs": 50,
+    "raw_sha256": "29f5427ade829851a0536f68f4cd87abd89d5b76818d34e50560c2ff96b4d2eb",
+    "scores": {
+      "mAP": 0.8312874231479764,
+      "AP50": 0.9937952672478283,
+      "AP75": 0.9857827152359225
+    }
+  },
+  "current": {
+    "epochs": 200,
+    "raw_sha256": "2e8e4aaa3329f06e821ce8bd29f7f7b92f1007f3e089ff6fc3fa59876a3ebdff",
+    "scores": {
+      "mAP": 0.7337229838185226,
+      "AP50": 0.8696303398545273,
+      "AP75": 0.8605999882189748
+    }
+  },
+  "preflight": {
+    "all_cells": 67200,
+    "baseline_fixed_batch_sha256": "9b058ed5881dd113e85e3a721e0a302305dfeaf442ebd51c0c66f72441997c1e",
+    "before_training": true,
+    "config_sha256": "662e510bc0d371a60b1e58ffe4a40f2ab72edac93e92838ecfad699351e57fc7",
+    "gpu": "NVIDIA GeForce RTX 5090 D v2",
+    "loss": {
+      "loss_bbox": {
+        "actual": 0.4879244267940521,
+        "max_abs_gradient_error": 2.7939677238464355e-09,
+        "reference": 0.48792441508335493
+      },
+      "loss_cls": {
+        "actual": 4.016638278961182,
+        "max_abs_gradient_error": 1.862645149230957e-09,
+        "reference": 4.016638796392182
+      },
+      "loss_obj": {
+        "actual": 0.004456712398678064,
+        "max_abs_gradient_error": 1.8189894035458565e-12,
+        "reference": 0.004456723480076968
+      },
+      "soft_cls": {
+        "actual": 5.465307235717773,
+        "max_abs_gradient_error": 1.862645149230957e-09,
+        "reference": 5.465307682080869
+      },
+      "soft_obj": {
+        "actual": 0.032439395785331726,
+        "max_abs_gradient_error": 2.6193447411060333e-10,
+        "reference": 0.03243939758856861
+      },
+      "total": {
+        "actual": 10.006765365600586,
+        "max_abs_gradient_error": 3.725290298461914e-09,
+        "reference": 10.006767014625051
+      }
+    },
+    "objective_sha256": "727568d9cd4c9832490d3e968fbf75fc51b6d1daf1390160be73f6a2e749b998",
+    "pairs": [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+    ],
+    "positive_cells": 38,
+    "samples": [
+      "2023-09-21_122855_0104",
+      "2023-09-21_103140_0263",
+      "2023-09-20_175000_0135",
+      "2023-09-21_103140_0084",
+      "2023-09-21_121539_0072",
+      "2023-09-20_175000_0143",
+      "2023-09-20_175000_0151",
+      "2023-09-20_175000_0159"
+    ],
+    "student_sha256": "3655648ffc6ed4a9258e008e12f6c15f57ac7790d5cd16fbe03050298efac30e",
+    "teacher_sha256": "29f5427ade829851a0536f68f4cd87abd89d5b76818d34e50560c2ff96b4d2eb",
+    "torch": "2.7.1+cu128",
+    "verifier_sha256": "d639673e0f2e258c8bf2c1ef5ad651e6163f280e6fe279577ca3b2bdd3a38f8b"
+  }
+}

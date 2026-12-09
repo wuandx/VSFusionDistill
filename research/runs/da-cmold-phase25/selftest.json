@@ -1,0 +1,55 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "frozen_ckpts_sha256": {
+    "b1_eq": "57d95de58be578b2",
+    "bcam_deg": "8ed6f7c39d4678a0",
+    "bcam_m": "4754fc17f04537f3"
+  },
+  "zero_poisoning_gate": {
+    "dinf_max_diff": 0.0,
+    "camera_valid_false_max_diff": 0.0
+  },
+  "tadf_order_preserving_gate": {
+    "active_cls_max_diff": 0.8757810592651367,
+    "active_obj_max_diff": 0.0
+  },
+  "dqe_v2_noise_safety_gate": {
+    "noise_cam_max_obj": 0.0010231657652184367,
+    "noise_gate_eff_max": 0.0,
+    "noise_sonar_max_diff": 0.0
+  },
+  "smoke_losses": {
+    "det": 0.730396032333374,
+    "path_a_obj": 0.00020807841792702675,
+    "path_a_clsZ": 0.0015358999371528625,
+    "path_b_total": 0.007322134915739298,
+    "dqe": 0.07067717611789703,
+    "total": 0.774800717830658
+  },
+  "trainable_grad_norms": {
+    "dqe": 0.05605744066455549,
+    "film": 0.4441129735943061,
+    "tadf": 0.21853362178783695
+  },
+  "trainable_params": 252260,
+  "frozen_immutability": {
+    "stu_sonar_all": {
+      "any_grad": false,
+      "max_param_delta": 0.0
+    },
+    "stu_camera_all": {
+      "any_grad": false,
+      "max_param_delta": 0.0
+    },
+    "t_clear_all": {
+      "any_grad": false,
+      "max_param_delta": 0.0
+    },
+    "bcam_m_all": {
+      "any_grad": false,
+      "max_param_delta": 0.0
+    }
+  },
+  "test_content_read": false,
+  "passed": true
+}

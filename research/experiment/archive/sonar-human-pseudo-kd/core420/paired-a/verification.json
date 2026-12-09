@@ -1,0 +1,87 @@
+{
+  "verified_at": "2026-12-05T23:48:27+08:00",
+  "remote_task_exit": 0,
+  "archive_sha256": "e0b5edff59bdd8bcc1b9bba7cdfb145c1fe8e9c42c1c1bb3415276eabe882653",
+  "protocol_sha256": "59c9fa853ad3b6d438a9b0e77612d4d6334aa55d413d1bb17824b2d950af605f",
+  "validation_sha256": "9c9e0dad6d1dc3ed1a776cee98e46560d98f223d5ba1f5f4a33f1ab7e694b1b7",
+  "identical_initialization": true,
+  "identical_order_epochs": 50,
+  "identical_normalized_recipe": true,
+  "independent_recompute_max_abs_error": 0,
+  "public_board": {
+    "core210": {
+      "state": "completed",
+      "updates": 10350,
+      "logged_scalars": 250,
+      "timing": {
+        "started_at": 1796480707.0,
+        "ended_at": 1796483446.0,
+        "start_source": "training_started_at",
+        "session": "20261205_222514",
+        "last_log_at": 1796483437.1260834
+      },
+      "metrics": {
+        "pooled": {
+          "mAP": 0.35439697362902517,
+          "AP50": 0.848925550385862,
+          "AP75": 0.24933949514482867
+        },
+        "per_class": {
+          "100lbs_aircraft_bomb": {
+            "AP50": 0.9133904004932043,
+            "AP75": 0.20490894609012392
+          },
+          "mortar_shell": {
+            "AP50": 0.8257077965994376,
+            "AP75": 0.16145295332002946
+          },
+          "incindiary_grenade": {
+            "AP50": 0.8076784540649443,
+            "AP75": 0.3816565860243327
+          }
+        },
+        "counts": {
+          "images": 725,
+          "detections": 1311
+        }
+      }
+    },
+    "core420": {
+      "state": "completed",
+      "updates": 10350,
+      "logged_scalars": 250,
+      "timing": {
+        "started_at": 1796483446.0,
+        "ended_at": 1796485060.0,
+        "start_source": "training_started_at",
+        "session": "20261205_231050",
+        "last_log_at": 1796485052.3488517
+      },
+      "metrics": {
+        "pooled": {
+          "mAP": 0.3380168876499507,
+          "AP50": 0.7214722641007312,
+          "AP75": 0.2880271534470974
+        },
+        "per_class": {
+          "100lbs_aircraft_bomb": {
+            "AP50": 0.907546341837907,
+            "AP75": 0.35703377603872843
+          },
+          "mortar_shell": {
+            "AP50": 0.534620482766281,
+            "AP75": 0.07871668567934541
+          },
+          "incindiary_grenade": {
+            "AP50": 0.7222499676980056,
+            "AP75": 0.4283309986232184
+          }
+        },
+        "counts": {
+          "images": 725,
+          "detections": 1378
+        }
+      }
+    }
+  }
+}

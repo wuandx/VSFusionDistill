@@ -1,0 +1,38 @@
+{
+  "arm": "c",
+  "seed": 1,
+  "weights": "/home/ty/workspace/data/cmold-2077-paper-alignment/c-1/attempt-01/raw.pth",
+  "raw_sha256": "df959dfcc7e11e8985dd738f53c8053f33b277c56ac6fc35968f11d0f1efbd97",
+  "config": "/home/ty/workspace/data/cmold-2077-paper-alignment/c-1/attempt-01/config.py",
+  "config_sha256": "502c62a10beae932ab48cbf8acd0f94ff4eebc21cb31c27722d18c48e48a7056",
+  "updates": 52000,
+  "epochs": 200,
+  "teacher_sha256": "2e8e4aaa3329f06e821ce8bd29f7f7b92f1007f3e089ff6fc3fa59876a3ebdff",
+  "order_sha256": "6883705d0e778ddf659a785750f596b7f585dc899e335f6749d8b2292f30bba8",
+  "initial": {
+    "state_sha256": "30fc8d88fc02f011100f244ec6a4566002e2265782361a23f61ed558cb4ed736",
+    "source_sha256": "3655648ffc6ed4a9258e008e12f6c15f57ac7790d5cd16fbe03050298efac30e",
+    "keys": 462,
+    "optimizer_states": 0
+  },
+  "inputs_sha256": "17d7a1eab89585b73b9723b643dd0f42d03c611d9c373d920ab0d46958c40b56",
+  "predictions_sha256": "8c7c6d45f20b74319c32e964058d08079e924e8b3e281f045580a19aa0d49595",
+  "scores": {
+    "mAP": 0.2684789693096571,
+    "AP50": 0.78018297066259,
+    "AP75": 0.06507300524943903,
+    "APsmall": -1.0,
+    "APmedium": 0.18941813930036042,
+    "APlarge": 0.36395088181409574,
+    "AR1": 0.36525674588915696,
+    "AR10": 0.3675341786013722,
+    "AR100": 0.3675341786013722,
+    "ARsmall": -1.0,
+    "ARmedium": 0.39868381711530937,
+    "ARlarge": 0.3829565545293819
+  },
+  "run_sha256": "43aee7209a087fac5f1f14e507738337859fa4fe510283bc6a210e1314e9c247",
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "torch_version": "2.7.1+cu128",
+  "cuda": "12.8"
+}

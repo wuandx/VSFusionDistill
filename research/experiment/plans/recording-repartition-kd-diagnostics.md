@@ -47,4 +47,4 @@
 
 ## 产物
 
-执行后在 `experiment/archive/recording-repartition-kd-diagnostics/` 保留固定清单、权重与输入哈希、逐项读数、止步原因和复算入口。只有实际得到新读数才追加 `experiment/results.md`。算法来源为 [CMOLD 本地 PDF](../../ARTIFACTS.md#workflow-local-artifacts) 算法 1，本地对照为 [原 A/B 预登记](recording-repartition-kd-ab.md) 和 [冻结评价协议](../evaluation.md)。
+执行后在 `experiment/archive/recording-repartition-kd-diagnostics/` 保留固定清单、权重与输入哈希、逐项读数、止步原因和复算入口。只有实际得到新读数才追加 `experiment/results.md`。算法来源为 [CMOLD 本地 PDF](../../ARTIFACTS.md#workflow-local-artifacts) 算法 1，本地对照为 [原 A/B 预登记](recording-repartition-kd-ab.md) 和 [冻结评价协议](../evaluation-2026-12-09.md)。

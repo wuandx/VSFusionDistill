@@ -1,0 +1,27 @@
+{
+  "arm": "c",
+  "seed": 2,
+  "epochs": 200,
+  "steps": 52000,
+  "batch": 8,
+  "optimizer": "SGD",
+  "start_lr": 0.00125,
+  "end_lr": 6.25e-05,
+  "momentum": 0.9,
+  "weight_decay": 0.0005,
+  "weight_decay_exemptions": {
+    "bias_decay_mult": 0.0,
+    "norm_decay_mult": 0.0
+  },
+  "nesterov": true,
+  "clip_grad": {
+    "error_if_nonfinite": true,
+    "max_norm": 35,
+    "norm_type": 2
+  },
+  "score": 0.01,
+  "nms": 0.65,
+  "max_dets": 100,
+  "config_sha256": "2427954bfe576a5438ee25269965deec6149330b0694b8a26ffd61750b7d7653",
+  "backbone_checkpoint_sha256": null
+}

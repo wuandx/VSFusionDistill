@@ -100,6 +100,10 @@ def configure(args, camera_cfg, student, baseline, *, counts, steps):
     student.DATA, student.COUNTS, baseline.COUNTS = args.data, counts, counts
     args.modality = 'sonar'
     cfg, loader = student.configure(args)
+    if hasattr(args, 'num_classes'):
+        cfg.model.uncoupled_sonar_head.num_classes = args.num_classes
+        cfg.train_dataloader.dataset.num_classes = args.num_classes
+        loader = baseline.loader_with_class_count(loader, args.num_classes)
     cfg.experiment_name = {'t': 'sonar-m-teacher-2655', 'c': 'camera-sonar-cmold-2655',
                            'a': 'sonar-only-student-2655', 'b': 'sonar-yolox-kd-2655'}[args.group]
     cfg.max_epochs = cfg.train_cfg.max_epochs = EPOCHS
@@ -109,7 +113,8 @@ def configure(args, camera_cfg, student, baseline, *, counts, steps):
     cfg.optim_wrapper.clip_grad.error_if_nonfinite = True
     cfg.custom_imports.imports.append('scene_stratified_camera_runtime')
     cfg.custom_hooks.append(dict(type='SceneStratifiedLearningRateHook', total_updates=steps * EPOCHS))
-    cfg.known_deviations.update(data=f"frozen 6:2:2 acoustic Train{counts['train']} Val{counts['val']}",
+    cfg.known_deviations.update(data=getattr(args, 'data_description',
+                                f"frozen 6:2:2 acoustic Train{counts['train']} Val{counts['val']}"),
                                 primary_weights='epoch50 actual raw')
     monitor = next(h for h in cfg.custom_hooks if h['type'] == 'WeakCoverageSonarValHook')
     monitor['expected_count'] = counts['val']
@@ -140,7 +145,8 @@ def configure(args, camera_cfg, student, baseline, *, counts, steps):
     return cfg, loader, val_spec
 
 
-def run(args, *, counts=COUNTS, a_preflight_reference=None):
+def run(args, *, counts=COUNTS, a_preflight_reference=None, expected_gpu=GPU,
+        camera_architecture=None, supervised_reference=None, camera_source_freeze_sha256=None):
     sys.path.insert(0, str(args.repo))
     import torch
     from mmengine.config import Config
@@ -156,7 +162,7 @@ def run(args, *, counts=COUNTS, a_preflight_reference=None):
     import run_rank_kd_4787 as prior_cmold
     import run_scene_baseline as baseline
 
-    assert torch.cuda.is_available() and torch.cuda.get_device_name(0) == GPU
+    assert torch.cuda.is_available() and torch.cuda.get_device_name(0) == expected_gpu
     torch.set_num_threads(4)
     steps = ceil(counts['train'] / BATCH)
     tail = counts['train'] - (steps - 1) * BATCH
@@ -167,15 +173,22 @@ def run(args, *, counts=COUNTS, a_preflight_reference=None):
     assert sha(ledger_path) == frozen['dataset_sha256']
     ledger = read(ledger_path)
     assert len(ledger) == sum(counts.values()) + 4
+    if hasattr(args, 'num_classes'):
+        assert all(len(read(args.data / f'sonar-{role}-coco.json')['categories']) == args.num_classes for role in counts)
     for name, digest in ledger.items():
         path = (args.data / name).resolve()
         assert path.is_relative_to(args.data) and sha(path) == digest, name
 
-    camera_train = args.camera / 'train'
-    camera_status = read(camera_train / 'status.json')
-    assert camera_status['status'] == 'completed'
-    assert camera_status['identity']['source_freeze_sha256'] == frozen['source_freeze_sha256']
-    config_path = camera_train / 'resolved_config.py'
+    if camera_architecture is None:
+        camera_train = args.camera / 'train'
+        camera_status = read(camera_train / 'status.json')
+        assert camera_status['status'] == 'completed'
+        expected_camera_source = camera_source_freeze_sha256 or frozen['source_freeze_sha256']
+        assert camera_status['identity']['source_freeze_sha256'] == expected_camera_source
+        config_path = camera_train / 'resolved_config.py'
+    else:
+        assert args.group in ('t', 'a', 'b') and not args.fusion_weights and not args.acoustic_rank_teacher
+        config_path = camera_architecture
     camera_cfg = Config.fromfile(str(config_path), import_custom_modules=False)
     cfg, loader, val_spec = configure(args, camera_cfg, student, baseline, counts=counts, steps=steps)
     combination = args.experiment is not None
@@ -188,12 +201,14 @@ def run(args, *, counts=COUNTS, a_preflight_reference=None):
         if args.audit_kd_targets:
             cfg.known_deviations.update(kd_branch=args.kd_branch, acoustic_rank_teacher=args.acoustic_rank_teacher,
                                         audit_actual_kd_targets=True)
-    evidence = dict(name=cfg.experiment_name, gpu=GPU, counts=counts, steps_per_epoch=steps,
+    evidence = dict(name=cfg.experiment_name, gpu=expected_gpu, counts=counts, steps_per_epoch=steps,
                     total_updates=EPOCHS * steps, dataset_sha256=frozen['dataset_sha256'],
                     source_freeze_sha256=frozen['source_freeze_sha256'], checkpoint_sha256=sha(args.checkpoint),
                     camera_config_sha256=sha(config_path), torch=str(torch.__version__), cuda=torch.version.cuda,
                     precision='FP32', seed=args.seed, batch=BATCH, epochs=EPOCHS)
     if args.group == 'c':
+        if camera_source_freeze_sha256 is not None:
+            evidence['camera_source_freeze_sha256'] = camera_source_freeze_sha256
         camera_data = args.camera / 'data'
         camera_ledger = read(camera_data / 'files-sha256.json')
         assert sha(camera_data / 'files-sha256.json') == camera_status['identity']['camera_data_sha256']
@@ -210,7 +225,20 @@ def run(args, *, counts=COUNTS, a_preflight_reference=None):
         raw_teacher = camera_train / 'raw_epoch_50.pth'
         assert sha(raw_teacher) == camera_status['raw_sha256']
         evidence.update(teacher_sha256=sha(raw_teacher), camera_data_sha256=camera_status['identity']['camera_data_sha256'])
-    if args.group in ('a', 'b'):
+    if supervised_reference is not None:
+        assert args.group == 'b'
+        reference_status = read(supervised_reference / 'status.json')
+        assert reference_status['status'] == 'preflight_passed' and reference_status['seed'] == args.seed
+        assert reference_status['dataset_sha256'] == frozen['dataset_sha256']
+        assert reference_status['checkpoint_sha256'] == evidence['checkpoint_sha256']
+        reference_cfg = Config.fromfile(str(supervised_reference / 'resolved_config.py'), import_custom_modules=False)
+        cfg.randomness.seed = args.seed
+        for key in ('model', 'optim_wrapper', 'train_cfg', 'randomness', 'train_dataloader'):
+            assert cfg.to_dict()[key] == reference_cfg.to_dict()[key], key
+        evidence['supervised_reference_sha256'] = reference_status['run_sha256']
+    elif camera_architecture is not None and args.group == 'a':
+        pass  # This A is the reference whose preflight is compared by B.
+    elif args.group in ('a', 'b'):
         c_train = a_preflight_reference or args.reference / 'c/train'
         c_status = read(c_train / 'status.json')
         if a_preflight_reference:
@@ -231,6 +259,8 @@ def run(args, *, counts=COUNTS, a_preflight_reference=None):
         assert cfg.train_dataloader.to_dict() == reference_loader
         evidence.update(c_reference_run_sha256=c_status['run_sha256'])
     if args.group == 'b':
+        response_terms = getattr(args, 'response_terms', ('bbox', 'obj', 'cls'))
+        assert response_terms and set(response_terms).issubset({'bbox', 'obj', 'cls'})
         t_train = args.reference / 't/train'
         t_status = read(t_train / 'status.json')
         assert (t_status['status'], t_status['completed_epochs'], t_status['updates']) == ('completed', EPOCHS, EPOCHS * steps)
@@ -241,6 +271,8 @@ def run(args, *, counts=COUNTS, a_preflight_reference=None):
         assert teacher_cfg.model.camera_head is None and teacher_cfg.model.fused_sonar_head is None
         assert teacher_cfg.model.data_preprocessor == cfg.model.data_preprocessor
         evidence.update(teacher_sha256=args.teacher_sha, teacher_config_sha256=sha(t_train / 'resolved_config.py'))
+        if hasattr(args, 'response_terms'):
+            evidence['response_terms'] = response_terms
     if args.fusion_weights or args.acoustic_rank_teacher:
         assert args.group == 'c'
         t_train = args.reference / 't/train'
@@ -352,7 +384,7 @@ def run(args, *, counts=COUNTS, a_preflight_reference=None):
                 student_head = runner.model.uncoupled_sonar_head
                 assert type(teacher_head) is type(student_head)
                 assert teacher_head.prior_generator.strides == student_head.prior_generator.strides
-                kd = SonarResponseKDHook(teacher)
+                kd = SonarResponseKDHook(teacher, response_terms)
             if args.mode == 'preflight':
                 if args.group == 'c' and not combination:
                     prior_cmold.COUNTS, prior_cmold.STEPS = counts, steps

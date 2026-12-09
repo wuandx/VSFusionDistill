@@ -1,5 +1,11 @@
 # 复现输入与运行边界
 
+## 2026-12-09 代码与产物更新
+
+- **DA-CMOLD 阶段 0–2.6 代码与图表**：`tools/analysis/run_da_cmold_phase0.py`（零训练教师饱和核查与 7 档物理浊度规则基线）、`tools/baselines/da_cmold_models.py`（退化谱算子、`DQE` / `DQE-v2`、`Global-FiLM` / `BoundedGlobalFiLM` / `TADF` 模块）、`tools/baselines/run_da_cmold_phase1.py`、`tools/baselines/da_cmold_phase2.py`、`tools/baselines/da_cmold_phase25.py`、`tools/baselines/da_cmold_phase26.py`，以及论文制图脚本 `paper/figures/make_da_cmold_report_figs.py` 与 `tools/analysis/make_paper_figures.py`。对应运行摘要、逐档评测 JSON 与前置自检位于 `runs/da-cmold-phase0` 至 `runs/da-cmold-phase25`（及 `runs/da-cmold-phase26/selftest.json`）。
+- **CMOLD 论文对齐、实例对齐／质量感知蒸馏与伪标签审计**：归档脚本、核验记录与配置快照位于 `experiment/archive/cmold-2077-paper-alignment/`、`experiment/archive/cmold-instance-aligned-kd-2077/`、`experiment/archive/cmold-reproduction-gap/`、`experiment/archive/cmold-single-loss/`、`experiment/archive/sonar-human-pseudo-kd/`，近期结果与协议见 [results-2026-12-09.md](experiment/results-2026-12-09.md) 与 [evaluation-2026-12-09.md](experiment/evaluation-2026-12-09.md)。
+- 模型权重（`.pth` / `.pt`）、原始图像视频、工作站/内网端点及正在运行中的训练临时日志不随 Git 仓库发布；权重 SHA-256 指纹保存在各阶段报告与 JSON 摘要中。
+
 ## 2026-11-30 代码与产物
 
 - [训练和评价入口](tools/baselines/README.md)涵盖相机 6:2:2、声呐 T/A/B/C、镜像与融合组合及 110049 留出。模型主体和原配置见仓库根目录的 aodet 与 configs；各轮实际配置和冻结权重指纹随相应运行记录保存。

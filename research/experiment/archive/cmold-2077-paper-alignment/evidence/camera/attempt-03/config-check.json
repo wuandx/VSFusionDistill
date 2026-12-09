@@ -1,0 +1,26 @@
+{
+  "arm": "camera",
+  "seed": 0,
+  "epochs": 200,
+  "steps": 52000,
+  "batch": 8,
+  "optimizer": "SGD",
+  "start_lr": 0.00125,
+  "end_lr": 6.25e-05,
+  "momentum": 0.9,
+  "weight_decay": 0.0005,
+  "weight_decay_exemptions": {
+    "bias_decay_mult": 0.0,
+    "norm_decay_mult": 0.0
+  },
+  "nesterov": true,
+  "clip_grad": {
+    "max_norm": 35,
+    "norm_type": 2
+  },
+  "score": 0.01,
+  "nms": 0.65,
+  "max_dets": 100,
+  "config_sha256": "e6e032c137c068199d7dd1f460c27fe563b3ba414b001092cee3f9caacc757d9",
+  "backbone_checkpoint_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760"
+}

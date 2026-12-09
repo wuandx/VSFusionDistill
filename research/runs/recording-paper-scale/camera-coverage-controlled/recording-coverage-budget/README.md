@@ -4,7 +4,7 @@
 
 与覆盖组 B 同用 1,800 张、每类 600 张。两个燃烧弹左右扫拍条件分别保持 192 张（roll 90）和 109 张（roll 0），少录音组把每个条件从两条录音集中到一条。其他条件逐张保留 B。两组合计有 1,652 张训练图相同。两处帧距中位数分别由 7 到 4、15 到 7，均未出现小于 3 帧的间隔。 [事前规则](../../../../experiment/plans/camera-recording-coverage-at-fixed-budget.md) · [实际录音与配额](sampling.json)
 
-首包把两个现有数据包各自的 COCO 数字 ID 混作同一个索引。GPU 训练前的标注一致性检查拦截。重建时按样本 ID 查候选池的原图和标签，核对每个最终 COCO 标注与训练行完全一致。失败首包和日志保留。 [首次失败](../../../../ARTIFACTS.md#workflow-local-artifacts) · [清单构建](../../../../tools/baselines/prepare_camera_recording_coverage.py)
+首包把两个现有数据包各自的 COCO 数字 ID 混作同一个索引。GPU 训练前的标注一致性检查拦截。重建时按样本 ID 查候选池的原图和标签，核对每个最终 COCO 标注与训练行完全一致。失败首包和日志保留。 [首次失败](attempts/input-id-mismatch/stage.log) · [清单构建](../../../../tools/baselines/prepare_camera_recording_coverage.py)
 
 5090 任务 `CameraRecordingCoverageFewerVerified229` 在新工作目录 `/root/wzl/camera-coverage/runs/recording-coverage-fewer-verified` 通过真实 GPU 预检并进入训练。与 [密集取帧](../frame-spacing/README.md) 并行。训练到第 50 轮后自动在原 D622 上评分。 [启动入口](../../../../tools/maintenance/deploy_camera_sampling_comparisons_5090.py) · [检查及回收](../../../../tools/maintenance/collect_camera_sampling_5090.py)
 

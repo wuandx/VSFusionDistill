@@ -1,0 +1,40 @@
+{
+  "observed": "2026-12-06T03:36:40+08:00",
+  "host": "local WSL Ubuntu-22.04",
+  "gpu": "RTX 5060 Ti",
+  "running": false,
+  "done": [
+    "finetune",
+    "camera",
+    "a-0",
+    "c-0",
+    "a-1",
+    "c-1",
+    "a-2",
+    "c-2",
+    "a-3",
+    "c-3",
+    "a-4",
+    "c-4"
+  ],
+  "active": {},
+  "accepted": [
+    "finetune",
+    "camera",
+    "a-0",
+    "c-0",
+    "a-1",
+    "c-1",
+    "a-2",
+    "c-2",
+    "a-3",
+    "c-3",
+    "a-4",
+    "c-4"
+  ],
+  "fixed": true,
+  "tail": [
+    " Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.384",
+    "Verified local endpoint c-4 {'mAP': 0.27555702634461005, 'AP50': 0.7763985017039617, 'AP75': 0.0710832752213245, 'APsmall': -1.0, 'APmedium': 0.19226209873211259, 'APlarge': 0.36792350557086084, 'AR1': 0.3743596324623993, 'AR10': 0.3743596324623993, 'AR100': 0.3743596324623993, 'ARsmall': -1.0, 'ARmedium': 0.3928748115885742, 'ARlarge': 0.3915755473956208}"
+  ]
+}

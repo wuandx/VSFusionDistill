@@ -12,8 +12,8 @@
 
 4,787 个双端 pair ID、录音、类别索引和当前图像文件哈希一致。首批 8 对及尾批 3 对与 A 的声呐输入和检测损失逐项一致。GPU 实测两个 KD 分支可分别回传学生检测头，教师参数及 BN 状态保持冻结，通过纯声呐推理。固定抽样 32 对，初始相机 Top-1 与 GT IoU ≥ 0.5 为 32/32，初始声呐学生为 0/32。每 10 轮复测同一批样本。 [预检状态](preflight/status.json) · [首尾批证据](preflight/batch-checks.json) · [初始排名](preflight/rank_diagnostics_epoch000.json)
 
-5090 工作站 SSH 超时，改用本地 WSL RTX 5060 Ti。首次预检随 WSL 重启中断，随后使用经原冻结哈希核验的 WSL 本机输入副本复跑通过。历史 A 训练使用 5090 D v2。 [首次预检日志](../../ARTIFACTS.md#workflow-local-artifacts) · [输入身份](preflight/inputs.json)
+5090 工作站 SSH 超时，改用本地 WSL RTX 5060 Ti。首次预检随 WSL 重启中断，随后使用经原冻结哈希核验的 WSL 本机输入副本复跑通过。历史 A 训练使用 5090 D v2。 [首次预检日志](attempts/preflight-wsl-interrupted/console.log) · [输入身份](preflight/inputs.json)
 
 ## 正式训练
 
-北京时间 2026-11-23 18:24:58 启动，WSL 服务为 `kd-clear-4787.service`。已核验首轮第 60/599 步，日志均值 loss 11.7552、KD obj 0.1564、KD cls 1.0402、grad norm 75.6270。计划执行 50 轮、29,950 步，首份 Val445 在第 10 轮。 [训练状态](train/status.json) · [训练日志](../../ARTIFACTS.md#workflow-local-artifacts)
+北京时间 2026-11-23 18:24:58 启动，WSL 服务为 `kd-clear-4787.service`。已核验首轮第 60/599 步，日志均值 loss 11.7552、KD obj 0.1564、KD cls 1.0402、grad norm 75.6270。计划执行 50 轮、29,950 步，首份 Val445 在第 10 轮。 [训练状态](train/status.json) · [训练日志](train.log)

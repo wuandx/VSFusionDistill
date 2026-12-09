@@ -1,0 +1,410 @@
+{
+  "eq21-a-0": {
+    "reference": {
+      "row_exact": false,
+      "same_order": true,
+      "archived": 1052,
+      "replayed": 1052,
+      "max_coordinate_error": 6.103515625e-05,
+      "max_score_error": 8.381903171539307e-09
+    },
+    "counts": {
+      "all": {
+        "valid_intersects": 981,
+        "padding_offscreen": 61,
+        "padding_intersects": 10
+      },
+      "top10_true_class": {
+        "valid_intersects": 817,
+        "padding_offscreen": 44,
+        "padding_intersects": 10
+      }
+    },
+    "offsets": {
+      "all/padding_offscreen": [
+        0.859370231628418,
+        -0.08030867576599121
+      ],
+      "top10_true_class/padding_offscreen": [
+        0.8599565029144287,
+        -0.0945768654346466
+      ]
+    },
+    "valid_grids_per_image": {
+      "1380": 81,
+      "2440": 483,
+      "1760": 161
+    },
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "gpu_replay_max_metric_error": 0.0,
+    "match_by_order": true,
+    "archived_geometry_with_replayed_ids": {
+      "changed_boundary": 0,
+      "all": {
+        "valid_intersects": 981,
+        "padding_offscreen": 61,
+        "padding_intersects": 10
+      },
+      "top10_true_class": {
+        "valid_intersects": 817,
+        "padding_offscreen": 44,
+        "padding_intersects": 10
+      }
+    },
+    "actual": {
+      "mAP": 0.5443732303170907,
+      "AP50": 0.8599936723088296,
+      "AP75": 0.637141127054922,
+      "APsmall": -1.0,
+      "APmedium": 0.34933650436068325,
+      "APlarge": 0.6395889589213613,
+      "AR1": 0.5970184624334822,
+      "AR10": 0.6017016580257687,
+      "AR100": 0.6017016580257687,
+      "ARsmall": -1.0,
+      "ARmedium": 0.46628622200028974,
+      "ARlarge": 0.6853102629724416
+    },
+    "replayed": {
+      "mAP": 0.5443732303170907,
+      "AP50": 0.8599936723088296,
+      "AP75": 0.637141127054922,
+      "APsmall": -1.0,
+      "APmedium": 0.34933650436068325,
+      "APlarge": 0.6395889589213613,
+      "AR1": 0.5970184624334822,
+      "AR10": 0.6017016580257687,
+      "AR100": 0.6017016580257687,
+      "ARsmall": -1.0,
+      "ARmedium": 0.46628622200028974,
+      "ARlarge": 0.6853102629724416
+    },
+    "valid_only": {
+      "mAP": 0.5444636230293193,
+      "AP50": 0.8601508743224672,
+      "AP75": 0.637252665235767,
+      "APsmall": -1.0,
+      "APmedium": 0.34933650436068325,
+      "APlarge": 0.6396228081148674,
+      "AR1": 0.5970184624334822,
+      "AR10": 0.6017016580257687,
+      "AR100": 0.6017016580257687,
+      "ARsmall": -1.0,
+      "ARmedium": 0.46628622200028974,
+      "ARlarge": 0.6853102629724416
+    },
+    "valid_mask_difference_pp": {
+      "mAP": 0.009039271222854861,
+      "AP50": 0.015720201363755848,
+      "AP75": 0.011153818084497225,
+      "APsmall": null,
+      "APmedium": 0.0,
+      "APlarge": 0.003384919350613025,
+      "AR1": 0.0,
+      "AR10": 0.0,
+      "AR100": 0.0,
+      "ARsmall": null,
+      "ARmedium": 0.0,
+      "ARlarge": 0.0
+    },
+    "source_sha256": "ecf36125022749a842ae3520d99b5eb7e5c41f14153f7cf23def25d80fa6be83"
+  },
+  "eq21-c-0": {
+    "reference": {
+      "row_exact": false,
+      "same_order": true,
+      "archived": 19614,
+      "replayed": 19614,
+      "max_coordinate_error": 0.00018310546875,
+      "max_score_error": 2.980232238769531e-07
+    },
+    "counts": {
+      "all": {
+        "valid_offscreen": 8904,
+        "padding_offscreen": 3112,
+        "valid_intersects": 7598
+      },
+      "top10_true_class": {
+        "valid_offscreen": 5386,
+        "valid_intersects": 355
+      }
+    },
+    "offsets": {
+      "all/valid_offscreen": [
+        -1.8767995238304138,
+        0.8380136489868164
+      ],
+      "all/padding_offscreen": [
+        -1.0956851840019226,
+        0.7746982574462891
+      ],
+      "top10_true_class/valid_offscreen": [
+        -2.419939637184143,
+        0.761601984500885
+      ]
+    },
+    "valid_grids_per_image": {
+      "1380": 81,
+      "2440": 483,
+      "1760": 161
+    },
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "gpu_replay_max_metric_error": 0.0,
+    "match_by_order": true,
+    "archived_geometry_with_replayed_ids": {
+      "changed_boundary": 0,
+      "all": {
+        "valid_offscreen": 8904,
+        "padding_offscreen": 3112,
+        "valid_intersects": 7598
+      },
+      "top10_true_class": {
+        "valid_offscreen": 5386,
+        "valid_intersects": 355
+      }
+    },
+    "actual": {
+      "mAP": 0.017469349244032515,
+      "AP50": 0.028234573941738752,
+      "AP75": 0.019010274525590815,
+      "APsmall": -1.0,
+      "APmedium": 0.11692792813334729,
+      "APlarge": 0.5653654940922044,
+      "AR1": 0.004968944099378882,
+      "AR10": 0.004968944099378882,
+      "AR100": 0.5874330544291019,
+      "ARsmall": -1.0,
+      "ARmedium": 0.527026366811231,
+      "ARlarge": 0.6315260314281121
+    },
+    "replayed": {
+      "mAP": 0.017469349244032515,
+      "AP50": 0.028234573941738752,
+      "AP75": 0.019010274525590815,
+      "APsmall": -1.0,
+      "APmedium": 0.11692792813334729,
+      "APlarge": 0.5653654940922044,
+      "AR1": 0.004968944099378882,
+      "AR10": 0.004968944099378882,
+      "AR100": 0.5874330544291019,
+      "ARsmall": -1.0,
+      "ARmedium": 0.527026366811231,
+      "ARlarge": 0.6315260314281121
+    },
+    "valid_only": {
+      "mAP": 0.018594976322351763,
+      "AP50": 0.029910396288051772,
+      "AP75": 0.020473076467880155,
+      "APsmall": -1.0,
+      "APmedium": 0.12031838879675731,
+      "APlarge": 0.5653654940922044,
+      "AR1": 0.004968944099378882,
+      "AR10": 0.004968944099378882,
+      "AR100": 0.5874330544291019,
+      "ARsmall": -1.0,
+      "ARmedium": 0.527026366811231,
+      "ARlarge": 0.6315260314281121
+    },
+    "valid_mask_difference_pp": {
+      "mAP": 0.11256270783192475,
+      "AP50": 0.16758223463130204,
+      "AP75": 0.146280194228934,
+      "APsmall": null,
+      "APmedium": 0.33904606634100193,
+      "APlarge": 0.0,
+      "AR1": 0.0,
+      "AR10": 0.0,
+      "AR100": 0.0,
+      "ARsmall": null,
+      "ARmedium": 0.0,
+      "ARlarge": 0.0
+    },
+    "source_sha256": "820c4732db058ee6e9e14063208d810726c7cb26f242fa04e1c806d856fbfb1f"
+  },
+  "native-a-0": {
+    "reference": {
+      "row_exact": false,
+      "same_order": true,
+      "archived": 1220,
+      "replayed": 1220,
+      "max_coordinate_error": 6.103515625e-05,
+      "max_score_error": 3.5762786865234375e-07
+    },
+    "counts": {
+      "all": {
+        "valid_intersects": 1220
+      },
+      "top10_true_class": {
+        "valid_intersects": 779
+      }
+    },
+    "offsets": {},
+    "valid_grids_per_image": {
+      "1380": 81,
+      "2440": 483,
+      "1760": 161
+    },
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "gpu_replay_max_metric_error": 0.0,
+    "match_by_order": true,
+    "archived_geometry_with_replayed_ids": {
+      "changed_boundary": 0,
+      "all": {
+        "valid_intersects": 1220
+      },
+      "top10_true_class": {
+        "valid_intersects": 779
+      }
+    },
+    "actual": {
+      "mAP": 0.5978416504889524,
+      "AP50": 0.9212251330802159,
+      "AP75": 0.7167522081363853,
+      "APsmall": -1.0,
+      "APmedium": 0.5009183567452062,
+      "APlarge": 0.6700576485301925,
+      "AR1": 0.6566748797974093,
+      "AR10": 0.6608764094930103,
+      "AR100": 0.6608764094930103,
+      "ARsmall": -1.0,
+      "ARmedium": 0.6059672094765168,
+      "ARlarge": 0.7136098438485219
+    },
+    "replayed": {
+      "mAP": 0.5978416504889524,
+      "AP50": 0.9212251330802159,
+      "AP75": 0.7167522081363853,
+      "APsmall": -1.0,
+      "APmedium": 0.5009183567452062,
+      "APlarge": 0.6700576485301925,
+      "AR1": 0.6566748797974093,
+      "AR10": 0.6608764094930103,
+      "AR100": 0.6608764094930103,
+      "ARsmall": -1.0,
+      "ARmedium": 0.6059672094765168,
+      "ARlarge": 0.7136098438485219
+    },
+    "valid_only": {
+      "mAP": 0.5978416504889524,
+      "AP50": 0.9212251330802159,
+      "AP75": 0.7167522081363853,
+      "APsmall": -1.0,
+      "APmedium": 0.5009183567452062,
+      "APlarge": 0.6700576485301925,
+      "AR1": 0.6566748797974093,
+      "AR10": 0.6608764094930103,
+      "AR100": 0.6608764094930103,
+      "ARsmall": -1.0,
+      "ARmedium": 0.6059672094765168,
+      "ARlarge": 0.7136098438485219
+    },
+    "valid_mask_difference_pp": {
+      "mAP": 0.0,
+      "AP50": 0.0,
+      "AP75": 0.0,
+      "APsmall": null,
+      "APmedium": 0.0,
+      "APlarge": 0.0,
+      "AR1": 0.0,
+      "AR10": 0.0,
+      "AR100": 0.0,
+      "ARsmall": null,
+      "ARmedium": 0.0,
+      "ARlarge": 0.0
+    },
+    "source_sha256": "56089b7eab539f00d2d8748c02cbaf7cc718fadc97b14f4259e2ea9bc1671554"
+  },
+  "native-c-0": {
+    "reference": {
+      "row_exact": false,
+      "same_order": true,
+      "archived": 1030,
+      "replayed": 1030,
+      "max_coordinate_error": 6.103515625e-05,
+      "max_score_error": 2.980232238769531e-07
+    },
+    "counts": {
+      "all": {
+        "valid_intersects": 1030
+      },
+      "top10_true_class": {
+        "valid_intersects": 723
+      }
+    },
+    "offsets": {},
+    "valid_grids_per_image": {
+      "1380": 81,
+      "2440": 483,
+      "1760": 161
+    },
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "gpu_replay_max_metric_error": 0.0,
+    "match_by_order": true,
+    "archived_geometry_with_replayed_ids": {
+      "changed_boundary": 0,
+      "all": {
+        "valid_intersects": 1030
+      },
+      "top10_true_class": {
+        "valid_intersects": 723
+      }
+    },
+    "actual": {
+      "mAP": 0.5204630678532434,
+      "AP50": 0.8375229811763041,
+      "AP75": 0.6025173780411859,
+      "APsmall": -1.0,
+      "APmedium": 0.3932669449395595,
+      "APlarge": 0.5900257201520054,
+      "AR1": 0.5921102612802217,
+      "AR10": 0.5956915284978526,
+      "AR100": 0.5956915284978526,
+      "ARsmall": -1.0,
+      "ARmedium": 0.5082793914118297,
+      "ARlarge": 0.6424843910339625
+    },
+    "replayed": {
+      "mAP": 0.5204630678532434,
+      "AP50": 0.8375229811763041,
+      "AP75": 0.6025173780411859,
+      "APsmall": -1.0,
+      "APmedium": 0.3932669449395595,
+      "APlarge": 0.5900257201520054,
+      "AR1": 0.5921102612802217,
+      "AR10": 0.5956915284978526,
+      "AR100": 0.5956915284978526,
+      "ARsmall": -1.0,
+      "ARmedium": 0.5082793914118297,
+      "ARlarge": 0.6424843910339625
+    },
+    "valid_only": {
+      "mAP": 0.5204630678532434,
+      "AP50": 0.8375229811763041,
+      "AP75": 0.6025173780411859,
+      "APsmall": -1.0,
+      "APmedium": 0.3932669449395595,
+      "APlarge": 0.5900257201520054,
+      "AR1": 0.5921102612802217,
+      "AR10": 0.5956915284978526,
+      "AR100": 0.5956915284978526,
+      "ARsmall": -1.0,
+      "ARmedium": 0.5082793914118297,
+      "ARlarge": 0.6424843910339625
+    },
+    "valid_mask_difference_pp": {
+      "mAP": 0.0,
+      "AP50": 0.0,
+      "AP75": 0.0,
+      "APsmall": null,
+      "APmedium": 0.0,
+      "APlarge": 0.0,
+      "AR1": 0.0,
+      "AR10": 0.0,
+      "AR100": 0.0,
+      "ARsmall": null,
+      "ARmedium": 0.0,
+      "ARlarge": 0.0
+    },
+    "source_sha256": "a3779646ecd25ed355e4b47501e0c3d6ad269538c8824df4899594df932cd6c0"
+  }
+}

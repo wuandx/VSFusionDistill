@@ -1,0 +1,47 @@
+{
+  "b1_tag": "b1-eq",
+  "b1_sha256": "57d95de58be578b24fa5305e0ee8af3824d433b244a0101028717a1e6b40f11f",
+  "bcam_deg_sha256": "8ed6f7c39d4678a02c8005bacd064a75e05f6f208edf3c18863553aa44373b30",
+  "bcam_m_sha256": "4754fc17f04537f3238a56f3132d1668261639e7617bc680eaedd04dbde88bdd",
+  "trainable_params": 78562,
+  "zero_poison_gate": {
+    "dinf_max_diff": 0.0,
+    "camera_valid_false_max_diff": 0.0
+  },
+  "dqe_v2_noise_gate": {
+    "noise_max_obj": 0.0025634162593632936,
+    "noise_gate_eff": 0.0,
+    "noise_diff": 0.0
+  },
+  "semantic_convex_gate": {
+    "bg_invariance_diff": 0.0,
+    "active_cls_diff": 5.621410369873047,
+    "active_obj_diff": 0.0,
+    "init_alpha": 0.2500257194042206
+  },
+  "grad_norms": {
+    "dqe_v2": 0.16945721961695512,
+    "semantic_film": 0.055933500899562456,
+    "convex_cls_gate": 0.0010806199994688763
+  },
+  "frozen_immutability": {
+    "stu_sonar_all": {
+      "any_grad": false,
+      "max_param_delta": 0.0
+    },
+    "stu_cam_all": {
+      "any_grad": false,
+      "max_param_delta": 0.0
+    },
+    "t_clear_all": {
+      "any_grad": false,
+      "max_param_delta": 0.0
+    },
+    "bcam_m_all": {
+      "any_grad": false,
+      "max_param_delta": 0.0
+    }
+  },
+  "test_content_read": false,
+  "passed": true
+}

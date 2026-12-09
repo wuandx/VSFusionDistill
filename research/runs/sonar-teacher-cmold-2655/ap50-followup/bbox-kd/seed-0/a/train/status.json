@@ -1,0 +1,41 @@
+{
+  "status": "completed",
+  "name": "a",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "counts": {
+    "train": 2315,
+    "val": 725
+  },
+  "steps_per_epoch": 290,
+  "total_updates": 14500,
+  "dataset_sha256": "f7ec6379c0a87f56e99acb6c338c8541965817578b988bbb7b76fbd107a74787",
+  "source_freeze_sha256": "aeb465d7064a4ae2f17fbd5a36661c663ff53e810d4d6e109a82f7f08b2655e3",
+  "checkpoint_sha256": "367299d59c541c1d21ffc036ea5770922d0cd426dfca5cfd1accafd9ab3f38b6",
+  "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8",
+  "precision": "FP32",
+  "seed": 0,
+  "batch": 8,
+  "epochs": 50,
+  "run_sha256": "9f60188bec52c1dd6625cdf32d1eb9bbd0c28f4c8f2f6733f0e9856ceb772066",
+  "updates": 14500,
+  "completed_epochs": 50,
+  "started_at": "2026-11-30T19:17:49.098648+00:00",
+  "current_epoch": 50,
+  "raw_sha256": "a9b657fb63f070a17da1a055b3326e6f612768387cd90fce53a3e88086bcf1a9",
+  "val_pooled": {
+    "mAP": 0.573568066806896,
+    "AP50": 0.902932009999391,
+    "AP75": 0.6492451834936408,
+    "APsmall": -1.0,
+    "APmedium": 0.44876110396480784,
+    "APlarge": 0.6713786640144633,
+    "AR1": 0.6363533699502079,
+    "AR10": 0.6363533699502079,
+    "AR100": 0.6363533699502079,
+    "ARsmall": -1.0,
+    "ARmedium": 0.5219291634686813,
+    "ARlarge": 0.7122570873978464
+  }
+}

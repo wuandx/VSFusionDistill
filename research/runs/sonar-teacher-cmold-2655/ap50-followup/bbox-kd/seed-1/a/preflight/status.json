@@ -1,0 +1,134 @@
+{
+  "status": "preflight_passed",
+  "name": "a",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "counts": {
+    "train": 2315,
+    "val": 725
+  },
+  "steps_per_epoch": 290,
+  "total_updates": 14500,
+  "dataset_sha256": "f7ec6379c0a87f56e99acb6c338c8541965817578b988bbb7b76fbd107a74787",
+  "source_freeze_sha256": "aeb465d7064a4ae2f17fbd5a36661c663ff53e810d4d6e109a82f7f08b2655e3",
+  "checkpoint_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+  "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8",
+  "precision": "FP32",
+  "seed": 1,
+  "batch": 8,
+  "epochs": 50,
+  "run_sha256": "f99d6b99a31726686bdcc345fa26e349147d9116aafc30f1e837e52cb397f8e0",
+  "updates": 0,
+  "completed_epochs": 0,
+  "checks": {
+    "initialization_strict_match": true,
+    "input_shape": [
+      8,
+      3,
+      640,
+      640
+    ],
+    "coverage": {
+      "train": [
+        [
+          [
+            0
+          ],
+          128,
+          603
+        ],
+        [
+          [
+            0
+          ],
+          128,
+          771
+        ],
+        [
+          [
+            0
+          ],
+          128,
+          780
+        ],
+        [
+          [
+            1
+          ],
+          128,
+          441
+        ],
+        [
+          [
+            2
+          ],
+          128,
+          441
+        ]
+      ],
+      "val": [
+        [
+          [
+            0
+          ],
+          128,
+          603
+        ],
+        [
+          [
+            0
+          ],
+          128,
+          780
+        ],
+        [
+          [
+            1
+          ],
+          128,
+          441
+        ],
+        [
+          [
+            2
+          ],
+          128,
+          441
+        ]
+      ]
+    },
+    "loss": 91.4489974975586,
+    "geometry_max_abs_error": 3.0517578125e-05,
+    "inference_passed": true,
+    "checkpoint_roundtrip": {
+      "raw_field": "ema_state_dict",
+      "ema_field": "state_dict",
+      "verified_against_live_models": true,
+      "raw_equals_ema": false
+    },
+    "formal_training": false,
+    "first_epoch_sampler_sha256": "6ddf98e8268572c901b124ed04a4afcfd710ef5c6142af369b3ca9b8288db273",
+    "full_mirrors": 3,
+    "full_loss": 75.26731872558594,
+    "full_hard_losses": {
+      "uncoupled_sonar/loss_cls": 0.8145893216133118,
+      "uncoupled_sonar/loss_bbox": 4.832996845245361,
+      "uncoupled_sonar/loss_obj": 69.61973571777344
+    },
+    "full_kd_losses": {},
+    "full_kd_diagnostics": {},
+    "tail_mirrors": 2,
+    "tail_loss": 91.95260620117188,
+    "tail_hard_losses": {
+      "uncoupled_sonar/loss_cls": 0.9876487851142883,
+      "uncoupled_sonar/loss_bbox": 4.811601638793945,
+      "uncoupled_sonar/loss_obj": 86.15335845947266
+    },
+    "tail_kd_losses": {},
+    "tail_kd_diagnostics": {},
+    "peak_cuda_mib": 3902,
+    "reserved_cuda_mib": 3922,
+    "tail_batch": 3
+  }
+}

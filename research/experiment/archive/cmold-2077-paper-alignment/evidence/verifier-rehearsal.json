@@ -1,0 +1,61 @@
+{
+  "historical_weights": true,
+  "samples": [
+    "2023-09-21_122855_0104",
+    "2023-09-21_103140_0263",
+    "2023-09-20_175000_0135",
+    "2023-09-21_103140_0084",
+    "2023-09-21_121539_0072",
+    "2023-09-20_175000_0143",
+    "2023-09-20_175000_0151",
+    "2023-09-20_175000_0159"
+  ],
+  "positive_cells": 63,
+  "all_cells": 67200,
+  "pairs": [
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9
+  ],
+  "loss": {
+    "loss_cls": {
+      "actual": 0.3725365400314331,
+      "reference": 0.3725365552343277,
+      "max_abs_gradient_error": 1.1059455573558807e-09
+    },
+    "loss_bbox": {
+      "actual": 0.12165962904691696,
+      "reference": 0.12165963328160252,
+      "max_abs_gradient_error": 5.587935447692871e-09
+    },
+    "loss_obj": {
+      "actual": 0.0007307282066904008,
+      "reference": 0.000730729130330975,
+      "max_abs_gradient_error": 1.8189894035458565e-12
+    },
+    "soft_obj": {
+      "actual": 0.015257108956575394,
+      "reference": 0.015257108211181354,
+      "max_abs_gradient_error": 2.3283064365386963e-10
+    },
+    "soft_cls": {
+      "actual": 0.701120138168335,
+      "reference": 0.7011201922691007,
+      "max_abs_gradient_error": 2.6047928258776665e-09
+    },
+    "total": {
+      "actual": 1.2113041877746582,
+      "reference": 1.2113042181265432,
+      "max_abs_gradient_error": 5.587935447692871e-09
+    }
+  },
+  "student_sha256": "79c059f9a1ad4bf2129ef7108a6d9ba301b6283bd1bc7fdf39dbd6992eb5802c",
+  "teacher_sha256": "29f5427ade829851a0536f68f4cd87abd89d5b76818d34e50560c2ff96b4d2eb",
+  "objective_sha256": "727568d9cd4c9832490d3e968fbf75fc51b6d1daf1390160be73f6a2e749b998",
+  "verifier_sha256": "d639673e0f2e258c8bf2c1ef5ad651e6163f280e6fe279577ca3b2bdd3a38f8b"
+}

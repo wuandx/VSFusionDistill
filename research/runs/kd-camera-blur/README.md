@@ -15,6 +15,6 @@
 | 高斯模糊 σ=4 | 130/144 | 13 | 89.93% |
 | 像素乘 0.50 | 144/144 | 0 | 99.87% |
 
-σ=4 的 14 个漏命中都出现在迫击炮子样本，迫击炮为 34/48，另两类各为 48/48。该档达到预登记命中率门槛，并在入选后通过实际 GPU 首尾批、KD 梯度、冻结教师和纯声呐推理预检。首次部署未找到远端旧运行中的教师导出，已从本地存档传入并复核 SHA-256 后重试。 [强度诊断](probe/blur-strengths.json) · [GPU 预检](preflight/status.json) · [首次部署记录](../../ARTIFACTS.md#workflow-local-artifacts)
+σ=4 的 14 个漏命中都出现在迫击炮子样本，迫击炮为 34/48，另两类各为 48/48。该档达到预登记命中率门槛，并在入选后通过实际 GPU 首尾批、KD 梯度、冻结教师和纯声呐推理预检。首次部署未找到远端旧运行中的教师导出，已从本地存档传入并复核 SHA-256 后重试。 [强度诊断](probe/blur-strengths.json) · [GPU 预检](preflight/status.json) · [首次部署记录](attempts/teacher-path-missing/probe.log)
 
-开训后已核验首轮迭代、两项有限 KD 损失及有限梯度范数。每 10 轮运行纯声呐 Val445，并记录清晰相机、模糊相机与声呐 Top-1 命中情况。B 组在本地 RTX 5060 Ti，各组固定第 50 轮 actual raw。 [5090 首轮日志](../../ARTIFACTS.md#workflow-local-artifacts)
+开训后已核验首轮迭代、两项有限 KD 损失及有限梯度范数。每 10 轮运行纯声呐 Val445，并记录清晰相机、模糊相机与声呐 Top-1 命中情况。B 组在本地 RTX 5060 Ti，各组固定第 50 轮 actual raw。 [5090 首轮日志](5090-first-iterations.log)

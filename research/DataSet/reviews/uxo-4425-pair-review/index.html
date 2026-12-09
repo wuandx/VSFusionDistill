@@ -1,0 +1,19 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UXO 配对与声呐预测复核</title><style>
+*{box-sizing:border-box}body{background:#f4f3ee;color:#182b30;font:15px/1.5 "Inter","Microsoft YaHei",sans-serif;margin:0}main{max-width:1520px;margin:auto;padding:24px}h1{font-size:26px;letter-spacing:-.04em;margin:0}h2{font-size:16px;margin:0}header,nav,.filters,.tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:16px}label{display:inline-flex;align-items:center;gap:6px}button,input,select{font:inherit;background:white;color:inherit;border:1px solid #a8b6b2;border-radius:5px;padding:5px 8px}button{cursor:pointer}button:hover{background:#e2efea}button:disabled{opacity:.4}.filters{padding:12px;background:#e4eae5;border-radius:7px}.tools{margin:12px 0}.grid{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:12px}article{min-width:0;background:#fff;border:1px solid #ccd4ce;border-radius:8px;overflow:hidden}article h2,article p{padding:8px 12px;margin:0}article p{font:13px/1.5 "Microsoft YaHei",sans-serif;overflow-wrap:anywhere}.surface{display:block;height:clamp(320px,52vh,620px);width:100%;background:#10191c;cursor:zoom-in}.surface svg{width:100%;height:100%;display:block}rect{vector-effect:non-scaling-stroke;fill:none;stroke-width:2}#meta,#tip{margin:8px 0;color:#385253}#id{font-weight:650}#q{width:200px}#jump{width:72px}dialog{width:min(1200px,96vw);padding:10px;background:#111b1e;color:white}dialog .surface{height:80vh}dialog button{float:right}a{color:#116355}#notes{width:min(500px,85vw)}@media(max-width:780px){main{padding:12px}.grid{grid-template-columns:1fr 1fr}.grid article:first-child{grid-column:span 2}.grid article:first-child .surface{height:30vh}.surface{height:43vh}}
+</style><main><header><h1>UXO 配对与声呐预测复核</h1><a href="README.md">问题清单与核查范围</a></header>
+<section class="filters">
+<label>范围<select id="scope"><option value="devval">模型对照 · Val725</option><option value="dev">开发图像 · 3,040 对</option><option value="train">Train · 2,655 对</option><option value="val">Val · 885 对</option><option value="test">冻结 Test · 885 对</option><option value="all">全量 · 4,425 对</option></select></label>
+<label>录音<select id="rec"></select></label>
+<label>筛选<select id="filter"><option value="">全部</option><option value="c">仅 KD 首框命中</option><option value="a">仅纯声呐首框命中</option><option value="both">两者都命中</option><option value="neither">两者都未命中</option><option value="camera-edge">相机框贴边</option><option value="sonar-edge">声呐框贴边</option><option value="marked">我标记的</option></select></label>
+<label>种子<select id="seed"><option>0</option><option>1</option></select></label>
+<input id="q" placeholder="搜索录音或样本 ID" aria-label="搜索录音或样本 ID"></section>
+<div class="tools"><button id="prev">← 上一对</button><button id="next">下一对 →</button><label>跳到<input type="number" id="jump" min="1"></label><span id="count"></span><label><input id="gt" type="checkbox" checked>标注框（绿）</label><label><input id="more" type="checkbox">显示全部存档预测</label></div>
+<div id="id"></div><div id="meta"></div><div class="grid">
+<article><h2>相机原图与标注</h2><div id="cam" class="surface"></div><p id="camtext"></p></article>
+<article><h2>纯声呐 A</h2><div id="a" class="surface"></div><p id="atext"></p></article>
+<article><h2>蒸馏后声呐 C</h2><div id="c" class="surface"></div><p id="ctext"></p></article></div>
+<p id="tip">点图放大。橙色为 A，蓝色为 C。默认显示最高分框；命中要求首框类别正确且 IoU ≥ 0.75。差异筛选仅统计 Val725。</p>
+<div class="tools"><label>该对备注<input id="notes" placeholder="例如：相机框偏松，需复核"></label><button id="mark">标记此对</button><button id="save">导出标记 JSON</button><span id="feedback" role="status"></span></div>
+<dialog id="zoom"><button id="close">关闭</button><div class="surface" id="big"></div></dialog></main>
+<script src="pairs.js"></script><script src="viewer.js"></script></html>

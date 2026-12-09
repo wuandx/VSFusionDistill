@@ -1,6 +1,6 @@
 # UXO 相机教师和双端小实验索引
 
-按实验留档，包括改善、退化和只做诊断的试验。各链接记录原始结果、固定数据、步骤、权重身份及逐类或逐录音证据。跨划分分数留在各自的验证口径中。 [实验总表](../results.md) · [评测协议](../evaluation.md)
+按实验留档，包括改善、退化和只做诊断的试验。各链接记录原始结果、固定数据、步骤、权重身份及逐类或逐录音证据。跨划分分数留在各自的验证口径中。 [实验总表](../results-2026-12-09.md) · [评测协议](../evaluation-2026-12-09.md)
 
 2026-11-26 固定相机教师，启动少标注声呐 2×2 和本机 KD 分支短试。1,800 对两项 KD 由 2,250 步 −2.56 点转为 4,500 步 +1.84 点，燃烧弹仍受损。本机完成分支消融，追加训练框内学生选点。 [实验入口与复算](../../runs/recording-repartition-5890/sonar-label-budget/README.md)
 
@@ -31,7 +31,7 @@
 
 | 实验 | 固定比较、结果及原记录 |
 |---|---|
-| 历史 1,800/600/600 | 录音与来源组划分，S/M 末轮 raw、录音级失分、未运行的 2,200/400/400 候选及其原因。 [划分审计](../../ARTIFACTS.md#workflow-local-artifacts) |
+| 历史 1,800/600/600 | 录音与来源组划分，S/M 末轮 raw、录音级失分、未运行的 2,200/400/400 候选及其原因。 [划分审计](recording-paper-scale/old-split-audit.md) |
 | Train4201→4490→4661→4787 | 旧清单上的燃烧弹补帧、源录音补充与双端配对扩充，留存 Test518 和各自 Val。 [4490](../../ARTIFACTS.md#workflow-local-artifacts) · [4661](../../ARTIFACTS.md#workflow-local-artifacts) · [4787](../../ARTIFACTS.md#workflow-local-artifacts) |
 | 旧轻量几何增广 | 固定 Train4201 与 Val535，另做 120912 补测，Val535 上升而 120912 下降。 [结果](../../ARTIFACTS.md#workflow-local-artifacts) |
 | 场景分层与全量补帧 | 1,995/249 小训练与 3,282/583 全量同划分版本，后者已评分 Test1609。 [分层](../../ARTIFACTS.md#workflow-local-artifacts) · [扩帧](../../ARTIFACTS.md#workflow-local-artifacts) |

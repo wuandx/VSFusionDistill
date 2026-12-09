@@ -1,0 +1,93 @@
+{
+  "images": 885,
+  "recordings": 13,
+  "sonar_detections": 1433,
+  "camera_detections": 948,
+  "confident_camera_views": 884,
+  "paired_changed_scores": 488,
+  "missing_equals_acoustic": true,
+  "baseline_matches_archive": true,
+  "pycocotools": "2.0.11",
+  "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+  "protocol_sha256": "cc122599353b03e4289647b73c56868c867d4381d7b077211e981deeedcbc3a2",
+  "input_sha256": {
+    "DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-6-2-2/sonar_test_coco.json": "52e3c4b49048ca515c3c3b3c49f5a9edd5524d198b264162ea7dcae9024cca97",
+    "DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-6-2-2/camera_test_coco.json": "2da914e6f88b3626e2e354fc4fa9bbba698c83e9cb8b881e2aec16e1be720bec",
+    "runs/sonar-teacher-cmold-2655/test885/a/predictions.json": "2e658f6735c34041baed4a8c6d847f62248e1c82a4d574c35db5a3efbc58dc6c",
+    "runs/camera-teacher-train2655-val885/test885/result/predictions.json": "bfd57a6927e8f67242baae91e329da3d64502dde49f1486924e20c467e363b00",
+    "runs/sonar-teacher-cmold-2655/test885/a/metrics.json": "1e33ac4185de8cfee38121c627f62bb4df51561d0f78f317114cf6ccdc609f02",
+    "tools/analysis/evaluate_sonar_2655_pair_fusion.py": "a695311b10594920618969d38b8daa10d6f808f0f649a151452edbdeccea1463"
+  },
+  "scores": {
+    "original": {
+      "mAP": 0.5011329835326341,
+      "AP50": 0.844519205800011,
+      "AP75": 0.5280922661166486,
+      "APsmall": 0.6999999999999998,
+      "APmedium": 0.4414604654590374,
+      "APlarge": 0.6865655646217597,
+      "AR1": 0.5953884160686882,
+      "AR10": 0.6014339704135623,
+      "AR100": 0.6014339704135623,
+      "ARsmall": 0.7,
+      "ARmedium": 0.5420982465888616,
+      "ARlarge": 0.7161172161172161
+    },
+    "paired": {
+      "mAP": 0.5206955145929962,
+      "AP50": 0.8795885582972532,
+      "AP75": 0.5456319421227768,
+      "APsmall": 0.6999999999999998,
+      "APmedium": 0.46229313995046184,
+      "APlarge": 0.6865655646217597,
+      "AR1": 0.5953884160686882,
+      "AR10": 0.6014339704135623,
+      "AR100": 0.6014339704135623,
+      "ARsmall": 0.7,
+      "ARmedium": 0.5420982465888616,
+      "ARlarge": 0.7161172161172161
+    },
+    "permuted": {
+      "mAP": 0.45697109097772204,
+      "AP50": 0.7875240793795747,
+      "AP75": 0.4615568695339125,
+      "APsmall": 0.6999999999999998,
+      "APmedium": 0.40146134847680365,
+      "APlarge": 0.6557662738252901,
+      "AR1": 0.5953884160686882,
+      "AR10": 0.6014339704135623,
+      "AR100": 0.6014339704135623,
+      "ARsmall": 0.7,
+      "ARmedium": 0.5420982465888616,
+      "ARlarge": 0.7161172161172161
+    }
+  },
+  "paired_delta": {
+    "mAP": 0.0195625310603621,
+    "AP50": 0.03506935249724219,
+    "AP75": 0.017539676006128158,
+    "APsmall": 0.0,
+    "APmedium": 0.020832674491424452,
+    "APlarge": 0.0,
+    "AR1": 0.0,
+    "AR10": 0.0,
+    "AR100": 0.0,
+    "ARsmall": 0.0,
+    "ARmedium": 0.0,
+    "ARlarge": 0.0
+  },
+  "per_class": {
+    "100lbs_aircraft_bomb": {
+      "original": 0.632698263824754,
+      "paired": 0.6324718711753884
+    },
+    "mortar_shell": {
+      "original": 0.4113444154625712,
+      "paired": 0.4458911374640086
+    },
+    "incindiary_grenade": {
+      "original": 0.4593562713105767,
+      "paired": 0.48372353513959143
+    }
+  }
+}

@@ -1,7 +1,7 @@
 "use strict";
 const $=id=>document.getElementById(id);
 const SONAR_2655_RUNS=["sonar_2655_t","sonar_2655_c","sonar_2655_a","sonar_2655_b"];
-const LINKED_RUNS=["comparisons","legacy-results",...SONAR_2655_RUNS,"cmold_topk_b","cmold_topk_a","recording_half_a","recording_half_b","recording_resume_a","recording_resume_b","recording_a","recording_b","recording_teacher","camera_teacher","sonar_student","camera_s","camera_l","kd_clear","kd_blur"];
+const LINKED_RUNS=["comparisons","legacy-results","sonar_a_core210","sonar_a_core420","sonar_core420_merged","sonar_core420",...SONAR_2655_RUNS,"cmold_topk_b","cmold_topk_a","recording_half_a","recording_half_b","recording_resume_a","recording_resume_b","recording_a","recording_b","recording_teacher","camera_teacher","sonar_student","camera_s","camera_l","kd_clear","kd_blur"];
 const canLink=id=>LINKED_RUNS.includes(id)||/^history:[\w:./-]+$/.test(id);
 function route(){
     const raw=location.hash.slice(1);
@@ -10,7 +10,7 @@ function route(){
     try{return [decodeURIComponent(key),panel];}catch{return ["","monitor"];}
 }
 const [linkedRun,linkedPanel]=route();
-const S={overview:null,detail:null,id:canLink(linkedRun)?linkedRun:SONAR_2655_RUNS[0],panel:linkedPanel==="validation"?"validation":"monitor",paused:false,busy:false,seq:0,epoch:"latest",logScale:false,follow:true,configOpen:false,range:"recent",query:"",error:null,lastSync:null};
+const S={overview:null,detail:null,id:canLink(linkedRun)?linkedRun:null,panel:linkedPanel,paused:false,busy:false,seq:0,epoch:"latest",logScale:false,follow:true,configOpen:false,range:"recent",query:"",error:null,lastSync:null};
 let showAllHistory=false;
 const STATUS={training:"训练中",queued:"排队中",blocked:"等待前序故障处理",starting:"正在初始化",preflight:"GPU 预检",connecting:"连接中",completed:"已完成",stopped:"已停止",failed:"运行失败",offline:"连接中断",stale:"日志暂未更新",attention:"数值异常",archived:"旧运行 · 状态未核实",unknown:"状态未知"};
 const CLASS={"100lbs_aircraft_bomb":"炸弹 · bomb","mortar_shell":"迫击炮弹 · mortar","incindiary_grenade":"燃烧弹 · grenade"};
@@ -75,14 +75,28 @@ function card(r){
 }
 function queuedCard(r){
     const cfg=r.configuration||{};
-    const note=r.state==="queued"?"已通过 GPU 预检，等 CMOLD 组完成后在同卡运行。":"前序 CMOLD 运行失败，等待处理。";
+    const note=r.id.startsWith("sonar_a_core")?(r.error||"等待同一工作站的前一组训练完成。"):r.state==="queued"?"已通过 GPU 预检，等 CMOLD 组完成后在同卡运行。":"前序 CMOLD 运行失败，等待处理。";
     return `<article class="run-card ${r.id===S.id?"selected":""}" data-id="${e(r.id)}" tabindex="0" role="button" aria-label="查看${e(r.title)}详情"><div class="card-top"><div><h2>${e(r.title)}</h2><div class="run-host">${e(cfg.model)} · ${e(r.host)}</div></div>${badge(r)}</div><p class="result-note">${e(note)}</p><div class="card-bottom"><span>${num(cfg.epochs)} 轮 · ${num(r.progress?.total)} 步</span><span>Val${num(cfg.val_images)}</span></div></article>`;
 }
 function renderCards(){
     if(!S.overview)return;
+    renderCmold2077Overview(S.overview.cmold_2077_progress);
     renderCombinationOverview(S.overview.sonar_2655_combinations);
     const {active}=displayedRuns(S.overview);
-    $("current-cards").innerHTML=active.map(r=>["queued","blocked"].includes(r.state)?queuedCard(r):card(r)).join("")||'<div class="empty-panel">当前没有运行或排队任务。<button type="button" class="outline-button comparison-link" data-id="comparisons">查看实验对比</button></div>';
+    $("current-cards").innerHTML=active.map(r=>["queued","blocked"].includes(r.state)?queuedCard(r):card(r)).join("")||
+        (S.overview.cmold_2077_progress?.running?"":'<div class="empty-panel">当前没有运行或排队任务。<button type="button" class="outline-button comparison-link" data-id="comparisons">查看实验对比</button></div>');
+}
+
+function renderCmold2077Overview(progress){
+    const panel=$("cmold-2077-overview");
+    panel.hidden=!progress;
+    if(!progress)return;
+    const ageSeconds=(Date.now()-Date.parse(progress.observed))/1000;
+    const status=progress.pairs===5?"已验收":ageSeconds>180?"快照待更新":progress.running?"运行中":"等待后续训练";
+    const active=progress.active.map(run=>`${e(run.arm.toUpperCase())} · 第 ${num(run.epochs)}/200 轮 · ${num(run.updates)} 步`).join(" / ");
+    const observed=Date.parse(progress.observed)/1000;
+    panel.innerHTML=`<div class="section-top"><h2>CMOLD Train2077 · 本机原生矩形</h2><button type="button" class="outline-button" data-id="comparisons">查看实验对比</button></div>
+    <p>${e(progress.gpu)} · ${status} · 已验收 ${progress.pairs}/5 对 · ${dateKey(observed)} ${clock(observed)}（北京时间）</p>${active?`<p>${active}</p>`:""}`;
 }
 
 const COMBINATION_NAMES={
@@ -178,7 +192,7 @@ function lossComponents(last){
         ["kd/loss_bbox","KD 定位","#7b668f"]]
         .filter(([key])=>keys.includes(key));
 }
-function monitorPanel(d){const p=d.progress||{},l=d.last||{},latest=d.latest_val;const components=lossComponents(l);return `${stateNotice(d)}<div class="stat-grid">${stat("累计优化更新",num(p.current),`共 ${num(p.total)} 次 · ${num(p.percent,2)}%`)}${stat("训练速度",p.seconds_per_iter!=null?`${num(p.seconds_per_iter,3)}<span class="metric-label"> s/步</span>`:"—",`本轮 ${num(p.in_epoch)} / ${num(p.steps_per_epoch)} 步`)}${stat("最新训练 loss",num(l.loss,3),"训练损失，不代表检测精度")}${stat("最新 val mAP@[.5:.95]",latest?pct(latest.metrics?.pooled?.mAP):"—",latest?`epoch ${latest.epoch} · actual raw`:d.configuration?.legacy?"已有旧评测请查看验证结果":"每 10 epoch 验证一次")}</div><div class="section-top"><h3>训练损失</h3><div class="chart-controls"><select class="select-control" id="curve-range" aria-label="曲线显示范围"><option value="recent" ${S.range==="recent"?"selected":""}>最近 10 epoch</option><option value="all" ${S.range==="all"?"selected":""}>全部训练</option></select><label class="tiny-option"><input id="log-scale" type="checkbox" ${S.logScale?"checked":""}>对数纵轴</label></div></div><div class="legend">${components.map(([k,t,c])=>`<span style="--c:${c}">${t}</span>`).join("")}</div><div class="chart-wrap"><canvas class="chart" id="loss-chart" aria-label="训练损失曲线"></canvas><div id="chart-tip" class="chart-tip" hidden></div></div><div class="chart-foot"><span>横轴：累计优化更新 · 原始记录，无平滑</span><span>${num(d.record_count)} 条记录，展示 ${num(chartRows().length)} 个采样点</span></div><div class="small-charts"><div><div class="section-top"><h3>学习率</h3><p>当前 ${l.lr!=null?Number(l.lr).toExponential(2):"—"}</p></div><canvas class="chart" id="lr-chart" aria-label="学习率曲线"></canvas></div><div><div class="section-top"><h3>每步耗时</h3><p>单位：秒</p></div><canvas class="chart" id="speed-chart" aria-label="训练速度曲线"></canvas></div></div>`;}
+function monitorPanel(d){const p=d.progress||{},l=d.last||{},latest=d.latest_val;const components=lossComponents(l);return `${stateNotice(d)}<div class="stat-grid">${stat("累计优化更新",num(p.current),`共 ${num(p.total)} 次 · ${num(p.percent,2)}%`)}${stat("训练速度",p.seconds_per_iter!=null?`${num(p.seconds_per_iter,3)}<span class="metric-label"> s/步</span>`:"—",`本轮 ${num(p.in_epoch)} / ${num(p.steps_per_epoch)} 步`)}${stat("最新训练 loss",num(l.loss,3),"训练损失，不代表检测精度")}${stat("最新 val mAP@[.5:.95]",latest?pct(latest.metrics?.pooled?.mAP):"—",latest?`epoch ${latest.epoch} · actual raw`:d.configuration?.legacy?"已有旧评测请查看验证结果":d.configuration?.validation_cadence||"每 10 epoch 验证一次")}</div><div class="section-top"><h3>训练损失</h3><div class="chart-controls"><select class="select-control" id="curve-range" aria-label="曲线显示范围"><option value="recent" ${S.range==="recent"?"selected":""}>最近 10 epoch</option><option value="all" ${S.range==="all"?"selected":""}>全部训练</option></select><label class="tiny-option"><input id="log-scale" type="checkbox" ${S.logScale?"checked":""}>对数纵轴</label></div></div><div class="legend">${components.map(([k,t,c])=>`<span style="--c:${c}">${t}</span>`).join("")}</div><div class="chart-wrap"><canvas class="chart" id="loss-chart" aria-label="训练损失曲线"></canvas><div id="chart-tip" class="chart-tip" hidden></div></div><div class="chart-foot"><span>横轴：累计优化更新 · 原始记录，无平滑</span><span>${num(d.record_count)} 条记录，展示 ${num(chartRows().length)} 个采样点</span></div><div class="small-charts"><div><div class="section-top"><h3>学习率</h3><p>当前 ${l.lr!=null?Number(l.lr).toExponential(2):"—"}</p></div><canvas class="chart" id="lr-chart" aria-label="学习率曲线"></canvas></div><div><div class="section-top"><h3>每步耗时</h3><p>单位：秒</p></div><canvas class="chart" id="speed-chart" aria-label="训练速度曲线"></canvas></div></div>`;}
 function metricRow(label,m){return `<tr><td>${e(label)}</td>${["mAP","AP50","AP75","AR1"].map(k=>`<td>${pct(m?.[k])}</td>`).join("")}</tr>`;}
 function metricTable(rows){return `<div class="table-wrap"><table><thead><tr><th>类别 / 范围</th><th>mAP@[.5:.95]</th><th>AP50</th><th>AP75</th><th>AR1</th></tr></thead><tbody>${rows}</tbody></table></div>`;}
 function validationScenes(metrics){
@@ -193,11 +207,11 @@ function validationScenes(metrics){
     };
     return `<div class="table-title">逐场景验证结果</div>${weakest?`<p class="result-note">最低场景 AP · ${e(label(weakest))} · ${pct(metrics.lowest_AP)}</p>`:""}${metricTable(scenes.map(([scene,v])=>metricRow(`${label(scene)} · ${v.images} 图`,v.metrics)).join(""))}`;
 }
-function validationPanel(d){if(d.configuration?.legacy)return legacyValidationPanel(d);const results=d.results||[];if(!results.length)return stateNotice(d)+empty("还没有已落盘的验证结果",d.configuration?.legacy?"此旧运行尚未接入已确认权重身份与协议的验证产物。":"每 10 epoch 评估一次 val；在首轮验证完成前，这里保持为空。")+'<p class="result-note">训练 loss 与 val mAP 分开展示。历史记录若没有已确认的 actual raw val 产物，也不会补写分数。</p>';let selected=S.epoch==="latest"?results.at(-1):results.find(r=>String(r.epoch)===S.epoch)||results.at(-1);const m=selected.metrics||{},pooled=m.pooled||{};return `${stateNotice(d)}<div class="section-top"><h3>val · actual raw ${selected.final?"· 最终评价":"· 训练中监测"}</h3><select class="select-control" id="val-epoch" aria-label="选择验证轮次"><option value="latest" ${S.epoch==="latest"?"selected":""}>最新一次 · epoch ${results.at(-1).epoch}</option>${results.map(r=>`<option value="${r.epoch}" ${String(r.epoch)===S.epoch?"selected":""}>epoch ${r.epoch}${r.final?" · 最终":""}</option>`).join("")}</select></div><div class="stat-grid">${stat("val mAP@[.5:.95]",pct(pooled.mAP),`epoch ${selected.epoch} · pooled COCOeval`)}${stat("AP50",pct(pooled.AP50),"IoU = 0.50")}${stat("AP75",pct(pooled.AP75),"IoU = 0.75")}${stat("AR1",pct(pooled.AR1),"每张图最多 1 个检测框")}</div><div class="table-title">逐类验证结果</div>${metricTable(metricRow("全部类别 · pooled",pooled)+Object.entries(m.per_class||{}).map(([k,v])=>metricRow(CLASS[k]||k,v)).join(""))}${validationScenes(m)}<div class="table-title">逐录音验证结果</div>${metricTable(Object.entries(m.per_recording||{}).map(([k,v])=>metricRow(`${k} · ${v.images} 图`,v.metrics)).join(""))}<p class="result-note">逐录音结果不能简单平均成 pooled mAP。当前分数来自 val，最终权重按本运行的预设轮次选取。此表展示 actual raw val。</p><div class="path-line">来源：${e(selected.path)}</div>`;}
+function validationPanel(d){if(d.configuration?.legacy)return legacyValidationPanel(d);const results=d.results||[];if(!results.length)return stateNotice(d)+empty("还没有已落盘的验证结果",d.configuration?.validation_cadence||"每 10 epoch 评估一次 val；在首轮验证完成前，这里保持为空。")+'<p class="result-note">训练 loss 与 val mAP 分开展示。历史记录若没有已确认的 actual raw val 产物，也不会补写分数。</p>';let selected=S.epoch==="latest"?results.at(-1):results.find(r=>String(r.epoch)===S.epoch)||results.at(-1);const m=selected.metrics||{},pooled=m.pooled||{};return `${stateNotice(d)}<div class="section-top"><h3>val · actual raw ${selected.final?"· 最终评价":"· 训练中监测"}</h3><select class="select-control" id="val-epoch" aria-label="选择验证轮次"><option value="latest" ${S.epoch==="latest"?"selected":""}>最新一次 · epoch ${results.at(-1).epoch}</option>${results.map(r=>`<option value="${r.epoch}" ${String(r.epoch)===S.epoch?"selected":""}>epoch ${r.epoch}${r.final?" · 最终":""}</option>`).join("")}</select></div><div class="stat-grid">${stat("val mAP@[.5:.95]",pct(pooled.mAP),`epoch ${selected.epoch} · pooled COCOeval`)}${stat("AP50",pct(pooled.AP50),"IoU = 0.50")}${stat("AP75",pct(pooled.AP75),"IoU = 0.75")}${stat("AR1",pct(pooled.AR1),"每张图最多 1 个检测框")}</div><div class="table-title">逐类验证结果</div>${metricTable(metricRow("全部类别 · pooled",pooled)+Object.entries(m.per_class||{}).map(([k,v])=>metricRow(CLASS[k]||k,v)).join(""))}${validationScenes(m)}${m.per_recording?`<div class="table-title">逐录音验证结果</div>${metricTable(Object.entries(m.per_recording).map(([k,v])=>metricRow(`${k} · ${v.images} 图`,v.metrics)).join(""))}`:""}<p class="result-note">逐录音结果不能简单平均成 pooled mAP。当前分数来自 val，最终权重按本运行的预设轮次选取。此表展示 actual raw val。</p><div class="path-line">来源：${e(selected.path)}</div>`;}
 function definitions(rows){return `<dl class="definition">${rows.map(([k,v])=>`<div><dt>${e(k)}</dt><dd>${e(v??"未记录")}</dd></div>`).join("")}</dl>`;}
 function legacyRecipe(d){const c=d.configuration||{};return `${stateNotice(d)}<section class="recipe-box"><h3>旧运行的实际配置</h3>${definitions([["原始实验名",d.experiment_name],["来源主机",d.host],["模型",c.model],["epochs / batch / seed",`${num(c.epochs)} / ${num(c.batch)} / ${num(c.seed)}`],["开始时间",runStamp(d)],["数据与评价协议","沿用该次历史配置，不套用本轮划分与 epoch 200 规则"]])}</section><div class="path-line">run：${e(d.run_path)}${(d.mirrors||[]).map(v=>`<br>镜像：${e(v)}`).join("")}</div><details class="raw-detail" id="config-detail" ${S.configOpen?"open":""}><summary>查看旧运行的完整配置</summary><pre>${e(d.config_text||"未找到配置")}</pre></details>`;}
 function augmentationLabel(value){if(value==null)return "未记录";if(!value)return "无";if(typeof value==="string")return value;if(!Array.isArray(value.scale_range))return "有";return `等比缩放 ${value.scale_range.join("–")} 倍 / 平移 ±${value.translate_fraction*100}% / 尝试概率 ${value.probability*100}%`;}
-function recipePanel(d){if(d.configuration?.legacy)return legacyRecipe(d);const c=d.configuration||{},o=c.optimizer||{},p=d.progress||{};return `<div class="recipe-grid"><section class="recipe-box"><h3>数据划分</h3>${definitions([["train / val",`${num(c.train_images)} / ${num(c.val_images)} 张`],["train / val 录音数",c.train_recordings!=null?`${c.train_recordings} / ${c.val_recordings}`:null],["train / val 来源组",c.train_groups!=null?`${c.train_groups} / ${c.val_groups}`:null],["当前输入",c.modality==="sonar"?"声呐图 + 声呐框":"相机图 + 相机框"],["标注语义",d.scope==="history"?"见该版本标注说明":c.modality==="sonar"?"已审核可见回波框":"原始 SD 框 / 助手补充标注"],["test", "本看板不执行 test 评价"]])}</section><section class="recipe-box"><h3>模型与训练预算</h3>${definitions([["模型",c.model],["角色",c.modality==="sonar"?(c.distillation?"sonar-only 蒸馏学生":"sonar-only 学生基线"):"camera-only teacher"],["初始化",c.resumed_updates?`第 10 轮检查点 · ${num(c.resumed_updates)} 步`:c.fresh_coco?"fresh COCO backbone / neck":"见原始配置"],["蒸馏",c.distillation?"有":"无"],["epochs / batch / seed",`${num(c.epochs)} / ${num(c.batch)} / ${num(c.seed)}`],["总优化更新",num(p.total)],["数据增广",augmentationLabel(c.augmentation)]])}</section><section class="recipe-box"><h3>优化与输入处理</h3>${definitions([["优化器",o.type],["初始学习率",o.lr],["momentum / weight decay",`${o.momentum??"—"} / ${o.weight_decay??"—"}`],["梯度裁剪",c.clip_grad?.max_norm!=null?`max_norm ${c.clip_grad.max_norm}`:null],["输入", c.input_summary||"见实际 pipeline"],["精度",c.wrapper==="AmpOptimWrapper"?"AMP":"FP32"],["日程",(c.schedule||[]).map(x=>`${x.type.replace(/LR$/,"")} ${x.begin}–${x.end} ep`).join(" · ")||null]])}</section><section class="recipe-box"><h3>评价规则</h3>${definitions([["训练中监测",d.scope==="current"?"每 10 epoch · val · actual raw":"仅展示已确认的 actual raw val 产物"],["主权重",c.checkpoint_selection||(c.epochs!=null?`固定 epoch ${c.epochs} actual raw`:"未记录")],["EMA","单独导出，不替代主权重"],["score / NMS",`${c.test_cfg?.score_thr??"—"} / ${c.test_cfg?.nms?.iou_threshold??"—"}`],["每图最大检测框",c.test_cfg?.max_per_img],["最终 checkpoint",d.artifacts?.final_checkpoint?"已存在":"尚未生成"],["raw / EMA 导出",`${d.artifacts?.raw_export?"已有":"未生成"} / ${d.artifacts?.ema_export?"已有":"未生成"}`]])}</section></div>${c.development_history?'<p class="protocol-note">本轮划分依据旧 val/test 诊断调整，属于开发协议。覆盖更多已知条件不等于获得独立泛化证据；声呐可见回波框与补充相机标注均保留助手审核血缘。</p>':""}<details class="raw-detail" id="config-detail" ${S.configOpen?"open":""}><summary>查看实际配置与数据指纹</summary><div class="path-line">数据 SHA256：${e(c.dataset_sha256||"未记录")}<br>初始化 SHA256：${e(c.initialization_sha256||"未记录")}<br>run：${e(d.run_path)}</div><pre>${e(d.config_text||"此记录没有可读取的 resolved config。")}</pre></details>`;}
+function recipePanel(d){if(d.configuration?.legacy)return legacyRecipe(d);const c=d.configuration||{},o=c.optimizer||{},p=d.progress||{};return `<div class="recipe-grid"><section class="recipe-box"><h3>数据划分</h3>${definitions([["train / val",`${num(c.train_images)} / ${num(c.val_images)} 张`],["train / val 录音数",c.train_recordings!=null?`${c.train_recordings} / ${c.val_recordings}`:null],["train / val 来源组",c.train_groups!=null?`${c.train_groups} / ${c.val_groups}`:null],["当前输入",c.modality==="sonar"?"声呐图 + 声呐框":"相机图 + 相机框"],["标注语义",d.scope==="history"?"见该版本标注说明":c.modality==="sonar"?"已审核可见回波框":"原始 SD 框 / 助手补充标注"],["test", "本看板不执行 test 评价"]])}</section><section class="recipe-box"><h3>模型与训练预算</h3>${definitions([["模型",c.model],["角色",c.modality==="sonar"?(c.distillation?"sonar-only 蒸馏学生":"sonar-only 学生基线"):"camera-only teacher"],["初始化",c.initialization_label||(c.resumed_updates?`第 10 轮检查点 · ${num(c.resumed_updates)} 步`:c.fresh_coco?"fresh COCO backbone / neck":"见原始配置")],["蒸馏",c.distillation?"有":"无"],["epochs / batch / seed",`${num(c.epochs)} / ${num(c.batch)} / ${num(c.seed)}`],["总优化更新",num(p.total)],["数据增广",augmentationLabel(c.augmentation)]])}</section><section class="recipe-box"><h3>优化与输入处理</h3>${definitions([["优化器",o.type],["初始学习率",o.lr],["momentum / weight decay",`${o.momentum??"—"} / ${o.weight_decay??"—"}`],["梯度裁剪",c.clip_grad?.max_norm!=null?`max_norm ${c.clip_grad.max_norm}`:null],["输入", c.input_summary||"见实际 pipeline"],["精度",c.wrapper==="AmpOptimWrapper"?"AMP":"FP32"],["日程",(c.schedule||[]).map(x=>`${x.type.replace(/LR$/,"")} ${x.begin}–${x.end} ep`).join(" · ")||null]])}</section><section class="recipe-box"><h3>评价规则</h3>${definitions([["验证时间",c.validation_cadence||(d.scope==="current"?"每 10 epoch · val · actual raw":"仅展示已确认的 actual raw val 产物")],["主权重",c.checkpoint_selection||(c.epochs!=null?`固定 epoch ${c.epochs} actual raw`:"未记录")],["EMA","单独导出，不替代主权重"],["score / NMS",`${c.test_cfg?.score_thr??"—"} / ${c.test_cfg?.nms?.iou_threshold??"—"}`],["每图最大检测框",c.test_cfg?.max_per_img],["最终 checkpoint",d.artifacts?.final_checkpoint?"已存在":"尚未生成"],["raw / EMA 导出",`${d.artifacts?.raw_export?"已有":"未生成"} / ${d.artifacts?.ema_export?"已有":"未生成"}`]])}</section></div>${c.development_history?'<p class="protocol-note">本轮划分依据旧 val/test 诊断调整，属于开发协议。覆盖更多已知条件不等于获得独立泛化证据；声呐可见回波框与补充相机标注均保留助手审核血缘。</p>':""}<details class="raw-detail" id="config-detail" ${S.configOpen?"open":""}><summary>查看实际配置与数据指纹</summary><div class="path-line">数据 SHA256：${e(c.dataset_sha256||"未记录")}<br>初始化 SHA256：${e(c.initialization_sha256||"未记录")}<br>run：${e(d.run_path)}</div><pre>${e(d.config_text||"此记录没有可读取的 resolved config。")}</pre></details>`;}
 function logsPanel(d){return `${stateNotice(d)}<div class="section-top"><h3>最近 ${d.logs?.length||0} 行日志</h3><label class="tiny-option"><input id="follow-log" type="checkbox" ${S.follow?"checked":""}>跟随底部</label></div><pre class="logs" id="log-output">${e((d.logs||[]).join("\n")||"暂无日志")}</pre><div class="path-line">${e(d.log_path)}<br>数据采集 ${time(d.observed_at)} · 日志${age(d.log_age)}</div>`;}
 function finalVal50(run){
     const latest=run?.latest_val;
@@ -331,8 +345,12 @@ function recordingTestComparison(overview){
     <p class="result-note">Test 逐录音结果仍需按录音单独报告；不能把逐录音均值与 pooled COCOeval 混称。</p>`;
 }
 function recentTable(block){
-    const cells=row=>row.map((value,i)=>`<td>${e(typeof value==="number"?(/mAP|^AP|^AR@/.test(block.columns[i])?pct(value):num(value)):(value??"—"))}</td>`).join("");
+    const cells=row=>row.map((value,i)=>`<td>${e(typeof value==="number"?(/mAP|\bAP\d|\bAR@/.test(block.columns[i])?pct(value):num(value)):(value??"—"))}</td>`).join("");
     return `<div class="table-wrap"><table><thead><tr>${block.columns.map(name=>`<th scope="col">${e(name)}</th>`).join("")}</tr></thead><tbody>${block.rows.map(row=>`<tr>${cells(row)}</tr>`).join("")}</tbody></table></div><p class="result-note">${e(block.note)}</p>`;
+}
+function researchTable(block){
+    const settings=block.settings;
+    return recentTable(block)+(settings?`<div class="comparison-settings"><h3>实验设置与主要差异</h3>${recentTable(settings)}</div>`:"");
 }
 function cmoldComparison(overview){
     if(!overview.current.some(run=>run.id==="cmold_topk_b"))return "";
@@ -345,7 +363,8 @@ function cmoldComparison(overview){
     return recentTable({columns:["检查点","A 纯声呐 mAP","B CMOLD mAP","B − A"],rows,
         note:"Train4787 / Val445，RTX 5060 Ti。两组固定轮次的 actual raw 指标会随产物更新，第 50 轮差值为主结果。"});
 }
-let comparisonMarkup;
+const comparisonSections=new Map();
+let comparisonIndexMarkup="";
 function sonar2655Comparison(overview){
     const results=overview.sonar_2655_test||{};
     if(!Object.keys(results).length)return "";
@@ -361,9 +380,15 @@ function sonar2655Comparison(overview){
 }
 function renderComparisons(){
     const target=$("comparison-content"),overview=S.overview;
-    if(!overview){target.innerHTML=empty("正在读取对比数据","等待看板连接。");return;}
+    const loading=$("comparison-loading");
+    if(!overview){
+        if(!loading)target.innerHTML=`<div id="comparison-loading">${empty("正在读取对比数据","等待看板连接。")}</div>`;
+        return;
+    }
+    loading?.remove();
     const find=id=>overview.current.find(run=>run.id===id);
     const sections=[
+        ...(overview.research_comparisons||[]).map(block=>[block.title,researchTable(block)]),
         ["Train2655 组合队列 · Val885",sonar2655Combinations(overview)],
         ["Train2655 双端推理分数融合 · Val885",sonar2655PairedScores(overview)],
         ["Train2655 第一轮 · 冻结声呐 Test885",sonar2655Comparison(overview)],
@@ -377,15 +402,79 @@ function renderComparisons(){
         ["第 1 组 · 纯声呐基线与论文",sonarBaselineComparison(find("sonar_student"))],
         ["第 2 组 · 纯相机模型规模对比",cameraScaleComparison(overview)]
     ].filter(([,table])=>table);
-    const markup=sections.map(([title,table])=>`<section class="detail-section comparison-section"><h2>${e(title)}</h2>${table}</section>`).join("");
-    if(markup!==comparisonMarkup){
-        target.innerHTML=markup;
-        comparisonMarkup=markup;
+    const index=$("comparison-index");
+    const titles=new Set(sections.map(([title])=>title));
+    for(const [title,entry] of comparisonSections){
+        if(titles.has(title))continue;
+        entry.node.remove();
+        comparisonSections.delete(title);
+    }
+    const existingAnchor=[...target.children].find(node=>node.getBoundingClientRect().bottom>80);
+    const anchorTop=existingAnchor?.getBoundingClientRect().top;
+    let position=target.firstElementChild;
+    for(const [title,table] of sections){
+        let entry=comparisonSections.get(title);
+        if(!entry){
+            const node=document.createElement("section");
+            node.className="detail-section comparison-section";
+            entry={node,table:null};
+            comparisonSections.set(title,entry);
+        }
+        if(entry.node!==position)target.insertBefore(entry.node,position);
+        position=entry.node.nextElementSibling;
+        if(entry.table===table)continue;
+        const offsets=[...entry.node.querySelectorAll(".table-wrap")].map(node=>node.scrollLeft);
+        entry.node.innerHTML=`<h2>${e(title)}</h2>${table}`;
+        entry.node.querySelectorAll(".table-wrap").forEach((node,i)=>{node.scrollLeft=offsets[i]||0;});
+        entry.table=table;
+    }
+    if(window.scrollY>0&&existingAnchor?.isConnected){
+        const shift=existingAnchor.getBoundingClientRect().top-anchorTop;
+        if(shift)window.scrollBy(0,shift);
+    }
+    const options='<option value="">选择实验</option>'+sections.map(([title])=>`<option>${e(title)}</option>`).join("");
+    if(options===comparisonIndexMarkup)return;
+    const selection=index.value;
+    index.innerHTML=options;
+    index.value=titles.has(selection)?selection:"";
+    index.disabled=!sections.length;
+    comparisonIndexMarkup=options;
+}
+function renderDetail(){
+    const comparing=S.id==="comparisons", comparisonView=$("comparison-view");
+    if(comparing&&comparisonView.hidden&&matchMedia("(max-width:760px)").matches&&!S.query){
+        document.querySelector(".history").open=false;
+    }
+    $("monitor-view").hidden=comparing;
+    comparisonView.hidden=!comparing;
+    $("page-label").textContent=comparing?"实验对比":"训练监控";
+    if(comparing){renderComparisons();return;}
+    if(S.id==="legacy-results"){renderLegacyCatalog();return;}
+    document.querySelector(".tabs").hidden=false;
+    heading();
+    document.querySelectorAll(".tabs button").forEach(button=>{
+        const active=button.dataset.panel===S.panel;
+        button.classList.toggle("active",active);
+        button.setAttribute("aria-selected",String(active));
+    });
+    const box=$("detail-content"),d=S.detail;
+    if(!d){box.innerHTML=empty("正在读取训练记录",S.error||"连接建立后会自动显示。");return;}
+    const previousScroll=$("log-output")?.scrollTop||0;
+    const panels={
+        monitor:monitorPanel,
+        validation:view=>(view.scope==="current"?'<button type="button" class="outline-button comparison-link" data-id="comparisons">查看实验对比</button>':"")+validationPanel(view),
+        recipe:recipePanel,
+        logs:logsPanel
+    };
+    box.innerHTML=panels[S.panel](d);
+    if(S.panel==="monitor")drawCharts();
+    if(S.panel==="logs"){
+        const log=$("log-output");
+        log.scrollTop=S.follow?log.scrollHeight:previousScroll;
     }
 }
-function renderDetail(){const comparing=S.id==="comparisons";$("monitor-view").hidden=comparing;$("comparison-view").hidden=!comparing;$("page-label").textContent=comparing?"实验对比":"训练监控";if(comparing){renderComparisons();return;}if(S.id==="legacy-results"){renderLegacyCatalog();return;}document.querySelector(".tabs").hidden=false;heading();document.querySelectorAll(".tabs button").forEach(b=>{b.classList.toggle("active",b.dataset.panel===S.panel);b.setAttribute("aria-selected",String(b.dataset.panel===S.panel));});const box=$("detail-content"),d=S.detail;if(!d){box.innerHTML=empty("正在读取训练记录",S.error||"连接建立后会自动显示。");return;}const previousScroll=$("log-output")?.scrollTop||0;const panel={monitor:monitorPanel,validation:view=>(view.scope==="current"?'<button type="button" class="outline-button comparison-link" data-id="comparisons">查看实验对比</button>':"")+validationPanel(view),recipe:recipePanel,logs:logsPanel};box.innerHTML=panel[S.panel](d);if(S.panel==="logs"&&!S.follow)$("log-output").scrollTop=previousScroll;if(S.panel==="monitor")drawCharts();if(S.panel==="logs"&&S.follow){const log=$("log-output");log.scrollTop=log.scrollHeight;}}
 async function loadDetail(){if(S.id==="comparisons"){renderDetail();return;}if(S.id==="legacy-results"){await loadLegacyCatalog();return;}const seq=++S.seq,id=S.id;try{const d=await get(`/api/run?id=${encodeURIComponent(id)}`);if(seq!==S.seq||id!==S.id)return;const before=S.detail;S.detail=d;if(before&&((S.panel==="recipe"&&before.config_text===d.config_text&&JSON.stringify(before.artifacts)===JSON.stringify(d.artifacts))||(S.panel==="validation"&&before.state===d.state&&JSON.stringify(before.results)===JSON.stringify(d.results)))){heading();return;}renderDetail();}catch(error){if(seq!==S.seq)return;if(!S.detail)$("detail-content").innerHTML=empty("暂时无法读取此记录",error.message);}}
-async function refresh(){if(S.busy)return;S.busy=true;$("refresh").disabled=true;try{S.overview=await get("/api/overview");S.lastSync=Date.now()/1000;S.error=null;if(!linkedRun&&!S.detail&&!S.overview.current.some(run=>run.id===S.id)){S.id=S.overview.current[0]?.id||"comparisons";}renderNav();renderCards();await loadDetail();}catch(error){S.error=error.message;}finally{S.busy=false;$("refresh").disabled=false;syncLabel();}}
+async function refresh(){if(S.busy)return;S.busy=true;$("refresh").disabled=true;try{S.overview=await get("/api/overview");S.lastSync=Date.now()/1000;S.error=null;if(!S.id)S.id=S.overview.current.find(run=>run.id===SONAR_2655_RUNS[0])?.id||S.overview.current[0]?.id||"comparisons";renderNav();renderCards();await loadDetail();}catch(error){S.error=error.message;}finally{S.busy=false;$("refresh").disabled=false;syncLabel();}}
 async function select(id,panel="monitor"){if(S.id===id&&S.panel===panel&&S.detail)return;S.id=id;history.replaceState(null,"",canLink(id)?"#"+encodeURIComponent(id)+(panel==="validation"?"/validation":""):location.pathname);S.detail=null;S.panel=panel;S.epoch="latest";S.configOpen=false;renderNav();renderCards();renderDetail();await loadDetail();}
 
 function drawChart(id,keys,colors,options={}){const canvas=$(id);if(!canvas)return;const rows=chartRows(),ctx=canvas.getContext("2d");const rect=canvas.getBoundingClientRect(),width=rect.width,height=rect.height;if(width<=0)return;const ratio=window.devicePixelRatio||1;canvas.width=width*ratio;canvas.height=height*ratio;ctx.scale(ratio,ratio);const pad={l:43,r:15,t:20,b:30};const w=width-pad.l-pad.r,h=height-pad.t-pad.b;ctx.clearRect(0,0,width,height);ctx.font='10px "Segoe UI",sans-serif';ctx.fillStyle="#8b9d92";if(!rows.length){ctx.textAlign="center";ctx.fillText("等待首条训练迭代记录",width/2,height/2);return;}const transform=v=>options.log?Math.log10(Math.max(v,1e-9)):v;const values=rows.flatMap(r=>keys.map(k=>r[k])).filter(v=>typeof v==="number"&&Number.isFinite(v)&&(!options.log||v>0));if(!values.length)return;let min=options.log?Math.min(...values.map(transform)):0,max=Math.max(...values.map(transform));if(max===min)max=min+1;const range=max-min;max+=range*.08;const first=rows[0].iter,last=rows.at(-1).iter;const x=v=>pad.l+(v-first)/Math.max(1,last-first)*w,y=v=>pad.t+h-(transform(v)-min)/(max-min)*h;for(let i=0;i<=4;i++){const value=min+(max-min)*i/4,yp=pad.t+h-h*i/4;ctx.beginPath();ctx.strokeStyle="#ecf1ed";ctx.moveTo(pad.l,yp);ctx.lineTo(width-pad.r,yp);ctx.stroke();ctx.textAlign="right";const actual=options.log?10**value:value;ctx.fillText(actual>0&&actual<.01?actual.toExponential(0):actual>=1000?`${(actual/1000).toFixed(1)}k`:actual.toFixed(actual>=10?0:2),pad.l-9,yp+3);}for(let i=0;i<=4;i++){const value=first+(last-first)*i/4;ctx.textAlign=i===0?"left":i===4?"right":"center";ctx.fillText(Math.round(value).toLocaleString("en-US"),pad.l+w*i/4,height-8);}keys.forEach((key,j)=>{ctx.beginPath();ctx.strokeStyle=colors[j];ctx.lineWidth=key==="loss"?2:1.4;let pen=false;for(const row of rows){const value=row[key];if(typeof value!=="number"||!Number.isFinite(value)||(options.log&&value<=0)){pen=false;continue;}if(!pen){ctx.moveTo(x(row.iter),y(value));pen=true;}else ctx.lineTo(x(row.iter),y(value));}ctx.stroke();});if(id==="loss-chart"){canvas.onpointermove=event=>{const position=event.clientX-rect.left;const update=first+Math.max(0,Math.min(1,(position-pad.l)/w))*(last-first);const nearest=rows.reduce((a,b)=>Math.abs(b.iter-update)<Math.abs(a.iter-update)?b:a);const tip=$("chart-tip");tip.innerHTML=`更新 ${num(nearest.iter)} · epoch ${num(nearest.epoch)}<br>${keys.map((key,i)=>`<span style="color:${colors[i]}">●</span> ${e(key.startsWith("kd/")?key:key.split("/").at(-1))}: ${num(nearest[key],4)}`).join("<br>")}`;tip.hidden=false;tip.style.left=`${Math.max(0,Math.min(width-190,position+10))}px`;tip.style.top="30px";};canvas.onpointerleave=()=>{$("chart-tip").hidden=true;};}}
@@ -397,6 +486,9 @@ document.addEventListener("change",event=>{if(event.target.id==="curve-range"){S
 document.addEventListener("toggle",event=>{if(event.target.id==="config-detail")S.configOpen=event.target.open;},true);
 $("search").addEventListener("input",event=>{S.query=event.target.value;renderNav();if(S.id==="legacy-results")renderLegacyCatalog();});$("refresh").addEventListener("click",refresh);$("pause").addEventListener("click",()=>{S.paused=!S.paused;syncLabel();if(!S.paused)refresh();});
 $("history-toggle").addEventListener("click",()=>{showAllHistory=!showAllHistory;renderNav();});
+$("comparison-index").addEventListener("change",event=>{
+    comparisonSections.get(event.target.value)?.node.scrollIntoView({block:"start"});
+});
 window.addEventListener("resize",()=>{if(S.panel==="monitor")drawCharts();});
 window.addEventListener("hashchange",()=>{
     const [id,panel]=route();

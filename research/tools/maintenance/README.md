@@ -4,9 +4,9 @@
 
 [返回工具入口](../README.md)
 
-- [add_historical_baseline_release.py](../../ARTIFACTS.md#workflow-local-artifacts)
+- [add_historical_baseline_release.py](add_historical_baseline_release.py)
 - [build_paired_gopro_split.py](build_paired_gopro_split.py) · 重建 5254 对 GoPro 母片分组划分
-- [build_paired_4787_viewer.py](../../ARTIFACTS.md#workflow-local-artifacts) · 核对当前 4,787 / 445 / 608 双端清单及图像，生成本地浏览索引
+- [build_paired_4787_viewer.py](build_paired_4787_viewer.py) · 核对当前 4,787 / 445 / 608 双端清单及图像，生成本地浏览索引
 - [review_sparse_uxo_pairs.py](review_sparse_uxo_pairs.py) · 按发布映射抽取稀疏录音候选，生成目视审核图
 - [survey_sparse_uxo_spans.py](survey_sparse_uxo_spans.py) · 展开配对时间轴并在复核窗口内补帧
 - [topup_uxo_recording_pairs.py](topup_uxo_recording_pairs.py) · 从发布源补齐每条录音的可用帧，生成双端审核图和增补清单
@@ -20,10 +20,10 @@
 - [deploy_sonar_2655_kd_mechanisms.py](deploy_sonar_2655_kd_mechanisms.py) · 部署与收集 objectness、分类及融合教师机制对照
 - [deploy_sonar_recording_holdout.py](deploy_sonar_recording_holdout.py) · 冻结 `110049` 开发留出、查询队列与收集结果
 - [build_coverage_first_uxo_pairs.py](build_coverage_first_uxo_pairs.py) · 用审核过的补帧和密集录音等距样本构建、验收 3,893 对版
-- [prepare_github_research_release.py](../../ARTIFACTS.md#workflow-local-artifacts)
-- [resolve_workspace_path.py](../../ARTIFACTS.md#workflow-local-artifacts)
-- [verify_workflow.py](../../ARTIFACTS.md#workflow-local-artifacts)
+- [prepare_github_research_release.py](prepare_github_research_release.py)
+- [resolve_workspace_path.py](resolve_workspace_path.py)
+- [verify_workflow.py](verify_workflow.py)
 
-- [verify_research_navigation.py](../../ARTIFACTS.md#workflow-local-artifacts) 检查文献与复现入口的本地链接和目录覆盖。从工作区根目录运行。
+- [verify_research_navigation.py](verify_research_navigation.py) 检查文献与复现入口的本地链接和目录覆盖。从工作区根目录运行。
 - [deploy_camera_sampling_comparisons_5090.py](deploy_camera_sampling_comparisons_5090.py) 和 [collect_camera_sampling_5090.py](collect_camera_sampling_5090.py) 部署、检查及回收 5090 固定预算相机采样实验。
 - [build_equal_recording_pairs.py](build_equal_recording_pairs.py) 从冻结的 UXO 双端清单构建、验收录音等量配对版。

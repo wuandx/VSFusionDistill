@@ -1,0 +1,27 @@
+{
+  "arm": "finetune",
+  "seed": 0,
+  "epochs": 50,
+  "steps": 13000,
+  "batch": 8,
+  "optimizer": "SGD",
+  "start_lr": 0.00125,
+  "end_lr": 6.25e-05,
+  "momentum": 0.9,
+  "weight_decay": 0.0005,
+  "weight_decay_exemptions": {
+    "bias_decay_mult": 0.0,
+    "norm_decay_mult": 0.0
+  },
+  "nesterov": true,
+  "clip_grad": {
+    "error_if_nonfinite": true,
+    "max_norm": 35,
+    "norm_type": 2
+  },
+  "score": 0.01,
+  "nms": 0.65,
+  "max_dets": 100,
+  "config_sha256": "5a816788555b1db53f3bceb6f2014b098288f210a0889cfba7fb32cf82122c5c",
+  "backbone_checkpoint_sha256": null
+}

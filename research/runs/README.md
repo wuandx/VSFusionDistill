@@ -2,6 +2,10 @@
 
 | 目录 | 用途 |
 |---|---|
+| [da-cmold-phase25](da-cmold-phase25/README.md) | DA-CMOLD 阶段 2.5（seed 0）：全冻结 `B1-eq` + `DQE-v2` + `BoundedGlobalFiLM`（剪除 `TADF`），`M-Full-FiLM` 全谱/OOD 全面第一（`d0 66.62% / AP75 79.56% / dinf 66.13% / 56.8 FPS`） |
+| [da-cmold-phase2](da-cmold-phase2/README.md) | DA-CMOLD 阶段 2（seed 0）：升级版 Z-score 路径 A 三配比对照（`B1-eq 66.13%`）、`T-Clear` / 2×2 归因学生与 3 档域外压力测试 |
+| [da-cmold-phase1](da-cmold-phase1/README.md) | DA-CMOLD 阶段 1：6:2:2 同卡 `Bcam-deg`、`B0`、公平 `F-Rule` 与 `F-Learn-L2 / F-Learn-Full` 动态融合 7 档实测 |
+| [da-cmold-phase0](da-cmold-phase0/README.md) | DA-CMOLD 阶段 0：6:2:2 相机教师过拟合/配方审计（P0-1）与 Val885 7 档物理浊度非深度学习规则调度基线（P0-3） |
 | [sonar-teacher-cmold-2655](sonar-teacher-cmold-2655/README.md) | Train2655 / Val885 的 T/A/B/C、组合及机制对照，冻结 Test885 和 `110049` 录音留出 |
 | [camera-teacher-train2655-val885](camera-teacher-train2655-val885/README.md) | 6:2:2 版相机教师，Train2655 / Val885，50 轮完成 |
 | [cmold-topk-4787](cmold-topk-4787/README.md) | Train4787 / Val445，同卡纯声呐与 CMOLD 多候选蒸馏 |
@@ -22,4 +26,4 @@
 | [cmhd50_camera_test518](../ARTIFACTS.md#workflow-local-artifacts) | 50 轮教师对当前 518 张的既有评价 |
 | [compact_test518](../ARTIFACTS.md#workflow-local-artifacts) | 200 轮基线对同一 518 张的既有评价 |
 
-[旧运行与审核产物](../ARTIFACTS.md#workflow-local-artifacts) 保留原名称、结果、失败/停止状态、配置、权重身份与日志。各数字的协议边界见 [结果登记](../experiment/results.md)；旧结果不能改名套用新数据划分。整理未执行训练、推理或新测评。
+[旧运行与审核产物](../ARTIFACTS.md#workflow-local-artifacts) 保留原名称、结果、失败/停止状态、配置、权重身份与日志。各数字的协议边界见 [结果登记](../experiment/results-2026-12-09.md)；旧结果不能改名套用新数据划分。整理未执行训练、推理或新测评。

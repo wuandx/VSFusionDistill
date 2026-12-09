@@ -1,0 +1,62 @@
+{
+  "start": {
+    "mAP": 0.47450962608987707,
+    "AP50": 0.9212074791139131,
+    "AP75": 0.3892451019177837,
+    "per_class": {
+      "100lbs_aircraft_bomb": {
+        "AP50": 0.9341507694950762,
+        "AP75": 0.31839539196805666
+      },
+      "mortar_shell": {
+        "AP50": 0.9524975831912404,
+        "AP75": 0.41465337278195563
+      },
+      "incindiary_grenade": {
+        "AP50": 0.8769740846554226,
+        "AP75": 0.4346865410033389
+      }
+    },
+    "predictions": 1738
+  },
+  "final": {
+    "mAP": 0.41917370800426534,
+    "AP50": 0.8022913902196512,
+    "AP75": 0.35923529234351625,
+    "per_class": {
+      "100lbs_aircraft_bomb": {
+        "AP50": 0.8499331965565725,
+        "AP75": 0.36963099204234295
+      },
+      "mortar_shell": {
+        "AP50": 0.7570910602105683,
+        "AP75": 0.23465193478888438
+      },
+      "incindiary_grenade": {
+        "AP50": 0.7998499138918127,
+        "AP75": 0.4734229501993213
+      }
+    },
+    "predictions": 1135
+  },
+  "delta_points": {
+    "AP50": -11.891608889426186,
+    "AP75": -3.0009809574267465,
+    "mAP": -5.533591808561172
+  },
+  "train_images": 2074,
+  "val_images": 725,
+  "updates": 10350,
+  "epochs": 40,
+  "seed": 0,
+  "gpu": "NVIDIA GeForce RTX 5090 D v2",
+  "labels_sha256": "e33babc5529e82e78824527a68584a42345d0caba55b87d9548cb0bb59476a2d",
+  "initialization_sha256": "8e3718fe9e6f45271cb0c6fd5747a2fdf74ba554a2ef53fda84ee43d9f29cfa8",
+  "start_weight_sha256": "e31cf24ead1eeca4b5a8266b8f2910ab6c50c3b577c3ab59d1b84aa5875e7b71",
+  "raw_sha256": "a967b9e33f80e8a3c57c0c460136c2fb9e6acd8f626e3dfa543d66b077cfa7a9",
+  "predictions_sha256": "d365ad3bf6231dc9d2c5b62f238da5d07f2858898cb320c897136bec10ccd130",
+  "start_predictions_sha256": "c7395912a673d7f47f85eea0ca95fe58c5b7368865dc0738eb9d1aa12ee4baa8",
+  "val_sha256": "9c9e0dad6d1dc3ed1a776cee98e46560d98f223d5ba1f5f4a33f1ab7e694b1b7",
+  "exact_weight_load": true,
+  "empty_initial_optimizer": true
+}

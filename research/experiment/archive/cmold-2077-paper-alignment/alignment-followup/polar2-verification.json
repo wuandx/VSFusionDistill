@@ -1,0 +1,39 @@
+{
+  "dataset": "/home/ty/workspace/data/cmold-2077-polar2",
+  "render": {
+    "counts": {
+      "train": 2077,
+      "val": 725
+    },
+    "smoke": false,
+    "pixels_per_metre": 1000,
+    "official_geometries_verified": 141,
+    "files": {
+      "sonar-train-hashes.json": "9bf8296b2b9b50fc7f6c6da23ada91be0ffe2c359703ac980af2d4075195cbe0",
+      "sonar-train.coco.json": "4e76e2ef57160fe65001ebf9adce2d236de89eb2e512a9ad82a90bb1ca8dcb28",
+      "sonar-val-hashes.json": "56a5cafe2dc9387b0d695cf393150c6ecdd703b19a7c8ca568b5b0a2d84852d5",
+      "sonar-val.coco.json": "2a5ae2b7e517f714c624203559c3f9f22d29bd5924685b83df70162951db9008"
+    },
+    "input_sha256": "17d7a1eab89585b73b9723b643dd0f42d03c611d9c373d920ab0d46958c40b56"
+  },
+  "conversion": {
+    "train": {
+      "samples": 2077,
+      "loader_sha256": "b53e4c166fc788c2c56d9249cd39329869f66ab7d461bb9b2703627be5cae031",
+      "polar2_box_area_groups": {
+        "large": 2077
+      }
+    },
+    "val": {
+      "samples": 725,
+      "loader_sha256": "689a8691c68c81a82a7fd62e4ce2fdcb5699c8180e07abe94e9a244f609bb91a",
+      "polar2_box_area_groups": {
+        "large": 725
+      }
+    }
+  },
+  "loader_smoke": {
+    "train": 2077,
+    "val": 725
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "observed": "2026-12-05T22:31:28+08:00",
+  "host": "5090 D v2 · WSL",
+  "task": "Core420PairedA1654",
+  "run_dir": "/root/wzl/sonar-core420-paired-a/board",
+  "train": 1654,
+  "val": 725,
+  "epochs": 50,
+  "steps": 207,
+  "updates": 10350,
+  "seed": 0,
+  "inputs_sha256": "f08de4766a8dee282a56492d260965b3f241f1d760565fa8070a9cc268860827",
+  "protocol_sha256": "59c9fa853ad3b6d438a9b0e77612d4d6334aa55d413d1bb17824b2d950af605f",
+  "input_archive_sha256": "fad65c8db2d0cfa7f2710a2dc5450793fd512eabdd455a1c19bcf6ade657a152",
+  "core210_initial_sha256": "34266e53ba1d59c304f99c77fbe784811bb97039000e77a2c354d429a8d8016e",
+  "core210_order_epoch1_sha256": "9729a6215a9cc5b3478144eae0c481509baedef04f7c9de597f6382d0520c374",
+  "public_launch_verified": {
+    "core210": {
+      "id": "sonar_a_core210",
+      "state": "training",
+      "host": "workstation.example.invalid · WSL",
+      "progress": {
+        "epoch": 9,
+        "in_epoch": 40,
+        "steps_per_epoch": 207,
+        "epochs": 50,
+        "current": 1696,
+        "total": 10350,
+        "percent": 16.38647342995169,
+        "eta_seconds": 1343.2924971723558,
+        "seconds_per_iter": 0.15522215127944947
+      },
+      "record_count": 41,
+      "timing": {
+        "started_at": 1796480707.0,
+        "ended_at": null,
+        "start_source": "training_started_at",
+        "session": "20261205_222514",
+        "last_log_at": 1796481063.5089195
+      }
+    },
+    "core420": {
+      "id": "sonar_a_core420",
+      "state": "queued",
+      "host": "workstation.example.invalid · WSL",
+      "progress": {
+        "epoch": null,
+        "in_epoch": null,
+        "steps_per_epoch": 207,
+        "epochs": 50,
+        "current": null,
+        "total": 10350,
+        "percent": null,
+        "eta_seconds": null,
+        "seconds_per_iter": null
+      },
+      "record_count": 0,
+      "timing": {
+        "started_at": null,
+        "ended_at": null,
+        "start_source": null,
+        "session": null,
+        "last_log_at": null
+      }
+    }
+  },
+  "browser_verified": true,
+  "deployment_retries": [
+    "Relay upload timed out after transfer; workstation bytes passed SHA-256.",
+    "The Windows command line limit required passing the inner command through stdin.",
+    "The task needed the established workstation principal to resolve."
+  ]
+}

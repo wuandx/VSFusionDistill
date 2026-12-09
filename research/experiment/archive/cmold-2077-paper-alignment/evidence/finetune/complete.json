@@ -1,0 +1,35 @@
+{
+  "arm": "finetune",
+  "seed": 0,
+  "weights": "/root/wzl/cmold-2077-paper-alignment/finetune/attempt-01/raw.pth",
+  "raw_sha256": "3655648ffc6ed4a9258e008e12f6c15f57ac7790d5cd16fbe03050298efac30e",
+  "config": "/root/wzl/cmold-2077-paper-alignment/finetune/attempt-01/config.py",
+  "config_sha256": "5a816788555b1db53f3bceb6f2014b098288f210a0889cfba7fb32cf82122c5c",
+  "updates": 13000,
+  "epochs": 50,
+  "teacher_sha256": null,
+  "order_sha256": "ab6aed9652dce3751045d6d8f32e978727afbe1c123664c2be945681d4921a22",
+  "initial": {
+    "state_sha256": "f7d155ba6698e436a38a9ff2e42ea1eade185f5d2187af02f1e863c0eb1a5ad6",
+    "source_sha256": "79c059f9a1ad4bf2129ef7108a6d9ba301b6283bd1bc7fdf39dbd6992eb5802c",
+    "keys": 462,
+    "optimizer_states": 0
+  },
+  "inputs_sha256": "17d7a1eab89585b73b9723b643dd0f42d03c611d9c373d920ab0d46958c40b56",
+  "predictions_sha256": "f4d875f873e1210e1232b30b787796f1fc957e5966d7c49e6a9baa8bdb1bcc51",
+  "scores": {
+    "mAP": 0.1833114726254587,
+    "AP50": 0.5433879628670738,
+    "AP75": 0.03624998091017359,
+    "APsmall": -1.0,
+    "APmedium": 0.11648671733033242,
+    "APlarge": 0.28882280701275387,
+    "AR1": 0.3053992779289222,
+    "AR10": 0.3066389473504098,
+    "AR100": 0.3066389473504098,
+    "ARsmall": -1.0,
+    "ARmedium": 0.28035812812285194,
+    "ARlarge": 0.3334182708356515
+  },
+  "run_sha256": "85d2c7bb828989707f00b7383900767968373e93f2e3681ff1e02dda71e8f38d"
+}

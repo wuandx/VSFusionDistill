@@ -1,0 +1,2565 @@
+{
+  "protocol_sha256": "02aa4018ab7ac26bbd5256d44f055e1921a9345f6136c17b04a01341a34a90fe",
+  "parent_annotations_sha256": "0ca1f9941714229a2b60fcfc2415114ce9f17b5bc9e506a7f8e0ad14c9bfdb5f",
+  "class_evidence": "Agent 对配对 RGB 逐张作答，再与冻结相机类别和录音核对",
+  "box_evidence": "Agent 对声呐局部原图及叠框逐张作答",
+  "reviewed": 85,
+  "recordings": 10,
+  "box_counts": {
+    "uncertain": 29,
+    "covers_main_echo": 54,
+    "clipped": 2
+  },
+  "rows": [
+    {
+      "review_id": "Q01",
+      "sample": "2023-09-21_103140_0263",
+      "recording": "2023-09-21_103140",
+      "sonar_path": "images/sonar/train/2023-09-21_103140_0263.png",
+      "camera_path": "images/camera/train/2023-09-21_103140_0263.jpg",
+      "sonar_sha256": "e0b56628debbaa08b6979ccea85305dfda510afbb49ed76964ff6c7e3b6982a0",
+      "camera_sha256": "67a41b2ea3b7839af00c1afc9e934646304ff192bd1674e3254d13131aeb73cf",
+      "sonar_box": [
+        16.627979278564453,
+        168.326171875,
+        58.22160720825195,
+        121.06494140625
+      ],
+      "camera_box": [
+        309,
+        63,
+        74,
+        188
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.8612631559371948,
+      "over_threshold": 2,
+      "legacy_box_iou": 0.6933494702768488,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "框外分叉长线与疑似支架相连，目标端部和支架边界难分"
+    },
+    {
+      "review_id": "Q02",
+      "sample": "2023-09-21_103140_0270",
+      "recording": "2023-09-21_103140",
+      "sonar_path": "images/sonar/train/2023-09-21_103140_0270.png",
+      "camera_path": "images/camera/train/2023-09-21_103140_0270.jpg",
+      "sonar_sha256": "87bdf6c08541897a48e2f589e0b51a257310ff1c47c3b9fcfd4a40bc942176c2",
+      "camera_sha256": "6f0ff1de97cef22ac415dbd21ec9288581be21162ce34ccc1729abe9809546d2",
+      "sonar_box": [
+        16.88526725769043,
+        169.90748596191406,
+        55.538774490356445,
+        111.32460021972656
+      ],
+      "camera_box": [
+        307,
+        69,
+        74,
+        188
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.8642286062240601,
+      "over_threshold": 2,
+      "legacy_box_iou": 0.6575921909969985,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "框外分叉长线与疑似支架相连，目标端部和支架边界难分"
+    },
+    {
+      "review_id": "Q03",
+      "sample": "2023-09-21_103728_0138",
+      "recording": "2023-09-21_103728",
+      "sonar_path": "images/sonar/train/2023-09-21_103728_0138.png",
+      "camera_path": "images/camera/train/2023-09-21_103728_0138.jpg",
+      "sonar_sha256": "a334584217225bd72ad752ed59a7f8b6bb99d672b897f5f9d5f5c18126022740",
+      "camera_sha256": "c101a7e6ce8355d5a4c114f26745e76158df8765e83ee5067986c2e780c173f7",
+      "sonar_box": [
+        37.211463928222656,
+        256.8912353515625,
+        37.45946502685547,
+        68.50521850585938
+      ],
+      "camera_box": [
+        258,
+        177,
+        113,
+        112
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.702200174331665,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.43907574989625403,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "强斜回波上端接近框边，邻近弱散射点是否属于主体难判"
+    },
+    {
+      "review_id": "Q04",
+      "sample": "2023-09-21_103728_0154",
+      "recording": "2023-09-21_103728",
+      "sonar_path": "images/sonar/train/2023-09-21_103728_0154.png",
+      "camera_path": "images/camera/train/2023-09-21_103728_0154.jpg",
+      "sonar_sha256": "df442bbeb2c6f962af45a480022cf4e017b4ddf2e17f6dd67f08e0935db18861",
+      "camera_sha256": "fa1190588feb37c5817245e9fcdbf6f2448f6d76e76b9b6911eb7f9e9f15c1af",
+      "sonar_box": [
+        40.153236389160156,
+        251.73446655273438,
+        42.815895080566406,
+        70.15621948242188
+      ],
+      "camera_box": [
+        254,
+        180,
+        121,
+        108
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.8676134943962097,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.5506218548513813,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "强斜回波上端接近框边，邻近弱散射点是否属于主体难判"
+    },
+    {
+      "review_id": "Q05",
+      "sample": "2023-09-21_103728_0170",
+      "recording": "2023-09-21_103728",
+      "sonar_path": "images/sonar/train/2023-09-21_103728_0170.png",
+      "camera_path": "images/camera/train/2023-09-21_103728_0170.jpg",
+      "sonar_sha256": "a7c9daa662925d7b6b019fbbae6945f6eb843f11d9df95c5cee61479a033b2c7",
+      "camera_sha256": "e02bda3c1837b243178b7a03ad2439e30bdab2c750b16fd213ba3216c2e6a177",
+      "sonar_box": [
+        35.69646072387695,
+        252.7164764404297,
+        42.98043441772461,
+        71.73518371582031
+      ],
+      "camera_box": [
+        253,
+        182,
+        126,
+        107
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9116572737693787,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.5031897641761297,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "强斜回波上端接近框边，邻近弱散射点是否属于主体难判"
+    },
+    {
+      "review_id": "Q06",
+      "sample": "2023-09-21_103728_0176",
+      "recording": "2023-09-21_103728",
+      "sonar_path": "images/sonar/train/2023-09-21_103728_0176.png",
+      "camera_path": "images/camera/train/2023-09-21_103728_0176.jpg",
+      "sonar_sha256": "f77fbeb0c669753476bd11eb99e99042255c2eb868c773b15d5159a4a8c556ab",
+      "camera_sha256": "2fe4bb288d51916c0e0a0cd29b4a1037660b64d1ecefe71e454884925bcec228",
+      "sonar_box": [
+        39.656246185302734,
+        246.40699768066406,
+        43.76701736450195,
+        72.58244323730469
+      ],
+      "camera_box": [
+        252,
+        185,
+        128,
+        103
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.8715511560440063,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.615835763896627,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "强斜回波上端接近框边，邻近弱散射点是否属于主体难判"
+    },
+    {
+      "review_id": "Q07",
+      "sample": "2023-09-21_103728_0187",
+      "recording": "2023-09-21_103728",
+      "sonar_path": "images/sonar/train/2023-09-21_103728_0187.png",
+      "camera_path": "images/camera/train/2023-09-21_103728_0187.jpg",
+      "sonar_sha256": "cb262304846648198b7c3fc10471ee36e5ea228ebd2c2e85ceb7acb2c444d484",
+      "camera_sha256": "dc786086997ddd208001acd2eaad857109cf937ed44fe116967039af08f60423",
+      "sonar_box": [
+        39.951663970947266,
+        247.6707763671875,
+        51.28641891479492,
+        70.9117431640625
+      ],
+      "camera_box": [
+        249,
+        187,
+        136,
+        104
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.946010172367096,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.5985264567945046,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "强斜回波上端接近框边，邻近弱散射点是否属于主体难判"
+    },
+    {
+      "review_id": "Q08",
+      "sample": "2023-09-21_103728_0201",
+      "recording": "2023-09-21_103728",
+      "sonar_path": "images/sonar/train/2023-09-21_103728_0201.png",
+      "camera_path": "images/camera/train/2023-09-21_103728_0201.jpg",
+      "sonar_sha256": "276b11ea4e2b8873793f736f1d13fd26b4e89473b783668ce4d1548395d0555a",
+      "camera_sha256": "e7a4a87e1248c311387e0f1e8d6798f3fb2ae9695e3002967f9bccfa07e55c7c",
+      "sonar_box": [
+        27.954849243164062,
+        249.27545166015625,
+        55.842559814453125,
+        77.68081665039062
+      ],
+      "camera_box": [
+        246,
+        188,
+        140,
+        103
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9213067889213562,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.4502818671938568,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "强斜回波上端接近框边，邻近弱散射点是否属于主体难判"
+    },
+    {
+      "review_id": "Q09",
+      "sample": "2023-09-21_103728_0205",
+      "recording": "2023-09-21_103728",
+      "sonar_path": "images/sonar/train/2023-09-21_103728_0205.png",
+      "camera_path": "images/camera/train/2023-09-21_103728_0205.jpg",
+      "sonar_sha256": "bb9a57471256643450e28d64f2d9b5e6374931c9f6bd2bee0d494ceb7003810a",
+      "camera_sha256": "46f7f27982475d76ae3c94f770a4758da2c5c8f28ede537bc6c40a8da32e5dd8",
+      "sonar_box": [
+        31.357860565185547,
+        248.01698303222656,
+        51.17470169067383,
+        73.39677429199219
+      ],
+      "camera_box": [
+        246,
+        192,
+        138,
+        98
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9449146389961243,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.5317484398280815,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q10",
+      "sample": "2023-09-21_103728_0212",
+      "recording": "2023-09-21_103728",
+      "sonar_path": "images/sonar/train/2023-09-21_103728_0212.png",
+      "camera_path": "images/camera/train/2023-09-21_103728_0212.jpg",
+      "sonar_sha256": "8c9491566efde614960d39d221f199f428d7ca8b8827b702676144571ee08a96",
+      "camera_sha256": "98d36a28d7a83dadbd0ed16df8f06e1e85ff05407bf6d2c00af7b70f449ff50d",
+      "sonar_box": [
+        33.69350814819336,
+        244.31082153320312,
+        53.59054183959961,
+        69.685302734375
+      ],
+      "camera_box": [
+        244,
+        192,
+        142,
+        98
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9385225772857666,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.6872779782726468,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q11",
+      "sample": "2023-09-21_103728_0219",
+      "recording": "2023-09-21_103728",
+      "sonar_path": "images/sonar/train/2023-09-21_103728_0219.png",
+      "camera_path": "images/camera/train/2023-09-21_103728_0219.jpg",
+      "sonar_sha256": "817cdfcd9259a22df2fcab95818a5977ee2df8ab54c647d76fa2fe6bfa8b5a43",
+      "camera_sha256": "d16826257329f19cb8be074c9454cb1755dc41c50d6d9d4f9dd0d752bbdbabe8",
+      "sonar_box": [
+        30.14896583557129,
+        249.71072387695312,
+        60.061506271362305,
+        65.95333862304688
+      ],
+      "camera_box": [
+        241,
+        193,
+        145,
+        98
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9518157839775085,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.5781717397547167,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q12",
+      "sample": "2023-09-21_103728_0226",
+      "recording": "2023-09-21_103728",
+      "sonar_path": "images/sonar/train/2023-09-21_103728_0226.png",
+      "camera_path": "images/camera/train/2023-09-21_103728_0226.jpg",
+      "sonar_sha256": "bc168aa1cf28f5b05c188fe61d540d53ad95eef62884f841c1ea5cc57a4495ad",
+      "camera_sha256": "96874696a98af1aef05a59005a06422ad88acdd8897150a5336d93900ecbf37f",
+      "sonar_box": [
+        27.921903610229492,
+        248.4785614013672,
+        61.10501289367676,
+        69.08052062988281
+      ],
+      "camera_box": [
+        239,
+        194,
+        145,
+        96
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9331896901130676,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.48471468042907423,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q13",
+      "sample": "2023-09-21_103728_0233",
+      "recording": "2023-09-21_103728",
+      "sonar_path": "images/sonar/train/2023-09-21_103728_0233.png",
+      "camera_path": "images/camera/train/2023-09-21_103728_0233.jpg",
+      "sonar_sha256": "44824c13ea40b80d90db9c8d07f8622f6b3f452e0f55dd24ef9f3eee3f680929",
+      "camera_sha256": "be0e8eecfe124f9da433d35a8125737a1637452bac662075f347fa78f69392cb",
+      "sonar_box": [
+        29.44659423828125,
+        247.2897186279297,
+        61.0089111328125,
+        66.39222717285156
+      ],
+      "camera_box": [
+        239,
+        198,
+        146,
+        96
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9400417804718018,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.6187452396223756,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q14",
+      "sample": "2023-09-21_103728_0241",
+      "recording": "2023-09-21_103728",
+      "sonar_path": "images/sonar/train/2023-09-21_103728_0241.png",
+      "camera_path": "images/camera/train/2023-09-21_103728_0241.jpg",
+      "sonar_sha256": "4fb726c93885e2cf2995f7e5072155f102c9dcf010a3c1942139939657846539",
+      "camera_sha256": "79c6f73dcfc6a1adb9044b0bd588f4095f9f6b7e7e8484fd1e1dbe6b6d2ad46d",
+      "sonar_box": [
+        27.536983489990234,
+        252.7137908935547,
+        62.89641189575195,
+        57.84620666503906
+      ],
+      "camera_box": [
+        234,
+        197,
+        150,
+        97
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9258162379264832,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.4516845351048805,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q15",
+      "sample": "2023-09-21_103728_0249",
+      "recording": "2023-09-21_103728",
+      "sonar_path": "images/sonar/train/2023-09-21_103728_0249.png",
+      "camera_path": "images/camera/train/2023-09-21_103728_0249.jpg",
+      "sonar_sha256": "3505c3b2eda894885761798b433b15dafe1a0cc3a649dd1bac347d00f161c27d",
+      "camera_sha256": "f84c88d44858d25062c3ea1cd05f977b1cc3eb6bce26d0b39697bde1f00cd9eb",
+      "sonar_box": [
+        28.154409408569336,
+        247.2364501953125,
+        64.67775917053223,
+        63.657440185546875
+      ],
+      "camera_box": [
+        231,
+        201,
+        152,
+        89
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9388524293899536,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.5348665947814203,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q16",
+      "sample": "2023-09-21_103728_0257",
+      "recording": "2023-09-21_103728",
+      "sonar_path": "images/sonar/train/2023-09-21_103728_0257.png",
+      "camera_path": "images/camera/train/2023-09-21_103728_0257.jpg",
+      "sonar_sha256": "2c45a4a662d50a09f8382542f24ea331e4dbecc535d2f2fe46060c130b3334dd",
+      "camera_sha256": "371da6afa703a2b1bde85235cf6c4857e0eb6d919c9c8261432f3224c22f3741",
+      "sonar_box": [
+        27.758258819580078,
+        249.45974731445312,
+        66.96576309204102,
+        58.014984130859375
+      ],
+      "camera_box": [
+        226,
+        200,
+        158,
+        91
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9495707154273987,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.6020015739679837,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q17",
+      "sample": "2023-09-21_103728_0264",
+      "recording": "2023-09-21_103728",
+      "sonar_path": "images/sonar/train/2023-09-21_103728_0264.png",
+      "camera_path": "images/camera/train/2023-09-21_103728_0264.jpg",
+      "sonar_sha256": "909f2aaaa8924884eb6f87538aea1682a26f903b8af82f64fea33f3f7c14a623",
+      "camera_sha256": "a3e72dc37ce2d60484762c81163f68a004f30f14bc1cedf4a9fffa0f003aaaac",
+      "sonar_box": [
+        25.868595123291016,
+        250.7532958984375,
+        68.8492317199707,
+        59.587493896484375
+      ],
+      "camera_box": [
+        228,
+        202,
+        155,
+        88
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9344035983085632,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.5945729995014012,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q18",
+      "sample": "2023-09-21_103728_0271",
+      "recording": "2023-09-21_103728",
+      "sonar_path": "images/sonar/train/2023-09-21_103728_0271.png",
+      "camera_path": "images/camera/train/2023-09-21_103728_0271.jpg",
+      "sonar_sha256": "ed685c9a473eb0332dc249c56f0ffca24c8f116a83a56b0875cb6099ed3667ab",
+      "camera_sha256": "30a3d4e01be8acff618761e35f2b7c94a89d41aa7ee17c15b35e763eee5ffdfa",
+      "sonar_box": [
+        32.00769805908203,
+        247.9841766357422,
+        62.29584503173828,
+        56.83134460449219
+      ],
+      "camera_box": [
+        225,
+        203,
+        157,
+        88
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9523754715919495,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.5944364200507888,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q19",
+      "sample": "2023-09-21_103728_0279",
+      "recording": "2023-09-21_103728",
+      "sonar_path": "images/sonar/train/2023-09-21_103728_0279.png",
+      "camera_path": "images/camera/train/2023-09-21_103728_0279.jpg",
+      "sonar_sha256": "638b2fd17a2f37c4ecd4fbceb248deff7d457df12dbe90d61b1832710d2ef44c",
+      "camera_sha256": "0c2b44519a3edbbd28333ef7617d666b0b76e7a21b06bd93e0f8269d60b14053",
+      "sonar_box": [
+        28.02204704284668,
+        251.0643310546875,
+        68.50714302062988,
+        52.94696044921875
+      ],
+      "camera_box": [
+        218,
+        206,
+        159,
+        85
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9079544544219971,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.48288706556346955,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q20",
+      "sample": "2023-09-21_103728_0287",
+      "recording": "2023-09-21_103728",
+      "sonar_path": "images/sonar/train/2023-09-21_103728_0287.png",
+      "camera_path": "images/camera/train/2023-09-21_103728_0287.jpg",
+      "sonar_sha256": "bbddb1a0b7f405cfd2bb93fa0b87be4cd2e5b5a075b3d59922be78da33811a08",
+      "camera_sha256": "7887206093839a33417a8d1be82fb91fc4d1fba32d81a7615d67e025aad51870",
+      "sonar_box": [
+        32.55020523071289,
+        248.13522338867188,
+        62.94363021850586,
+        49.3455810546875
+      ],
+      "camera_box": [
+        216,
+        209,
+        164,
+        83
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.8369892835617065,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.5610402365496788,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q21",
+      "sample": "2023-09-21_103728_0294",
+      "recording": "2023-09-21_103728",
+      "sonar_path": "images/sonar/train/2023-09-21_103728_0294.png",
+      "camera_path": "images/camera/train/2023-09-21_103728_0294.jpg",
+      "sonar_sha256": "26195eec11b7951329229c92a13843eef3cc640b9f3a2d9d1baa3e384fe85635",
+      "camera_sha256": "3dce61cfacc4682788c1f012af50e0992fb1498d8c93fb5c714268fd8836c900",
+      "sonar_box": [
+        25.22299575805664,
+        248.28643798828125,
+        76.06770706176758,
+        51.5933837890625
+      ],
+      "camera_box": [
+        221,
+        209,
+        160,
+        82
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9213269948959351,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.4893311800353962,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q22",
+      "sample": "2023-09-21_103728_0302",
+      "recording": "2023-09-21_103728",
+      "sonar_path": "images/sonar/train/2023-09-21_103728_0302.png",
+      "camera_path": "images/camera/train/2023-09-21_103728_0302.jpg",
+      "sonar_sha256": "62240e811376c3b313a361783bae9ae2f89dd3b0028100d7cbcfdbb6c6bf789c",
+      "camera_sha256": "f46491a42cfa6cc8472d6331694ced20310d44022f30053a1ed25138dfbe1d43",
+      "sonar_box": [
+        29.917367935180664,
+        251.59710693359375,
+        68.43271446228027,
+        49.669158935546875
+      ],
+      "camera_box": [
+        218,
+        210,
+        164,
+        81
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.8537212610244751,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.4317841171634956,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q23",
+      "sample": "2023-09-21_103728_0361",
+      "recording": "2023-09-21_103728",
+      "sonar_path": "images/sonar/train/2023-09-21_103728_0361.png",
+      "camera_path": "images/camera/train/2023-09-21_103728_0361.jpg",
+      "sonar_sha256": "1c069da56da1d5a9766c71d3314c358869f5d86dbb613b9e6c5dae7856773aa7",
+      "camera_sha256": "4b36f985a0d56ca5829a14930f2601e0a384afc30b19472dea45723892f71230",
+      "sonar_box": [
+        26.863590240478516,
+        256.06414794921875,
+        67.76247787475586,
+        42.30914306640625
+      ],
+      "camera_box": [
+        208,
+        223,
+        175,
+        61
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.5795618295669556,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.29786919426552466,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "clipped",
+      "box_evidence": "连续强回波沿框的上沿向右延伸，右端主体超过右边界"
+    },
+    {
+      "review_id": "Q24",
+      "sample": "2023-09-21_103927_0137",
+      "recording": "2023-09-21_103927",
+      "sonar_path": "images/sonar/train/2023-09-21_103927_0137.png",
+      "camera_path": "images/camera/train/2023-09-21_103927_0137.jpg",
+      "sonar_sha256": "f39a96a1b2800891d3447e7fd5f390256a6adee19498e6ec4ce9b17d54dbfbcc",
+      "camera_sha256": "8d9cf4e18b2e8f0fe697030955dda7866e4cbc139e4949697fa7365e15950e94",
+      "sonar_box": [
+        43.18402862548828,
+        259.9272766113281,
+        41.45457458496094,
+        62.456298828125
+      ],
+      "camera_box": [
+        240,
+        173,
+        116,
+        116
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.844649612903595,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.47786082949194986,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "强斜回波上端接近框边，邻近弱散射点是否属于主体难判"
+    },
+    {
+      "review_id": "Q25",
+      "sample": "2023-09-21_103927_0138",
+      "recording": "2023-09-21_103927",
+      "sonar_path": "images/sonar/train/2023-09-21_103927_0138.png",
+      "camera_path": "images/camera/train/2023-09-21_103927_0138.jpg",
+      "sonar_sha256": "0a201909f887981ec62c6a92f3bf7d7b8f72e0fdc4131086194d0747555100bb",
+      "camera_sha256": "06e64083cfc83484d84c5b402c6d4838522926327cf251338cce26dcab33248b",
+      "sonar_box": [
+        42.47044372558594,
+        254.39202880859375,
+        42.52598571777344,
+        66.09246826171875
+      ],
+      "camera_box": [
+        242,
+        173,
+        115,
+        117
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.8456792235374451,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.5605047303928735,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q26",
+      "sample": "2023-09-21_103927_0141",
+      "recording": "2023-09-21_103927",
+      "sonar_path": "images/sonar/train/2023-09-21_103927_0141.png",
+      "camera_path": "images/camera/train/2023-09-21_103927_0141.jpg",
+      "sonar_sha256": "74a0c0ac0d14e3458b82c6fa682da96639d635761648277a44b92eef193286d5",
+      "camera_sha256": "9927e207356e28c1ef74fe8d24c09cec07f2ca930831c33c7a366e7e03690370",
+      "sonar_box": [
+        40.68751525878906,
+        262.18389892578125,
+        44.26294708251953,
+        70.8868408203125
+      ],
+      "camera_box": [
+        242,
+        176,
+        118,
+        115
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9222646355628967,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.5241188471501008,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "强斜回波上端接近框边，邻近弱散射点是否属于主体难判"
+    },
+    {
+      "review_id": "Q27",
+      "sample": "2023-09-21_103927_0156",
+      "recording": "2023-09-21_103927",
+      "sonar_path": "images/sonar/train/2023-09-21_103927_0156.png",
+      "camera_path": "images/camera/train/2023-09-21_103927_0156.jpg",
+      "sonar_sha256": "d0064b885ec62b297e50e6fbcf38cbfd913a68d7bb43e5c8e12b211801dcd6ee",
+      "camera_sha256": "f4e4d617f2dd262d0f49a14a003e9f7dec82940db854091354a2af89064248a9",
+      "sonar_box": [
+        41.65228271484375,
+        258.0408020019531,
+        42.940704345703125,
+        73.11199951171875
+      ],
+      "camera_box": [
+        239,
+        179,
+        127,
+        111
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9084627032279968,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.4556273694398073,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "强斜回波上端接近框边，邻近弱散射点是否属于主体难判"
+    },
+    {
+      "review_id": "Q28",
+      "sample": "2023-09-21_103927_0164",
+      "recording": "2023-09-21_103927",
+      "sonar_path": "images/sonar/train/2023-09-21_103927_0164.png",
+      "camera_path": "images/camera/train/2023-09-21_103927_0164.jpg",
+      "sonar_sha256": "7837e35758a3b601eae5eacdec05c4865aa15159fa9310685b4821e91c378a94",
+      "camera_sha256": "e43c3674afac558e166f6864b9579ec3daba2e9a2e1571954a99bafe31bafec2",
+      "sonar_box": [
+        46.632476806640625,
+        248.4571075439453,
+        48.78900146484375,
+        65.90309143066406
+      ],
+      "camera_box": [
+        239,
+        178,
+        125,
+        112
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.846010148525238,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.7210918631041708,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q29",
+      "sample": "2023-09-21_103927_0172",
+      "recording": "2023-09-21_103927",
+      "sonar_path": "images/sonar/train/2023-09-21_103927_0172.png",
+      "camera_path": "images/camera/train/2023-09-21_103927_0172.jpg",
+      "sonar_sha256": "cbd6107a3ebc8a74bca0850b60e4f9c7343e3a2c5ff0aae0b9889820cea01c2e",
+      "camera_sha256": "c7607262efb31feed486a59111184164e0e258cf80b365175b61029bd9f327cb",
+      "sonar_box": [
+        46.37818145751953,
+        249.58790588378906,
+        49.694427490234375,
+        64.52760314941406
+      ],
+      "camera_box": [
+        236,
+        181,
+        131,
+        109
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.8290851712226868,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.6797245490343977,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "强斜回波上端接近框边，邻近弱散射点是否属于主体难判"
+    },
+    {
+      "review_id": "Q30",
+      "sample": "2023-09-21_103927_0176",
+      "recording": "2023-09-21_103927",
+      "sonar_path": "images/sonar/train/2023-09-21_103927_0176.png",
+      "camera_path": "images/camera/train/2023-09-21_103927_0176.jpg",
+      "sonar_sha256": "5bf7741950c6523cb7a439a18eb745081c2d45c9b714308956c5b451b573f100",
+      "camera_sha256": "4b009aab88164263303ead6135a871240131c12669520b2601c5e2962ebe7c7f",
+      "sonar_box": [
+        44.86043930053711,
+        248.5535888671875,
+        52.465267181396484,
+        72.27206420898438
+      ],
+      "camera_box": [
+        234,
+        179,
+        134,
+        115
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.8821744918823242,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.5297653714306358,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q31",
+      "sample": "2023-09-21_103927_0195",
+      "recording": "2023-09-21_103927",
+      "sonar_path": "images/sonar/train/2023-09-21_103927_0195.png",
+      "camera_path": "images/camera/train/2023-09-21_103927_0195.jpg",
+      "sonar_sha256": "0cc9c88944b356fc521fe6144cd5247c54dd3c367931b686bd5e5b650cd92ea7",
+      "camera_sha256": "4918bc09a3bea611d3464e2e9b6baee2dd84df17c1d9e258c5d1c3c1a96ead4d",
+      "sonar_box": [
+        42.19574737548828,
+        247.90869140625,
+        54.19544219970703,
+        68.82125854492188
+      ],
+      "camera_box": [
+        233,
+        184,
+        135,
+        106
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9224773049354553,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.6192751455396456,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q32",
+      "sample": "2023-09-21_103927_0199",
+      "recording": "2023-09-21_103927",
+      "sonar_path": "images/sonar/train/2023-09-21_103927_0199.png",
+      "camera_path": "images/camera/train/2023-09-21_103927_0199.jpg",
+      "sonar_sha256": "be7474582be9b143a8ad0a429d2d36168bf0788e269f12a8ed61e4eff762cc9f",
+      "camera_sha256": "31b0a0f786d0bc38d89d2f83e11ed30232e7306c6d26f46488d05a601bc11922",
+      "sonar_box": [
+        41.696434020996094,
+        243.49591064453125,
+        55.10527801513672,
+        69.9501953125
+      ],
+      "camera_box": [
+        233,
+        182,
+        136,
+        111
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.913655698299408,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.7105007280149948,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q33",
+      "sample": "2023-09-21_103927_0207",
+      "recording": "2023-09-21_103927",
+      "sonar_path": "images/sonar/train/2023-09-21_103927_0207.png",
+      "camera_path": "images/camera/train/2023-09-21_103927_0207.jpg",
+      "sonar_sha256": "95b0293d0afe82f0ea5f8f6119fffd05a78ea9e4699502cc9a17da456113efbb",
+      "camera_sha256": "f9498f62495c7281bf77246a8f7dba2d0e0ad0b8bf6869d49aafd9b164de4e84",
+      "sonar_box": [
+        39.55306625366211,
+        247.8317413330078,
+        56.71174240112305,
+        66.66114807128906
+      ],
+      "camera_box": [
+        232,
+        186,
+        140,
+        106
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9310085773468018,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.7291536746006837,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q34",
+      "sample": "2023-09-21_103927_0219",
+      "recording": "2023-09-21_103927",
+      "sonar_path": "images/sonar/train/2023-09-21_103927_0219.png",
+      "camera_path": "images/camera/train/2023-09-21_103927_0219.jpg",
+      "sonar_sha256": "3f311bebcbaedca3f0bb06087c6994040bef813b06024aca5b532508394e064a",
+      "camera_sha256": "359146a82c2513b4d2de06f36ed1cc3f9622c27386a8666f729d88e7e8f9ccf5",
+      "sonar_box": [
+        38.7533073425293,
+        246.19032287597656,
+        60.33597183227539,
+        67.36650085449219
+      ],
+      "camera_box": [
+        231,
+        189,
+        141,
+        105
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9354303479194641,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.7036296397783564,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q35",
+      "sample": "2023-09-21_103927_0227",
+      "recording": "2023-09-21_103927",
+      "sonar_path": "images/sonar/train/2023-09-21_103927_0227.png",
+      "camera_path": "images/camera/train/2023-09-21_103927_0227.jpg",
+      "sonar_sha256": "b510a3ca3917edfdc55ed0938775a6deac85d13d4bbee6bc3f2ff89c6440d2d3",
+      "camera_sha256": "060e1c74734e63c543e726e23acc5355da32546c2eccd2586d73ae1d989226ff",
+      "sonar_box": [
+        39.99940872192383,
+        249.05447387695312,
+        60.78926467895508,
+        66.16064453125
+      ],
+      "camera_box": [
+        230,
+        192,
+        152,
+        101
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9372364282608032,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.7043667915559755,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q36",
+      "sample": "2023-09-21_103927_0234",
+      "recording": "2023-09-21_103927",
+      "sonar_path": "images/sonar/train/2023-09-21_103927_0234.png",
+      "camera_path": "images/camera/train/2023-09-21_103927_0234.jpg",
+      "sonar_sha256": "990e87f4b44cbb43da6c2f50e7b0068420a23720c86321397fa39e608e624648",
+      "camera_sha256": "60de6fec29948ae6f465b65025da59d58c792fca257de2db36e7c87317fad6d4",
+      "sonar_box": [
+        36.952857971191406,
+        251.04351806640625,
+        62.267250061035156,
+        60.63934326171875
+      ],
+      "camera_box": [
+        229,
+        194,
+        152,
+        97
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9477506279945374,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.48287936447132607,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q37",
+      "sample": "2023-09-21_103927_0246",
+      "recording": "2023-09-21_103927",
+      "sonar_path": "images/sonar/train/2023-09-21_103927_0246.png",
+      "camera_path": "images/camera/train/2023-09-21_103927_0246.jpg",
+      "sonar_sha256": "40a1b5fb77157d507038b4b9fc5657066168b845b25d8b3b3398dd656080b666",
+      "camera_sha256": "d3904f4ff8df9a3b08aa6cf3ba57e3dd0bf105f3f462fe86159aed1925578cad",
+      "sonar_box": [
+        31.243330001831055,
+        249.41064453125,
+        68.40100288391113,
+        62.5889892578125
+      ],
+      "camera_box": [
+        228,
+        197,
+        153,
+        94
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9438424110412598,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.5202502132019609,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q38",
+      "sample": "2023-09-21_103927_0253",
+      "recording": "2023-09-21_103927",
+      "sonar_path": "images/sonar/train/2023-09-21_103927_0253.png",
+      "camera_path": "images/camera/train/2023-09-21_103927_0253.jpg",
+      "sonar_sha256": "b0da57537859b0db8f173e9faf0bdfbaef1aaa71847a8e15530b5ea1f4914882",
+      "camera_sha256": "339bd966408f2fcb9d50fc1527ae2f3a37b82b1e51eebcbb8d5aaac6526bd5e5",
+      "sonar_box": [
+        36.70700454711914,
+        249.14112854003906,
+        64.95978927612305,
+        62.88948059082031
+      ],
+      "camera_box": [
+        228,
+        195,
+        154,
+        97
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9331899285316467,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.6204806671631736,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q39",
+      "sample": "2023-09-21_103927_0262",
+      "recording": "2023-09-21_103927",
+      "sonar_path": "images/sonar/train/2023-09-21_103927_0262.png",
+      "camera_path": "images/camera/train/2023-09-21_103927_0262.jpg",
+      "sonar_sha256": "45ccf3cf9a00b95af642883c6db64e4f31be783772c67c173c727f10d83d4955",
+      "camera_sha256": "eceee5ba012279945852bbd663e44fcaa915f5613fdac779b09194cbb289687b",
+      "sonar_box": [
+        31.580245971679688,
+        252.94407653808594,
+        71.4033203125,
+        53.51206970214844
+      ],
+      "camera_box": [
+        229,
+        198,
+        158,
+        94
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9481172561645508,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.5268183619008638,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q40",
+      "sample": "2023-09-21_103927_0270",
+      "recording": "2023-09-21_103927",
+      "sonar_path": "images/sonar/train/2023-09-21_103927_0270.png",
+      "camera_path": "images/camera/train/2023-09-21_103927_0270.jpg",
+      "sonar_sha256": "00d689cdae48b931377db83b1d81b856681c89af609f4180a195b703b33931a0",
+      "camera_sha256": "f86fcff7afe2b85eb8327a6386ffe64d480cf1c56a2e62041d776ea7f0037e1d",
+      "sonar_box": [
+        35.15184783935547,
+        249.66339111328125,
+        69.47100067138672,
+        53.852447509765625
+      ],
+      "camera_box": [
+        227,
+        202,
+        160,
+        91
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9502108097076416,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.675030377939661,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q41",
+      "sample": "2023-09-21_103927_0278",
+      "recording": "2023-09-21_103927",
+      "sonar_path": "images/sonar/train/2023-09-21_103927_0278.png",
+      "camera_path": "images/camera/train/2023-09-21_103927_0278.jpg",
+      "sonar_sha256": "09a792857825c879b8cbb1c53ea9c5e9bc5f94ae4fdb5eff00be8bc35dbf8f35",
+      "camera_sha256": "f2aa5adea09d03a7fc0bcc35a238e9504d65d3ce43f2a95c8fbd662988247a32",
+      "sonar_box": [
+        29.638574600219727,
+        252.71878051757812,
+        73.77017784118652,
+        52.0081787109375
+      ],
+      "camera_box": [
+        227,
+        202,
+        164,
+        89
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.9525571465492249,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.45391664143305877,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "弱的连续回波靠近上沿，末端与颗粒状散射相接"
+    },
+    {
+      "review_id": "Q42",
+      "sample": "2023-09-21_103927_0289",
+      "recording": "2023-09-21_103927",
+      "sonar_path": "images/sonar/train/2023-09-21_103927_0289.png",
+      "camera_path": "images/camera/train/2023-09-21_103927_0289.jpg",
+      "sonar_sha256": "40eaae4d416f150d1bf0dc20b1cb1ee29cef9fbb6411a7534368507f45b9b220",
+      "camera_sha256": "c6e08a105fef7045422cc569702a4c5fc552eb5822a016de5da5f68b9328e0a5",
+      "sonar_box": [
+        33.37871170043945,
+        251.6938018798828,
+        70.71197128295898,
+        48.72837829589844
+      ],
+      "camera_box": [
+        224,
+        207,
+        168,
+        84
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.8303086161613464,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.44836194247211336,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "弱的连续回波靠近上沿，末端与颗粒状散射相接"
+    },
+    {
+      "review_id": "Q43",
+      "sample": "2023-09-21_103927_0297",
+      "recording": "2023-09-21_103927",
+      "sonar_path": "images/sonar/train/2023-09-21_103927_0297.png",
+      "camera_path": "images/camera/train/2023-09-21_103927_0297.jpg",
+      "sonar_sha256": "21380d7c4adcf64e83813ce2487ea3179694ef5a03936c797adbe8668df22087",
+      "camera_sha256": "c5a87c50210a398c595febe8e560661472c83a63416bee97a3ff3309bfbc39d1",
+      "sonar_box": [
+        32.29349899291992,
+        252.48487854003906,
+        70.46191787719727,
+        48.22084045410156
+      ],
+      "camera_box": [
+        224,
+        209,
+        168,
+        83
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.7803750038146973,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.4570162532305081,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "弱的连续回波靠近上沿，末端与颗粒状散射相接"
+    },
+    {
+      "review_id": "Q44",
+      "sample": "2023-09-21_104749_0104",
+      "recording": "2023-09-21_104749",
+      "sonar_path": "images/sonar/train/2023-09-21_104749_0104.png",
+      "camera_path": "images/camera/train/2023-09-21_104749_0104.jpg",
+      "sonar_sha256": "7a98f964d27f1d5b82ece1da3da85857492be86578ceb9a5584885b7db70df41",
+      "camera_sha256": "3e4eb87e7e5cf5db77be31ab811a085f7b7feec9b4313115e2d6d3d56104ea3c",
+      "sonar_box": [
+        38.03997039794922,
+        240.76048278808594,
+        50.66876220703125,
+        108.54798889160156
+      ],
+      "camera_box": [
+        285,
+        171,
+        102,
+        116
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.6283931732177734,
+      "over_threshold": 2,
+      "legacy_box_iou": 0.5580167117770325,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "框外上方有与主回波相接的高亮团，目标端部和装置回波难分"
+    },
+    {
+      "review_id": "Q45",
+      "sample": "2023-09-21_104749_0107",
+      "recording": "2023-09-21_104749",
+      "sonar_path": "images/sonar/train/2023-09-21_104749_0107.png",
+      "camera_path": "images/camera/train/2023-09-21_104749_0107.jpg",
+      "sonar_sha256": "3aa779c438dee46d99243f7bed5441090decf2bb82fef618fe3fc0fd1542da83",
+      "camera_sha256": "4131317007fc7503dfc5997279467a176955c6d44138fb0d90524f832b759a8c",
+      "sonar_box": [
+        37.32976150512695,
+        242.49412536621094,
+        45.531673431396484,
+        102.60832214355469
+      ],
+      "camera_box": [
+        284,
+        171,
+        101,
+        116
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.5815234184265137,
+      "over_threshold": 2,
+      "legacy_box_iou": 0.4972256020837417,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "框外上方有与主回波相接的高亮团，目标端部和装置回波难分"
+    },
+    {
+      "review_id": "Q46",
+      "sample": "2023-09-21_105017_0202",
+      "recording": "2023-09-21_105017",
+      "sonar_path": "images/sonar/train/2023-09-21_105017_0202.png",
+      "camera_path": "images/camera/train/2023-09-21_105017_0202.jpg",
+      "sonar_sha256": "ac3f5c3939e88dc335a24767ffefc891929cb2513dbbcd43426a9ba3cac63fda",
+      "camera_sha256": "0fe2f052bb15ecba4515c7ab1ad278f6654172e4ed2d90245f25f03997088a08",
+      "sonar_box": [
+        11.23314094543457,
+        231.8466033935547,
+        50.64583396911621,
+        80.62748718261719
+      ],
+      "camera_box": [
+        295,
+        123,
+        91,
+        146
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.7564587593078613,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.7480472035023952,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "框外分叉长线与疑似支架相连，目标端部和支架边界难分"
+    },
+    {
+      "review_id": "Q47",
+      "sample": "2023-09-21_105017_0209",
+      "recording": "2023-09-21_105017",
+      "sonar_path": "images/sonar/train/2023-09-21_105017_0209.png",
+      "camera_path": "images/camera/train/2023-09-21_105017_0209.jpg",
+      "sonar_sha256": "04675690eb4478d4ceca50f3879869b45b7fa0638f1ba367ee3ad6f1f11f0b82",
+      "camera_sha256": "1e598e99a2cd278c352e622841d8a62a606d0f9df99826332848f7588804cec0",
+      "sonar_box": [
+        12.703166961669922,
+        232.90997314453125,
+        42.380706787109375,
+        69.79135131835938
+      ],
+      "camera_box": [
+        296,
+        122,
+        90,
+        147
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.6888381242752075,
+      "over_threshold": 2,
+      "legacy_box_iou": 0.6596357708518127,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "框外分叉长线与疑似支架相连，目标端部和支架边界难分"
+    },
+    {
+      "review_id": "Q48",
+      "sample": "2023-09-21_105017_0216",
+      "recording": "2023-09-21_105017",
+      "sonar_path": "images/sonar/train/2023-09-21_105017_0216.png",
+      "camera_path": "images/camera/train/2023-09-21_105017_0216.jpg",
+      "sonar_sha256": "9635d6835cc41c7b27b422ac48ed518095be649890128257f02306354c26667a",
+      "camera_sha256": "fb99eda9f8b21486a4bd77981b4980813648502d961a271b8172d9ee27f23ee5",
+      "sonar_box": [
+        11.162684440612793,
+        231.63099670410156,
+        49.13010501861572,
+        78.15705871582031
+      ],
+      "camera_box": [
+        300,
+        117,
+        87,
+        150
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.8075342178344727,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.7390124299027196,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "框外分叉长线与疑似支架相连，目标端部和支架边界难分"
+    },
+    {
+      "review_id": "Q49",
+      "sample": "2023-09-21_105017_0226",
+      "recording": "2023-09-21_105017",
+      "sonar_path": "images/sonar/train/2023-09-21_105017_0226.png",
+      "camera_path": "images/camera/train/2023-09-21_105017_0226.jpg",
+      "sonar_sha256": "3303c817edf7cace9fef032ab9f053961618b2cfbb700851fea0e98bd81479b2",
+      "camera_sha256": "8497418fc8804b6d900a5bb58e62d4ca2e7b3ea50f5bcb5aeaa8a5ce232b68c5",
+      "sonar_box": [
+        11.007830619812012,
+        231.29136657714844,
+        51.24697971343994,
+        80.62843322753906
+      ],
+      "camera_box": [
+        298,
+        117,
+        88,
+        152
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.587409257888794,
+      "over_threshold": 2,
+      "legacy_box_iou": 0.7526666055241389,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "框外分叉长线与疑似支架相连，目标端部和支架边界难分"
+    },
+    {
+      "review_id": "Q50",
+      "sample": "2023-09-21_105017_0681",
+      "recording": "2023-09-21_105017",
+      "sonar_path": "images/sonar/train/2023-09-21_105017_0681.png",
+      "camera_path": "images/camera/train/2023-09-21_105017_0681.jpg",
+      "sonar_sha256": "03bfe867903f195d1a00fea201268aa3b8a9c3ccf36d44edbc6111a517fcbffa",
+      "camera_sha256": "aa52bb299f30e10c34351466f35eeb7c413cbf10ea9b1d304441cfb8680d9c7d",
+      "sonar_box": [
+        19.13567352294922,
+        229.18099975585938,
+        55.20533752441406,
+        124.23324584960938
+      ],
+      "camera_box": [
+        278,
+        128,
+        117,
+        83
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.8315336108207703,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.8504096094793877,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q51",
+      "sample": "2023-09-21_105017_0682",
+      "recording": "2023-09-21_105017",
+      "sonar_path": "images/sonar/train/2023-09-21_105017_0682.png",
+      "camera_path": "images/camera/train/2023-09-21_105017_0682.jpg",
+      "sonar_sha256": "2aa041eb9da1198117b09fb2ccdd67130471267f609f42000ad9a533edf89d4c",
+      "camera_sha256": "dd76a6b4192204666fb07a92e485852a1946730c32d3638004f216774c81237b",
+      "sonar_box": [
+        19.13043975830078,
+        230.85025024414062,
+        56.118614196777344,
+        124.96484375
+      ],
+      "camera_box": [
+        277,
+        129,
+        115,
+        84
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.7828195691108704,
+      "over_threshold": 2,
+      "legacy_box_iou": 0.8592343349917723,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q52",
+      "sample": "2023-09-21_105017_0685",
+      "recording": "2023-09-21_105017",
+      "sonar_path": "images/sonar/train/2023-09-21_105017_0685.png",
+      "camera_path": "images/camera/train/2023-09-21_105017_0685.jpg",
+      "sonar_sha256": "394ff12745b95a44aa125354f9b9cbb1a5676514fd18b798483f82c6082e3e58",
+      "camera_sha256": "b5ed7b282a97936b65ee9886369c4c1f9ccdd38e1d79d0d622e902e2fc2f3e20",
+      "sonar_box": [
+        19.859222412109375,
+        230.26866149902344,
+        55.443572998046875,
+        123.58415222167969
+      ],
+      "camera_box": [
+        276,
+        127,
+        120,
+        84
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.7762116193771362,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.870987589922559,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q53",
+      "sample": "2023-09-21_105017_0688",
+      "recording": "2023-09-21_105017",
+      "sonar_path": "images/sonar/train/2023-09-21_105017_0688.png",
+      "camera_path": "images/camera/train/2023-09-21_105017_0688.jpg",
+      "sonar_sha256": "0fd8e3571f4c86eda3ef46e45ff7670c30c4234a97f8d556de5fcd053ca6b6bf",
+      "camera_sha256": "d6e4d53f3b7942d00da79c3a177700adcf62054a12224ae1b8e95f167ec9274d",
+      "sonar_box": [
+        20.17106056213379,
+        231.1817169189453,
+        55.71117973327637,
+        126.66636657714844
+      ],
+      "camera_box": [
+        276,
+        128,
+        122,
+        80
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.8133983612060547,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.8363921117814636,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q54",
+      "sample": "2023-09-21_105017_0691",
+      "recording": "2023-09-21_105017",
+      "sonar_path": "images/sonar/train/2023-09-21_105017_0691.png",
+      "camera_path": "images/camera/train/2023-09-21_105017_0691.jpg",
+      "sonar_sha256": "7d0067f31a640b0b351813fad157b9ab65aa9515420c4199f355b333132c55ac",
+      "camera_sha256": "b310be175bc157eac172101be11fce447e7841c9064f3e6fe3758975f6227b42",
+      "sonar_box": [
+        20.698410034179688,
+        230.53880310058594,
+        56.33551788330078,
+        128.07872009277344
+      ],
+      "camera_box": [
+        274,
+        128,
+        125,
+        79
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.699479341506958,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.8493715730100466,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q55",
+      "sample": "2023-09-21_105017_0695",
+      "recording": "2023-09-21_105017",
+      "sonar_path": "images/sonar/train/2023-09-21_105017_0695.png",
+      "camera_path": "images/camera/train/2023-09-21_105017_0695.jpg",
+      "sonar_sha256": "d029c84992939c4239265db8223d1cdf8c5241f3b8f87a4062ad03e3c11afa78",
+      "camera_sha256": "40a0b5e7490756153b91add0a0e6ad7b6f1023f07356662e578668cb0fc74139",
+      "sonar_box": [
+        20.862268447875977,
+        229.5233154296875,
+        57.07287406921387,
+        128.51608276367188
+      ],
+      "camera_box": [
+        275,
+        130,
+        121,
+        74
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.6524508595466614,
+      "over_threshold": 2,
+      "legacy_box_iou": 0.8699419307663186,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q56",
+      "sample": "2023-09-21_105017_0698",
+      "recording": "2023-09-21_105017",
+      "sonar_path": "images/sonar/train/2023-09-21_105017_0698.png",
+      "camera_path": "images/camera/train/2023-09-21_105017_0698.jpg",
+      "sonar_sha256": "1c3e8f0f3d7d1403aae8f239745c7d6c6bb7b129463da2299e5d49a5b61fd512",
+      "camera_sha256": "b31cc37e9edc781999fd269e86ac0c44bfbce4ec81f866638272800820f3b804",
+      "sonar_box": [
+        21.01219367980957,
+        228.9039306640625,
+        56.0920467376709,
+        130.00653076171875
+      ],
+      "camera_box": [
+        276,
+        131,
+        121,
+        73
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.6490098237991333,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.852675143568284,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q57",
+      "sample": "2023-09-21_105017_0700",
+      "recording": "2023-09-21_105017",
+      "sonar_path": "images/sonar/train/2023-09-21_105017_0700.png",
+      "camera_path": "images/camera/train/2023-09-21_105017_0700.jpg",
+      "sonar_sha256": "dd1891133f6ebb77f7feb085d17d4d112467cd38f8a1707e99b7ec5f68c3c4f5",
+      "camera_sha256": "0d639959e65555c2c8dd4fd0bbd00a70d77e86116bae3b342c5987f12c6eb387",
+      "sonar_box": [
+        21.13237762451172,
+        230.44479370117188,
+        57.59955596923828,
+        129.0823974609375
+      ],
+      "camera_box": [
+        277,
+        132,
+        120,
+        75
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.5655612349510193,
+      "over_threshold": 2,
+      "legacy_box_iou": 0.8604082315984125,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q58",
+      "sample": "2023-09-21_105230_0777",
+      "recording": "2023-09-21_105230",
+      "sonar_path": "images/sonar/train/2023-09-21_105230_0777.png",
+      "camera_path": "images/camera/train/2023-09-21_105230_0777.jpg",
+      "sonar_sha256": "ed0ee295beee72a7165ec6a1cea76870ec81ad512f49bd5746d932d29fe90cb8",
+      "camera_sha256": "e2f48524424ccdc741af1e84310f797397a0ca112fd50ec89b7bad0da30d03e1",
+      "sonar_box": [
+        21.13840675354004,
+        233.43377685546875,
+        45.1251277923584,
+        62.068695068359375
+      ],
+      "camera_box": [
+        279,
+        202,
+        123,
+        54
+      ],
+      "predicted_category": 3,
+      "camera_category": 2,
+      "score": 0.5258902907371521,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.2324726837717109,
+      "reviewed_category": 2,
+      "category_evidence": "RGB 可见细长主体、缩窄尾杆及分叉尾翼，与该录音的 mortar_shell 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "微弱长线从框底向下延伸，与上段强回波相接，目标和装置归属难定"
+    },
+    {
+      "review_id": "Q59",
+      "sample": "2023-09-21_122855_0104",
+      "recording": "2023-09-21_122855",
+      "sonar_path": "images/sonar/train/2023-09-21_122855_0104.png",
+      "camera_path": "images/camera/train/2023-09-21_122855_0104.jpg",
+      "sonar_sha256": "96fd771fb6c8135b0660efd7d3d9c869dae5cb19c35d4756ecd46191e2aba76d",
+      "camera_sha256": "6ee8b3cd3b7e26813777dce90a106be3c2aa6155fc36f75d18ac673533f450c6",
+      "sonar_box": [
+        10.899537086486816,
+        171.2732391357422,
+        78.54959011077881,
+        159.11460876464844
+      ],
+      "camera_box": [
+        286,
+        153,
+        84,
+        113
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.8519585728645325,
+      "over_threshold": 2,
+      "legacy_box_iou": 0.7455633823313493,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q60",
+      "sample": "2023-09-21_122855_0125",
+      "recording": "2023-09-21_122855",
+      "sonar_path": "images/sonar/train/2023-09-21_122855_0125.png",
+      "camera_path": "images/camera/train/2023-09-21_122855_0125.jpg",
+      "sonar_sha256": "e49481908f7c89bee361625519bdb1720055ba1603f5ddfb100627cb2d6168cb",
+      "camera_sha256": "5750f943e18787fff489db426b9247aba759b70baeb6e0628f578db2c63f1b6b",
+      "sonar_box": [
+        12.276519775390625,
+        173.38232421875,
+        78.89212036132812,
+        156.78033447265625
+      ],
+      "camera_box": [
+        285,
+        153,
+        87,
+        112
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.7893086075782776,
+      "over_threshold": 2,
+      "legacy_box_iou": 0.7637570061249613,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q61",
+      "sample": "2023-09-21_122855_0133",
+      "recording": "2023-09-21_122855",
+      "sonar_path": "images/sonar/train/2023-09-21_122855_0133.png",
+      "camera_path": "images/camera/train/2023-09-21_122855_0133.jpg",
+      "sonar_sha256": "bdd72226c3dc4cf0edb54c6de9cb660e8c4c36c6ba77746a09edd57522dda7e1",
+      "camera_sha256": "8b83b98b206cc49e4a78c5e5b0450cb21f17fc44e3e16b2ad47be8fe6108abae",
+      "sonar_box": [
+        12.1041898727417,
+        174.72483825683594,
+        79.01304340362549,
+        155.1134490966797
+      ],
+      "camera_box": [
+        283,
+        154,
+        89,
+        111
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.7911510467529297,
+      "over_threshold": 2,
+      "legacy_box_iou": 0.7675892754392656,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q62",
+      "sample": "2023-09-21_122855_0165",
+      "recording": "2023-09-21_122855",
+      "sonar_path": "images/sonar/train/2023-09-21_122855_0165.png",
+      "camera_path": "images/camera/train/2023-09-21_122855_0165.jpg",
+      "sonar_sha256": "d15681fb235ff88adc6e480a4dbf8d9f9060569305f6654bd351bb5c09de9534",
+      "camera_sha256": "f404b5b7a98dbe0172c526ca5f4d4ea026176c3a193c8eeb910b246bbc6c21ff",
+      "sonar_box": [
+        11.82863998413086,
+        173.7566680908203,
+        76.42160415649414,
+        155.5961151123047
+      ],
+      "camera_box": [
+        283,
+        157,
+        97,
+        109
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.8128657937049866,
+      "over_threshold": 2,
+      "legacy_box_iou": 0.7100427692468407,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q63",
+      "sample": "2023-09-21_122855_0173",
+      "recording": "2023-09-21_122855",
+      "sonar_path": "images/sonar/train/2023-09-21_122855_0173.png",
+      "camera_path": "images/camera/train/2023-09-21_122855_0173.jpg",
+      "sonar_sha256": "3de1e2cbbf456d135d6aea4fc7daed00638d082b397fa0ffb153700036dfb437",
+      "camera_sha256": "f310c3c97e60c3d0c82b2118c9ef9eb6e1e70f6a5b0f487f91bb677cc37e719c",
+      "sonar_box": [
+        12.33573055267334,
+        174.77850341796875,
+        75.86965274810791,
+        152.29446411132812
+      ],
+      "camera_box": [
+        284,
+        158,
+        98,
+        109
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.759699821472168,
+      "over_threshold": 2,
+      "legacy_box_iou": 0.7721749895762579,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q64",
+      "sample": "2023-09-21_123500_0084",
+      "recording": "2023-09-21_123500",
+      "sonar_path": "images/sonar/train/2023-09-21_123500_0084.png",
+      "camera_path": "images/camera/train/2023-09-21_123500_0084.jpg",
+      "sonar_sha256": "f3a44bd2f7cc38de9bae036d3fe451f93fbdf2ccfd648d029969e93cde3ad003",
+      "camera_sha256": "911ec1444f5bad81e0748560f10ab6b1751420b065dd0f056e8e92ce7d060533",
+      "sonar_box": [
+        34.92951965332031,
+        238.3922576904297,
+        36.043060302734375,
+        69.55506896972656
+      ],
+      "camera_box": [
+        271,
+        158,
+        101,
+        109
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.7446045875549316,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.48584836147998123,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "框下方有弱窄尾和散点，是否属于目标端部难判"
+    },
+    {
+      "review_id": "Q65",
+      "sample": "2023-09-21_123500_0094",
+      "recording": "2023-09-21_123500",
+      "sonar_path": "images/sonar/train/2023-09-21_123500_0094.png",
+      "camera_path": "images/camera/train/2023-09-21_123500_0094.jpg",
+      "sonar_sha256": "e6013698cc7d2612fcb44442b1eead4901b21f637bc3ea7e018aaf3a4369179d",
+      "camera_sha256": "b90a16c52ee1f92bfe0b2ad24ea51c4891504d480f90efaa308baaa1426e1509",
+      "sonar_box": [
+        39.10999298095703,
+        238.7385711669922,
+        35.259483337402344,
+        68.48600769042969
+      ],
+      "camera_box": [
+        272,
+        160,
+        101,
+        108
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.6588802933692932,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.46662439555669843,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "框下方有弱窄尾和散点，是否属于目标端部难判"
+    },
+    {
+      "review_id": "Q66",
+      "sample": "2023-09-21_123500_0110",
+      "recording": "2023-09-21_123500",
+      "sonar_path": "images/sonar/train/2023-09-21_123500_0110.png",
+      "camera_path": "images/camera/train/2023-09-21_123500_0110.jpg",
+      "sonar_sha256": "19fc4a454bcaedfaba2ac57ea672ae305bcc1488e10d777ddb50e08e7dc4df66",
+      "camera_sha256": "8bde367748f0543fa7446e5fd51fca066d0153ad115f9b8bf4597948a493a0b9",
+      "sonar_box": [
+        40.37633514404297,
+        240.77734375,
+        34.733734130859375,
+        65.11798095703125
+      ],
+      "camera_box": [
+        272,
+        162,
+        106,
+        108
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.7303103804588318,
+      "over_threshold": 2,
+      "legacy_box_iou": 0.4238738076648964,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "框下方有弱窄尾和散点，是否属于目标端部难判"
+    },
+    {
+      "review_id": "Q67",
+      "sample": "2023-09-21_123500_0503",
+      "recording": "2023-09-21_123500",
+      "sonar_path": "images/sonar/train/2023-09-21_123500_0503.png",
+      "camera_path": "images/camera/train/2023-09-21_123500_0503.jpg",
+      "sonar_sha256": "53bf8ff30d1ec0fc710113aa05a70db6c40b83f4e56ad1b66f2d1997ee337ef8",
+      "camera_sha256": "b8914cc7886e1b763bf19ab677bb6fef6236a27920d198a07d8f859cb3477870",
+      "sonar_box": [
+        15.28003215789795,
+        235.40576171875,
+        102.77521228790283,
+        34.669586181640625
+      ],
+      "camera_box": [
+        249,
+        202,
+        153,
+        92
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.6967151165008545,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.5457279786229156,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q68",
+      "sample": "2023-09-21_123500_0509",
+      "recording": "2023-09-21_123500",
+      "sonar_path": "images/sonar/train/2023-09-21_123500_0509.png",
+      "camera_path": "images/camera/train/2023-09-21_123500_0509.jpg",
+      "sonar_sha256": "255adbc0a884f5eccadf3f36e6d64f54c3248a62eb601f961bad9359dfd44f70",
+      "camera_sha256": "9a50d88441303bc67b11ef6c349e069f8e23afb5f3d82dfe4c5f55d2e5bb42b2",
+      "sonar_box": [
+        26.62520408630371,
+        237.04611206054688,
+        91.72845649719238,
+        31.80462646484375
+      ],
+      "camera_box": [
+        250,
+        201,
+        152,
+        93
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.7154934406280518,
+      "over_threshold": 2,
+      "legacy_box_iou": 0.4647857346921876,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "弧形回波左端贴边并向下垂，短尾与背景难分"
+    },
+    {
+      "review_id": "Q69",
+      "sample": "2023-09-21_123500_0520",
+      "recording": "2023-09-21_123500",
+      "sonar_path": "images/sonar/train/2023-09-21_123500_0520.png",
+      "camera_path": "images/camera/train/2023-09-21_123500_0520.jpg",
+      "sonar_sha256": "22521f9fad094d4d4e55ab49a195777ce3a5a1a66a0b6b96bce6c07a714a7ced",
+      "camera_sha256": "7f6f3a8d0f518409e5fa766786f143f5ddaf82fb20058f3ccae71f50dc43235f",
+      "sonar_box": [
+        29.72187614440918,
+        235.99574279785156,
+        85.35454750061035,
+        33.35636901855469
+      ],
+      "camera_box": [
+        251,
+        199,
+        150,
+        96
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.7537803649902344,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.4637397294050985,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "弧形回波左端贴边并向下垂，短尾与背景难分"
+    },
+    {
+      "review_id": "Q70",
+      "sample": "2023-09-21_123500_0528",
+      "recording": "2023-09-21_123500",
+      "sonar_path": "images/sonar/train/2023-09-21_123500_0528.png",
+      "camera_path": "images/camera/train/2023-09-21_123500_0528.jpg",
+      "sonar_sha256": "bbf0605ed7e6d6aaca3ca089fd8b767a37519682a18d0d66a9a471fd56cde689",
+      "camera_sha256": "e899125201cec3a5069f958c5d484163a9cac118f4cad5e44ee0c26e0596658b",
+      "sonar_box": [
+        14.645880699157715,
+        236.44297790527344,
+        106.993088722229,
+        32.76121520996094
+      ],
+      "camera_box": [
+        251,
+        198,
+        149,
+        97
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.6913338899612427,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.53030014572168,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q71",
+      "sample": "2023-09-21_123500_0535",
+      "recording": "2023-09-21_123500",
+      "sonar_path": "images/sonar/train/2023-09-21_123500_0535.png",
+      "camera_path": "images/camera/train/2023-09-21_123500_0535.jpg",
+      "sonar_sha256": "407ece53ff5c9fca8a3218759f87035dfe02826d6c646bcb82fe7e9857d3e453",
+      "camera_sha256": "e13425b5ed6702139f0d463a0ff2f0eced35a17515f0872708cbea46e434b209",
+      "sonar_box": [
+        11.709541320800781,
+        236.57699584960938,
+        108.60936737060547,
+        33.695281982421875
+      ],
+      "camera_box": [
+        251,
+        197,
+        147,
+        97
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.6174977421760559,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.5414037752465024,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q72",
+      "sample": "2023-09-21_123500_0546",
+      "recording": "2023-09-21_123500",
+      "sonar_path": "images/sonar/train/2023-09-21_123500_0546.png",
+      "camera_path": "images/camera/train/2023-09-21_123500_0546.jpg",
+      "sonar_sha256": "72544fbf96219023c770251945fa2ae53e798330587cebb76fd1cf29167ade82",
+      "camera_sha256": "300aac38d898747c7ccea1558e7d70f8ab9abdb61e85609340d348b8210a2ab2",
+      "sonar_box": [
+        13.591486930847168,
+        236.4353790283203,
+        107.18848133087158,
+        33.82575988769531
+      ],
+      "camera_box": [
+        252,
+        194,
+        146,
+        101
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.6952686309814453,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.5144926582561279,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q73",
+      "sample": "2023-09-21_123500_0552",
+      "recording": "2023-09-21_123500",
+      "sonar_path": "images/sonar/train/2023-09-21_123500_0552.png",
+      "camera_path": "images/camera/train/2023-09-21_123500_0552.jpg",
+      "sonar_sha256": "548152f0a701f312db6a59f16b57618f17f5640ce801dea7147a9b50db60eb27",
+      "camera_sha256": "8f63069fb494ee32730b5fc4789fc9a1741f69c398a27dc844ade0956260630c",
+      "sonar_box": [
+        13.232400894165039,
+        236.5799560546875,
+        107.87999534606934,
+        34.3043212890625
+      ],
+      "camera_box": [
+        254,
+        193,
+        146,
+        102
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.6954476237297058,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.7345002019593084,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q74",
+      "sample": "2023-09-21_123500_0564",
+      "recording": "2023-09-21_123500",
+      "sonar_path": "images/sonar/train/2023-09-21_123500_0564.png",
+      "camera_path": "images/camera/train/2023-09-21_123500_0564.jpg",
+      "sonar_sha256": "d5e5ee3dfbfa6975a953911248b621edcf872f19768000c001dd43a39b610f1c",
+      "camera_sha256": "2dfcc0e3568fb88c08048e410ca928fd2e8fd64ec540a840b292f15934fb89b6",
+      "sonar_box": [
+        14.101656913757324,
+        235.92630004882812,
+        104.11242389678955,
+        37.962738037109375
+      ],
+      "camera_box": [
+        257,
+        191,
+        143,
+        104
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.6047967672348022,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.6059874275865514,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q75",
+      "sample": "2023-09-21_123500_0575",
+      "recording": "2023-09-21_123500",
+      "sonar_path": "images/sonar/train/2023-09-21_123500_0575.png",
+      "camera_path": "images/camera/train/2023-09-21_123500_0575.jpg",
+      "sonar_sha256": "bd2fa80af917363c441cb4ca64d35d456ce82efc38f076efe74cc5569ee8d1f4",
+      "camera_sha256": "93191565b4db6410da409c9431ef331a472a90ef3ee80aa7a01d7b2a98b07cf7",
+      "sonar_box": [
+        8.418693542480469,
+        235.58203125,
+        109.18851470947266,
+        47.4786376953125
+      ],
+      "camera_box": [
+        259,
+        189,
+        140,
+        107
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.6255085468292236,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.6757119759189509,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q76",
+      "sample": "2023-09-21_123500_0583",
+      "recording": "2023-09-21_123500",
+      "sonar_path": "images/sonar/train/2023-09-21_123500_0583.png",
+      "camera_path": "images/camera/train/2023-09-21_123500_0583.jpg",
+      "sonar_sha256": "53d1d33c0cc2a6a168bba7a0a847ef9b778dff757158cbb2eacd1e3892676a30",
+      "camera_sha256": "6526ecdff25223c9ba7dc969f135fcb14a4a4943b5801a1f560586a11c113654",
+      "sonar_box": [
+        13.473339080810547,
+        235.0321502685547,
+        103.54721450805664,
+        39.55189514160156
+      ],
+      "camera_box": [
+        261,
+        188,
+        138,
+        108
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.6123791337013245,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.6183434264773677,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q77",
+      "sample": "2023-09-21_124440_0371",
+      "recording": "2023-09-21_124440",
+      "sonar_path": "images/sonar/train/2023-09-21_124440_0371.png",
+      "camera_path": "images/camera/train/2023-09-21_124440_0371.png",
+      "sonar_sha256": "bba41cedcea706528cc73a82c511a26e7e80f7d274311acf9d7c04386eb62574",
+      "camera_sha256": "b0ed0495ceefa9265f4a4c6a334f3345fa46c16a0c5af8252320e603a0730daf",
+      "sonar_box": [
+        18.18495750427246,
+        235.18946838378906,
+        36.42330360412598,
+        48.63026428222656
+      ],
+      "camera_box": [
+        344,
+        151,
+        44,
+        132
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.5007429122924805,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.8292171952596308,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q78",
+      "sample": "2023-09-21_124440_0396",
+      "recording": "2023-09-21_124440",
+      "sonar_path": "images/sonar/train/2023-09-21_124440_0396.png",
+      "camera_path": "images/camera/train/2023-09-21_124440_0396.jpg",
+      "sonar_sha256": "76f0adea9e5f245d2c3e6b2ba36b401fbd67a46c87ebba8df4c5224a28933f44",
+      "camera_sha256": "3e2057fb097f8245c0b7e9e1ad5332b19dd4f412e5dcdb2fae1b5b49ffa9fa55",
+      "sonar_box": [
+        18.14128875732422,
+        234.2777862548828,
+        36.69588851928711,
+        48.41273498535156
+      ],
+      "camera_box": [
+        347,
+        154,
+        43,
+        132
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.519129753112793,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.8594815316575964,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q79",
+      "sample": "2023-09-21_124440_0403",
+      "recording": "2023-09-21_124440",
+      "sonar_path": "images/sonar/train/2023-09-21_124440_0403.png",
+      "camera_path": "images/camera/train/2023-09-21_124440_0403.jpg",
+      "sonar_sha256": "e5322df816493eb7fe6856d0434b658a454db76f6a98e08001f7edf0b7af1256",
+      "camera_sha256": "e1830426ab1821bc1b63ce854eb49b0d0ab8a82b1558fb82599fdf167501b48e",
+      "sonar_box": [
+        18.084001541137695,
+        234.137939453125,
+        37.330251693725586,
+        48.5560302734375
+      ],
+      "camera_box": [
+        345,
+        158,
+        44,
+        129
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.5259555578231812,
+      "over_threshold": 2,
+      "legacy_box_iou": 0.9047908868601382,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q80",
+      "sample": "2023-09-21_124440_0449",
+      "recording": "2023-09-21_124440",
+      "sonar_path": "images/sonar/train/2023-09-21_124440_0449.png",
+      "camera_path": "images/camera/train/2023-09-21_124440_0449.png",
+      "sonar_sha256": "72904e5982910b91a005b61de9ff584c92c5278cd34d2a6f46ff4da0ef340914",
+      "camera_sha256": "b683b8327c92ef2c274f23adb3d0e495072271db3adf458edf6516a28a7f7b7e",
+      "sonar_box": [
+        20.98137855529785,
+        236.82737731933594,
+        30.512441635131836,
+        46.00627136230469
+      ],
+      "camera_box": [
+        341,
+        162,
+        51,
+        130
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.5227861404418945,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.7243362589227859,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q81",
+      "sample": "2023-09-21_124440_0463",
+      "recording": "2023-09-21_124440",
+      "sonar_path": "images/sonar/train/2023-09-21_124440_0463.png",
+      "camera_path": "images/camera/train/2023-09-21_124440_0463.png",
+      "sonar_sha256": "2fd5600c2c155af299014d7e9c751418df24bec3a8a88110ef92bcd9fb30cef3",
+      "camera_sha256": "b95a7d0881269f54a9e08654469e85e4e414cfb7157454a64c2291987490d0eb",
+      "sonar_box": [
+        19.60440444946289,
+        237.1129608154297,
+        31.59304428100586,
+        46.62913513183594
+      ],
+      "camera_box": [
+        337,
+        162,
+        56,
+        131
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.6527303457260132,
+      "over_threshold": 2,
+      "legacy_box_iou": 0.7221354563750484,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "框底紧贴低亮回波，底部细亮点是否连续难判"
+    },
+    {
+      "review_id": "Q82",
+      "sample": "2023-09-21_124440_0481",
+      "recording": "2023-09-21_124440",
+      "sonar_path": "images/sonar/train/2023-09-21_124440_0481.png",
+      "camera_path": "images/camera/train/2023-09-21_124440_0481.jpg",
+      "sonar_sha256": "d3a98293c44d21d16603acefdd777bb058697d8ddcd432a1cc91a5535d6d7664",
+      "camera_sha256": "9f89f244f326f108a85e5573bf1bf53e1997816a6c5b6d08ab55e1bf5f5ad26e",
+      "sonar_box": [
+        20.06987953186035,
+        237.88771057128906,
+        30.345685958862305,
+        43.32441711425781
+      ],
+      "camera_box": [
+        334,
+        164,
+        59,
+        130
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.7226294279098511,
+      "over_threshold": 2,
+      "legacy_box_iou": 0.7020585392926779,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q83",
+      "sample": "2023-09-21_124440_0512",
+      "recording": "2023-09-21_124440",
+      "sonar_path": "images/sonar/train/2023-09-21_124440_0512.png",
+      "camera_path": "images/camera/train/2023-09-21_124440_0512.png",
+      "sonar_sha256": "378aa0a7df2c4982816eba1d78db8c13a46cca010d9558f33765f1e74d98e276",
+      "camera_sha256": "de35cf837126f359d8a17f0dc5943cc2627d38619f968d634b268dcd0a55fec3",
+      "sonar_box": [
+        19.18243408203125,
+        237.42828369140625,
+        30.930423736572266,
+        46.228851318359375
+      ],
+      "camera_box": [
+        329,
+        178,
+        65,
+        118
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.6829513311386108,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.7893717558828403,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "uncertain",
+      "box_evidence": "框底紧贴低亮回波，底部细亮点是否连续难判"
+    },
+    {
+      "review_id": "Q84",
+      "sample": "2023-09-21_124440_0519",
+      "recording": "2023-09-21_124440",
+      "sonar_path": "images/sonar/train/2023-09-21_124440_0519.png",
+      "camera_path": "images/camera/train/2023-09-21_124440_0519.png",
+      "sonar_sha256": "9c38e4e5a92aca3289f7c22218c3826df0975fb4edd309a9cdb771530aee5e60",
+      "camera_sha256": "5fcea69704b3845e9e543f4d12c06ddd8eecab57012f7f76ebf4809107ef91d5",
+      "sonar_box": [
+        19.186933517456055,
+        238.3411407470703,
+        30.132719039916992,
+        42.90657043457031
+      ],
+      "camera_box": [
+        328,
+        181,
+        65,
+        114
+      ],
+      "predicted_category": 2,
+      "camera_category": 3,
+      "score": 0.7345128059387207,
+      "over_threshold": 2,
+      "legacy_box_iou": 0.6896434542575868,
+      "reviewed_category": 3,
+      "category_evidence": "RGB 可见短粗筒状主体及开口、无分叉尾翼，与该录音的 incindiary_grenade 一致",
+      "box_decision": "covers_main_echo",
+      "box_evidence": "伪框主体覆盖可辨识的主要连续回波，未见需要整框移动的明显偏移"
+    },
+    {
+      "review_id": "Q85",
+      "sample": "2023-09-21_160551_0066",
+      "recording": "2023-09-21_160551",
+      "sonar_path": "images/sonar/train/2023-09-21_160551_0066.png",
+      "camera_path": "images/camera/train/2023-09-21_160551_0066.jpg",
+      "sonar_sha256": "e58dfabef3746ed1ebc8d3d7f59db1094639b618ed6c9799179aef946c19d9ad",
+      "camera_sha256": "81878e227c15a4c7eb8bbc6345be4f2c618b122984cfdfe84ed4a842b01ffdb5",
+      "sonar_box": [
+        24.749893188476562,
+        166.7147674560547,
+        50.480682373046875,
+        99.12464904785156
+      ],
+      "camera_box": [
+        282,
+        146,
+        88,
+        168
+      ],
+      "predicted_category": 3,
+      "camera_category": 1,
+      "score": 0.5130547285079956,
+      "over_threshold": 1,
+      "legacy_box_iou": 0.4276786183965685,
+      "reviewed_category": 1,
+      "category_evidence": "RGB 可见宽卵形主体及侧面圆孔，与该录音的 100lbs_aircraft_bomb 一致",
+      "box_decision": "clipped",
+      "box_evidence": "高亮宽主体从下边界继续延伸，左侧边界也紧贴主体"
+    }
+  ]
+}

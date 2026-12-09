@@ -1,0 +1,65 @@
+{
+  "core86": {
+    "mAP": 0.256472207569675,
+    "AP50": 0.6920165304711795,
+    "AP75": 0.12636077430111736,
+    "class_AP50": {
+      "100lbs_aircraft_bomb": 0.9256208255072496,
+      "mortar_shell": 0.4880834430765412,
+      "incindiary_grenade": 0.662345322829748
+    },
+    "detections": 2488,
+    "predictions_sha256": "779510147a2aa59e9751418a70ee04889b1ca4b3753831c3ac8dfa02ff72bc6b"
+  },
+  "core210": {
+    "mAP": 0.3610033232518327,
+    "AP50": 0.8328252611434753,
+    "AP75": 0.26752510567271653,
+    "class_AP50": {
+      "100lbs_aircraft_bomb": 0.9376699899896395,
+      "mortar_shell": 0.7991247302927738,
+      "incindiary_grenade": 0.761681063148013
+    },
+    "detections": 2159,
+    "predictions_sha256": "3c2295edb1bc112bb412db4b61ba5c26526cac6c8b9842d6214e5bfbf0705508"
+  },
+  "core420": {
+    "mAP": 0.47450962608987707,
+    "AP50": 0.9212074791139131,
+    "AP75": 0.3892451019177837,
+    "class_AP50": {
+      "100lbs_aircraft_bomb": 0.9341507694950762,
+      "mortar_shell": 0.9524975831912404,
+      "incindiary_grenade": 0.8769740846554226
+    },
+    "detections": 1738,
+    "predictions_sha256": "7134a3bef08fec04a59e0fe98c430bb5ea475b5e4606e868b2ae662b8255960c"
+  },
+  "delta_vs_core210_points": {
+    "mAP": 11.350630283804437,
+    "AP50": 8.838221797043778,
+    "AP75": 12.171999624506718
+  },
+  "verified": {
+    "name": "core420",
+    "old_initial": "c05268ae3df2323a287a410f0e5342f14ca680e8856ffcbb569fecb1c195ffd4",
+    "initial": "908191976daaa64995cd82d0bebd4c998baeeb5cc8843445e1c220661f68ecd2",
+    "labels_sha256": "22e2d196dd5e7008cce2903cbdf831220720b1262d9df1214514c4ff8341a5e7",
+    "split_sha256": "a19150531a37cbaec8f005f31d59154e4db923a0344fff92c1eef51438b37be5",
+    "gt_sha256": "9c9e0dad6d1dc3ed1a776cee98e46560d98f223d5ba1f5f4a33f1ab7e694b1b7",
+    "input_sha256": "aa33b2b8129043749fd29e856b720688a2a2b1eb50bca54a5e63f31eac293b16",
+    "val_input_sha256": "dbeb6f3193fc778f09205a37b50ac922f20324f82127e900ceef34d474b26ec5",
+    "config_sha256": "abd71358f5590e921ea1dba5090170786f13814e561a246235bb17639b77339e",
+    "weight_sha256": "e31cf24ead1eeca4b5a8266b8f2910ab6c50c3b577c3ab59d1b84aa5875e7b71",
+    "predictions_sha256": "7134a3bef08fec04a59e0fe98c430bb5ea475b5e4606e868b2ae662b8255960c",
+    "seed": 0,
+    "images": 420,
+    "updates": 550,
+    "epochs": 11,
+    "batches_last_epoch": 20,
+    "gpu": "NVIDIA GeForce RTX 5060",
+    "torch": "2.7.1+cu128",
+    "nms_backend": "MMCV 2.1.0 CPU NMS rule, PyTorch/NumPy fallback",
+    "attempt": "attempt-01"
+  }
+}

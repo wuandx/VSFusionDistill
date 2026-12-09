@@ -21,8 +21,9 @@ def response_losses(student, teacher):
 
 
 class SonarResponseKDHook(Hook):
-    def __init__(self, teacher):
+    def __init__(self, teacher, terms=('bbox', 'obj', 'cls')):
         self.teacher = teacher
+        self.terms = tuple(f'kd/loss_{term}' for term in terms)
 
     def detection_with_kd(self, model, original_loss, inputs, samples):
         assert inputs['camera'] is None and not self.teacher.training
@@ -37,7 +38,8 @@ class SonarResponseKDHook(Hook):
         with torch.no_grad():
             features = self.teacher.extract_sonar_feat(inputs['sonar'])
             targets = self.teacher.uncoupled_sonar_head(features)
-        return detection, response_losses(captured[0], targets)
+        losses = response_losses(captured[0], targets)
+        return detection, {key: losses[key] for key in self.terms}
 
     def before_train(self, runner):
         model = runner.model

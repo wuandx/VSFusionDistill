@@ -1,0 +1,56 @@
+{
+  "plan": "experiment/plans/cmold-instance-aligned-kd-2077-round2.md",
+  "threshold_points": 1.0,
+  "baseline": {
+    "a": 24.24,
+    "c": 28.29
+  },
+  "seed": 0,
+  "readings": {
+    "a": {
+      "mAP": 23.54895168858809,
+      "AP50": 66.86051170343968,
+      "AP75": 7.370873349614106,
+      "coverage75": 169,
+      "epochs": 200,
+      "updates": 52000,
+      "raw_sha256": "7a3c0b9148bc32733d1e74a84ed9da8d52cd1305703c8b4eda99dd47d1a1db06"
+    },
+    "c": {
+      "mAP": 28.35225124278423,
+      "AP50": 78.66265037551665,
+      "AP75": 5.434804390826825,
+      "coverage75": 148,
+      "epochs": 200,
+      "updates": 52000,
+      "raw_sha256": "68f53acb497f940664c7bcbfb0d31747915a73b24754faad857dce8ffa29bcfd"
+    },
+    "d": {
+      "mAP": 26.87093074363164,
+      "AP50": 75.20817905427155,
+      "AP75": 8.974700384567173,
+      "coverage75": 191,
+      "epochs": 200,
+      "updates": 52000,
+      "raw_sha256": "78601fd907b6d0e066d80a0ca56a4676c7aa1582a46e796f2c73b81af6a701a7"
+    },
+    "e": {
+      "mAP": 20.942854243666282,
+      "AP50": 61.263188650103714,
+      "AP75": 6.545902840286271,
+      "coverage75": 172,
+      "epochs": 200,
+      "updates": 52000,
+      "raw_sha256": "6b0a34738bd2d96353fb6e18848820351db51559e9902dcaf03633390b4be4b6"
+    }
+  },
+  "d_minus_e": 5.93,
+  "rule": 3,
+  "reason": "D above A and D-E >= 1.0: signal of extra value of true pairing",
+  "launch": [
+    "d-1",
+    "e-1",
+    "d-2",
+    "e-2"
+  ]
+}

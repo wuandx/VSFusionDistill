@@ -1,5 +1,29 @@
 # 模型 baseline 结果
 
+## DA-CMOLD 变浊度声光融合与特权蒸馏（Train2655 / Val885，2026-12-09）
+
+6:2:2 录音级划分（`Train2655 / Val885`），本机单卡 `RTX 5060 Ti`、FP32、固定末轮 `actual raw`；**全程未读取、未评价 `Test885`**。单 seed 与双 seed 读数分列如下（单位：%）：
+
+| 模型 | seed | `Val885 d0` mAP / AP50 / AP75 | `Val885 dinf`（纯声呐锚点）mAP | 7 档均值 `avg(d0:dinf)` | OOD 3 档均值 | 证据 |
+|---|---:|---|---:|---:|---:|---|
+| `Bcam-deg`（退化增强相机 YOLOX-S，50 轮） | 0 | 88.67 / — / —（`d3 87.97 / d4 87.89`） | 0.00 | — | — | [阶段 1](runs/da-cmold-phase1/README.md) |
+| `B0`（同卡纯声呐 YOLOX-S + SonarMirror） | 0 / 1 | 63.53 / 97.06 / 76.04（s0）；64.17 / 95.95 / 77.74（s1） | 63.53（s0）/ 64.17（s1） | 63.53 / 64.17 | — | [双 seed 汇总](runs/da-cmold-phase25/multiseed_summary.json) |
+| `B1-eq`（路径 A Z-score CMOLD，无预热） | 0 / 1 | 66.13 / 97.66 / 78.87（s0）；58.43 / 95.46 / 62.49（s1） | 66.13（s0）/ 58.43（s1） | 66.13 / 58.43 | 66.13 / 58.43 | [阶段 2](runs/da-cmold-phase2/README.md) · [双 seed 汇总](runs/da-cmold-phase25/multiseed_summary.json) |
+| `F-Learn-FiLM`（冻结 `B1-eq` + `DQE-v2` + `BoundedGlobalFiLM`） | 0 / 1 | 66.57 / 97.37 / 79.22（s0）；57.65 / — / —（s1） | 66.13（s0）/ 58.43（s1） | 66.40 / 57.99 | 66.14 / 58.43 | [阶段 2.5](runs/da-cmold-phase25/README.md) · [双 seed 汇总](runs/da-cmold-phase25/multiseed_summary.json) |
+| `M-Full-FiLM`（+ 25M `T-Clear-FiLM` 路径 B + 路径 A） | 0 / 1 | 66.62 / 97.66 / 79.56（s0）；57.67 / — / —（s1） | 66.13（s0）/ 58.43（s1） | 66.41 / 57.96 | 66.14 / 58.43 | [阶段 2.5](runs/da-cmold-phase25/README.md) · [工作稿](paper/da_cmold_manuscript.md) |
+
+## Train2077 / Val725 五 seed CMOLD 与实例对齐对照（2026-12-08）
+
+200 轮（52,000 步）末轮 `actual raw`。方法选择仅按 `Val725`（重建标注）；`Test885`（6:2:2 原标注）仅在完训后按规则记分一次，两集合标注体系不同，分数不可直接相减。
+
+| 臂 | seed 数 | `Val725` mAP 均值（范围） | `Test885` mAP（只记分） | 证据 |
+|---|---:|---|---|---|
+| `A` · 纯声呐 YOLOX-S | 5（0–4） | 24.24%（21.87–26.47） | 24.41%（23.58–24.90） | [2077 主表](experiment/archive/cmold-2077-paper-alignment/README.md) · [记分登记](experiment/results-2026-12-09.md) |
+| `C` · 原 CMOLD | 5（0–4） | 28.29%（26.85–29.48，C−A 5/5 为正） | 28.04%（27.27–28.72，C−A 5/5 为正） | [2077 主表](experiment/archive/cmold-2077-paper-alignment/README.md) · [记分登记](experiment/results-2026-12-09.md) |
+| `D` · 双端框＋真配实例蒸馏 | 2（0, 1） | 26.87% / 26.90% | 27.49% / 25.66% | [记分登记](experiment/results-2026-12-09.md) |
+| `E` · 同类跨录音换配对照 | 1（0） | 20.94% | 未记分 | [记分登记](experiment/results-2026-12-09.md) |
+| `W-iou` · `D`＋置信度×相机真值框 IoU 加权 | 1（0） | 27.06%（未超波动门槛，按规则停止） | 27.31% | [质量感知计划](experiment/plans/cmold-quality-aware-kd-2077.md) · [记分登记](experiment/results-2026-12-09.md) |
+
 ## Train2655 / Val885 / Test885（2026-11-30）
 
 第 50 轮 actual raw。相机与声呐各用本模态图像和真值框。T/A/B/C 第一轮均为 seed 0。

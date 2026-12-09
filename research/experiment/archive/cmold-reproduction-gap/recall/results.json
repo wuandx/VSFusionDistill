@@ -1,0 +1,4000 @@
+{
+  "pycocotools": "2.0.11",
+  "evaluator_and_source_sha256": {
+    "cocoeval.py": "84b0e75c6e972ca8b6fa3219fb03c1993dc9a3509df28447ca112c3f91828d61",
+    "_mask.pyd": "01783d2782ede36575a020b52b7410aa3e80cac857e54285dcb569f36e1e50c4",
+    "rescore.py": "76d118b7569be9a0d221cf77c7bc30ade1f5da310aedcfc98c97bf4fe7e7f435",
+    "plan.md": "9dc758882f2df559eebc569cfe8cac7d6b277fa4dc51fc31a450229283c0dc80",
+    "val885-inputs.zip": "5d93521fed395bfd2c5f615337289aea173a1084e5a8689cc4d6de4d85c5d825"
+  },
+  "iou_threshold_percent": [
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80,
+    85,
+    90,
+    95
+  ],
+  "max_dets": [
+    1,
+    10,
+    100
+  ],
+  "arms": {
+    "val445/seed-0/a": {
+      "inputs": {
+        "gt": {
+          "path": "DataSet/paired_scene_coverage_compact/bomb-val-test-swap-4787/sonar_val_coco.json",
+          "sha256": "3e40719f9f033ecc7e0c4907d8f1c4cb42e01aa2159e9c4901a0013809b387fc"
+        },
+        "predictions": {
+          "path": "runs/cmold-topk-4787/a-sonar/train/monitor_val_actual_raw_epoch050/predictions.json",
+          "sha256": "07a2fbca98784f6affc20eeb9094bc6218dec020fc876b9d98778a87ac9ee352"
+        },
+        "metrics": {
+          "path": "runs/cmold-topk-4787/a-sonar/train/monitor_val_actual_raw_epoch050/metrics.json",
+          "sha256": "e3b8499111cdcb22ce16dbeb92b4d03eb2d197f08b7471d9b09917ce24ca1fd4"
+        }
+      },
+      "images": 445,
+      "predictions": 529,
+      "pooled": {
+        "mAP": 0.4277825759358945,
+        "AP50": 0.7035904067364671,
+        "AP75": 0.4391818920129427,
+        "AR1": 0.5613379376806938,
+        "AR10": 0.5623480386907949,
+        "AR100": 0.5623480386907949
+      },
+      "max_archive_error": 0.0,
+      "max_direct_vs_coco_recall_error": 0.0,
+      "ar_2_to_10_pp": 0.10101010101010166,
+      "ar_11_to_100_pp": 0.0,
+      "all_class_max_detections_per_image": 5,
+      "any_category_max_detections_per_image": 4,
+      "gt_category_max_detections_per_image": 4,
+      "images_with_any_category_over_10": 0,
+      "images_with_gt_category_over_10": 0,
+      "gt_category_candidate_histogram": {
+        "0": 60,
+        "1": 375,
+        "2": 9,
+        "4": 1
+      },
+      "by_category": {
+        "100lbs_aircraft_bomb": {
+          "gt_images": 30,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              25,
+              25,
+              25
+            ],
+            [
+              23,
+              23,
+              23
+            ],
+            [
+              22,
+              22,
+              22
+            ],
+            [
+              19,
+              19,
+              19
+            ],
+            [
+              18,
+              18,
+              18
+            ],
+            [
+              14,
+              14,
+              14
+            ],
+            [
+              9,
+              9,
+              9
+            ],
+            [
+              8,
+              8,
+              8
+            ],
+            [
+              6,
+              6,
+              6
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "mortar_shell": {
+          "gt_images": 132,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              118,
+              119,
+              119
+            ],
+            [
+              115,
+              116,
+              116
+            ],
+            [
+              110,
+              111,
+              111
+            ],
+            [
+              107,
+              108,
+              108
+            ],
+            [
+              102,
+              102,
+              102
+            ],
+            [
+              95,
+              95,
+              95
+            ],
+            [
+              81,
+              81,
+              81
+            ],
+            [
+              71,
+              71,
+              71
+            ],
+            [
+              45,
+              45,
+              45
+            ],
+            [
+              7,
+              7,
+              7
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "incindiary_grenade": {
+          "gt_images": 283,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              225,
+              225,
+              225
+            ],
+            [
+              225,
+              225,
+              225
+            ],
+            [
+              225,
+              225,
+              225
+            ],
+            [
+              220,
+              220,
+              220
+            ],
+            [
+              203,
+              203,
+              203
+            ],
+            [
+              178,
+              178,
+              178
+            ],
+            [
+              146,
+              146,
+              146
+            ],
+            [
+              101,
+              101,
+              101
+            ],
+            [
+              41,
+              41,
+              41
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "val445/seed-0/c": {
+      "inputs": {
+        "gt": {
+          "path": "DataSet/paired_scene_coverage_compact/bomb-val-test-swap-4787/sonar_val_coco.json",
+          "sha256": "3e40719f9f033ecc7e0c4907d8f1c4cb42e01aa2159e9c4901a0013809b387fc"
+        },
+        "predictions": {
+          "path": "runs/cmold-topk-4787/b-cmold/train/monitor_val_actual_raw_epoch050/predictions.json",
+          "sha256": "116d6d842179c4dbc351b1223ae96e5d31760b775773d674854b74eef345ff91"
+        },
+        "metrics": {
+          "path": "runs/cmold-topk-4787/b-cmold/train/monitor_val_actual_raw_epoch050/metrics.json",
+          "sha256": "884d13e1b6bb1cf250bcf7a5e5d26081f0cf8d7fa59dbef3ced88d6401462988"
+        }
+      },
+      "images": 445,
+      "predictions": 504,
+      "pooled": {
+        "mAP": 0.4502817472880724,
+        "AP50": 0.7553468674164482,
+        "AP75": 0.49298341190346706,
+        "AR1": 0.5616356140914446,
+        "AR10": 0.5649689474247778,
+        "AR100": 0.5649689474247778
+      },
+      "max_archive_error": 0.0,
+      "max_direct_vs_coco_recall_error": 0.0,
+      "ar_2_to_10_pp": 0.3333333333333188,
+      "ar_11_to_100_pp": 0.0,
+      "all_class_max_detections_per_image": 3,
+      "any_category_max_detections_per_image": 3,
+      "gt_category_max_detections_per_image": 3,
+      "images_with_any_category_over_10": 0,
+      "images_with_gt_category_over_10": 0,
+      "gt_category_candidate_histogram": {
+        "0": 44,
+        "1": 388,
+        "2": 11,
+        "3": 2
+      },
+      "by_category": {
+        "100lbs_aircraft_bomb": {
+          "gt_images": 30,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              23,
+              24,
+              24
+            ],
+            [
+              21,
+              22,
+              22
+            ],
+            [
+              19,
+              20,
+              20
+            ],
+            [
+              16,
+              16,
+              16
+            ],
+            [
+              14,
+              14,
+              14
+            ],
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              8,
+              8,
+              8
+            ],
+            [
+              7,
+              7,
+              7
+            ],
+            [
+              6,
+              6,
+              6
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "mortar_shell": {
+          "gt_images": 132,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              127,
+              127,
+              127
+            ],
+            [
+              124,
+              124,
+              124
+            ],
+            [
+              121,
+              121,
+              121
+            ],
+            [
+              116,
+              116,
+              116
+            ],
+            [
+              111,
+              111,
+              111
+            ],
+            [
+              100,
+              100,
+              100
+            ],
+            [
+              84,
+              84,
+              84
+            ],
+            [
+              65,
+              65,
+              65
+            ],
+            [
+              31,
+              31,
+              31
+            ],
+            [
+              6,
+              6,
+              6
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "incindiary_grenade": {
+          "gt_images": 283,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              239,
+              239,
+              239
+            ],
+            [
+              237,
+              237,
+              237
+            ],
+            [
+              234,
+              234,
+              234
+            ],
+            [
+              228,
+              228,
+              228
+            ],
+            [
+              219,
+              219,
+              219
+            ],
+            [
+              197,
+              197,
+              197
+            ],
+            [
+              158,
+              158,
+              158
+            ],
+            [
+              102,
+              102,
+              102
+            ],
+            [
+              40,
+              40,
+              40
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "val885/seed-0/a": {
+      "inputs": {
+        "gt": {
+          "path": "val885-inputs.zip!gt.json",
+          "sha256": "dc6bc34cd78022a463c62f06750899634e078d28cf8115c701eb42d1aff0ddf5"
+        },
+        "predictions": {
+          "path": "val885-inputs.zip!seed-0/a/predictions.json",
+          "sha256": "0a7230a4cccf1f64e543271a5c53128a58489e78fd3aa05e96c210999a53113d"
+        },
+        "metrics": {
+          "path": "val885-inputs.zip!seed-0/a/metrics.json",
+          "sha256": "f4f6f8056127812f8857ac0b642f237130e6f167d19719e9b38202843e7bf8d7"
+        }
+      },
+      "images": 885,
+      "predictions": 1254,
+      "pooled": {
+        "mAP": 0.5888408217115234,
+        "AP50": 0.9429636035703456,
+        "AP75": 0.6872648430355285,
+        "AR1": 0.6603447565485204,
+        "AR10": 0.6614227001637775,
+        "AR100": 0.6614227001637775
+      },
+      "max_archive_error": 0.0,
+      "max_direct_vs_coco_recall_error": 0.0,
+      "ar_2_to_10_pp": 0.10779436152570376,
+      "ar_11_to_100_pp": 0.0,
+      "all_class_max_detections_per_image": 6,
+      "any_category_max_detections_per_image": 4,
+      "gt_category_max_detections_per_image": 4,
+      "images_with_any_category_over_10": 0,
+      "images_with_gt_category_over_10": 0,
+      "gt_category_candidate_histogram": {
+        "0": 18,
+        "1": 795,
+        "2": 60,
+        "3": 10,
+        "4": 2
+      },
+      "by_category": {
+        "100lbs_aircraft_bomb": {
+          "gt_images": 402,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              391,
+              391,
+              391
+            ],
+            [
+              387,
+              387,
+              387
+            ],
+            [
+              375,
+              377,
+              377
+            ],
+            [
+              352,
+              356,
+              356
+            ],
+            [
+              329,
+              333,
+              333
+            ],
+            [
+              301,
+              303,
+              303
+            ],
+            [
+              257,
+              258,
+              258
+            ],
+            [
+              196,
+              196,
+              196
+            ],
+            [
+              123,
+              123,
+              123
+            ],
+            [
+              33,
+              33,
+              33
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            2,
+            4,
+            4,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "mortar_shell": {
+          "gt_images": 161,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              161,
+              161,
+              161
+            ],
+            [
+              161,
+              161,
+              161
+            ],
+            [
+              161,
+              161,
+              161
+            ],
+            [
+              157,
+              157,
+              157
+            ],
+            [
+              148,
+              148,
+              148
+            ],
+            [
+              132,
+              132,
+              132
+            ],
+            [
+              110,
+              110,
+              110
+            ],
+            [
+              30,
+              30,
+              30
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "incindiary_grenade": {
+          "gt_images": 322,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              297,
+              297,
+              297
+            ],
+            [
+              293,
+              293,
+              293
+            ],
+            [
+              290,
+              290,
+              290
+            ],
+            [
+              284,
+              284,
+              284
+            ],
+            [
+              276,
+              276,
+              276
+            ],
+            [
+              238,
+              238,
+              238
+            ],
+            [
+              191,
+              191,
+              191
+            ],
+            [
+              128,
+              128,
+              128
+            ],
+            [
+              57,
+              57,
+              57
+            ],
+            [
+              5,
+              5,
+              5
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "val885/seed-0/c": {
+      "inputs": {
+        "gt": {
+          "path": "val885-inputs.zip!gt.json",
+          "sha256": "dc6bc34cd78022a463c62f06750899634e078d28cf8115c701eb42d1aff0ddf5"
+        },
+        "predictions": {
+          "path": "val885-inputs.zip!seed-0/c/predictions.json",
+          "sha256": "4fbc7568bca6c7ead4682448c786d50bfce009459db0bee0d97439809b1d4ea2"
+        },
+        "metrics": {
+          "path": "val885-inputs.zip!seed-0/c/metrics.json",
+          "sha256": "356cd16b97b8286a8f78238536650ffd4c77d1baa2c9d6df887e403995f69f50"
+        }
+      },
+      "images": 885,
+      "predictions": 1064,
+      "pooled": {
+        "mAP": 0.5469711620723855,
+        "AP50": 0.8972142944671185,
+        "AP75": 0.6166030879721087,
+        "AR1": 0.6153811686907081,
+        "AR10": 0.6163761935663299,
+        "AR100": 0.6163761935663299
+      },
+      "max_archive_error": 0.0,
+      "max_direct_vs_coco_recall_error": 0.0,
+      "ar_2_to_10_pp": 0.09950248756217528,
+      "ar_11_to_100_pp": 0.0,
+      "all_class_max_detections_per_image": 4,
+      "any_category_max_detections_per_image": 3,
+      "gt_category_max_detections_per_image": 3,
+      "images_with_any_category_over_10": 0,
+      "images_with_gt_category_over_10": 0,
+      "gt_category_candidate_histogram": {
+        "0": 67,
+        "1": 761,
+        "2": 53,
+        "3": 4
+      },
+      "by_category": {
+        "100lbs_aircraft_bomb": {
+          "gt_images": 402,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              396,
+              396,
+              396
+            ],
+            [
+              388,
+              390,
+              390
+            ],
+            [
+              383,
+              385,
+              385
+            ],
+            [
+              370,
+              372,
+              372
+            ],
+            [
+              354,
+              356,
+              356
+            ],
+            [
+              328,
+              330,
+              330
+            ],
+            [
+              280,
+              281,
+              281
+            ],
+            [
+              186,
+              187,
+              187
+            ],
+            [
+              92,
+              92,
+              92
+            ],
+            [
+              19,
+              19,
+              19
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "mortar_shell": {
+          "gt_images": 161,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              161,
+              161,
+              161
+            ],
+            [
+              161,
+              161,
+              161
+            ],
+            [
+              160,
+              160,
+              160
+            ],
+            [
+              156,
+              156,
+              156
+            ],
+            [
+              138,
+              138,
+              138
+            ],
+            [
+              117,
+              117,
+              117
+            ],
+            [
+              80,
+              80,
+              80
+            ],
+            [
+              17,
+              17,
+              17
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "incindiary_grenade": {
+          "gt_images": 322,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              245,
+              245,
+              245
+            ],
+            [
+              243,
+              243,
+              243
+            ],
+            [
+              236,
+              236,
+              236
+            ],
+            [
+              234,
+              234,
+              234
+            ],
+            [
+              227,
+              227,
+              227
+            ],
+            [
+              200,
+              200,
+              200
+            ],
+            [
+              161,
+              161,
+              161
+            ],
+            [
+              116,
+              116,
+              116
+            ],
+            [
+              55,
+              55,
+              55
+            ],
+            [
+              6,
+              6,
+              6
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "val885/seed-0/a-flip": {
+      "inputs": {
+        "gt": {
+          "path": "val885-inputs.zip!gt.json",
+          "sha256": "dc6bc34cd78022a463c62f06750899634e078d28cf8115c701eb42d1aff0ddf5"
+        },
+        "predictions": {
+          "path": "val885-inputs.zip!seed-0/a-flip/predictions.json",
+          "sha256": "0f461fdce0d5bedc23b6e1fdc0a00e5cea72703e066325e078133642dc8862a9"
+        },
+        "metrics": {
+          "path": "val885-inputs.zip!seed-0/a-flip/metrics.json",
+          "sha256": "aafa6190653d0eed2e8520b64f114ef803ee26e71ef56429b3eb120d6827f8e2"
+        }
+      },
+      "images": 885,
+      "predictions": 1138,
+      "pooled": {
+        "mAP": 0.6511963204889197,
+        "AP50": 0.9785004643711012,
+        "AP75": 0.7351902128627877,
+        "AR1": 0.7000633478569883,
+        "AR10": 0.7033177796318614,
+        "AR100": 0.7033177796318614
+      },
+      "max_archive_error": 0.0,
+      "max_direct_vs_coco_recall_error": 0.0,
+      "ar_2_to_10_pp": 0.32544317748730567,
+      "ar_11_to_100_pp": 0.0,
+      "all_class_max_detections_per_image": 6,
+      "any_category_max_detections_per_image": 4,
+      "gt_category_max_detections_per_image": 4,
+      "images_with_any_category_over_10": 0,
+      "images_with_gt_category_over_10": 0,
+      "gt_category_candidate_histogram": {
+        "1": 817,
+        "2": 51,
+        "3": 14,
+        "4": 3
+      },
+      "by_category": {
+        "100lbs_aircraft_bomb": {
+          "gt_images": 402,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              393,
+              397,
+              397
+            ],
+            [
+              388,
+              395,
+              395
+            ],
+            [
+              381,
+              388,
+              388
+            ],
+            [
+              366,
+              373,
+              373
+            ],
+            [
+              348,
+              353,
+              353
+            ],
+            [
+              317,
+              322,
+              322
+            ],
+            [
+              280,
+              283,
+              283
+            ],
+            [
+              222,
+              222,
+              222
+            ],
+            [
+              106,
+              106,
+              106
+            ],
+            [
+              25,
+              25,
+              25
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            4,
+            7,
+            7,
+            7,
+            5,
+            5,
+            3,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "mortar_shell": {
+          "gt_images": 161,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              161,
+              161,
+              161
+            ],
+            [
+              161,
+              161,
+              161
+            ],
+            [
+              160,
+              160,
+              160
+            ],
+            [
+              146,
+              146,
+              146
+            ],
+            [
+              130,
+              130,
+              130
+            ],
+            [
+              124,
+              124,
+              124
+            ],
+            [
+              114,
+              114,
+              114
+            ],
+            [
+              86,
+              86,
+              86
+            ],
+            [
+              42,
+              42,
+              42
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "incindiary_grenade": {
+          "gt_images": 322,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              314,
+              314,
+              314
+            ],
+            [
+              307,
+              307,
+              307
+            ],
+            [
+              299,
+              299,
+              299
+            ],
+            [
+              296,
+              296,
+              296
+            ],
+            [
+              290,
+              290,
+              290
+            ],
+            [
+              258,
+              259,
+              259
+            ],
+            [
+              225,
+              225,
+              225
+            ],
+            [
+              160,
+              160,
+              160
+            ],
+            [
+              81,
+              81,
+              81
+            ],
+            [
+              17,
+              17,
+              17
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "val885/seed-0/c-flip": {
+      "inputs": {
+        "gt": {
+          "path": "val885-inputs.zip!gt.json",
+          "sha256": "dc6bc34cd78022a463c62f06750899634e078d28cf8115c701eb42d1aff0ddf5"
+        },
+        "predictions": {
+          "path": "val885-inputs.zip!seed-0/c-flip/predictions.json",
+          "sha256": "0c70b66d0ee6f2e8bddf2cdbebc88aa17e479d538801ecd11b1f49b44acb2313"
+        },
+        "metrics": {
+          "path": "val885-inputs.zip!seed-0/c-flip/metrics.json",
+          "sha256": "b0af5d61fadb6664cecff01d731d56376b22884b43b3ad26edad0118b0066d13"
+        }
+      },
+      "images": 885,
+      "predictions": 1008,
+      "pooled": {
+        "mAP": 0.642795690892943,
+        "AP50": 0.9669904535918672,
+        "AP75": 0.7470836743746051,
+        "AR1": 0.6948801540949497,
+        "AR10": 0.6963932923374844,
+        "AR100": 0.6963932923374844
+      },
+      "max_archive_error": 0.0,
+      "max_direct_vs_coco_recall_error": 0.0,
+      "ar_2_to_10_pp": 0.15131382425346285,
+      "ar_11_to_100_pp": 0.0,
+      "all_class_max_detections_per_image": 5,
+      "any_category_max_detections_per_image": 4,
+      "gt_category_max_detections_per_image": 4,
+      "images_with_any_category_over_10": 0,
+      "images_with_gt_category_over_10": 0,
+      "gt_category_candidate_histogram": {
+        "0": 12,
+        "1": 797,
+        "2": 65,
+        "3": 6,
+        "4": 5
+      },
+      "by_category": {
+        "100lbs_aircraft_bomb": {
+          "gt_images": 402,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              382,
+              383,
+              383
+            ],
+            [
+              375,
+              378,
+              378
+            ],
+            [
+              374,
+              377,
+              377
+            ],
+            [
+              354,
+              357,
+              357
+            ],
+            [
+              341,
+              343,
+              343
+            ],
+            [
+              304,
+              306,
+              306
+            ],
+            [
+              270,
+              271,
+              271
+            ],
+            [
+              202,
+              203,
+              203
+            ],
+            [
+              123,
+              124,
+              124
+            ],
+            [
+              31,
+              31,
+              31
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            1,
+            3,
+            3,
+            3,
+            2,
+            2,
+            1,
+            1,
+            1,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "mortar_shell": {
+          "gt_images": 161,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              161,
+              161,
+              161
+            ],
+            [
+              161,
+              161,
+              161
+            ],
+            [
+              158,
+              158,
+              158
+            ],
+            [
+              155,
+              155,
+              155
+            ],
+            [
+              149,
+              149,
+              149
+            ],
+            [
+              132,
+              132,
+              132
+            ],
+            [
+              112,
+              112,
+              112
+            ],
+            [
+              60,
+              60,
+              60
+            ],
+            [
+              23,
+              23,
+              23
+            ],
+            [
+              3,
+              3,
+              3
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "incindiary_grenade": {
+          "gt_images": 322,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              310,
+              310,
+              310
+            ],
+            [
+              308,
+              308,
+              308
+            ],
+            [
+              301,
+              301,
+              301
+            ],
+            [
+              294,
+              294,
+              294
+            ],
+            [
+              284,
+              285,
+              285
+            ],
+            [
+              262,
+              262,
+              262
+            ],
+            [
+              227,
+              227,
+              227
+            ],
+            [
+              186,
+              186,
+              186
+            ],
+            [
+              92,
+              92,
+              92
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "val885/seed-1/a": {
+      "inputs": {
+        "gt": {
+          "path": "val885-inputs.zip!gt.json",
+          "sha256": "dc6bc34cd78022a463c62f06750899634e078d28cf8115c701eb42d1aff0ddf5"
+        },
+        "predictions": {
+          "path": "val885-inputs.zip!seed-1/a/predictions.json",
+          "sha256": "b879ddc522990a5c6735a4abbe84ee14ec523542c9fe08b5a17fa59bbacc6b4d"
+        },
+        "metrics": {
+          "path": "val885-inputs.zip!seed-1/a/metrics.json",
+          "sha256": "36a11e48a2519684cbd8f1293477f41b9791585eb82def832e8e3de0e394ac9a"
+        }
+      },
+      "images": 885,
+      "predictions": 1196,
+      "pooled": {
+        "mAP": 0.5292250455685865,
+        "AP50": 0.9430498708745441,
+        "AP75": 0.5544741117257506,
+        "AR1": 0.6171955955213578,
+        "AR10": 0.6205123451067642,
+        "AR100": 0.6205123451067642
+      },
+      "max_archive_error": 0.0,
+      "max_direct_vs_coco_recall_error": 0.0,
+      "ar_2_to_10_pp": 0.3316749585406398,
+      "ar_11_to_100_pp": 0.0,
+      "all_class_max_detections_per_image": 4,
+      "any_category_max_detections_per_image": 3,
+      "gt_category_max_detections_per_image": 3,
+      "images_with_any_category_over_10": 0,
+      "images_with_gt_category_over_10": 0,
+      "gt_category_candidate_histogram": {
+        "0": 14,
+        "1": 815,
+        "2": 51,
+        "3": 5
+      },
+      "by_category": {
+        "100lbs_aircraft_bomb": {
+          "gt_images": 402,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              387,
+              389,
+              389
+            ],
+            [
+              377,
+              381,
+              381
+            ],
+            [
+              357,
+              362,
+              362
+            ],
+            [
+              338,
+              346,
+              346
+            ],
+            [
+              314,
+              321,
+              321
+            ],
+            [
+              286,
+              292,
+              292
+            ],
+            [
+              237,
+              242,
+              242
+            ],
+            [
+              153,
+              155,
+              155
+            ],
+            [
+              66,
+              67,
+              67
+            ],
+            [
+              7,
+              7,
+              7
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            2,
+            4,
+            5,
+            8,
+            7,
+            6,
+            5,
+            2,
+            1,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "mortar_shell": {
+          "gt_images": 161,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              161,
+              161,
+              161
+            ],
+            [
+              161,
+              161,
+              161
+            ],
+            [
+              158,
+              158,
+              158
+            ],
+            [
+              146,
+              146,
+              146
+            ],
+            [
+              135,
+              135,
+              135
+            ],
+            [
+              117,
+              117,
+              117
+            ],
+            [
+              77,
+              77,
+              77
+            ],
+            [
+              29,
+              29,
+              29
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "incindiary_grenade": {
+          "gt_images": 322,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              300,
+              300,
+              300
+            ],
+            [
+              294,
+              294,
+              294
+            ],
+            [
+              288,
+              288,
+              288
+            ],
+            [
+              284,
+              284,
+              284
+            ],
+            [
+              272,
+              272,
+              272
+            ],
+            [
+              236,
+              236,
+              236
+            ],
+            [
+              169,
+              169,
+              169
+            ],
+            [
+              82,
+              82,
+              82
+            ],
+            [
+              38,
+              38,
+              38
+            ],
+            [
+              7,
+              7,
+              7
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "val885/seed-1/c": {
+      "inputs": {
+        "gt": {
+          "path": "val885-inputs.zip!gt.json",
+          "sha256": "dc6bc34cd78022a463c62f06750899634e078d28cf8115c701eb42d1aff0ddf5"
+        },
+        "predictions": {
+          "path": "val885-inputs.zip!seed-1/c/predictions.json",
+          "sha256": "61d014e707c088639940440f47d1e41f10b4bea8f5ea6fde78b72bd49676d63c"
+        },
+        "metrics": {
+          "path": "val885-inputs.zip!seed-1/c/metrics.json",
+          "sha256": "305a0f7c3ccc363a0b3612423610ebd47881efca377be2927d6f764c305a5d0e"
+        }
+      },
+      "images": 885,
+      "predictions": 1048,
+      "pooled": {
+        "mAP": 0.5265065014726323,
+        "AP50": 0.920856711560817,
+        "AP75": 0.5852159090766916,
+        "AR1": 0.6192350875024463,
+        "AR10": 0.6211417034908273,
+        "AR100": 0.6211417034908273
+      },
+      "max_archive_error": 0.0,
+      "max_direct_vs_coco_recall_error": 0.0,
+      "ar_2_to_10_pp": 0.1906615988381044,
+      "ar_11_to_100_pp": 0.0,
+      "all_class_max_detections_per_image": 4,
+      "any_category_max_detections_per_image": 4,
+      "gt_category_max_detections_per_image": 4,
+      "images_with_any_category_over_10": 0,
+      "images_with_gt_category_over_10": 0,
+      "gt_category_candidate_histogram": {
+        "0": 25,
+        "1": 790,
+        "2": 65,
+        "3": 4,
+        "4": 1
+      },
+      "by_category": {
+        "100lbs_aircraft_bomb": {
+          "gt_images": 402,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              394,
+              397,
+              397
+            ],
+            [
+              385,
+              388,
+              388
+            ],
+            [
+              365,
+              368,
+              368
+            ],
+            [
+              352,
+              355,
+              355
+            ],
+            [
+              328,
+              330,
+              330
+            ],
+            [
+              297,
+              298,
+              298
+            ],
+            [
+              248,
+              249,
+              249
+            ],
+            [
+              161,
+              162,
+              162
+            ],
+            [
+              79,
+              80,
+              80
+            ],
+            [
+              15,
+              15,
+              15
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "mortar_shell": {
+          "gt_images": 161,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              158,
+              158,
+              158
+            ],
+            [
+              158,
+              158,
+              158
+            ],
+            [
+              151,
+              153,
+              153
+            ],
+            [
+              144,
+              144,
+              144
+            ],
+            [
+              140,
+              140,
+              140
+            ],
+            [
+              126,
+              126,
+              126
+            ],
+            [
+              70,
+              70,
+              70
+            ],
+            [
+              29,
+              29,
+              29
+            ],
+            [
+              6,
+              6,
+              6
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "incindiary_grenade": {
+          "gt_images": 322,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              293,
+              293,
+              293
+            ],
+            [
+              285,
+              285,
+              285
+            ],
+            [
+              277,
+              277,
+              277
+            ],
+            [
+              267,
+              267,
+              267
+            ],
+            [
+              246,
+              246,
+              246
+            ],
+            [
+              211,
+              211,
+              211
+            ],
+            [
+              190,
+              190,
+              190
+            ],
+            [
+              111,
+              111,
+              111
+            ],
+            [
+              29,
+              29,
+              29
+            ],
+            [
+              7,
+              7,
+              7
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "val885/seed-1/a-flip": {
+      "inputs": {
+        "gt": {
+          "path": "val885-inputs.zip!gt.json",
+          "sha256": "dc6bc34cd78022a463c62f06750899634e078d28cf8115c701eb42d1aff0ddf5"
+        },
+        "predictions": {
+          "path": "val885-inputs.zip!seed-1/a-flip/predictions.json",
+          "sha256": "d1e49010623782328adcd530b7f11411615e861437d73e92010946bc33df5ade"
+        },
+        "metrics": {
+          "path": "val885-inputs.zip!seed-1/a-flip/metrics.json",
+          "sha256": "68858277b13342875d2326c570b349a5ece31c8e3807bcf7b87caf639930a90e"
+        }
+      },
+      "images": 885,
+      "predictions": 1221,
+      "pooled": {
+        "mAP": 0.5989251526734639,
+        "AP50": 0.9396398177881492,
+        "AP75": 0.6611557700723839,
+        "AR1": 0.6778431857276763,
+        "AR10": 0.6789211293429335,
+        "AR100": 0.6789211293429335
+      },
+      "max_archive_error": 0.0,
+      "max_direct_vs_coco_recall_error": 0.0,
+      "ar_2_to_10_pp": 0.10779436152571487,
+      "ar_11_to_100_pp": 0.0,
+      "all_class_max_detections_per_image": 5,
+      "any_category_max_detections_per_image": 4,
+      "gt_category_max_detections_per_image": 4,
+      "images_with_any_category_over_10": 0,
+      "images_with_gt_category_over_10": 0,
+      "gt_category_candidate_histogram": {
+        "0": 7,
+        "1": 826,
+        "2": 44,
+        "3": 7,
+        "4": 1
+      },
+      "by_category": {
+        "100lbs_aircraft_bomb": {
+          "gt_images": 402,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              390,
+              391,
+              391
+            ],
+            [
+              382,
+              385,
+              385
+            ],
+            [
+              372,
+              374,
+              374
+            ],
+            [
+              353,
+              356,
+              356
+            ],
+            [
+              339,
+              341,
+              341
+            ],
+            [
+              311,
+              313,
+              313
+            ],
+            [
+              278,
+              278,
+              278
+            ],
+            [
+              212,
+              212,
+              212
+            ],
+            [
+              118,
+              118,
+              118
+            ],
+            [
+              24,
+              24,
+              24
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            1,
+            3,
+            2,
+            3,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "mortar_shell": {
+          "gt_images": 161,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              161,
+              161,
+              161
+            ],
+            [
+              161,
+              161,
+              161
+            ],
+            [
+              161,
+              161,
+              161
+            ],
+            [
+              160,
+              160,
+              160
+            ],
+            [
+              147,
+              147,
+              147
+            ],
+            [
+              130,
+              130,
+              130
+            ],
+            [
+              99,
+              99,
+              99
+            ],
+            [
+              44,
+              44,
+              44
+            ],
+            [
+              4,
+              4,
+              4
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "incindiary_grenade": {
+          "gt_images": 322,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              307,
+              307,
+              307
+            ],
+            [
+              304,
+              304,
+              304
+            ],
+            [
+              297,
+              297,
+              297
+            ],
+            [
+              294,
+              294,
+              294
+            ],
+            [
+              280,
+              280,
+              280
+            ],
+            [
+              241,
+              241,
+              241
+            ],
+            [
+              210,
+              210,
+              210
+            ],
+            [
+              167,
+              167,
+              167
+            ],
+            [
+              70,
+              70,
+              70
+            ],
+            [
+              18,
+              18,
+              18
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "val885/seed-1/c-flip": {
+      "inputs": {
+        "gt": {
+          "path": "val885-inputs.zip!gt.json",
+          "sha256": "dc6bc34cd78022a463c62f06750899634e078d28cf8115c701eb42d1aff0ddf5"
+        },
+        "predictions": {
+          "path": "val885-inputs.zip!seed-1/c-flip/predictions.json",
+          "sha256": "610061b74b376341aa373c9d131ecf4dfc0831cb85a592250fd38892c55cae2c"
+        },
+        "metrics": {
+          "path": "val885-inputs.zip!seed-1/c-flip/metrics.json",
+          "sha256": "8b1dec173da3bd02253d1414ca3467600ff3aa8f42a0aa1ad80a32ed68230966"
+        }
+      },
+      "images": 885,
+      "predictions": 1041,
+      "pooled": {
+        "mAP": 0.655651599639091,
+        "AP50": 0.9705962095497351,
+        "AP75": 0.7524094365458425,
+        "AR1": 0.7061699782660198,
+        "AR10": 0.7089062966739801,
+        "AR100": 0.7089062966739801
+      },
+      "max_archive_error": 0.0,
+      "max_direct_vs_coco_recall_error": 0.0,
+      "ar_2_to_10_pp": 0.2736318407960292,
+      "ar_11_to_100_pp": 0.0,
+      "all_class_max_detections_per_image": 4,
+      "any_category_max_detections_per_image": 4,
+      "gt_category_max_detections_per_image": 4,
+      "images_with_any_category_over_10": 0,
+      "images_with_gt_category_over_10": 0,
+      "gt_category_candidate_histogram": {
+        "0": 1,
+        "1": 808,
+        "2": 61,
+        "3": 13,
+        "4": 2
+      },
+      "by_category": {
+        "100lbs_aircraft_bomb": {
+          "gt_images": 402,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              391,
+              393,
+              393
+            ],
+            [
+              387,
+              390,
+              390
+            ],
+            [
+              382,
+              387,
+              387
+            ],
+            [
+              365,
+              372,
+              372
+            ],
+            [
+              348,
+              353,
+              353
+            ],
+            [
+              323,
+              327,
+              327
+            ],
+            [
+              273,
+              275,
+              275
+            ],
+            [
+              202,
+              204,
+              204
+            ],
+            [
+              112,
+              114,
+              114
+            ],
+            [
+              33,
+              34,
+              34
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            2,
+            3,
+            5,
+            7,
+            5,
+            4,
+            2,
+            2,
+            2,
+            1
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "mortar_shell": {
+          "gt_images": 161,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              161,
+              161,
+              161
+            ],
+            [
+              161,
+              161,
+              161
+            ],
+            [
+              160,
+              160,
+              160
+            ],
+            [
+              158,
+              158,
+              158
+            ],
+            [
+              154,
+              154,
+              154
+            ],
+            [
+              129,
+              129,
+              129
+            ],
+            [
+              112,
+              112,
+              112
+            ],
+            [
+              81,
+              81,
+              81
+            ],
+            [
+              29,
+              29,
+              29
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "incindiary_grenade": {
+          "gt_images": 322,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              309,
+              309,
+              309
+            ],
+            [
+              305,
+              305,
+              305
+            ],
+            [
+              297,
+              297,
+              297
+            ],
+            [
+              293,
+              293,
+              293
+            ],
+            [
+              279,
+              279,
+              279
+            ],
+            [
+              260,
+              260,
+              260
+            ],
+            [
+              225,
+              225,
+              225
+            ],
+            [
+              188,
+              188,
+              188
+            ],
+            [
+              102,
+              102,
+              102
+            ],
+            [
+              14,
+              14,
+              14
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "flyby224/seed-0/a": {
+      "inputs": {
+        "gt": {
+          "path": "runs/sonar-teacher-cmold-2655/ap50-followup/flyby/scored/sonar-holdout-coco.json",
+          "sha256": "144a4d1a84395a543f0c4ea6e5a4b865963d1dad7b0b64fec16f6084969a4f98"
+        },
+        "predictions": {
+          "path": "runs/sonar-teacher-cmold-2655/ap50-followup/flyby/scored/seed-0/a/predictions.json",
+          "sha256": "bf57b33985e5892b5d7fdd3ddb4fcd129166bc083ad059ece8765be510885125"
+        },
+        "metrics": {
+          "path": "runs/sonar-teacher-cmold-2655/ap50-followup/flyby/scored/seed-0/a/metrics.json",
+          "sha256": "1cfd4c5d091617c6f4b9ffd9d63668b2b01e471433e85f643cda09e360509f9d"
+        }
+      },
+      "images": 224,
+      "predictions": 298,
+      "pooled": {
+        "mAP": 0.5812736645732768,
+        "AP50": 0.8910306940498594,
+        "AP75": 0.5632883424731644,
+        "AR1": 0.6633623819898329,
+        "AR10": 0.670152505446623,
+        "AR100": 0.670152505446623
+      },
+      "max_archive_error": 0.0,
+      "max_direct_vs_coco_recall_error": 0.0,
+      "ar_2_to_10_pp": 0.6790123456790087,
+      "ar_11_to_100_pp": 0.0,
+      "all_class_max_detections_per_image": 5,
+      "any_category_max_detections_per_image": 4,
+      "gt_category_max_detections_per_image": 4,
+      "images_with_any_category_over_10": 0,
+      "images_with_gt_category_over_10": 0,
+      "gt_category_candidate_histogram": {
+        "0": 7,
+        "1": 201,
+        "2": 10,
+        "3": 4,
+        "4": 2
+      },
+      "by_category": {
+        "100lbs_aircraft_bomb": {
+          "gt_images": 85,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              85,
+              85,
+              85
+            ],
+            [
+              84,
+              84,
+              84
+            ],
+            [
+              83,
+              83,
+              83
+            ],
+            [
+              78,
+              78,
+              78
+            ],
+            [
+              72,
+              72,
+              72
+            ],
+            [
+              58,
+              58,
+              58
+            ],
+            [
+              55,
+              55,
+              55
+            ],
+            [
+              47,
+              47,
+              47
+            ],
+            [
+              37,
+              37,
+              37
+            ],
+            [
+              9,
+              9,
+              9
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "mortar_shell": {
+          "gt_images": 54,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              53,
+              53,
+              53
+            ],
+            [
+              51,
+              52,
+              52
+            ],
+            [
+              48,
+              51,
+              51
+            ],
+            [
+              42,
+              46,
+              46
+            ],
+            [
+              35,
+              36,
+              36
+            ],
+            [
+              20,
+              21,
+              21
+            ],
+            [
+              10,
+              11,
+              11
+            ],
+            [
+              6,
+              6,
+              6
+            ],
+            [
+              4,
+              4,
+              4
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            1,
+            3,
+            4,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "incindiary_grenade": {
+          "gt_images": 85,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              78,
+              78,
+              78
+            ],
+            [
+              78,
+              78,
+              78
+            ],
+            [
+              78,
+              78,
+              78
+            ],
+            [
+              78,
+              78,
+              78
+            ],
+            [
+              78,
+              78,
+              78
+            ],
+            [
+              78,
+              78,
+              78
+            ],
+            [
+              75,
+              75,
+              75
+            ],
+            [
+              66,
+              66,
+              66
+            ],
+            [
+              41,
+              41,
+              41
+            ],
+            [
+              7,
+              7,
+              7
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "flyby224/seed-0/c": {
+      "inputs": {
+        "gt": {
+          "path": "runs/sonar-teacher-cmold-2655/ap50-followup/flyby/scored/sonar-holdout-coco.json",
+          "sha256": "144a4d1a84395a543f0c4ea6e5a4b865963d1dad7b0b64fec16f6084969a4f98"
+        },
+        "predictions": {
+          "path": "runs/sonar-teacher-cmold-2655/ap50-followup/flyby/scored/seed-0/c/predictions.json",
+          "sha256": "bdd1579d41693dd946038d9d7cb0ce09c6b317102edfe7b9e5c0da6d6ba2babd"
+        },
+        "metrics": {
+          "path": "runs/sonar-teacher-cmold-2655/ap50-followup/flyby/scored/seed-0/c/metrics.json",
+          "sha256": "410de2e7703ecae5ac136afeed7a30eee785caaafab99fedc9fcb4710d09367a"
+        }
+      },
+      "images": 224,
+      "predictions": 276,
+      "pooled": {
+        "mAP": 0.558565222224386,
+        "AP50": 0.8515570540957516,
+        "AP75": 0.5487374108900691,
+        "AR1": 0.6604647785039942,
+        "AR10": 0.6616993464052286,
+        "AR100": 0.6616993464052286
+      },
+      "max_archive_error": 0.0,
+      "max_direct_vs_coco_recall_error": 0.0,
+      "ar_2_to_10_pp": 0.12345679012344402,
+      "ar_11_to_100_pp": 0.0,
+      "all_class_max_detections_per_image": 4,
+      "any_category_max_detections_per_image": 4,
+      "gt_category_max_detections_per_image": 4,
+      "images_with_any_category_over_10": 0,
+      "images_with_gt_category_over_10": 0,
+      "gt_category_candidate_histogram": {
+        "0": 13,
+        "1": 194,
+        "2": 8,
+        "3": 6,
+        "4": 3
+      },
+      "by_category": {
+        "100lbs_aircraft_bomb": {
+          "gt_images": 85,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              85,
+              85,
+              85
+            ],
+            [
+              85,
+              85,
+              85
+            ],
+            [
+              83,
+              83,
+              83
+            ],
+            [
+              79,
+              79,
+              79
+            ],
+            [
+              75,
+              75,
+              75
+            ],
+            [
+              65,
+              65,
+              65
+            ],
+            [
+              56,
+              56,
+              56
+            ],
+            [
+              50,
+              50,
+              50
+            ],
+            [
+              39,
+              39,
+              39
+            ],
+            [
+              8,
+              8,
+              8
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "mortar_shell": {
+          "gt_images": 54,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              52,
+              52,
+              52
+            ],
+            [
+              51,
+              51,
+              51
+            ],
+            [
+              49,
+              50,
+              50
+            ],
+            [
+              48,
+              49,
+              49
+            ],
+            [
+              40,
+              40,
+              40
+            ],
+            [
+              24,
+              24,
+              24
+            ],
+            [
+              12,
+              12,
+              12
+            ],
+            [
+              8,
+              8,
+              8
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "incindiary_grenade": {
+          "gt_images": 85,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              72,
+              72,
+              72
+            ],
+            [
+              72,
+              72,
+              72
+            ],
+            [
+              72,
+              72,
+              72
+            ],
+            [
+              72,
+              72,
+              72
+            ],
+            [
+              72,
+              72,
+              72
+            ],
+            [
+              72,
+              72,
+              72
+            ],
+            [
+              72,
+              72,
+              72
+            ],
+            [
+              64,
+              64,
+              64
+            ],
+            [
+              35,
+              35,
+              35
+            ],
+            [
+              6,
+              6,
+              6
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "flyby224/seed-1/a": {
+      "inputs": {
+        "gt": {
+          "path": "runs/sonar-teacher-cmold-2655/ap50-followup/flyby/scored/sonar-holdout-coco.json",
+          "sha256": "144a4d1a84395a543f0c4ea6e5a4b865963d1dad7b0b64fec16f6084969a4f98"
+        },
+        "predictions": {
+          "path": "runs/sonar-teacher-cmold-2655/ap50-followup/flyby/scored/seed-1/a/predictions.json",
+          "sha256": "cf0317b0e82f52edeab487ccffe280358e1b721943e2807359cfcc511e7bf36d"
+        },
+        "metrics": {
+          "path": "runs/sonar-teacher-cmold-2655/ap50-followup/flyby/scored/seed-1/a/metrics.json",
+          "sha256": "d6ffe40bc9c00ec7d5049bc1437d6e1747621b83f1cb9d63400270eef170bdf2"
+        }
+      },
+      "images": 224,
+      "predictions": 292,
+      "pooled": {
+        "mAP": 0.5573108451448641,
+        "AP50": 0.8869396509639857,
+        "AP75": 0.5655894122054259,
+        "AR1": 0.6646114742193172,
+        "AR10": 0.6714015976761073,
+        "AR100": 0.6714015976761073
+      },
+      "max_archive_error": 0.0,
+      "max_direct_vs_coco_recall_error": 0.0,
+      "ar_2_to_10_pp": 0.6790123456790087,
+      "ar_11_to_100_pp": 0.0,
+      "all_class_max_detections_per_image": 6,
+      "any_category_max_detections_per_image": 5,
+      "gt_category_max_detections_per_image": 5,
+      "images_with_any_category_over_10": 0,
+      "images_with_gt_category_over_10": 0,
+      "gt_category_candidate_histogram": {
+        "0": 10,
+        "1": 194,
+        "2": 5,
+        "3": 10,
+        "4": 4,
+        "5": 1
+      },
+      "by_category": {
+        "100lbs_aircraft_bomb": {
+          "gt_images": 85,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              85,
+              85,
+              85
+            ],
+            [
+              85,
+              85,
+              85
+            ],
+            [
+              84,
+              84,
+              84
+            ],
+            [
+              79,
+              79,
+              79
+            ],
+            [
+              72,
+              72,
+              72
+            ],
+            [
+              63,
+              63,
+              63
+            ],
+            [
+              55,
+              55,
+              55
+            ],
+            [
+              47,
+              47,
+              47
+            ],
+            [
+              33,
+              33,
+              33
+            ],
+            [
+              8,
+              8,
+              8
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "mortar_shell": {
+          "gt_images": 54,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              53,
+              54,
+              54
+            ],
+            [
+              52,
+              54,
+              54
+            ],
+            [
+              50,
+              53,
+              53
+            ],
+            [
+              42,
+              43,
+              43
+            ],
+            [
+              33,
+              35,
+              35
+            ],
+            [
+              26,
+              28,
+              28
+            ],
+            [
+              16,
+              16,
+              16
+            ],
+            [
+              10,
+              10,
+              10
+            ],
+            [
+              4,
+              4,
+              4
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            1,
+            2,
+            3,
+            1,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "incindiary_grenade": {
+          "gt_images": 85,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              75,
+              75,
+              75
+            ],
+            [
+              75,
+              75,
+              75
+            ],
+            [
+              75,
+              75,
+              75
+            ],
+            [
+              75,
+              75,
+              75
+            ],
+            [
+              75,
+              75,
+              75
+            ],
+            [
+              75,
+              75,
+              75
+            ],
+            [
+              73,
+              73,
+              73
+            ],
+            [
+              65,
+              65,
+              65
+            ],
+            [
+              42,
+              42,
+              42
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "flyby224/seed-1/c": {
+      "inputs": {
+        "gt": {
+          "path": "runs/sonar-teacher-cmold-2655/ap50-followup/flyby/scored/sonar-holdout-coco.json",
+          "sha256": "144a4d1a84395a543f0c4ea6e5a4b865963d1dad7b0b64fec16f6084969a4f98"
+        },
+        "predictions": {
+          "path": "runs/sonar-teacher-cmold-2655/ap50-followup/flyby/scored/seed-1/c/predictions.json",
+          "sha256": "56647e3451cde997449a9b9302be9d0e0eab15a29e6204175b473901423b3201"
+        },
+        "metrics": {
+          "path": "runs/sonar-teacher-cmold-2655/ap50-followup/flyby/scored/seed-1/c/metrics.json",
+          "sha256": "cdf4b7883c7a132827f236c63fda3ce37721f702096381d7561162522e8656bc"
+        }
+      },
+      "images": 224,
+      "predictions": 279,
+      "pooled": {
+        "mAP": 0.601779079328988,
+        "AP50": 0.911533350670479,
+        "AP75": 0.6249980300235713,
+        "AR1": 0.6758750907770515,
+        "AR10": 0.6783442265795205,
+        "AR100": 0.6783442265795205
+      },
+      "max_archive_error": 0.0,
+      "max_direct_vs_coco_recall_error": 0.0,
+      "ar_2_to_10_pp": 0.24691358024689913,
+      "ar_11_to_100_pp": 0.0,
+      "all_class_max_detections_per_image": 4,
+      "any_category_max_detections_per_image": 3,
+      "gt_category_max_detections_per_image": 3,
+      "images_with_any_category_over_10": 0,
+      "images_with_gt_category_over_10": 0,
+      "gt_category_candidate_histogram": {
+        "0": 8,
+        "1": 199,
+        "2": 8,
+        "3": 9
+      },
+      "by_category": {
+        "100lbs_aircraft_bomb": {
+          "gt_images": 85,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              85,
+              85,
+              85
+            ],
+            [
+              85,
+              85,
+              85
+            ],
+            [
+              84,
+              84,
+              84
+            ],
+            [
+              81,
+              81,
+              81
+            ],
+            [
+              74,
+              74,
+              74
+            ],
+            [
+              67,
+              67,
+              67
+            ],
+            [
+              57,
+              57,
+              57
+            ],
+            [
+              47,
+              47,
+              47
+            ],
+            [
+              33,
+              33,
+              33
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "mortar_shell": {
+          "gt_images": 54,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              53,
+              54,
+              54
+            ],
+            [
+              53,
+              53,
+              53
+            ],
+            [
+              50,
+              51,
+              51
+            ],
+            [
+              44,
+              46,
+              46
+            ],
+            [
+              39,
+              39,
+              39
+            ],
+            [
+              27,
+              27,
+              27
+            ],
+            [
+              15,
+              15,
+              15
+            ],
+            [
+              8,
+              8,
+              8
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            1,
+            0,
+            1,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "incindiary_grenade": {
+          "gt_images": 85,
+          "gt_category_images_with_over_10_candidates": 0,
+          "matches_by_iou_cap": [
+            [
+              77,
+              77,
+              77
+            ],
+            [
+              77,
+              77,
+              77
+            ],
+            [
+              77,
+              77,
+              77
+            ],
+            [
+              77,
+              77,
+              77
+            ],
+            [
+              77,
+              77,
+              77
+            ],
+            [
+              77,
+              77,
+              77
+            ],
+            [
+              74,
+              74,
+              74
+            ],
+            [
+              68,
+              68,
+              68
+            ],
+            [
+              43,
+              43,
+              43
+            ],
+            [
+              6,
+              6,
+              6
+            ]
+          ],
+          "matched_gt_rank_2_to_10_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_gt_rank_11_to_100_by_iou": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

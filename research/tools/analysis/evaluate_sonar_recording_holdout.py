@@ -41,7 +41,7 @@ def coverage(coco, predictions):
                                 for r in rows), rows=rows)
 
 
-def evaluate(train, data, repo, output, weight_lock, key, holdout_freeze):
+def evaluate(train, data, repo, output, weight_lock, key, holdout_freeze, *, selection=None):
     sys.path.insert(0, str(repo))
     import torch
     from mmengine.config import Config
@@ -60,13 +60,19 @@ def evaluate(train, data, repo, output, weight_lock, key, holdout_freeze):
     for name, expected in hashes.items():
         assert sha(train / name) == expected, (train, name)
     assert status['raw_sha256'] == hashes['raw_epoch_50.pth']
-    index, gt, ledger = checked_split(data, 'holdout', HOLDOUT_COUNT, sha(holdout_freeze))
     frozen = read(holdout_freeze)
+    count = HOLDOUT_COUNT if selection is None else selection['count']
+    recordings = {RECORDING} if selection is None else set(selection['recordings'])
+    categories = {2} if selection is None else set(selection['categories'])
+    expected_ids = frozen['heldout_sonar_coco_ids'] if selection is None else selection['image_ids']
+    index, gt, ledger = checked_split(data, 'holdout', count, sha(holdout_freeze))
     coco = read(gt)
     assert [im['sample'] for im in coco['images']] == frozen['membership']['holdout']
-    assert [im['id'] for im in coco['images']] == frozen['heldout_sonar_coco_ids']
-    assert {im['recording'] for im in coco['images']} == {RECORDING}
-    assert {a['category_id'] for a in coco['annotations']} == {2}
+    assert [im['id'] for im in coco['images']] == expected_ids
+    assert {im['recording'] for im in coco['images']} == recordings
+    assert {a['category_id'] for a in coco['annotations']} == categories
+    class_count = len(coco['categories'])
+    assert [r['id'] for r in coco['categories']] == list(range(1, class_count + 1))
 
     cfg = Config.fromfile(str(train / 'resolved_config.py'), import_custom_modules=False)
     assert cfg.model.camera_head is cfg.model.fused_sonar_head is None
@@ -93,7 +99,7 @@ def evaluate(train, data, repo, output, weight_lock, key, holdout_freeze):
     assert meta['verified_against_live_models']
     model.load_state_dict(raw['state_dict'], strict=True)
     model.cuda()
-    ids = set(frozen['heldout_sonar_coco_ids'])
+    ids = set(expected_ids)
     seen = set()
 
     class SonarAdapter:
@@ -110,18 +116,20 @@ def evaluate(train, data, repo, output, weight_lock, key, holdout_freeze):
                 seen.add(image_id)
                 pred = sample.pred_instances
                 assert len(pred) <= 100 and torch.isfinite(pred.bboxes).all() and torch.isfinite(pred.scores).all()
-                assert ((0 <= pred.labels) & (pred.labels < 3)).all()
+                assert ((0 <= pred.labels) & (pred.labels < class_count)).all()
             return {'camera': samples}
 
     output.mkdir(parents=True)
     loader = Runner.build_dataloader(spec, seed=0)
-    assert len(loader.dataset) == HOLDOUT_COUNT
+    assert len(loader.dataset) == count
     result = evaluate_val(SonarAdapter(), loader, gt, output)
-    assert seen == ids and result['counts']['images'] == result['counts']['gt'] == HOLDOUT_COUNT
-    assert result['pooled']['AP75'] == result['per_class']['mortar_shell']['AP75']
+    assert seen == ids and result['counts']['images'] == result['counts']['gt'] == count
+    if selection is None:
+        assert result['pooled']['AP75'] == result['per_class']['mortar_shell']['AP75']
     pred_path = output / 'predictions.json'
     predictions = read(pred_path)
     high = high_iou(gt, pred_path) if predictions else {'AP90': 0., 'AP95': 0.}
-    dump(output / 'summary.json', dict(recording=RECORDING, key=key, weights_sha256=hashes,
+    recording_name = RECORDING if selection is None else sorted(recordings)
+    dump(output / 'summary.json', dict(recording=recording_name, key=key, weights_sha256=hashes,
          dataset_sha256=ledger, gt_sha256=sha(gt), predictions_sha256=sha(pred_path),
          pooled={**result['pooled'], **high}, candidates=coverage(coco, predictions)))

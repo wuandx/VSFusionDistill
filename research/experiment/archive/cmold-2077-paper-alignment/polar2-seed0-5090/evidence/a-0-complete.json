@@ -1,0 +1,38 @@
+{
+  "arm": "a",
+  "seed": 0,
+  "weights": "/root/wzl/cmold-2077-polar2-seed0/a-0/attempt-01/raw.pth",
+  "raw_sha256": "10fb9d95e16ea225349d74a9a4e8faba410184de4909d234afaf71f1edfac679",
+  "config": "/root/wzl/cmold-2077-polar2-seed0/a-0/attempt-01/config.py",
+  "config_sha256": "4ef15dc834d59e881e83ca0b84c6049e7771da26543df92694f19f75ba488c4b",
+  "updates": 52000,
+  "epochs": 200,
+  "teacher_sha256": null,
+  "order_sha256": "24e4ddf01173f7c652524707341768c14a45df854575996685fde4f140bca99c",
+  "initial": {
+    "state_sha256": "30fc8d88fc02f011100f244ec6a4566002e2265782361a23f61ed558cb4ed736",
+    "source_sha256": "3655648ffc6ed4a9258e008e12f6c15f57ac7790d5cd16fbe03050298efac30e",
+    "keys": 462,
+    "optimizer_states": 0
+  },
+  "inputs_sha256": "125051a951de54ad81463e0d321e07bc94b23a2d5e16b312fee951c81cb8cc33",
+  "predictions_sha256": "4e6d24504cacb3902447a840832fde0e68c511b7a7e1a01be7d046257fb7c5ad",
+  "scores": {
+    "mAP": 0.21702570156802614,
+    "AP50": 0.5901522627430018,
+    "AP75": 0.09569569569021873,
+    "APsmall": -1.0,
+    "APmedium": -1.0,
+    "APlarge": 0.21702570156802614,
+    "AR1": 0.3379771743408107,
+    "AR10": 0.34025460705302607,
+    "AR100": 0.34025460705302607,
+    "ARsmall": -1.0,
+    "ARmedium": -1.0,
+    "ARlarge": 0.34025460705302607
+  },
+  "run_sha256": "43aee7209a087fac5f1f14e507738337859fa4fe510283bc6a210e1314e9c247",
+  "device": "NVIDIA GeForce RTX 5090 D v2",
+  "torch_version": "2.7.1+cu128",
+  "cuda": "12.8"
+}

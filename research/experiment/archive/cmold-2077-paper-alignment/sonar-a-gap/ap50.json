@@ -1,0 +1,565 @@
+{
+  "raw_gt_sha256": "9c9e0dad6d1dc3ed1a776cee98e46560d98f223d5ba1f5f4a33f1ab7e694b1b7",
+  "polar2_gt_sha256": "2a5ae2b7e517f714c624203559c3f9f22d29bd5924685b83df70162951db9008",
+  "arms": {
+    "native-a-0": {
+      "scores": {
+        "actual": {
+          "AP50": 0.9202945684862923,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9553587974430578,
+            "mortar_shell": 0.975585611435743,
+            "incindiary_grenade": 0.829939296580076
+          }
+        },
+        "rerank_only": {
+          "AP50": 0.9363285143115859,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9675236189645829,
+            "mortar_shell": 0.9998777655543332,
+            "incindiary_grenade": 0.8415841584158416
+          }
+        },
+        "best_correct_class": {
+          "AP50": 0.9372937293729373,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9702970297029703,
+            "mortar_shell": 1.0,
+            "incindiary_grenade": 0.8415841584158416
+          }
+        },
+        "best_any_class_relabelled": {
+          "AP50": 0.976897689768977,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9702970297029703,
+            "mortar_shell": 1.0,
+            "incindiary_grenade": 0.9603960396039604
+          }
+        }
+      },
+      "image_cases": {
+        "top_pass": 631,
+        "good_candidate_below_top": 37,
+        "only_wrong_class": 38,
+        "no_candidate_at_iou50": 19
+      },
+      "predictions_sha256": "526b75462b3c850bf8c5ccf68035b3d54d235b65fcfb11f40a06a5eb15b54947"
+    },
+    "native-a-1": {
+      "scores": {
+        "actual": {
+          "AP50": 0.9095381264899838,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9061462755998905,
+            "mortar_shell": 0.9128439379038676,
+            "incindiary_grenade": 0.9096241659661932
+          }
+        },
+        "rerank_only": {
+          "AP50": 0.952863208461536,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9182843280630232,
+            "mortar_shell": 0.990037513068077,
+            "incindiary_grenade": 0.9502677842535084
+          }
+        },
+        "best_correct_class": {
+          "AP50": 0.9537953795379538,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9207920792079208,
+            "mortar_shell": 0.9900990099009901,
+            "incindiary_grenade": 0.9504950495049505
+          }
+        },
+        "best_any_class_relabelled": {
+          "AP50": 0.966996699669967,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9504950495049505,
+            "mortar_shell": 1.0,
+            "incindiary_grenade": 0.9504950495049505
+          }
+        }
+      },
+      "image_cases": {
+        "top_pass": 660,
+        "good_candidate_below_top": 31,
+        "only_wrong_class": 8,
+        "no_candidate_at_iou50": 26
+      },
+      "predictions_sha256": "3b36e34a33a4cda2cf990231b9f969967bd7e419a6d224a08affe2fd485395d6"
+    },
+    "eq21-a-0": {
+      "scores": {
+        "actual": {
+          "AP50": 0.8677969959806068,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9174488878651024,
+            "mortar_shell": 0.9794093386094915,
+            "incindiary_grenade": 0.706532761467226
+          }
+        },
+        "rerank_only": {
+          "AP50": 0.879591867431214,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9179099710615654,
+            "mortar_shell": 1.0,
+            "incindiary_grenade": 0.7208656312320764
+          }
+        },
+        "best_correct_class": {
+          "AP50": 0.8811881188118812,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9207920792079208,
+            "mortar_shell": 1.0,
+            "incindiary_grenade": 0.7227722772277227
+          }
+        },
+        "best_any_class_relabelled": {
+          "AP50": 0.9537953795379538,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9207920792079208,
+            "mortar_shell": 1.0,
+            "incindiary_grenade": 0.9405940594059405
+          }
+        }
+      },
+      "image_cases": {
+        "top_pass": 609,
+        "good_candidate_below_top": 9,
+        "only_wrong_class": 72,
+        "no_candidate_at_iou50": 35
+      },
+      "predictions_sha256": "716899dc84b29b6792270de383204eefed77f42a61c7e0e00518a41cef8febc1"
+    },
+    "eq21-a-1": {
+      "scores": {
+        "actual": {
+          "AP50": 0.6289114205301638,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9174663394095033,
+            "mortar_shell": 0.24429748209448307,
+            "incindiary_grenade": 0.7249704400865054
+          }
+        },
+        "rerank_only": {
+          "AP50": 0.746085791999639,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9153152400728747,
+            "mortar_shell": 0.49360057957015213,
+            "incindiary_grenade": 0.8293415563558899
+          }
+        },
+        "best_correct_class": {
+          "AP50": 0.7491749174917491,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9207920792079208,
+            "mortar_shell": 0.49504950495049505,
+            "incindiary_grenade": 0.8316831683168316
+          }
+        },
+        "best_any_class_relabelled": {
+          "AP50": 0.9570957095709571,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9207920792079208,
+            "mortar_shell": 1.0,
+            "incindiary_grenade": 0.9504950495049505
+          }
+        }
+      },
+      "image_cases": {
+        "top_pass": 520,
+        "good_candidate_below_top": 53,
+        "only_wrong_class": 120,
+        "no_candidate_at_iou50": 32
+      },
+      "predictions_sha256": "39793b4292ba751b0f413207e9e506845c04f507d9c351c9edbae61927f24f02"
+    },
+    "eq23-a-0": {
+      "scores": {
+        "actual": {
+          "AP50": 0.9411046769822127,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9562594710515532,
+            "mortar_shell": 0.9853058217293267,
+            "incindiary_grenade": 0.8817487381657576
+          }
+        },
+        "rerank_only": {
+          "AP50": 0.9705439017572394,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9631597452674043,
+            "mortar_shell": 0.9979769104993634,
+            "incindiary_grenade": 0.9504950495049505
+          }
+        },
+        "best_correct_class": {
+          "AP50": 0.9735973597359736,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9702970297029703,
+            "mortar_shell": 1.0,
+            "incindiary_grenade": 0.9504950495049505
+          }
+        },
+        "best_any_class_relabelled": {
+          "AP50": 0.976897689768977,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9702970297029703,
+            "mortar_shell": 1.0,
+            "incindiary_grenade": 0.9603960396039604
+          }
+        }
+      },
+      "image_cases": {
+        "top_pass": 676,
+        "good_candidate_below_top": 30,
+        "only_wrong_class": 2,
+        "no_candidate_at_iou50": 17
+      },
+      "predictions_sha256": "3d39feb0296d474bf4a68ffc98b02526400888076574302c8a09e750d9178442"
+    },
+    "eq23-a-1": {
+      "scores": {
+        "actual": {
+          "AP50": 0.8902795504166732,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9392082764390964,
+            "mortar_shell": 0.9174208692237112,
+            "incindiary_grenade": 0.8142095055872117
+          }
+        },
+        "rerank_only": {
+          "AP50": 0.9222619451304409,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9549046472725106,
+            "mortar_shell": 0.9603960396039604,
+            "incindiary_grenade": 0.8514851485148515
+          }
+        },
+        "best_correct_class": {
+          "AP50": 0.9240924092409241,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9603960396039604,
+            "mortar_shell": 0.9603960396039604,
+            "incindiary_grenade": 0.8514851485148515
+          }
+        },
+        "best_any_class_relabelled": {
+          "AP50": 0.9702970297029703,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9702970297029703,
+            "mortar_shell": 1.0,
+            "incindiary_grenade": 0.9405940594059405
+          }
+        }
+      },
+      "image_cases": {
+        "top_pass": 612,
+        "good_candidate_below_top": 50,
+        "only_wrong_class": 39,
+        "no_candidate_at_iou50": 24
+      },
+      "predictions_sha256": "adee7416fb4cdf5cfe88fc300ae59b213b732865360475b9ded0fb3e4550fc92"
+    },
+    "eq21_23-a-0": {
+      "scores": {
+        "actual": {
+          "AP50": 0.8000128683195042,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.958263889664297,
+            "mortar_shell": 0.8050616522082601,
+            "incindiary_grenade": 0.6367130630859557
+          }
+        },
+        "rerank_only": {
+          "AP50": 0.89269106317967,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9588171860926071,
+            "mortar_shell": 0.9847030085533433,
+            "incindiary_grenade": 0.7345529948930595
+          }
+        },
+        "best_correct_class": {
+          "AP50": 0.9075907590759076,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9702970297029703,
+            "mortar_shell": 1.0,
+            "incindiary_grenade": 0.7524752475247525
+          }
+        },
+        "best_any_class_relabelled": {
+          "AP50": 0.9735973597359736,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9702970297029703,
+            "mortar_shell": 1.0,
+            "incindiary_grenade": 0.9504950495049505
+          }
+        }
+      },
+      "image_cases": {
+        "top_pass": 563,
+        "good_candidate_below_top": 78,
+        "only_wrong_class": 63,
+        "no_candidate_at_iou50": 21
+      },
+      "predictions_sha256": "3e0f8f33284d6770110cc8c30de34f32358e8a2e68c8ad76c0527f0e069742a7"
+    },
+    "eq21_23-a-1": {
+      "scores": {
+        "actual": {
+          "AP50": 0.8177630370172592,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.7830602203303376,
+            "mortar_shell": 0.923074231068671,
+            "incindiary_grenade": 0.7471546596527691
+          }
+        },
+        "rerank_only": {
+          "AP50": 0.9240718478308338,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.974087461850636,
+            "mortar_shell": 0.9813476660536773,
+            "incindiary_grenade": 0.816780415588188
+          }
+        },
+        "best_correct_class": {
+          "AP50": 0.9372937293729373,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9900990099009901,
+            "mortar_shell": 1.0,
+            "incindiary_grenade": 0.8217821782178217
+          }
+        },
+        "best_any_class_relabelled": {
+          "AP50": 0.976897689768977,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9900990099009901,
+            "mortar_shell": 1.0,
+            "incindiary_grenade": 0.9405940594059405
+          }
+        }
+      },
+      "image_cases": {
+        "top_pass": 583,
+        "good_candidate_below_top": 83,
+        "only_wrong_class": 38,
+        "no_candidate_at_iou50": 21
+      },
+      "predictions_sha256": "35e47ec7ac485e0a9c65fec3821b1b8c4ba4fc7716bc8e91091be691fbe147c3"
+    },
+    "2077-raw-a-0": {
+      "scores": {
+        "actual": {
+          "AP50": 0.6686051170343968,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.8786625613582065,
+            "mortar_shell": 0.5716942687702945,
+            "incindiary_grenade": 0.5554585209746893
+          }
+        },
+        "rerank_only": {
+          "AP50": 0.79522812763931,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9005358680664446,
+            "mortar_shell": 0.8118811881188119,
+            "incindiary_grenade": 0.6732673267326733
+          }
+        },
+        "best_correct_class": {
+          "AP50": 0.7953795379537953,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.900990099009901,
+            "mortar_shell": 0.8118811881188119,
+            "incindiary_grenade": 0.6732673267326733
+          }
+        },
+        "best_any_class_relabelled": {
+          "AP50": 0.8547854785478548,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9108910891089109,
+            "mortar_shell": 0.9405940594059405,
+            "incindiary_grenade": 0.7128712871287128
+          }
+        }
+      },
+      "image_cases": {
+        "top_pass": 494,
+        "good_candidate_below_top": 74,
+        "only_wrong_class": 35,
+        "no_candidate_at_iou50": 122
+      },
+      "predictions_sha256": "076d34b7c720572f206cb36b00b3fa362f3289574e11f1a193dd6b9c8673690c"
+    },
+    "2077-raw-a-1": {
+      "scores": {
+        "actual": {
+          "AP50": 0.731273423189381,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.8625051809207077,
+            "mortar_shell": 0.7865284130610576,
+            "incindiary_grenade": 0.5447866755863777
+          }
+        },
+        "rerank_only": {
+          "AP50": 0.8117665933259992,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.900990099009901,
+            "mortar_shell": 0.8808443344334432,
+            "incindiary_grenade": 0.6534653465346535
+          }
+        },
+        "best_correct_class": {
+          "AP50": 0.8118811881188119,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.900990099009901,
+            "mortar_shell": 0.8811881188118812,
+            "incindiary_grenade": 0.6534653465346535
+          }
+        },
+        "best_any_class_relabelled": {
+          "AP50": 0.8481848184818482,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9108910891089109,
+            "mortar_shell": 0.9306930693069307,
+            "incindiary_grenade": 0.7029702970297029
+          }
+        }
+      },
+      "image_cases": {
+        "top_pass": 504,
+        "good_candidate_below_top": 68,
+        "only_wrong_class": 27,
+        "no_candidate_at_iou50": 126
+      },
+      "predictions_sha256": "2c24772fbdec7764b280ed02b1d684c57e677c6d510e1ac0d99808902e48c480"
+    },
+    "2077-raw-a-2": {
+      "scores": {
+        "actual": {
+          "AP50": 0.6956605420153983,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.8942875992783379,
+            "mortar_shell": 0.619948749657932,
+            "incindiary_grenade": 0.5727452771099254
+          }
+        },
+        "rerank_only": {
+          "AP50": 0.8018950124241618,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9107134928739511,
+            "mortar_shell": 0.7821002572698215,
+            "incindiary_grenade": 0.7128712871287128
+          }
+        },
+        "best_correct_class": {
+          "AP50": 0.801980198019802,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9108910891089109,
+            "mortar_shell": 0.7821782178217822,
+            "incindiary_grenade": 0.7128712871287128
+          }
+        },
+        "best_any_class_relabelled": {
+          "AP50": 0.8613861386138614,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9306930693069307,
+            "mortar_shell": 0.9108910891089109,
+            "incindiary_grenade": 0.7425742574257426
+          }
+        }
+      },
+      "image_cases": {
+        "top_pass": 502,
+        "good_candidate_below_top": 75,
+        "only_wrong_class": 37,
+        "no_candidate_at_iou50": 111
+      },
+      "predictions_sha256": "c9d6569370ce392ce0651cb26463012fd68228172f2958568a6e2c7c1739d2dc"
+    },
+    "2077-polar2-a-0": {
+      "scores": {
+        "actual": {
+          "AP50": 0.5901522627430018,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.6356928704601771,
+            "mortar_shell": 0.6577707061309834,
+            "incindiary_grenade": 0.4769932116378447
+          }
+        },
+        "rerank_only": {
+          "AP50": 0.7722459117465812,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9102146944707575,
+            "mortar_shell": 0.7840958601582917,
+            "incindiary_grenade": 0.6224271806106939
+          }
+        },
+        "best_correct_class": {
+          "AP50": 0.7755775577557755,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9108910891089109,
+            "mortar_shell": 0.7920792079207921,
+            "incindiary_grenade": 0.6237623762376238
+          }
+        },
+        "best_any_class_relabelled": {
+          "AP50": 0.8910891089108911,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9108910891089109,
+            "mortar_shell": 0.9207920792079208,
+            "incindiary_grenade": 0.8415841584158416
+          }
+        }
+      },
+      "image_cases": {
+        "top_pass": 444,
+        "good_candidate_below_top": 108,
+        "only_wrong_class": 91,
+        "no_candidate_at_iou50": 82
+      },
+      "predictions_sha256": "4e6d24504cacb3902447a840832fde0e68c511b7a7e1a01be7d046257fb7c5ad"
+    },
+    "2077-polar2-c-0": {
+      "scores": {
+        "actual": {
+          "AP50": 0.7728012407796536,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9057599578381712,
+            "mortar_shell": 0.7065885959135458,
+            "incindiary_grenade": 0.7060551685872442
+          }
+        },
+        "rerank_only": {
+          "AP50": 0.8882801075519581,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9191469626693649,
+            "mortar_shell": 0.9398760765765619,
+            "incindiary_grenade": 0.8058172834099476
+          }
+        },
+        "best_correct_class": {
+          "AP50": 0.8910891089108911,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9207920792079208,
+            "mortar_shell": 0.9405940594059405,
+            "incindiary_grenade": 0.8118811881188119
+          }
+        },
+        "best_any_class_relabelled": {
+          "AP50": 0.9207920792079208,
+          "per_class_AP50": {
+            "100lbs_aircraft_bomb": 0.9207920792079208,
+            "mortar_shell": 0.9405940594059405,
+            "incindiary_grenade": 0.900990099009901
+          }
+        }
+      },
+      "image_cases": {
+        "top_pass": 548,
+        "good_candidate_below_top": 91,
+        "only_wrong_class": 29,
+        "no_candidate_at_iou50": 57
+      },
+      "predictions_sha256": "b4fadd9d380e577efa8920b18cc23bce94304bd2d13218e5988c6b6eba3f735c"
+    }
+  }
+}

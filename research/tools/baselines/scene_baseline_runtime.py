@@ -11,6 +11,11 @@ from mmengine.registry import DATASETS, HOOKS, TRANSFORMS
 
 @DATASETS.register_module()
 class SceneSingleModalDataset(BaseDataset):
+    def __init__(self, *args, num_classes=3, **kwargs):
+        assert isinstance(num_classes, int) and num_classes > 0
+        self.num_classes = num_classes
+        super().__init__(*args, **kwargs)
+
     def load_data_list(self):
         root = Path(self.ann_file).resolve().parent
         rows = json.loads(Path(self.ann_file).read_text(encoding='utf-8'))
@@ -24,7 +29,7 @@ class SceneSingleModalDataset(BaseDataset):
             row[f'fp_{side}'] = str(path)
             labels = row[f'labels_{side}']
             assert len(labels) == len(row[f'boxes_{side}']) == 1
-            assert all(x in [0, 1, 2] for x in labels)
+            assert all(isinstance(x, int) and 0 <= x < self.num_classes for x in labels)
         return rows
 
 

@@ -1,0 +1,48 @@
+{
+  "status": "completed",
+  "name": "b-no-box",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "counts": {
+    "train": 2315,
+    "val": 725
+  },
+  "steps_per_epoch": 290,
+  "total_updates": 14500,
+  "dataset_sha256": "f7ec6379c0a87f56e99acb6c338c8541965817578b988bbb7b76fbd107a74787",
+  "source_freeze_sha256": "aeb465d7064a4ae2f17fbd5a36661c663ff53e810d4d6e109a82f7f08b2655e3",
+  "checkpoint_sha256": "dba93efdcb6119d0abe6ee47e5d773e0a576e67885eca04eb552986d16c56899",
+  "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8",
+  "precision": "FP32",
+  "seed": 1,
+  "batch": 8,
+  "epochs": 50,
+  "supervised_reference_sha256": "f99d6b99a31726686bdcc345fa26e349147d9116aafc30f1e837e52cb397f8e0",
+  "teacher_sha256": "81d7db74a5e138a19d9650e87dfa6f8f7ba5db35f1caae2774e3f078600e250a",
+  "teacher_config_sha256": "f398a83b05ebb0421cbe219129d49ca3fb9f0ab72be43b4e629cb7d85b4685e2",
+  "response_terms": [
+    "obj",
+    "cls"
+  ],
+  "run_sha256": "0f6d3607b39a053ed0d66d02b9879579e9cef3518a23e0cd00b7a7629c18929c",
+  "updates": 14500,
+  "completed_epochs": 50,
+  "started_at": "2026-12-01T03:01:04.729631+00:00",
+  "current_epoch": 50,
+  "raw_sha256": "b04dc1b8ce5bc2b5662173bbcb80fe80d4618d2d9f5f8aaaf01349d3565b2b04",
+  "val_pooled": {
+    "mAP": 0.6145156246899183,
+    "AP50": 0.9038811426449834,
+    "AP75": 0.7031200776645462,
+    "APsmall": -1.0,
+    "APmedium": 0.38525128198118636,
+    "APlarge": 0.7181295321140873,
+    "AR1": 0.6775986858990813,
+    "AR10": 0.678149650086409,
+    "AR100": 0.678149650086409,
+    "ARsmall": -1.0,
+    "ARmedium": 0.5354935531697814,
+    "ARlarge": 0.7609610795840906
+  }
+}

@@ -1,6 +1,21 @@
 # 研究进展与证据入口
 
-更新于 2026-11-30。当前一轮使用双端配对的 Train2655 / Val885 / Test885，已完成相机教师、同卡声呐 A/B/C、22 份学生的冻结测试、蒸馏机制对照及 110049 录音留出。
+更新于 2026-12-09。近期主线在 6:2:2 录音级划分（`Train2655 / Val885`，**未读取 `Test885`**）上推进退化感知声光动态融合与跨模态特权蒸馏（**DA-CMOLD**，阶段 0–2.5 已完成，阶段 2.6 预登记进行中），同时完成了 2,077 口径五 seed CMOLD 对照及实例对齐／质量感知蒸馏（`Val725` 主判据，`Test885` 只记分不调参）、Core210/Core420 伪标签质检与 RGBS2K 外部候选定位复验。
+
+| 方向与口径 | 核心读数与证据强度 | 证据入口 |
+|---|---|---|
+| DA-CMOLD 阶段 0–1（`Train2655 / Val885`，seed 0） | 证实清晰相机教师在 $\tau=2$ 下分类近 one-hot（99.59% 格点 $\ge 0.99$）、`d3` 重浑互毒害（`Rule-Fixed` −2.39 mAP）；退化增强相机 `Bcam-deg` 将 `d3` 从 `16.07%` 提至 `87.97%`；`Global-FiLM` 打破早期融合惰性（`d0 AP75` 超自身 `dinf` +1.59 点） | [阶段 0](runs/da-cmold-phase0/README.md) · [阶段 1](runs/da-cmold-phase1/README.md) |
+| DA-CMOLD 阶段 2–2.5（`Train2655 / Val885`，seed 0 与 seed 1 复核） | `DQE-v2` 门控在 2 个 seed 上均严格 7 档单调、偏色漂移 `0.07–0.75` 点、`dinf` 与 3 档 OOD（含高频 `ood_marine_snow`）零毒害；剪除破坏排序的 `TADF` 后，seed 0 上 `B1-eq` 达 `66.13%`（超 `B0` +2.60）、`M-Full-FiLM` 达 `d0 66.62% / AP75 79.56%`，**但 seed 1 上 `B1-eq` 塌陷至 `58.43%`（`B0` 为 `64.17%`）并触发强教师闸门**，阶段 2.6 正检验 KD 预热 `B1-warm` 与前景语义融合 `SGF` | [阶段 2](runs/da-cmold-phase2/README.md) · [阶段 2.5](runs/da-cmold-phase25/README.md) · [双 seed 汇总](runs/da-cmold-phase25/multiseed_summary.json) · [阶段 2.6 预登记](experiment/plans/da-cmold-phase26.md) |
+| DA-CMOLD 论文工作稿与图表 | 完整整理阶段 0–2.5 正负面结果、双 seed 敏感性归因、可复现制图脚本与后续几何路线 | [内部工作稿](paper/da_cmold_manuscript.md) · [阶段写作手册](paper/da_cmold_paper_notes.md) · [几何路线](experiment/plans/da-cmold-spatial-geometry-plan.md) |
+| 2,077 口径 CMOLD 五 seed 与实例对齐／质量感知蒸馏（`Train2077 / Val725`） | 五个 seed 上 C−A 的 `Val725` mAP 平均 `+4.05`（5/5 为正），`Test885`（只记分）平均 `+3.62`（5/5 为正）；实例对齐 `D` 两个 seed `Val725` mAP `26.87 / 26.90`（跨录音换配 `E-0` `20.94`），IoU 加权 `W-iou`（`27.06`）未超过 `D` 波动范围而按规则停止 | [2077 五对主表](experiment/archive/cmold-2077-paper-alignment/README.md) · [质量感知计划](experiment/plans/cmold-quality-aware-kd-2077.md) · [近期结果登记](experiment/results-2026-12-09.md) |
+| 少人工核心与伪标签审计（Core86 / Core210 / Core420） | `Val725` 上 Core420 伪框续训与同成员 A 对照均出现迫击炮录音退化与伪标签质检未过门槛，保留完整负结果与审计链 | [伪标签归档](experiment/archive/sonar-human-pseudo-kd/core420/README.md) · [运行记录](runs/sonar-core420/README.md) |
+
+- [最新实验结果（截至 12-09）](experiment/results-2026-12-09.md) · [最新测评协议（截至 12-09）](experiment/evaluation-2026-12-09.md) · [最新交接记录（截至 12-09）](handoff-2026-12-09.md)
+- [11-30 实验结果快照](experiment/results-2026-11-30.md) · [11-30 测评协议快照](experiment/evaluation-2026-11-30.md) · [11-30 交接快照](handoff-2026-11-30.md)
+
+## 2026-11-30 阶段概览（Train2655 / Val885 / Test885）
+
+当前一轮使用双端配对的 Train2655 / Val885 / Test885，已完成相机教师、同卡声呐 A/B/C、22 份学生的冻结测试、蒸馏机制对照及 110049 录音留出。
 
 | 对照 | 结果 | 证据 |
 |---|---|---|

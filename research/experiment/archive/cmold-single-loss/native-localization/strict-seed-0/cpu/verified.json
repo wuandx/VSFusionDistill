@@ -1,0 +1,95 @@
+{
+  "seed": 0,
+  "device": "cpu",
+  "score_parity": true,
+  "errors": {
+    "a": 0.00016179791337378457,
+    "c": 4.2371819549358314e-05
+  },
+  "source": {
+    "a": {
+      "path": "/root/wzl/cmold-single-loss-2091/native-a-0/attempt-01",
+      "accepted": {
+        "attempt": "attempt-01",
+        "final_raw_sha256": "0853a20c7819d324838e7d0b04ad660a492f7854f118f8b1bcbe5ca7a8003cc1",
+        "seed": 0,
+        "initial": "34266e53ba1d59c304f99c77fbe784811bb97039000e77a2c354d429a8d8016e",
+        "order": "674c1128b2eebd712f2b922709988e6b8daf556fdbbe7677304ee7f0485712c3",
+        "teacher": null,
+        "mAP": 0.6299403521547811
+      },
+      "execution": {
+        "strict": true,
+        "benchmark": false,
+        "cudnn_deterministic": true,
+        "cublas_workspace": ":4096:8",
+        "torch": "2.7.1+cu128",
+        "cuda": "12.8",
+        "cudnn": 90701,
+        "pythonhashseed": "0",
+        "device": "NVIDIA GeForce RTX 5090 D v2",
+        "driver": "NVIDIA GeForce RTX 5090 D v2, 591.86, 24455 MiB, 23604 MiB, 0 %",
+        "worker_sha256": "0c7032acad3c57db29bd4f2425eec5325fe3139423190293a5f97cc3f636bbe1",
+        "original_worker_sha256": "cec94cda3ab1f0552aed537e62ab89722ccc494de83ebbdfad089c9ca8a89375"
+      },
+      "complete_sha256": "5b0bf1060529213acc01b73bac13cf1238acbe043fd3bc764024710cee1a51fa"
+    },
+    "c": {
+      "path": "/root/wzl/cmold-single-loss-2091/native-c-0/attempt-01",
+      "accepted": {
+        "attempt": "attempt-01",
+        "final_raw_sha256": "079f57fac9b00a478f62e5813b809cd5ac7ca5bb2ba9920b062ff0040abe88b4",
+        "seed": 0,
+        "initial": "34266e53ba1d59c304f99c77fbe784811bb97039000e77a2c354d429a8d8016e",
+        "order": "674c1128b2eebd712f2b922709988e6b8daf556fdbbe7677304ee7f0485712c3",
+        "teacher": "29f5427ade829851a0536f68f4cd87abd89d5b76818d34e50560c2ff96b4d2eb",
+        "mAP": 0.5564933109462425
+      },
+      "execution": {
+        "strict": true,
+        "benchmark": false,
+        "cudnn_deterministic": true,
+        "cublas_workspace": ":4096:8",
+        "torch": "2.7.1+cu128",
+        "cuda": "12.8",
+        "cudnn": 90701,
+        "pythonhashseed": "0",
+        "device": "NVIDIA GeForce RTX 5090 D v2",
+        "driver": "NVIDIA GeForce RTX 5090 D v2, 591.86, 24455 MiB, 23604 MiB, 0 %",
+        "worker_sha256": "0c7032acad3c57db29bd4f2425eec5325fe3139423190293a5f97cc3f636bbe1",
+        "original_worker_sha256": "cec94cda3ab1f0552aed537e62ab89722ccc494de83ebbdfad089c9ca8a89375"
+      },
+      "complete_sha256": "4bee1cb45b0d29a07528a1394c475f81038507e4669ed2c6bb060d5b372f8b48"
+    }
+  },
+  "effects_mAP_pp": {
+    "box_with_a_score": -0.7396385901146019,
+    "box_with_c_score": -0.6592300016521975,
+    "score_with_a_box": -6.702064944274312,
+    "score_with_c_box": -6.621656355811908,
+    "center_size_interaction_a_score": 3.236478106820684,
+    "center_size_interaction_c_score": 3.238835657730121
+  },
+  "archived_prediction_comparison": {
+    "a": {
+      "row_exact": false,
+      "row_order_categories_equal": false,
+      "rows": 1121,
+      "archived_rows": 1120,
+      "max_coordinate_difference": null,
+      "max_score_difference": null
+    },
+    "c": {
+      "row_exact": false,
+      "row_order_categories_equal": false,
+      "rows": 992,
+      "archived_rows": 991,
+      "max_coordinate_difference": null,
+      "max_score_difference": null
+    }
+  },
+  "seed_evidence_sha256": "fddf0efe1655f4bc467e27359a54755b8e2abc70aab7e4b6e2fefffb90e4b71c",
+  "strict_protocol_sha256": "873c2f4b9ed69633548e06cebfb322bae3ac4d2b81691d77096643c446a29798",
+  "strict_code_sha256": "e268b678e36f76d96cbf4147f5cca660f230d1e52330bacd20a694c3896016ec",
+  "peak_gpu_reserved_mib": null
+}

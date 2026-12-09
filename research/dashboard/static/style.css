@@ -14,6 +14,17 @@
 #comparison-content{display:grid;gap:16px}
 .comparison-section{padding:20px 22px;min-width:0}
 .comparison-section h2{margin:0 0 10px;font-size:16px}
+.comparison-intro{gap:14px;flex-wrap:wrap}
+.comparison-intro label{display:flex;align-items:center;gap:8px;max-width:100%;color:var(--muted)}
+.comparison-intro select{min-width:0;max-width:min(36rem,65vw);padding:7px;border:1px solid var(--line);border-radius:6px;background:white;color:var(--ink)}
+#comparison-content .comparison-section{scroll-margin-top:84px}
+.comparison-settings{margin-top:20px}
+.comparison-settings h3{margin:0 0 8px;font-size:13px}
+.comparison-settings table th,.comparison-settings table td{text-align:left}
+.comparison-settings table td{white-space:normal;min-width:12rem;font-size:12px;line-height:1.6}
+.comparison-settings table td:first-child{min-width:7rem}
+.comparison-settings .result-note{font-size:12px}
+#cmold-2077-overview{margin-bottom:18px}
 #sonar-combination-overview{margin-bottom:20px}.combination-running{margin:10px 0 0;padding-left:20px}
 .combination-block{margin-top:22px}.combination-block h3{margin:0 0 4px;font-size:14px}.combination-block h4{margin:14px 0 6px;font-size:12px}
 .comparison-section .result-note:last-child{margin-bottom:0}
