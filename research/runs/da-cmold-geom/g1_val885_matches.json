@@ -1,0 +1,1648 @@
+{
+  "split": "Val885 d0",
+  "test885_accessed": false,
+  "val_gt_sha256": "b68d55f6fa29b491f981a2860c93904b2cb6c8b8d4c9348a71896060fe70034d",
+  "freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+  "n_images": 885,
+  "notes": [
+    "All detections are the saved post-NMS candidates. COCOeval replay uses area=all, maxDets=100.",
+    "For each IoU cutoff, geometric potential is ideal 101-point, class-averaged AP if any saved box meeting IoU can take the correct label and sort ahead of all false positives.",
+    "Subtract label loss when only wrong-label boxes meet IoU. Subtract ranking/FP loss for actual AP. The signed changes in this ordered accounting sum to the AP change; these are not causal effects.",
+    "Frame counts weight all frames equally. AP weights classes equally. Top1 errors use frames with a prediction in both arms, irrespective of class. A no-box frame stays in the AP computation."
+  ],
+  "seeds": {
+    "0": {
+      "arms": {
+        "g1-b0-iso": {
+          "prediction_sha256": "465af65da04c60277bf2f05f44fd80f7891db87ac275320bcf0a85d0a356c8e7",
+          "status_sha256": "6a5a7b9b721998606888d5ddbd980c739330285f7502ef59159b128fcbb40edd",
+          "n_predictions": 1002,
+          "max_abs_replay_error_fraction": 0.0,
+          "ap_pct": {
+            "mAP": 62.77330694747113,
+            "AP50": 95.81068578451274,
+            "AP55": 94.521335252099,
+            "AP60": 92.14419881842424,
+            "AP65": 88.36218334433555,
+            "AP70": 84.48424852366267,
+            "AP75": 74.70821400884,
+            "AP80": 60.092997957614344,
+            "AP85": 32.202441599461906,
+            "AP90": 5.244167268624905,
+            "AP95": 0.16259691713588492
+          },
+          "thresholds": {
+            "75": {
+              "frames": {
+                "hit": 713,
+                "below_iou": 169,
+                "wrong_class_only": 2,
+                "no_box": 1
+              },
+              "any_label_ideal_ap": 81.1881188118812,
+              "correct_label_ideal_ap": 80.85808580858087,
+              "label_loss": 0.33003300330032914,
+              "rank_fp_loss": 6.149871799740865,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 315,
+                  "actual_ap": 69.64173199697531,
+                  "correct_label_ideal_ap": 78.21782178217822,
+                  "rank_fp_loss": 8.57608978520291,
+                  "any_label_ideal_ap": 78.21782178217822
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 135,
+                  "actual_ap": 79.49890435560071,
+                  "correct_label_ideal_ap": 83.16831683168317,
+                  "rank_fp_loss": 3.6694124760824565,
+                  "any_label_ideal_ap": 84.15841584158416
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 263,
+                  "actual_ap": 74.98400567394394,
+                  "correct_label_ideal_ap": 81.1881188118812,
+                  "rank_fp_loss": 6.204113137937256,
+                  "any_label_ideal_ap": 81.1881188118812
+                }
+              }
+            },
+            "85": {
+              "frames": {
+                "hit": 437,
+                "below_iou": 444,
+                "wrong_class_only": 3,
+                "no_box": 1
+              },
+              "any_label_ideal_ap": 47.52475247524753,
+              "correct_label_ideal_ap": 47.194719471947195,
+              "label_loss": 0.33003300330033625,
+              "rank_fp_loss": 14.992277872485289,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 202,
+                  "actual_ap": 28.85274578990123,
+                  "correct_label_ideal_ap": 50.495049504950494,
+                  "rank_fp_loss": 21.642303715049263,
+                  "any_label_ideal_ap": 50.495049504950494
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 58,
+                  "actual_ap": 22.415617937794803,
+                  "correct_label_ideal_ap": 36.633663366336634,
+                  "rank_fp_loss": 14.218045428541831,
+                  "any_label_ideal_ap": 36.633663366336634
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 177,
+                  "actual_ap": 45.338961070689685,
+                  "correct_label_ideal_ap": 54.45544554455446,
+                  "rank_fp_loss": 9.116484473864773,
+                  "any_label_ideal_ap": 55.44554455445545
+                }
+              }
+            },
+            "90": {
+              "frames": {
+                "below_iou": 705,
+                "hit": 178,
+                "no_box": 1,
+                "wrong_class_only": 1
+              },
+              "any_label_ideal_ap": 16.831683168316832,
+              "correct_label_ideal_ap": 16.831683168316832,
+              "label_loss": 0.0,
+              "rank_fp_loss": 11.587515899691928,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 99,
+                  "actual_ap": 7.064998127522058,
+                  "correct_label_ideal_ap": 24.752475247524753,
+                  "rank_fp_loss": 17.687477120002697,
+                  "any_label_ideal_ap": 24.752475247524753
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 3,
+                  "actual_ap": 0.1407833091001408,
+                  "correct_label_ideal_ap": 1.9801980198019802,
+                  "rank_fp_loss": 1.8394147107018393,
+                  "any_label_ideal_ap": 1.9801980198019802
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 76,
+                  "actual_ap": 8.526720369252514,
+                  "correct_label_ideal_ap": 23.762376237623762,
+                  "rank_fp_loss": 15.235655868371248,
+                  "any_label_ideal_ap": 23.762376237623762
+                }
+              }
+            }
+          }
+        },
+        "g1-b0-iso-polar2": {
+          "prediction_sha256": "a88b4c3284e533afeb95bad0638d45d90543e06a5bcaa7faff3338445773c416",
+          "status_sha256": "589cbf98818a3bfadb3d2319ddcb80a844dba18804d9619ba772b8dd321a815e",
+          "n_predictions": 1067,
+          "max_abs_replay_error_fraction": 0.0,
+          "ap_pct": {
+            "mAP": 65.39112512578394,
+            "AP50": 97.12772062896056,
+            "AP55": 96.44969804747289,
+            "AP60": 93.63873713705519,
+            "AP65": 91.80269622307169,
+            "AP70": 87.93187267314279,
+            "AP75": 80.04798556545586,
+            "AP80": 61.19792103941428,
+            "AP85": 31.01200790671156,
+            "AP90": 13.070568269118827,
+            "AP95": 1.6320437674358024
+          },
+          "thresholds": {
+            "75": {
+              "frames": {
+                "hit": 736,
+                "below_iou": 146,
+                "wrong_class_only": 2,
+                "no_box": 1
+              },
+              "any_label_ideal_ap": 84.48844884488449,
+              "correct_label_ideal_ap": 84.48844884488449,
+              "label_loss": 0.0,
+              "rank_fp_loss": 4.440463279428627,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 319,
+                  "actual_ap": 72.62625617462389,
+                  "correct_label_ideal_ap": 79.20792079207921,
+                  "rank_fp_loss": 6.581664617455317,
+                  "any_label_ideal_ap": 79.20792079207921
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 146,
+                  "actual_ap": 89.01376134441225,
+                  "correct_label_ideal_ap": 90.0990099009901,
+                  "rank_fp_loss": 1.0852485565778522,
+                  "any_label_ideal_ap": 90.0990099009901
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 271,
+                  "actual_ap": 78.50393917733143,
+                  "correct_label_ideal_ap": 84.15841584158416,
+                  "rank_fp_loss": 5.654476664252726,
+                  "any_label_ideal_ap": 84.15841584158416
+                }
+              }
+            },
+            "85": {
+              "frames": {
+                "hit": 470,
+                "below_iou": 414,
+                "no_box": 1
+              },
+              "any_label_ideal_ap": 48.84488448844885,
+              "correct_label_ideal_ap": 48.84488448844885,
+              "label_loss": 0.0,
+              "rank_fp_loss": 17.83287658173729,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 225,
+                  "actual_ap": 35.503162049051475,
+                  "correct_label_ideal_ap": 55.44554455445545,
+                  "rank_fp_loss": 19.942382505403977,
+                  "any_label_ideal_ap": 55.44554455445545
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 49,
+                  "actual_ap": 10.740476403698848,
+                  "correct_label_ideal_ap": 30.693069306930692,
+                  "rank_fp_loss": 19.952592903231846,
+                  "any_label_ideal_ap": 30.693069306930692
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 196,
+                  "actual_ap": 46.792385267384354,
+                  "correct_label_ideal_ap": 60.396039603960396,
+                  "rank_fp_loss": 13.603654336576042,
+                  "any_label_ideal_ap": 60.396039603960396
+                }
+              }
+            },
+            "90": {
+              "frames": {
+                "below_iou": 612,
+                "hit": 268,
+                "wrong_class_only": 4,
+                "no_box": 1
+              },
+              "any_label_ideal_ap": 26.73267326732673,
+              "correct_label_ideal_ap": 26.402640264026402,
+              "label_loss": 0.33003300330032914,
+              "rank_fp_loss": 13.332071994907576,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 118,
+                  "actual_ap": 10.428047561256365,
+                  "correct_label_ideal_ap": 29.7029702970297,
+                  "rank_fp_loss": 19.274922735773337,
+                  "any_label_ideal_ap": 29.7029702970297
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 8,
+                  "actual_ap": 0.2657983919197289,
+                  "correct_label_ideal_ap": 4.9504950495049505,
+                  "rank_fp_loss": 4.684696657585222,
+                  "any_label_ideal_ap": 4.9504950495049505
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 142,
+                  "actual_ap": 28.51785885418039,
+                  "correct_label_ideal_ap": 44.554455445544555,
+                  "rank_fp_loss": 16.036596591364166,
+                  "any_label_ideal_ap": 45.54455445544555
+                }
+              }
+            }
+          }
+        },
+        "g1-b1-polar2-warm": {
+          "prediction_sha256": "9595ee8a048239c4e8271ecc7c7ca0cce68ce3f6ca9e97b1a6bf207dc3fd1a38",
+          "status_sha256": "e6b9a6e31543eaed54869cd369643b6a00b9c25dea73f90a59c7e89723be48cd",
+          "n_predictions": 1250,
+          "max_abs_replay_error_fraction": 0.0,
+          "ap_pct": {
+            "mAP": 62.738392965520326,
+            "AP50": 94.03028069359559,
+            "AP55": 92.74958895325518,
+            "AP60": 91.58766983319418,
+            "AP65": 89.12344952646957,
+            "AP70": 79.16904289107009,
+            "AP75": 70.11312169986277,
+            "AP80": 58.12933396340123,
+            "AP85": 38.42383317333372,
+            "AP90": 12.675261621625515,
+            "AP95": 1.3823472993953525
+          },
+          "thresholds": {
+            "75": {
+              "frames": {
+                "hit": 691,
+                "below_iou": 182,
+                "wrong_class_only": 11,
+                "no_box": 1
+              },
+              "any_label_ideal_ap": 79.86798679867987,
+              "correct_label_ideal_ap": 77.88778877887789,
+              "label_loss": 1.9801980198019749,
+              "rank_fp_loss": 7.774667079015117,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 313,
+                  "actual_ap": 71.69656930127066,
+                  "correct_label_ideal_ap": 77.22772277227723,
+                  "rank_fp_loss": 5.531153471006576,
+                  "any_label_ideal_ap": 79.20792079207921
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 128,
+                  "actual_ap": 65.63403375964644,
+                  "correct_label_ideal_ap": 79.20792079207921,
+                  "rank_fp_loss": 13.573887032432765,
+                  "any_label_ideal_ap": 83.16831683168317
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 250,
+                  "actual_ap": 73.00876203867125,
+                  "correct_label_ideal_ap": 77.22772277227723,
+                  "rank_fp_loss": 4.218960733605982,
+                  "any_label_ideal_ap": 77.22772277227723
+                }
+              }
+            },
+            "85": {
+              "frames": {
+                "hit": 456,
+                "below_iou": 418,
+                "wrong_class_only": 10,
+                "no_box": 1
+              },
+              "any_label_ideal_ap": 52.14521452145215,
+              "correct_label_ideal_ap": 51.15511551155115,
+              "label_loss": 0.9900990099009945,
+              "rank_fp_loss": 12.731282338217433,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 196,
+                  "actual_ap": 31.124828041045262,
+                  "correct_label_ideal_ap": 48.51485148514851,
+                  "rank_fp_loss": 17.39002344410325,
+                  "any_label_ideal_ap": 50.495049504950494
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 78,
+                  "actual_ap": 35.41343559911721,
+                  "correct_label_ideal_ap": 48.51485148514851,
+                  "rank_fp_loss": 13.101415886031305,
+                  "any_label_ideal_ap": 49.504950495049506
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 182,
+                  "actual_ap": 48.733235879838695,
+                  "correct_label_ideal_ap": 56.43564356435643,
+                  "rank_fp_loss": 7.702407684517738,
+                  "any_label_ideal_ap": 56.43564356435643
+                }
+              }
+            },
+            "90": {
+              "frames": {
+                "below_iou": 635,
+                "hit": 244,
+                "no_box": 1,
+                "wrong_class_only": 5
+              },
+              "any_label_ideal_ap": 26.072607260726073,
+              "correct_label_ideal_ap": 25.74257425742574,
+              "label_loss": 0.3300330033003327,
+              "rank_fp_loss": 13.067312635800226,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 106,
+                  "actual_ap": 9.669340199588405,
+                  "correct_label_ideal_ap": 26.732673267326735,
+                  "rank_fp_loss": 17.06333306773833,
+                  "any_label_ideal_ap": 27.722772277227726
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 24,
+                  "actual_ap": 4.045411531503428,
+                  "correct_label_ideal_ap": 14.85148514851485,
+                  "rank_fp_loss": 10.806073617011423,
+                  "any_label_ideal_ap": 14.85148514851485
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 114,
+                  "actual_ap": 24.31103313378472,
+                  "correct_label_ideal_ap": 35.64356435643564,
+                  "rank_fp_loss": 11.332531222650921,
+                  "any_label_ideal_ap": 35.64356435643564
+                }
+              }
+            }
+          }
+        }
+      },
+      "polar2_minus_iso": {
+        "common_top1_frames": 884,
+        "top1_corrected": 20,
+        "top1_newly_wrong": 9,
+        "top1_paired_mean_change": {
+          "abs_dw_beams": -0.6669733636394645,
+          "abs_dh_px": -0.08464178483410659,
+          "abs_dcx_beams": -0.32070735657529176,
+          "abs_dcy_px": -0.6028122601196237,
+          "iou": 0.016037747594933198
+        },
+        "thresholds": {
+          "75": {
+            "delta_ap": 5.339771556615858,
+            "any_label_candidate_coverage": 3.3003300330032914,
+            "correct_class_availability": 0.33003300330032914,
+            "ranking_and_false_positives": 1.7094085203122376,
+            "gained_hits": 70,
+            "lost_hits": 47,
+            "frame_transitions": {
+              "below_iou_to_below_iou": 100,
+              "below_iou_to_hit": 68,
+              "below_iou_to_wrong_class_only": 1,
+              "hit_to_below_iou": 46,
+              "hit_to_hit": 666,
+              "hit_to_wrong_class_only": 1,
+              "no_box_to_no_box": 1,
+              "wrong_class_only_to_hit": 2
+            }
+          },
+          "85": {
+            "delta_ap": -1.1904336927503465,
+            "any_label_candidate_coverage": 1.3201320132013166,
+            "correct_class_availability": 0.33003300330033625,
+            "ranking_and_false_positives": -2.8405987092519993,
+            "gained_hits": 108,
+            "lost_hits": 75,
+            "frame_transitions": {
+              "below_iou_to_below_iou": 337,
+              "below_iou_to_hit": 107,
+              "hit_to_below_iou": 75,
+              "hit_to_hit": 362,
+              "no_box_to_no_box": 1,
+              "wrong_class_only_to_below_iou": 2,
+              "wrong_class_only_to_hit": 1
+            }
+          },
+          "90": {
+            "delta_ap": 7.826401000493922,
+            "any_label_candidate_coverage": 9.9009900990099,
+            "correct_class_availability": -0.33003300330032914,
+            "ranking_and_false_positives": -1.744556095215648,
+            "gained_hits": 156,
+            "lost_hits": 66,
+            "frame_transitions": {
+              "below_iou_to_below_iou": 547,
+              "below_iou_to_hit": 156,
+              "below_iou_to_wrong_class_only": 2,
+              "hit_to_below_iou": 64,
+              "hit_to_hit": 112,
+              "hit_to_wrong_class_only": 2,
+              "no_box_to_no_box": 1,
+              "wrong_class_only_to_below_iou": 1
+            }
+          }
+        }
+      },
+      "warm_minus_polar2": {
+        "common_top1_frames": 884,
+        "top1_corrected": 9,
+        "top1_newly_wrong": 49,
+        "top1_paired_mean_change": {
+          "abs_dw_beams": 0.7520671163733555,
+          "abs_dh_px": 0.90905405709107,
+          "abs_dcx_beams": -0.06718695604616916,
+          "abs_dcy_px": 0.41086399932792284,
+          "iou": -0.013239210290086878
+        },
+        "thresholds": {
+          "75": {
+            "delta_ap": -9.934863865593087,
+            "any_label_candidate_coverage": -4.620462046204622,
+            "correct_class_availability": -1.9801980198019749,
+            "ranking_and_false_positives": -3.33420379958649,
+            "gained_hits": 37,
+            "lost_hits": 82,
+            "frame_transitions": {
+              "below_iou_to_below_iou": 109,
+              "below_iou_to_hit": 35,
+              "below_iou_to_wrong_class_only": 2,
+              "hit_to_below_iou": 73,
+              "hit_to_hit": 654,
+              "hit_to_wrong_class_only": 9,
+              "no_box_to_no_box": 1,
+              "wrong_class_only_to_hit": 2
+            }
+          },
+          "85": {
+            "delta_ap": 7.411825266622159,
+            "any_label_candidate_coverage": 3.3003300330032985,
+            "correct_class_availability": -0.9900990099009945,
+            "ranking_and_false_positives": 5.101594243519855,
+            "gained_hits": 69,
+            "lost_hits": 83,
+            "frame_transitions": {
+              "below_iou_to_below_iou": 339,
+              "below_iou_to_hit": 69,
+              "below_iou_to_wrong_class_only": 6,
+              "hit_to_below_iou": 79,
+              "hit_to_hit": 387,
+              "hit_to_wrong_class_only": 4,
+              "no_box_to_no_box": 1
+            }
+          },
+          "90": {
+            "delta_ap": -0.395306647493312,
+            "any_label_candidate_coverage": -0.6600660066006583,
+            "correct_class_availability": -3.552713678800501e-15,
+            "ranking_and_false_positives": 0.2647593591073498,
+            "gained_hits": 63,
+            "lost_hits": 87,
+            "frame_transitions": {
+              "below_iou_to_below_iou": 547,
+              "below_iou_to_hit": 61,
+              "below_iou_to_wrong_class_only": 4,
+              "hit_to_below_iou": 86,
+              "hit_to_hit": 181,
+              "hit_to_wrong_class_only": 1,
+              "no_box_to_no_box": 1,
+              "wrong_class_only_to_below_iou": 2,
+              "wrong_class_only_to_hit": 2
+            }
+          }
+        }
+      }
+    },
+    "1": {
+      "arms": {
+        "g1-b0-iso": {
+          "prediction_sha256": "1b14088f57e099716534e33da025a491d2a7e7e37ce68847f2832e6ab9d67536",
+          "status_sha256": "016cbad97345cebc7ab977e43dbd2940eb9709e9b07dec8e52f40eb77b6ae906",
+          "n_predictions": 1142,
+          "max_abs_replay_error_fraction": 0.0,
+          "ap_pct": {
+            "mAP": 65.00279079045616,
+            "AP50": 97.2419580715565,
+            "AP55": 95.53589986192156,
+            "AP60": 92.99639694778968,
+            "AP65": 91.19354626647007,
+            "AP70": 85.64225385094218,
+            "AP75": 77.27854020063793,
+            "AP80": 63.979622936583816,
+            "AP85": 37.41126678966111,
+            "AP90": 8.246269923432443,
+            "AP95": 0.5021530555662916
+          },
+          "thresholds": {
+            "75": {
+              "frames": {
+                "hit": 720,
+                "below_iou": 161,
+                "wrong_class_only": 4
+              },
+              "any_label_ideal_ap": 82.5082508250825,
+              "correct_label_ideal_ap": 82.17821782178218,
+              "label_loss": 0.33003300330031493,
+              "rank_fp_loss": 4.899677621144249,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 312,
+                  "actual_ap": 69.58617344805779,
+                  "correct_label_ideal_ap": 77.22772277227723,
+                  "rank_fp_loss": 7.64154932421944,
+                  "any_label_ideal_ap": 78.21782178217822
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 137,
+                  "actual_ap": 83.37957236830006,
+                  "correct_label_ideal_ap": 85.14851485148515,
+                  "rank_fp_loss": 1.7689424831850857,
+                  "any_label_ideal_ap": 85.14851485148515
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 271,
+                  "actual_ap": 78.86987478555595,
+                  "correct_label_ideal_ap": 84.15841584158416,
+                  "rank_fp_loss": 5.288541056028208,
+                  "any_label_ideal_ap": 84.15841584158416
+                }
+              }
+            },
+            "85": {
+              "frames": {
+                "hit": 471,
+                "below_iou": 412,
+                "wrong_class_only": 2
+              },
+              "any_label_ideal_ap": 51.48514851485149,
+              "correct_label_ideal_ap": 51.15511551155115,
+              "label_loss": 0.33003300330033625,
+              "rank_fp_loss": 13.74384872189004,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 213,
+                  "actual_ap": 34.49511901790696,
+                  "correct_label_ideal_ap": 52.475247524752476,
+                  "rank_fp_loss": 17.980128506845517,
+                  "any_label_ideal_ap": 53.46534653465347
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 69,
+                  "actual_ap": 28.69204403397993,
+                  "correct_label_ideal_ap": 42.57425742574257,
+                  "rank_fp_loss": 13.882213391762644,
+                  "any_label_ideal_ap": 42.57425742574257
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 189,
+                  "actual_ap": 49.04663731709646,
+                  "correct_label_ideal_ap": 58.415841584158414,
+                  "rank_fp_loss": 9.369204267061953,
+                  "any_label_ideal_ap": 58.415841584158414
+                }
+              }
+            },
+            "90": {
+              "frames": {
+                "hit": 224,
+                "below_iou": 659,
+                "wrong_class_only": 2
+              },
+              "any_label_ideal_ap": 22.112211221122113,
+              "correct_label_ideal_ap": 21.782178217821784,
+              "label_loss": 0.33003300330032914,
+              "rank_fp_loss": 13.53590829438934,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 131,
+                  "actual_ap": 14.018776980050784,
+                  "correct_label_ideal_ap": 32.67326732673268,
+                  "rank_fp_loss": 18.654490346681893,
+                  "any_label_ideal_ap": 33.663366336633665
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 9,
+                  "actual_ap": 0.9016973125884016,
+                  "correct_label_ideal_ap": 5.9405940594059405,
+                  "rank_fp_loss": 5.038896746817539,
+                  "any_label_ideal_ap": 5.9405940594059405
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 84,
+                  "actual_ap": 9.818335477658142,
+                  "correct_label_ideal_ap": 26.732673267326735,
+                  "rank_fp_loss": 16.914337789668593,
+                  "any_label_ideal_ap": 26.732673267326735
+                }
+              }
+            }
+          }
+        },
+        "g1-b0-iso-polar2": {
+          "prediction_sha256": "6e6ee8d1155d4d363b6c13e60c6e25aabe12700b27cafcd6a5037ce2c8204a2b",
+          "status_sha256": "c1bda9a14609b81630ac2fb63b15aabb848ebf7e91d3ccb889a076ac335bb10e",
+          "n_predictions": 1141,
+          "max_abs_replay_error_fraction": 0.0,
+          "ap_pct": {
+            "mAP": 63.26551156744994,
+            "AP50": 97.14070858692698,
+            "AP55": 96.04645695441747,
+            "AP60": 93.3482652054536,
+            "AP65": 89.3060358405616,
+            "AP70": 84.44470203821123,
+            "AP75": 72.2202406093239,
+            "AP80": 56.63809506096212,
+            "AP85": 33.062345548265114,
+            "AP90": 8.91212379146512,
+            "AP95": 1.5361420389122515
+          },
+          "thresholds": {
+            "75": {
+              "frames": {
+                "hit": 710,
+                "below_iou": 169,
+                "wrong_class_only": 5,
+                "no_box": 1
+              },
+              "any_label_ideal_ap": 80.19801980198021,
+              "correct_label_ideal_ap": 79.53795379537954,
+              "label_loss": 0.6600660066006725,
+              "rank_fp_loss": 7.3177131860556415,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 320,
+                  "actual_ap": 74.65012262026079,
+                  "correct_label_ideal_ap": 79.20792079207921,
+                  "rank_fp_loss": 4.557798171818419,
+                  "any_label_ideal_ap": 80.19801980198021
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 127,
+                  "actual_ap": 68.62745367540008,
+                  "correct_label_ideal_ap": 78.21782178217822,
+                  "rank_fp_loss": 9.590368106778143,
+                  "any_label_ideal_ap": 78.21782178217822
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 263,
+                  "actual_ap": 73.38314553231086,
+                  "correct_label_ideal_ap": 81.1881188118812,
+                  "rank_fp_loss": 7.8049732795703335,
+                  "any_label_ideal_ap": 82.17821782178217
+                }
+              }
+            },
+            "85": {
+              "frames": {
+                "hit": 437,
+                "below_iou": 437,
+                "wrong_class_only": 10,
+                "no_box": 1
+              },
+              "any_label_ideal_ap": 47.85478547854785,
+              "correct_label_ideal_ap": 46.53465346534654,
+              "label_loss": 1.3201320132013166,
+              "rank_fp_loss": 13.472307917081423,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 205,
+                  "actual_ap": 32.80008126047686,
+                  "correct_label_ideal_ap": 50.495049504950494,
+                  "rank_fp_loss": 17.694968244473635,
+                  "any_label_ideal_ap": 51.48514851485149
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 55,
+                  "actual_ap": 24.171376592715365,
+                  "correct_label_ideal_ap": 34.65346534653465,
+                  "rank_fp_loss": 10.482088753819287,
+                  "any_label_ideal_ap": 34.65346534653465
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 177,
+                  "actual_ap": 42.2155787916031,
+                  "correct_label_ideal_ap": 54.45544554455446,
+                  "rank_fp_loss": 12.239866752951357,
+                  "any_label_ideal_ap": 57.42574257425742
+                }
+              }
+            },
+            "90": {
+              "frames": {
+                "below_iou": 665,
+                "hit": 204,
+                "wrong_class_only": 15,
+                "no_box": 1
+              },
+              "any_label_ideal_ap": 21.452145214521455,
+              "correct_label_ideal_ap": 20.13201320132013,
+              "label_loss": 1.3201320132013237,
+              "rank_fp_loss": 11.21988940985501,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 113,
+                  "actual_ap": 10.153091987939732,
+                  "correct_label_ideal_ap": 28.71287128712871,
+                  "rank_fp_loss": 18.55977929918898,
+                  "any_label_ideal_ap": 29.7029702970297
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 11,
+                  "actual_ap": 2.2452281006275943,
+                  "correct_label_ideal_ap": 6.9306930693069315,
+                  "rank_fp_loss": 4.685464968679337,
+                  "any_label_ideal_ap": 6.9306930693069315
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 80,
+                  "actual_ap": 14.338051285828035,
+                  "correct_label_ideal_ap": 24.752475247524753,
+                  "rank_fp_loss": 10.414423961696718,
+                  "any_label_ideal_ap": 27.722772277227726
+                }
+              }
+            }
+          }
+        },
+        "g1-b1-polar2-warm": {
+          "prediction_sha256": "bc5a225be4034681ca3af03910d9044c96d817063b75acc63a6f9dc6d6d52653",
+          "status_sha256": "674f1eeb32df9f3c0fe2301e728b90ad73e3e10146871183fdaa53a1c35d5763",
+          "n_predictions": 1146,
+          "max_abs_replay_error_fraction": 0.0,
+          "ap_pct": {
+            "mAP": 65.41099941603586,
+            "AP50": 97.32192803263919,
+            "AP55": 96.35450093082424,
+            "AP60": 93.84639139242816,
+            "AP65": 90.63740651071578,
+            "AP70": 85.23217877346154,
+            "AP75": 74.85814442519315,
+            "AP80": 61.26536679195809,
+            "AP85": 42.17432230296039,
+            "AP90": 11.774607178370117,
+            "AP95": 0.6451478218080323
+          },
+          "thresholds": {
+            "75": {
+              "frames": {
+                "hit": 723,
+                "below_iou": 159,
+                "wrong_class_only": 3
+              },
+              "any_label_ideal_ap": 82.50825082508251,
+              "correct_label_ideal_ap": 82.17821782178218,
+              "label_loss": 0.33003300330032914,
+              "rank_fp_loss": 7.320073396589038,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 323,
+                  "actual_ap": 69.00755557483511,
+                  "correct_label_ideal_ap": 80.19801980198021,
+                  "rank_fp_loss": 11.1904642271451,
+                  "any_label_ideal_ap": 80.19801980198021
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 140,
+                  "actual_ap": 79.0556626602669,
+                  "correct_label_ideal_ap": 86.13861386138613,
+                  "rank_fp_loss": 7.082951201119229,
+                  "any_label_ideal_ap": 86.13861386138613
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 260,
+                  "actual_ap": 76.5112150404774,
+                  "correct_label_ideal_ap": 80.19801980198021,
+                  "rank_fp_loss": 3.686804761502813,
+                  "any_label_ideal_ap": 81.1881188118812
+                }
+              }
+            },
+            "85": {
+              "frames": {
+                "hit": 491,
+                "below_iou": 392,
+                "wrong_class_only": 2
+              },
+              "any_label_ideal_ap": 55.445544554455445,
+              "correct_label_ideal_ap": 55.445544554455445,
+              "label_loss": 0.0,
+              "rank_fp_loss": 13.271222251495054,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 219,
+                  "actual_ap": 33.15890316017481,
+                  "correct_label_ideal_ap": 54.45544554455446,
+                  "rank_fp_loss": 21.29654238437965,
+                  "any_label_ideal_ap": 54.45544554455446
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 89,
+                  "actual_ap": 43.04664034645261,
+                  "correct_label_ideal_ap": 55.44554455445545,
+                  "rank_fp_loss": 12.39890420800284,
+                  "any_label_ideal_ap": 55.44554455445545
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 183,
+                  "actual_ap": 50.31742340225372,
+                  "correct_label_ideal_ap": 56.43564356435643,
+                  "rank_fp_loss": 6.118220162102709,
+                  "any_label_ideal_ap": 56.43564356435643
+                }
+              }
+            },
+            "90": {
+              "frames": {
+                "below_iou": 638,
+                "hit": 245,
+                "wrong_class_only": 2
+              },
+              "any_label_ideal_ap": 28.05280528052805,
+              "correct_label_ideal_ap": 27.722772277227723,
+              "label_loss": 0.33003300330032914,
+              "rank_fp_loss": 15.948165098857606,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 122,
+                  "actual_ap": 11.15950814505072,
+                  "correct_label_ideal_ap": 30.693069306930692,
+                  "rank_fp_loss": 19.533561161879973,
+                  "any_label_ideal_ap": 30.693069306930692
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 42,
+                  "actual_ap": 13.884554759430731,
+                  "correct_label_ideal_ap": 26.732673267326735,
+                  "rank_fp_loss": 12.848118507896004,
+                  "any_label_ideal_ap": 27.722772277227726
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 81,
+                  "actual_ap": 10.279758630628889,
+                  "correct_label_ideal_ap": 25.742574257425744,
+                  "rank_fp_loss": 15.462815626796855,
+                  "any_label_ideal_ap": 25.742574257425744
+                }
+              }
+            }
+          }
+        }
+      },
+      "polar2_minus_iso": {
+        "common_top1_frames": 884,
+        "top1_corrected": 8,
+        "top1_newly_wrong": 9,
+        "top1_paired_mean_change": {
+          "abs_dw_beams": 0.7455109575620065,
+          "abs_dh_px": 0.11456850103663103,
+          "abs_dcx_beams": -0.07523963593654504,
+          "abs_dcy_px": 0.13598605734190788,
+          "iou": -0.002992259609061285
+        },
+        "thresholds": {
+          "75": {
+            "delta_ap": -5.058299591314039,
+            "any_label_candidate_coverage": -2.31023102310229,
+            "correct_class_availability": -0.33003300330035756,
+            "ranking_and_false_positives": -2.418035564911392,
+            "gained_hits": 41,
+            "lost_hits": 51,
+            "frame_transitions": {
+              "below_iou_to_below_iou": 118,
+              "below_iou_to_hit": 39,
+              "below_iou_to_no_box": 1,
+              "below_iou_to_wrong_class_only": 3,
+              "hit_to_below_iou": 50,
+              "hit_to_hit": 669,
+              "hit_to_wrong_class_only": 1,
+              "wrong_class_only_to_below_iou": 1,
+              "wrong_class_only_to_hit": 2,
+              "wrong_class_only_to_wrong_class_only": 1
+            }
+          },
+          "85": {
+            "delta_ap": -4.348921241395999,
+            "any_label_candidate_coverage": -3.6303630363036348,
+            "correct_class_availability": -0.9900990099009803,
+            "ranking_and_false_positives": 0.2715408048086161,
+            "gained_hits": 58,
+            "lost_hits": 92,
+            "frame_transitions": {
+              "below_iou_to_below_iou": 351,
+              "below_iou_to_hit": 57,
+              "below_iou_to_no_box": 1,
+              "below_iou_to_wrong_class_only": 3,
+              "hit_to_below_iou": 85,
+              "hit_to_hit": 379,
+              "hit_to_wrong_class_only": 7,
+              "wrong_class_only_to_below_iou": 1,
+              "wrong_class_only_to_hit": 1
+            }
+          },
+          "90": {
+            "delta_ap": 0.6658538680326771,
+            "any_label_candidate_coverage": -0.6600660066006583,
+            "correct_class_availability": -0.9900990099009945,
+            "ranking_and_false_positives": 2.31601888453433,
+            "gained_hits": 57,
+            "lost_hits": 77,
+            "frame_transitions": {
+              "below_iou_to_below_iou": 590,
+              "below_iou_to_hit": 56,
+              "below_iou_to_no_box": 1,
+              "below_iou_to_wrong_class_only": 12,
+              "hit_to_below_iou": 74,
+              "hit_to_hit": 147,
+              "hit_to_wrong_class_only": 3,
+              "wrong_class_only_to_below_iou": 1,
+              "wrong_class_only_to_hit": 1
+            }
+          }
+        }
+      },
+      "warm_minus_polar2": {
+        "common_top1_frames": 884,
+        "top1_corrected": 11,
+        "top1_newly_wrong": 14,
+        "top1_paired_mean_change": {
+          "abs_dw_beams": -0.4886993528017142,
+          "abs_dh_px": -1.316323392531451,
+          "abs_dcx_beams": 0.22492123075931572,
+          "abs_dcy_px": -0.33745700525482314,
+          "iou": 0.007580979418940372
+        },
+        "thresholds": {
+          "75": {
+            "delta_ap": 2.637903815869251,
+            "any_label_candidate_coverage": 2.310231023102304,
+            "correct_class_availability": 0.33003300330034335,
+            "ranking_and_false_positives": -0.002360210533396412,
+            "gained_hits": 62,
+            "lost_hits": 49,
+            "frame_transitions": {
+              "below_iou_to_below_iou": 106,
+              "below_iou_to_hit": 61,
+              "below_iou_to_wrong_class_only": 2,
+              "hit_to_below_iou": 48,
+              "hit_to_hit": 661,
+              "hit_to_wrong_class_only": 1,
+              "no_box_to_below_iou": 1,
+              "wrong_class_only_to_below_iou": 4,
+              "wrong_class_only_to_hit": 1
+            }
+          },
+          "85": {
+            "delta_ap": 9.111976754695277,
+            "any_label_candidate_coverage": 7.590759075907592,
+            "correct_class_availability": 1.3201320132013166,
+            "ranking_and_false_positives": 0.2010856655863691,
+            "gained_hits": 103,
+            "lost_hits": 49,
+            "frame_transitions": {
+              "below_iou_to_below_iou": 335,
+              "below_iou_to_hit": 100,
+              "below_iou_to_wrong_class_only": 2,
+              "hit_to_below_iou": 49,
+              "hit_to_hit": 388,
+              "no_box_to_below_iou": 1,
+              "wrong_class_only_to_below_iou": 7,
+              "wrong_class_only_to_hit": 3
+            }
+          },
+          "90": {
+            "delta_ap": 2.862483386904996,
+            "any_label_candidate_coverage": 6.600660066006597,
+            "correct_class_availability": 0.9900990099009945,
+            "ranking_and_false_positives": -4.728275689002595,
+            "gained_hits": 91,
+            "lost_hits": 50,
+            "frame_transitions": {
+              "below_iou_to_below_iou": 574,
+              "below_iou_to_hit": 89,
+              "below_iou_to_wrong_class_only": 2,
+              "hit_to_below_iou": 50,
+              "hit_to_hit": 154,
+              "no_box_to_below_iou": 1,
+              "wrong_class_only_to_below_iou": 13,
+              "wrong_class_only_to_hit": 2
+            }
+          }
+        }
+      }
+    },
+    "2": {
+      "arms": {
+        "g1-b0-iso": {
+          "prediction_sha256": "daf1243d3a8922ad7f3fee71636ba6864b28273e6adfbc02a27141722b196940",
+          "status_sha256": "ab2c5a35a410bb1788d6b96ea9a62156ce25817aa48c2a070b96fbe26462009a",
+          "n_predictions": 1066,
+          "max_abs_replay_error_fraction": 0.0,
+          "ap_pct": {
+            "mAP": 65.61774510157751,
+            "AP50": 97.74069539610743,
+            "AP55": 96.44209741061528,
+            "AP60": 94.2187666951093,
+            "AP65": 90.59434689612152,
+            "AP70": 84.70105528721857,
+            "AP75": 76.21956586607473,
+            "AP80": 59.639958753172394,
+            "AP85": 41.13427190297524,
+            "AP90": 14.91842283900699,
+            "AP95": 0.5682699693736749
+          },
+          "thresholds": {
+            "75": {
+              "frames": {
+                "hit": 714,
+                "below_iou": 168,
+                "wrong_class_only": 2,
+                "no_box": 1
+              },
+              "any_label_ideal_ap": 81.51815181518153,
+              "correct_label_ideal_ap": 81.18811881188118,
+              "label_loss": 0.33003300330034335,
+              "rank_fp_loss": 4.968552945806451,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 307,
+                  "actual_ap": 67.38164913024934,
+                  "correct_label_ideal_ap": 76.23762376237624,
+                  "rank_fp_loss": 8.855974632126902,
+                  "any_label_ideal_ap": 76.23762376237624
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 133,
+                  "actual_ap": 80.08734124666084,
+                  "correct_label_ideal_ap": 82.17821782178217,
+                  "rank_fp_loss": 2.090876575121328,
+                  "any_label_ideal_ap": 83.16831683168317
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 274,
+                  "actual_ap": 81.18970722131401,
+                  "correct_label_ideal_ap": 85.14851485148515,
+                  "rank_fp_loss": 3.958807630171137,
+                  "any_label_ideal_ap": 85.14851485148515
+                }
+              }
+            },
+            "85": {
+              "frames": {
+                "hit": 474,
+                "below_iou": 409,
+                "wrong_class_only": 1,
+                "no_box": 1
+              },
+              "any_label_ideal_ap": 53.7953795379538,
+              "correct_label_ideal_ap": 53.46534653465346,
+              "label_loss": 0.33003300330033625,
+              "rank_fp_loss": 12.33107463167822,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 202,
+                  "actual_ap": 30.05304614513192,
+                  "correct_label_ideal_ap": 50.495049504950494,
+                  "rank_fp_loss": 20.442003359818575,
+                  "any_label_ideal_ap": 50.495049504950494
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 83,
+                  "actual_ap": 45.39841565822308,
+                  "correct_label_ideal_ap": 51.48514851485149,
+                  "rank_fp_loss": 6.086732856628409,
+                  "any_label_ideal_ap": 52.475247524752476
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 189,
+                  "actual_ap": 47.95135390557075,
+                  "correct_label_ideal_ap": 58.415841584158414,
+                  "rank_fp_loss": 10.464487678587666,
+                  "any_label_ideal_ap": 58.415841584158414
+                }
+              }
+            },
+            "90": {
+              "frames": {
+                "hit": 287,
+                "below_iou": 595,
+                "wrong_class_only": 2,
+                "no_box": 1
+              },
+              "any_label_ideal_ap": 29.04290429042904,
+              "correct_label_ideal_ap": 29.04290429042904,
+              "label_loss": 0.0,
+              "rank_fp_loss": 14.12448145142205,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 127,
+                  "actual_ap": 12.19016542919445,
+                  "correct_label_ideal_ap": 31.683168316831683,
+                  "rank_fp_loss": 19.493002887637232,
+                  "any_label_ideal_ap": 31.683168316831683
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 17,
+                  "actual_ap": 2.136046938027136,
+                  "correct_label_ideal_ap": 10.891089108910892,
+                  "rank_fp_loss": 8.755042170883756,
+                  "any_label_ideal_ap": 10.891089108910892
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 143,
+                  "actual_ap": 30.429056149799376,
+                  "correct_label_ideal_ap": 44.554455445544555,
+                  "rank_fp_loss": 14.12539929574518,
+                  "any_label_ideal_ap": 44.554455445544555
+                }
+              }
+            }
+          }
+        },
+        "g1-b0-iso-polar2": {
+          "prediction_sha256": "6d4932f608bf955749e90f5b734049d34cb9ffb18130345e241b774c409a1727",
+          "status_sha256": "3e6e1267bb14babc5c26eeb05f76b6c5fc9f5ce19c0c86ee4241882cfc990afa",
+          "n_predictions": 1097,
+          "max_abs_replay_error_fraction": 0.0,
+          "ap_pct": {
+            "mAP": 64.34712343136518,
+            "AP50": 96.90188939429302,
+            "AP55": 95.33124448458665,
+            "AP60": 93.3404185155904,
+            "AP65": 90.89636370684826,
+            "AP70": 85.40981285201983,
+            "AP75": 74.33084779715008,
+            "AP80": 53.7169562401685,
+            "AP85": 36.804200836164924,
+            "AP90": 15.139633770007904,
+            "AP95": 1.5998667168220884
+          },
+          "thresholds": {
+            "75": {
+              "frames": {
+                "hit": 699,
+                "below_iou": 179,
+                "no_box": 1,
+                "wrong_class_only": 6
+              },
+              "any_label_ideal_ap": 80.52805280528054,
+              "correct_label_ideal_ap": 79.86798679867987,
+              "label_loss": 0.6600660066006725,
+              "rank_fp_loss": 5.537139001529781,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 316,
+                  "actual_ap": 72.47023121717889,
+                  "correct_label_ideal_ap": 78.21782178217822,
+                  "rank_fp_loss": 5.747590564999328,
+                  "any_label_ideal_ap": 80.19801980198021
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 138,
+                  "actual_ap": 81.55971190740433,
+                  "correct_label_ideal_ap": 85.14851485148515,
+                  "rank_fp_loss": 3.588802944080811,
+                  "any_label_ideal_ap": 85.14851485148515
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 245,
+                  "actual_ap": 68.96260026686708,
+                  "correct_label_ideal_ap": 76.23762376237624,
+                  "rank_fp_loss": 7.27502349550916,
+                  "any_label_ideal_ap": 76.23762376237624
+                }
+              }
+            },
+            "85": {
+              "frames": {
+                "hit": 438,
+                "below_iou": 439,
+                "wrong_class_only": 7,
+                "no_box": 1
+              },
+              "any_label_ideal_ap": 50.495049504950494,
+              "correct_label_ideal_ap": 50.165016501650165,
+              "label_loss": 0.33003300330032914,
+              "rank_fp_loss": 13.36081566548524,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 185,
+                  "actual_ap": 25.83819367353466,
+                  "correct_label_ideal_ap": 46.53465346534654,
+                  "rank_fp_loss": 20.696459791811876,
+                  "any_label_ideal_ap": 47.524752475247524
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 81,
+                  "actual_ap": 40.39901479073874,
+                  "correct_label_ideal_ap": 50.495049504950494,
+                  "rank_fp_loss": 10.096034714211754,
+                  "any_label_ideal_ap": 50.495049504950494
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 172,
+                  "actual_ap": 44.175394044221385,
+                  "correct_label_ideal_ap": 53.46534653465347,
+                  "rank_fp_loss": 9.289952490432086,
+                  "any_label_ideal_ap": 53.46534653465347
+                }
+              }
+            },
+            "90": {
+              "frames": {
+                "below_iou": 604,
+                "hit": 270,
+                "wrong_class_only": 10,
+                "no_box": 1
+              },
+              "any_label_ideal_ap": 31.353135313531354,
+              "correct_label_ideal_ap": 30.363036303630366,
+              "label_loss": 0.9900990099009874,
+              "rank_fp_loss": 15.223402533622462,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 116,
+                  "actual_ap": 10.061245206807888,
+                  "correct_label_ideal_ap": 28.71287128712871,
+                  "rank_fp_loss": 18.651626080320824,
+                  "any_label_ideal_ap": 29.7029702970297
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 44,
+                  "actual_ap": 13.461102446650195,
+                  "correct_label_ideal_ap": 27.722772277227726,
+                  "rank_fp_loss": 14.261669830577532,
+                  "any_label_ideal_ap": 27.722772277227726
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 110,
+                  "actual_ap": 21.896553656565633,
+                  "correct_label_ideal_ap": 34.65346534653465,
+                  "rank_fp_loss": 12.75691168996902,
+                  "any_label_ideal_ap": 36.633663366336634
+                }
+              }
+            }
+          }
+        },
+        "g1-b1-polar2-warm": {
+          "prediction_sha256": "8519136a3199a40204084765d1b8ebd1ae2f4761678140d2f90161a86ea94e26",
+          "status_sha256": "54fc9b6bbed8c5d3520a7445fee208dfc71943f579b2fd00645da501c9423dc2",
+          "n_predictions": 1132,
+          "max_abs_replay_error_fraction": 0.0,
+          "ap_pct": {
+            "mAP": 66.81928705354679,
+            "AP50": 96.57845731524402,
+            "AP55": 95.70321232393592,
+            "AP60": 93.52720087663798,
+            "AP65": 90.86310332372003,
+            "AP70": 87.06114962484054,
+            "AP75": 78.19069459990405,
+            "AP80": 62.03204752565916,
+            "AP85": 45.09840433556466,
+            "AP90": 18.510629280902553,
+            "AP95": 0.6279713290588318
+          },
+          "thresholds": {
+            "75": {
+              "frames": {
+                "hit": 715,
+                "below_iou": 168,
+                "wrong_class_only": 2
+              },
+              "any_label_ideal_ap": 82.83828382838284,
+              "correct_label_ideal_ap": 82.5082508250825,
+              "label_loss": 0.33003300330034335,
+              "rank_fp_loss": 4.31755622517845,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 303,
+                  "actual_ap": 67.15965108390441,
+                  "correct_label_ideal_ap": 75.24752475247524,
+                  "rank_fp_loss": 8.087873668570836,
+                  "any_label_ideal_ap": 75.24752475247524
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 146,
+                  "actual_ap": 88.48749377343333,
+                  "correct_label_ideal_ap": 90.0990099009901,
+                  "rank_fp_loss": 1.6115161275567687,
+                  "any_label_ideal_ap": 91.0891089108911
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 266,
+                  "actual_ap": 78.92493894237442,
+                  "correct_label_ideal_ap": 82.17821782178217,
+                  "rank_fp_loss": 3.2532788794077447,
+                  "any_label_ideal_ap": 82.17821782178217
+                }
+              }
+            },
+            "85": {
+              "frames": {
+                "hit": 476,
+                "below_iou": 406,
+                "wrong_class_only": 3
+              },
+              "any_label_ideal_ap": 54.78547854785479,
+              "correct_label_ideal_ap": 54.45544554455446,
+              "label_loss": 0.33003300330032914,
+              "rank_fp_loss": 9.357041208989799,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 194,
+                  "actual_ap": 29.250198443161153,
+                  "correct_label_ideal_ap": 48.51485148514851,
+                  "rank_fp_loss": 19.26465304198736,
+                  "any_label_ideal_ap": 48.51485148514851
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 88,
+                  "actual_ap": 51.17137003694929,
+                  "correct_label_ideal_ap": 54.45544554455446,
+                  "rank_fp_loss": 3.2840755076051664,
+                  "any_label_ideal_ap": 55.44554455445545
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 194,
+                  "actual_ap": 54.873644526583554,
+                  "correct_label_ideal_ap": 60.396039603960396,
+                  "rank_fp_loss": 5.522395077376842,
+                  "any_label_ideal_ap": 60.396039603960396
+                }
+              }
+            },
+            "90": {
+              "frames": {
+                "hit": 271,
+                "below_iou": 610,
+                "wrong_class_only": 4
+              },
+              "any_label_ideal_ap": 30.033003300330034,
+              "correct_label_ideal_ap": 29.372937293729375,
+              "label_loss": 0.6600660066006583,
+              "rank_fp_loss": 10.862308012826823,
+              "per_class": {
+                "100lbs_aircraft_bomb": {
+                  "n": 402,
+                  "same_class_hit_frames": 114,
+                  "actual_ap": 10.91622001237192,
+                  "correct_label_ideal_ap": 28.71287128712871,
+                  "rank_fp_loss": 17.79665127475679,
+                  "any_label_ideal_ap": 28.71287128712871
+                },
+                "mortar_shell": {
+                  "n": 161,
+                  "same_class_hit_frames": 35,
+                  "actual_ap": 18.167429508908338,
+                  "correct_label_ideal_ap": 21.782178217821784,
+                  "rank_fp_loss": 3.614748708913446,
+                  "any_label_ideal_ap": 22.772277227722775
+                },
+                "incindiary_grenade": {
+                  "n": 322,
+                  "same_class_hit_frames": 122,
+                  "actual_ap": 26.448238321427393,
+                  "correct_label_ideal_ap": 37.62376237623762,
+                  "rank_fp_loss": 11.175524054810229,
+                  "any_label_ideal_ap": 38.613861386138616
+                }
+              }
+            }
+          }
+        }
+      },
+      "polar2_minus_iso": {
+        "common_top1_frames": 884,
+        "top1_corrected": 8,
+        "top1_newly_wrong": 6,
+        "top1_paired_mean_change": {
+          "abs_dw_beams": 0.5872819947297564,
+          "abs_dh_px": 0.768737231983858,
+          "abs_dcx_beams": 0.07411652366544212,
+          "abs_dcy_px": 0.253284129621756,
+          "iou": -0.007310798980828376
+        },
+        "thresholds": {
+          "75": {
+            "delta_ap": -1.8887180689246463,
+            "any_label_candidate_coverage": -0.9900990099009874,
+            "correct_class_availability": -0.33003300330032914,
+            "ranking_and_false_positives": -0.5685860557233298,
+            "gained_hits": 47,
+            "lost_hits": 62,
+            "frame_transitions": {
+              "below_iou_to_below_iou": 119,
+              "below_iou_to_hit": 46,
+              "below_iou_to_wrong_class_only": 3,
+              "hit_to_below_iou": 59,
+              "hit_to_hit": 652,
+              "hit_to_wrong_class_only": 3,
+              "no_box_to_no_box": 1,
+              "wrong_class_only_to_below_iou": 1,
+              "wrong_class_only_to_hit": 1
+            }
+          },
+          "85": {
+            "delta_ap": -4.330071066810319,
+            "any_label_candidate_coverage": -3.3003300330033056,
+            "correct_class_availability": 7.105427357601002e-15,
+            "ranking_and_false_positives": -1.0297410338070208,
+            "gained_hits": 41,
+            "lost_hits": 77,
+            "frame_transitions": {
+              "below_iou_to_below_iou": 365,
+              "below_iou_to_hit": 41,
+              "below_iou_to_wrong_class_only": 3,
+              "hit_to_below_iou": 73,
+              "hit_to_hit": 397,
+              "hit_to_wrong_class_only": 4,
+              "no_box_to_no_box": 1,
+              "wrong_class_only_to_below_iou": 1
+            }
+          },
+          "90": {
+            "delta_ap": 0.2212109310009147,
+            "any_label_candidate_coverage": 2.3102310231023147,
+            "correct_class_availability": -0.9900990099009874,
+            "ranking_and_false_positives": -1.0989210822004125,
+            "gained_hits": 73,
+            "lost_hits": 90,
+            "frame_transitions": {
+              "below_iou_to_below_iou": 519,
+              "below_iou_to_hit": 73,
+              "below_iou_to_wrong_class_only": 3,
+              "hit_to_below_iou": 84,
+              "hit_to_hit": 197,
+              "hit_to_wrong_class_only": 6,
+              "no_box_to_no_box": 1,
+              "wrong_class_only_to_below_iou": 1,
+              "wrong_class_only_to_wrong_class_only": 1
+            }
+          }
+        }
+      },
+      "warm_minus_polar2": {
+        "common_top1_frames": 884,
+        "top1_corrected": 6,
+        "top1_newly_wrong": 1,
+        "top1_paired_mean_change": {
+          "abs_dw_beams": -0.5303712581870108,
+          "abs_dh_px": -0.2771551511945768,
+          "abs_dcx_beams": 0.19162839868135448,
+          "abs_dcy_px": -0.4590178032266608,
+          "iou": 0.006088508591945165
+        },
+        "thresholds": {
+          "75": {
+            "delta_ap": 3.859846802753964,
+            "any_label_candidate_coverage": 2.310231023102304,
+            "correct_class_availability": 0.33003300330032914,
+            "ranking_and_false_positives": 1.2195827763513307,
+            "gained_hits": 64,
+            "lost_hits": 48,
+            "frame_transitions": {
+              "below_iou_to_below_iou": 116,
+              "below_iou_to_hit": 62,
+              "below_iou_to_wrong_class_only": 1,
+              "hit_to_below_iou": 47,
+              "hit_to_hit": 651,
+              "hit_to_wrong_class_only": 1,
+              "no_box_to_below_iou": 1,
+              "wrong_class_only_to_below_iou": 4,
+              "wrong_class_only_to_hit": 2
+            }
+          },
+          "85": {
+            "delta_ap": 8.294203499399735,
+            "any_label_candidate_coverage": 4.290429042904293,
+            "correct_class_availability": 0.0,
+            "ranking_and_false_positives": 4.003774456495442,
+            "gained_hits": 75,
+            "lost_hits": 37,
+            "frame_transitions": {
+              "below_iou_to_below_iou": 363,
+              "below_iou_to_hit": 74,
+              "below_iou_to_wrong_class_only": 2,
+              "hit_to_below_iou": 37,
+              "hit_to_hit": 401,
+              "no_box_to_below_iou": 1,
+              "wrong_class_only_to_below_iou": 5,
+              "wrong_class_only_to_hit": 1,
+              "wrong_class_only_to_wrong_class_only": 1
+            }
+          },
+          "90": {
+            "delta_ap": 3.370995510894648,
+            "any_label_candidate_coverage": -1.3201320132013201,
+            "correct_class_availability": 0.33003300330032914,
+            "ranking_and_false_positives": 4.361094520795639,
+            "gained_hits": 75,
+            "lost_hits": 74,
+            "frame_transitions": {
+              "below_iou_to_below_iou": 530,
+              "below_iou_to_hit": 70,
+              "below_iou_to_wrong_class_only": 4,
+              "hit_to_below_iou": 74,
+              "hit_to_hit": 196,
+              "no_box_to_below_iou": 1,
+              "wrong_class_only_to_below_iou": 5,
+              "wrong_class_only_to_hit": 5
+            }
+          }
+        }
+      }
+    }
+  }
+}

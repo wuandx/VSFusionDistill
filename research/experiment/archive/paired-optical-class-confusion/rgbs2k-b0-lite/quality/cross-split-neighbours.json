@@ -1,0 +1,658 @@
+{
+  "freeze_sha256": "7ff743d097e392084fdca5117b91afd44c9c4ac016142179fbbdfbbe7dce84ca",
+  "definition": "32x32 grayscale Lanczos, first 8x8 DCT minus DC, 63 median-thresholded bits per view; choose min of maximum two-view Hamming distances, then min sum, then sample ID",
+  "interpretation": "Descriptive near-neighbour screen only. Neither the distance nor its threshold identifies a recording. Membership is unchanged.",
+  "counts": {
+    "both_distances_at_most_0": 0,
+    "both_distances_at_most_2": 0,
+    "both_distances_at_most_4": 0,
+    "both_distances_at_most_8": 0
+  },
+  "matches": [
+    {
+      "val": "MO_161",
+      "train": "Chain_120",
+      "camera_distance": 22,
+      "sonar_distance": 14,
+      "max_distance": 22
+    },
+    {
+      "val": "MO_163",
+      "train": "MO_001",
+      "camera_distance": 22,
+      "sonar_distance": 22,
+      "max_distance": 22
+    },
+    {
+      "val": "MO_164",
+      "train": "Cable_052",
+      "camera_distance": 20,
+      "sonar_distance": 20,
+      "max_distance": 20
+    },
+    {
+      "val": "MO_165",
+      "train": "MO_037",
+      "camera_distance": 16,
+      "sonar_distance": 16,
+      "max_distance": 16
+    },
+    {
+      "val": "MO_166",
+      "train": "Cylinder_015",
+      "camera_distance": 22,
+      "sonar_distance": 20,
+      "max_distance": 22
+    },
+    {
+      "val": "MO_167",
+      "train": "Cylinder_052",
+      "camera_distance": 16,
+      "sonar_distance": 18,
+      "max_distance": 18
+    },
+    {
+      "val": "MO_168",
+      "train": "MO_144",
+      "camera_distance": 18,
+      "sonar_distance": 20,
+      "max_distance": 20
+    },
+    {
+      "val": "MO_169",
+      "train": "Cylinder_020",
+      "camera_distance": 22,
+      "sonar_distance": 14,
+      "max_distance": 22
+    },
+    {
+      "val": "MO_172",
+      "train": "MO_235",
+      "camera_distance": 14,
+      "sonar_distance": 18,
+      "max_distance": 18
+    },
+    {
+      "val": "MO_173",
+      "train": "Cable_045",
+      "camera_distance": 18,
+      "sonar_distance": 16,
+      "max_distance": 18
+    },
+    {
+      "val": "MO_174",
+      "train": "Chain_052",
+      "camera_distance": 20,
+      "sonar_distance": 18,
+      "max_distance": 20
+    },
+    {
+      "val": "MO_175",
+      "train": "MO_139",
+      "camera_distance": 20,
+      "sonar_distance": 20,
+      "max_distance": 20
+    },
+    {
+      "val": "MO_176",
+      "train": "MO_083",
+      "camera_distance": 20,
+      "sonar_distance": 20,
+      "max_distance": 20
+    },
+    {
+      "val": "MO_179",
+      "train": "MO_066",
+      "camera_distance": 18,
+      "sonar_distance": 14,
+      "max_distance": 18
+    },
+    {
+      "val": "MO_180",
+      "train": "MO_067",
+      "camera_distance": 18,
+      "sonar_distance": 18,
+      "max_distance": 18
+    },
+    {
+      "val": "MO_201",
+      "train": "MO_183",
+      "camera_distance": 10,
+      "sonar_distance": 14,
+      "max_distance": 14
+    },
+    {
+      "val": "MO_202",
+      "train": "MO_183",
+      "camera_distance": 10,
+      "sonar_distance": 16,
+      "max_distance": 16
+    },
+    {
+      "val": "MO_203",
+      "train": "Chain_091",
+      "camera_distance": 18,
+      "sonar_distance": 16,
+      "max_distance": 18
+    },
+    {
+      "val": "MO_205",
+      "train": "Cylinder_103",
+      "camera_distance": 16,
+      "sonar_distance": 18,
+      "max_distance": 18
+    },
+    {
+      "val": "MO_206",
+      "train": "MO_198",
+      "camera_distance": 20,
+      "sonar_distance": 14,
+      "max_distance": 20
+    },
+    {
+      "val": "MO_208",
+      "train": "Chain_029",
+      "camera_distance": 22,
+      "sonar_distance": 20,
+      "max_distance": 22
+    },
+    {
+      "val": "MO_209",
+      "train": "Paddle_29",
+      "camera_distance": 16,
+      "sonar_distance": 16,
+      "max_distance": 16
+    },
+    {
+      "val": "MO_210",
+      "train": "Paddle_48",
+      "camera_distance": 14,
+      "sonar_distance": 18,
+      "max_distance": 18
+    },
+    {
+      "val": "MO_211",
+      "train": "Cube_060",
+      "camera_distance": 18,
+      "sonar_distance": 20,
+      "max_distance": 20
+    },
+    {
+      "val": "MO_212",
+      "train": "Paddle_30",
+      "camera_distance": 20,
+      "sonar_distance": 20,
+      "max_distance": 20
+    },
+    {
+      "val": "MO_213",
+      "train": "Cube_060",
+      "camera_distance": 14,
+      "sonar_distance": 20,
+      "max_distance": 20
+    },
+    {
+      "val": "MO_214",
+      "train": "Cube_173",
+      "camera_distance": 20,
+      "sonar_distance": 16,
+      "max_distance": 20
+    },
+    {
+      "val": "MO_215",
+      "train": "Chain_024",
+      "camera_distance": 20,
+      "sonar_distance": 10,
+      "max_distance": 20
+    },
+    {
+      "val": "MO_217",
+      "train": "Chain_025",
+      "camera_distance": 18,
+      "sonar_distance": 16,
+      "max_distance": 18
+    },
+    {
+      "val": "MO_218",
+      "train": "Paddle_48",
+      "camera_distance": 20,
+      "sonar_distance": 14,
+      "max_distance": 20
+    },
+    {
+      "val": "MO_219",
+      "train": "Chain_164",
+      "camera_distance": 18,
+      "sonar_distance": 18,
+      "max_distance": 18
+    },
+    {
+      "val": "MO_220",
+      "train": "Sphere_91",
+      "camera_distance": 18,
+      "sonar_distance": 16,
+      "max_distance": 18
+    },
+    {
+      "val": "MO_381",
+      "train": "MO_228",
+      "camera_distance": 18,
+      "sonar_distance": 20,
+      "max_distance": 20
+    },
+    {
+      "val": "MO_382",
+      "train": "PipeFitting_041",
+      "camera_distance": 18,
+      "sonar_distance": 8,
+      "max_distance": 18
+    },
+    {
+      "val": "MO_383",
+      "train": "MO_378",
+      "camera_distance": 12,
+      "sonar_distance": 12,
+      "max_distance": 12
+    },
+    {
+      "val": "MO_384",
+      "train": "PipeFitting_076",
+      "camera_distance": 16,
+      "sonar_distance": 16,
+      "max_distance": 16
+    },
+    {
+      "val": "MO_385",
+      "train": "PipeFitting_076",
+      "camera_distance": 12,
+      "sonar_distance": 14,
+      "max_distance": 14
+    },
+    {
+      "val": "MO_386",
+      "train": "MO_581",
+      "camera_distance": 16,
+      "sonar_distance": 16,
+      "max_distance": 16
+    },
+    {
+      "val": "MO_387",
+      "train": "Paddle_25",
+      "camera_distance": 14,
+      "sonar_distance": 10,
+      "max_distance": 14
+    },
+    {
+      "val": "MO_388",
+      "train": "MO_349",
+      "camera_distance": 16,
+      "sonar_distance": 18,
+      "max_distance": 18
+    },
+    {
+      "val": "MO_389",
+      "train": "MO_553",
+      "camera_distance": 12,
+      "sonar_distance": 14,
+      "max_distance": 14
+    },
+    {
+      "val": "MO_390",
+      "train": "Sphere_46",
+      "camera_distance": 14,
+      "sonar_distance": 14,
+      "max_distance": 14
+    },
+    {
+      "val": "MO_391",
+      "train": "Cylinder_123",
+      "camera_distance": 14,
+      "sonar_distance": 12,
+      "max_distance": 14
+    },
+    {
+      "val": "MO_393",
+      "train": "Sphere_56",
+      "camera_distance": 14,
+      "sonar_distance": 14,
+      "max_distance": 14
+    },
+    {
+      "val": "MO_394",
+      "train": "MO_412",
+      "camera_distance": 16,
+      "sonar_distance": 16,
+      "max_distance": 16
+    },
+    {
+      "val": "MO_395",
+      "train": "Bucket_145",
+      "camera_distance": 18,
+      "sonar_distance": 14,
+      "max_distance": 18
+    },
+    {
+      "val": "MO_396",
+      "train": "Cable_100",
+      "camera_distance": 16,
+      "sonar_distance": 12,
+      "max_distance": 16
+    },
+    {
+      "val": "MO_397",
+      "train": "Cable_100",
+      "camera_distance": 16,
+      "sonar_distance": 14,
+      "max_distance": 16
+    },
+    {
+      "val": "MO_398",
+      "train": "Bucket_148",
+      "camera_distance": 8,
+      "sonar_distance": 12,
+      "max_distance": 12
+    },
+    {
+      "val": "MO_399",
+      "train": "Bucket_127",
+      "camera_distance": 12,
+      "sonar_distance": 8,
+      "max_distance": 12
+    },
+    {
+      "val": "MO_441",
+      "train": "MO_438",
+      "camera_distance": 8,
+      "sonar_distance": 12,
+      "max_distance": 12
+    },
+    {
+      "val": "MO_442",
+      "train": "MO_438",
+      "camera_distance": 4,
+      "sonar_distance": 14,
+      "max_distance": 14
+    },
+    {
+      "val": "MO_443",
+      "train": "MO_316",
+      "camera_distance": 14,
+      "sonar_distance": 14,
+      "max_distance": 14
+    },
+    {
+      "val": "MO_444",
+      "train": "MO_316",
+      "camera_distance": 14,
+      "sonar_distance": 14,
+      "max_distance": 14
+    },
+    {
+      "val": "MO_445",
+      "train": "MO_316",
+      "camera_distance": 12,
+      "sonar_distance": 16,
+      "max_distance": 16
+    },
+    {
+      "val": "MO_446",
+      "train": "Chain_146",
+      "camera_distance": 20,
+      "sonar_distance": 20,
+      "max_distance": 20
+    },
+    {
+      "val": "MO_447",
+      "train": "Cube_079",
+      "camera_distance": 20,
+      "sonar_distance": 16,
+      "max_distance": 20
+    },
+    {
+      "val": "MO_448",
+      "train": "MO_377",
+      "camera_distance": 16,
+      "sonar_distance": 14,
+      "max_distance": 16
+    },
+    {
+      "val": "MO_449",
+      "train": "MO_327",
+      "camera_distance": 12,
+      "sonar_distance": 14,
+      "max_distance": 14
+    },
+    {
+      "val": "MO_450",
+      "train": "MO_196",
+      "camera_distance": 16,
+      "sonar_distance": 16,
+      "max_distance": 16
+    },
+    {
+      "val": "MO_453",
+      "train": "Paddle_02",
+      "camera_distance": 14,
+      "sonar_distance": 16,
+      "max_distance": 16
+    },
+    {
+      "val": "MO_454",
+      "train": "Chain_129",
+      "camera_distance": 16,
+      "sonar_distance": 18,
+      "max_distance": 18
+    },
+    {
+      "val": "MO_455",
+      "train": "MO_503",
+      "camera_distance": 18,
+      "sonar_distance": 12,
+      "max_distance": 18
+    },
+    {
+      "val": "MO_456",
+      "train": "Cube_111",
+      "camera_distance": 10,
+      "sonar_distance": 12,
+      "max_distance": 12
+    },
+    {
+      "val": "MO_458",
+      "train": "MO_489",
+      "camera_distance": 14,
+      "sonar_distance": 18,
+      "max_distance": 18
+    },
+    {
+      "val": "MO_459",
+      "train": "Bucket_026",
+      "camera_distance": 14,
+      "sonar_distance": 14,
+      "max_distance": 14
+    },
+    {
+      "val": "MO_460",
+      "train": "MO_587",
+      "camera_distance": 10,
+      "sonar_distance": 10,
+      "max_distance": 10
+    },
+    {
+      "val": "MO_521",
+      "train": "Chain_157",
+      "camera_distance": 16,
+      "sonar_distance": 8,
+      "max_distance": 16
+    },
+    {
+      "val": "MO_522",
+      "train": "Bucket_145",
+      "camera_distance": 16,
+      "sonar_distance": 14,
+      "max_distance": 16
+    },
+    {
+      "val": "MO_524",
+      "train": "MO_595",
+      "camera_distance": 12,
+      "sonar_distance": 16,
+      "max_distance": 16
+    },
+    {
+      "val": "MO_525",
+      "train": "Chain_164",
+      "camera_distance": 8,
+      "sonar_distance": 18,
+      "max_distance": 18
+    },
+    {
+      "val": "MO_526",
+      "train": "Paddle_84",
+      "camera_distance": 20,
+      "sonar_distance": 10,
+      "max_distance": 20
+    },
+    {
+      "val": "MO_527",
+      "train": "Mannequin_52",
+      "camera_distance": 18,
+      "sonar_distance": 18,
+      "max_distance": 18
+    },
+    {
+      "val": "MO_528",
+      "train": "Paddle_86",
+      "camera_distance": 18,
+      "sonar_distance": 18,
+      "max_distance": 18
+    },
+    {
+      "val": "MO_529",
+      "train": "Chain_133",
+      "camera_distance": 18,
+      "sonar_distance": 12,
+      "max_distance": 18
+    },
+    {
+      "val": "MO_530",
+      "train": "Bucket_116",
+      "camera_distance": 12,
+      "sonar_distance": 10,
+      "max_distance": 12
+    },
+    {
+      "val": "MO_533",
+      "train": "Paddle_78",
+      "camera_distance": 18,
+      "sonar_distance": 8,
+      "max_distance": 18
+    },
+    {
+      "val": "MO_534",
+      "train": "Paddle_78",
+      "camera_distance": 18,
+      "sonar_distance": 12,
+      "max_distance": 18
+    },
+    {
+      "val": "MO_535",
+      "train": "Chain_145",
+      "camera_distance": 10,
+      "sonar_distance": 12,
+      "max_distance": 12
+    },
+    {
+      "val": "MO_536",
+      "train": "MO_301",
+      "camera_distance": 16,
+      "sonar_distance": 14,
+      "max_distance": 16
+    },
+    {
+      "val": "MO_537",
+      "train": "MO_409",
+      "camera_distance": 12,
+      "sonar_distance": 16,
+      "max_distance": 16
+    },
+    {
+      "val": "MO_538",
+      "train": "MO_542",
+      "camera_distance": 6,
+      "sonar_distance": 14,
+      "max_distance": 14
+    },
+    {
+      "val": "MO_602",
+      "train": "Bucket_137",
+      "camera_distance": 12,
+      "sonar_distance": 10,
+      "max_distance": 12
+    },
+    {
+      "val": "MO_604",
+      "train": "Chain_116",
+      "camera_distance": 20,
+      "sonar_distance": 16,
+      "max_distance": 20
+    },
+    {
+      "val": "MO_605",
+      "train": "MO_323",
+      "camera_distance": 10,
+      "sonar_distance": 12,
+      "max_distance": 12
+    },
+    {
+      "val": "MO_607",
+      "train": "Cube_046",
+      "camera_distance": 16,
+      "sonar_distance": 14,
+      "max_distance": 16
+    },
+    {
+      "val": "MO_608",
+      "train": "MO_494",
+      "camera_distance": 12,
+      "sonar_distance": 10,
+      "max_distance": 12
+    },
+    {
+      "val": "MO_609",
+      "train": "Paddle_30",
+      "camera_distance": 18,
+      "sonar_distance": 12,
+      "max_distance": 18
+    },
+    {
+      "val": "MO_611",
+      "train": "Cube_158",
+      "camera_distance": 16,
+      "sonar_distance": 12,
+      "max_distance": 16
+    },
+    {
+      "val": "MO_612",
+      "train": "MO_323",
+      "camera_distance": 12,
+      "sonar_distance": 14,
+      "max_distance": 14
+    },
+    {
+      "val": "MO_613",
+      "train": "MO_494",
+      "camera_distance": 4,
+      "sonar_distance": 16,
+      "max_distance": 16
+    },
+    {
+      "val": "MO_614",
+      "train": "PipeFitting_081",
+      "camera_distance": 8,
+      "sonar_distance": 14,
+      "max_distance": 14
+    }
+  ],
+  "all_pairs_with_both_distances_at_most_8": []
+}

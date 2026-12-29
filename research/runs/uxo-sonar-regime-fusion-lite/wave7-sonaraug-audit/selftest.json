@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "test_content_read": false,
+  "regime_counts": {
+    "train": 1445,
+    "val": 1531
+  },
+  "split622_counts": {
+    "train": 2655,
+    "val": 885
+  },
+  "coco_init_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+  "val_unaugmented_max_diff": 0.0,
+  "operators": {
+    "only-fog": {
+      "triggered_of_64": 30,
+      "max_determinism_diff": 0,
+      "mean_pixel_delta_when_triggered": 43.65488354365031
+    },
+    "only-stripe": {
+      "triggered_of_64": 25,
+      "max_determinism_diff": 0,
+      "mean_pixel_delta_when_triggered": 9.379559326171876
+    },
+    "only-gamma-speckle": {
+      "triggered_of_64": 32,
+      "max_determinism_diff": 0,
+      "mean_pixel_delta_when_triggered": 8.713927336037159
+    },
+    "generic-aug": {
+      "triggered_of_64": 34,
+      "max_determinism_diff": 0,
+      "mean_pixel_delta_when_triggered": 12.300862661179375
+    },
+    "full-sonaraug": {
+      "triggered_of_64": 39,
+      "max_determinism_diff": 0,
+      "mean_pixel_delta_when_triggered": 22.993066414808617
+    }
+  }
+}

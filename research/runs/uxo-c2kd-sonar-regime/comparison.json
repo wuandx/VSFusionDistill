@@ -1,0 +1,322 @@
+{
+  "primary": "pooled Val1531 bbox mAP@[.5:.95]",
+  "teacher_internal_holdout": {
+    "mAP": 0.49395523849720635,
+    "AP50": 0.9665459228849714,
+    "AP75": 0.4807632539882139,
+    "APsmall": null,
+    "APmedium": 0.29306930693069305,
+    "APlarge": 0.5187605134346506,
+    "AR1": 0.5329411764705881,
+    "AR10": 0.5384313725490195,
+    "AR100": 0.5384313725490195,
+    "ARsmall": null,
+    "ARmedium": 0.2922357723577236,
+    "ARlarge": 0.6563517528223409,
+    "per_class_mAP": {
+      "100lbs_aircraft_bomb": 0.6688760587892657,
+      "mortar_shell": 0.6181050744900477,
+      "incindiary_grenade": 0.19488458221230548
+    },
+    "frames": 255,
+    "targets": 255,
+    "predictions": 402,
+    "score_thr": 0.01,
+    "nms_iou": 0.65,
+    "max_dets": 100
+  },
+  "seeds": [
+    {
+      "seed": 11,
+      "m3_minus_a0": -0.0008365616745825699,
+      "endpoints": {
+        "A0": {
+          "metrics": {
+            "mAP": 0.37550941303254043,
+            "AP50": 0.5902966484960595,
+            "AP75": 0.4233532989969325,
+            "APsmall": null,
+            "APmedium": 0.1946963164406436,
+            "APlarge": 0.6007163019115129,
+            "AR1": 0.4495578319738763,
+            "AR10": 0.4537792649911208,
+            "AR100": 0.4537792649911208,
+            "ARsmall": null,
+            "ARmedium": 0.30337226528854444,
+            "ARlarge": 0.6608678425118054,
+            "per_class_mAP": {
+              "100lbs_aircraft_bomb": 0.5249485969845403,
+              "mortar_shell": 0.3132346373656004,
+              "incindiary_grenade": 0.28834500474748026
+            },
+            "frames": 1531,
+            "targets": 1531,
+            "predictions": 2907,
+            "score_thr": 0.01,
+            "nms_iou": 0.65,
+            "max_dets": 100
+          },
+          "sha256": "f408e2695a823a9615630eea9a8d8f974f9dce359c75bd23f2e4c63b5aeed407",
+          "updates": 9050,
+          "initial": "e036fbf821728f51443752f56758a12313a7e87ddcdd511098636c46a3e4375d"
+        },
+        "M1": {
+          "metrics": {
+            "mAP": 0.37177414001821224,
+            "AP50": 0.6048475744686937,
+            "AP75": 0.407745302175738,
+            "APsmall": null,
+            "APmedium": 0.196347937861548,
+            "APlarge": 0.5801033687090208,
+            "AR1": 0.45617258118823345,
+            "AR10": 0.4615567694258249,
+            "AR100": 0.4615567694258249,
+            "ARsmall": null,
+            "ARmedium": 0.31099776055124895,
+            "ARlarge": 0.6523334271507647,
+            "per_class_mAP": {
+              "100lbs_aircraft_bomb": 0.5450171453115973,
+              "mortar_shell": 0.3021746328592128,
+              "incindiary_grenade": 0.26813064188382674
+            },
+            "frames": 1531,
+            "targets": 1531,
+            "predictions": 2986,
+            "score_thr": 0.01,
+            "nms_iou": 0.65,
+            "max_dets": 100
+          },
+          "sha256": "d432149872feeee44ba546be8797e51a11bf37a6315fc23ce6fb241c61467e0d",
+          "updates": 9050,
+          "initial": "e036fbf821728f51443752f56758a12313a7e87ddcdd511098636c46a3e4375d"
+        },
+        "M3": {
+          "metrics": {
+            "mAP": 0.37467285135795786,
+            "AP50": 0.5933686941896584,
+            "AP75": 0.42029688184088343,
+            "APsmall": null,
+            "APmedium": 0.18834214691807175,
+            "APlarge": 0.5967390430225198,
+            "AR1": 0.44839946402619374,
+            "AR10": 0.45486311381445094,
+            "AR100": 0.45486311381445094,
+            "ARsmall": null,
+            "ARmedium": 0.29911111111111105,
+            "ARlarge": 0.663580604809707,
+            "per_class_mAP": {
+              "100lbs_aircraft_bomb": 0.5294891725711356,
+              "mortar_shell": 0.30979527097532517,
+              "incindiary_grenade": 0.28473411052741276
+            },
+            "frames": 1531,
+            "targets": 1531,
+            "predictions": 2934,
+            "score_thr": 0.01,
+            "nms_iou": 0.65,
+            "max_dets": 100
+          },
+          "sha256": "ae6d3a2bfd97cbb72fa1428d15ab59e088a614bb4a3db5e1d8791a8bb488c7af",
+          "updates": 9050,
+          "initial": "e036fbf821728f51443752f56758a12313a7e87ddcdd511098636c46a3e4375d"
+        }
+      }
+    },
+    {
+      "seed": 23,
+      "m3_minus_a0": 0.0006851328029371939,
+      "endpoints": {
+        "A0": {
+          "metrics": {
+            "mAP": 0.3180943160112866,
+            "AP50": 0.5125436191967094,
+            "AP75": 0.3516542834963418,
+            "APsmall": null,
+            "APmedium": 0.15690297014200758,
+            "APlarge": 0.5299519042436726,
+            "AR1": 0.4122497559847275,
+            "AR10": 0.4185394959132109,
+            "AR100": 0.4185394959132109,
+            "ARsmall": null,
+            "ARmedium": 0.2718049956933678,
+            "ARlarge": 0.6130559464615192,
+            "per_class_mAP": {
+              "100lbs_aircraft_bomb": 0.47373224498565736,
+              "mortar_shell": 0.22885228279330785,
+              "incindiary_grenade": 0.2516984202548949
+            },
+            "frames": 1531,
+            "targets": 1531,
+            "predictions": 2873,
+            "score_thr": 0.01,
+            "nms_iou": 0.65,
+            "max_dets": 100
+          },
+          "sha256": "c8b4c98fcc936cbf74be8fbeb68c3c8a1c679c6693829bd667907f05836c21f5",
+          "updates": 9050,
+          "initial": "2fb180029165aac4712faebc15d4297851f9aeb2a27b52010e554f4bda678fbb"
+        },
+        "M1": {
+          "metrics": {
+            "mAP": 0.3038115995839105,
+            "AP50": 0.49639430805206336,
+            "AP75": 0.34280955383327055,
+            "APsmall": null,
+            "APmedium": 0.15166560055394304,
+            "APlarge": 0.5023025800065458,
+            "AR1": 0.38643363707833306,
+            "AR10": 0.39552119001405356,
+            "AR100": 0.39552119001405356,
+            "ARsmall": null,
+            "ARmedium": 0.2599403962101637,
+            "ARlarge": 0.5662131219313882,
+            "per_class_mAP": {
+              "100lbs_aircraft_bomb": 0.4645461659879789,
+              "mortar_shell": 0.23455659277238305,
+              "incindiary_grenade": 0.21233203999136954
+            },
+            "frames": 1531,
+            "targets": 1531,
+            "predictions": 2821,
+            "score_thr": 0.01,
+            "nms_iou": 0.65,
+            "max_dets": 100
+          },
+          "sha256": "b992e997e9b1d58a406da9af2f6d5c64ad64b91ae4738142260fb0c31e50a2c6",
+          "updates": 9050,
+          "initial": "2fb180029165aac4712faebc15d4297851f9aeb2a27b52010e554f4bda678fbb"
+        },
+        "M3": {
+          "metrics": {
+            "mAP": 0.3187794488142238,
+            "AP50": 0.525850147095288,
+            "AP75": 0.3531210785689842,
+            "APsmall": null,
+            "APmedium": 0.17353233173434765,
+            "APlarge": 0.5139556095633111,
+            "AR1": 0.41029224925597213,
+            "AR10": 0.4159394380183441,
+            "AR100": 0.4159394380183441,
+            "ARsmall": null,
+            "ARmedium": 0.28112661498708014,
+            "ARlarge": 0.5745689401757512,
+            "per_class_mAP": {
+              "100lbs_aircraft_bomb": 0.49663174845724867,
+              "mortar_shell": 0.24712084436731657,
+              "incindiary_grenade": 0.2125857536181061
+            },
+            "frames": 1531,
+            "targets": 1531,
+            "predictions": 2984,
+            "score_thr": 0.01,
+            "nms_iou": 0.65,
+            "max_dets": 100
+          },
+          "sha256": "52e90ba34a36e74a2e22a24ef0400c573722333c1457674efadec8217c1746cd",
+          "updates": 9050,
+          "initial": "2fb180029165aac4712faebc15d4297851f9aeb2a27b52010e554f4bda678fbb"
+        }
+      }
+    },
+    {
+      "seed": 37,
+      "m3_minus_a0": 0.002476748556266839,
+      "endpoints": {
+        "A0": {
+          "metrics": {
+            "mAP": 0.35323631895212293,
+            "AP50": 0.5573516117109353,
+            "AP75": 0.3972118823677629,
+            "APsmall": null,
+            "APmedium": 0.18831590113214372,
+            "APlarge": 0.5457393055649368,
+            "AR1": 0.42466646469454816,
+            "AR10": 0.4327926317212388,
+            "AR100": 0.4327926317212388,
+            "ARsmall": null,
+            "ARmedium": 0.284877863910422,
+            "ARlarge": 0.6190705194358446,
+            "per_class_mAP": {
+              "100lbs_aircraft_bomb": 0.5079818233850374,
+              "mortar_shell": 0.30959464630648614,
+              "incindiary_grenade": 0.24213248716484517
+            },
+            "frames": 1531,
+            "targets": 1531,
+            "predictions": 2469,
+            "score_thr": 0.01,
+            "nms_iou": 0.65,
+            "max_dets": 100
+          },
+          "sha256": "07a127b302fdda212efad18282a0e95006fab4c48e9757c5e3ce5d374ba13da1",
+          "updates": 9050,
+          "initial": "eb35a04b7d9031968f9790cceed343cc5495d32e5ff7eb8c8419d26b99126fbc"
+        },
+        "M1": {
+          "metrics": {
+            "mAP": 0.3491835735906186,
+            "AP50": 0.56250597239119,
+            "AP75": 0.3758852714187085,
+            "APsmall": null,
+            "APmedium": 0.19224009751439783,
+            "APlarge": 0.5502490772712566,
+            "AR1": 0.4287846363200016,
+            "AR10": 0.4389461589160792,
+            "AR100": 0.4389461589160792,
+            "ARsmall": null,
+            "ARmedium": 0.2893247200689061,
+            "ARlarge": 0.6374068861994557,
+            "per_class_mAP": {
+              "100lbs_aircraft_bomb": 0.5101008088666413,
+              "mortar_shell": 0.2969773063555513,
+              "incindiary_grenade": 0.24047260554966293
+            },
+            "frames": 1531,
+            "targets": 1531,
+            "predictions": 2476,
+            "score_thr": 0.01,
+            "nms_iou": 0.65,
+            "max_dets": 100
+          },
+          "sha256": "fbefc7236509efe22e5b3cfa8b30ed47aca93b403579a8bc13520ab5a5c7114d",
+          "updates": 9050,
+          "initial": "eb35a04b7d9031968f9790cceed343cc5495d32e5ff7eb8c8419d26b99126fbc"
+        },
+        "M3": {
+          "metrics": {
+            "mAP": 0.35571306750838977,
+            "AP50": 0.5627988336602234,
+            "AP75": 0.3939852240865359,
+            "APsmall": null,
+            "APmedium": 0.18642480162032068,
+            "APlarge": 0.5644287013419711,
+            "AR1": 0.4304026404814013,
+            "AR10": 0.43520529855631074,
+            "AR100": 0.43520529855631074,
+            "ARsmall": null,
+            "ARmedium": 0.27779293712316977,
+            "ARlarge": 0.633576852112456,
+            "per_class_mAP": {
+              "100lbs_aircraft_bomb": 0.5233218875183324,
+              "mortar_shell": 0.2912416481623822,
+              "incindiary_grenade": 0.2525756668444547
+            },
+            "frames": 1531,
+            "targets": 1531,
+            "predictions": 2254,
+            "score_thr": 0.01,
+            "nms_iou": 0.65,
+            "max_dets": 100
+          },
+          "sha256": "d47f3a7b5ff1720e681a210f0ba85484abec33a75ba713b63cd41fd0558e3c3d",
+          "updates": 9050,
+          "initial": "eb35a04b7d9031968f9790cceed343cc5495d32e5ff7eb8c8419d26b99126fbc"
+        }
+      }
+    }
+  ],
+  "completed": 9,
+  "mean_delta": 0.0007751065615404876,
+  "positive_seeds": 2,
+  "confirmation_gate": false
+}

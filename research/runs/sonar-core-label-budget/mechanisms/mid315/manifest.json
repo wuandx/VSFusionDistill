@@ -1,0 +1,68 @@
+{
+  "experiment": "sonar-budget-mid315",
+  "budget": 315,
+  "teacher_sha256": "29f5427ade829851a0536f68f4cd87abd89d5b76818d34e50560c2ff96b4d2eb",
+  "validation_receipt_sha256": "9c9e0dad6d1dc3ed1a776cee98e46560d98f223d5ba1f5f4a33f1ab7e694b1b7",
+  "source_protocol_sha256": "6b88011be481ad077e17a7d4e7196d34d06c711c893e944f47f5a159bb078db6",
+  "parent_recipe_sha256": {
+    "stage1.py": "ae389ad4d60c0a16345ce3ff335fd45f4f51fb88cf132d39ee5450e9e5390222",
+    "stage2.py": "391e343427a839facfb49ebad09f5f5c3769e17a63eabaafb926a5c68c44e2e1",
+    "verify_pair.py": "dbe17b4d9f07b415e7560d5487f6ee83e309dc8e24b83d81ace1c67338db4d1f"
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "budget": 315,
+      "arm": "supervised",
+      "folder": "shared/seed-0/budget-315/stage1"
+    },
+    {
+      "seed": 0,
+      "budget": 315,
+      "arm": "A",
+      "folder": "seed-0/budget-315/a"
+    },
+    {
+      "seed": 0,
+      "budget": 315,
+      "arm": "C",
+      "folder": "seed-0/budget-315/c"
+    },
+    {
+      "seed": 1,
+      "budget": 315,
+      "arm": "supervised",
+      "folder": "shared/seed-1/budget-315/stage1"
+    },
+    {
+      "seed": 1,
+      "budget": 315,
+      "arm": "A",
+      "folder": "seed-1/budget-315/a"
+    },
+    {
+      "seed": 1,
+      "budget": 315,
+      "arm": "C",
+      "folder": "seed-1/budget-315/c"
+    },
+    {
+      "seed": 2,
+      "budget": 315,
+      "arm": "supervised",
+      "folder": "shared/seed-2/budget-315/stage1"
+    },
+    {
+      "seed": 2,
+      "budget": 315,
+      "arm": "A",
+      "folder": "seed-2/budget-315/a"
+    },
+    {
+      "seed": 2,
+      "budget": 315,
+      "arm": "C",
+      "folder": "seed-2/budget-315/c"
+    }
+  ]
+}

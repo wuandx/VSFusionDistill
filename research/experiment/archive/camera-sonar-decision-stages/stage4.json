@@ -1,0 +1,500 @@
+{
+  "phase": 4,
+  "n": 210,
+  "score": 0.5,
+  "native_iou": 0.5,
+  "nms_iou": 0.75,
+  "fit_origin": "All 725 UXO d0 labels, 9 recordings, frozen table; no RGBS2K fitting.",
+  "input_sha256": {
+    "legacy_audit": "f2e9c9a3640b60e507e1234a2fff97373b6f0ed56b4dc96e358916c40c8ec9c2",
+    "legacy_multiclass_inventory": "20532262bd909072302199581a04390951721296c92a04dce846ff3c5c2c2bf7",
+    "seaclear_inventory": "e6b5da975af6c1e4cb2bd56111ce6b8b3d479c052b6a1523282008c6e2041426",
+    "stage1_frame_cache": "e23a6e4b5a711f1a894dd480fb945360d2a990c2cf385e581111e7e6851f3f90",
+    "stage3": "fbdcd25a2cd804ffefe25fdbf05341598e9ea51d10843cca3d58f63014d40299",
+    "stage3_frozen_rule": "22a6bc0edbd9f310a0fea11eb516526cdc99355e0d79da5394898815dea6c800",
+    "specificity.py": "aa17e82e99cacb1448b64fded94b60ed980adfe41c9e6936cfa25df2e1f544c1",
+    "uxo.py": "4a3eb9eac65c3d2874a02563233dce59f040bde7ee4ee9ad88e3aa9f0a35a3a9",
+    "external.py": "5715cfc268f94c26e43896aabcbedf5b456b22e66f016ff7e77913d481d6e345",
+    "stage4_frames": "568b6910cb83a387871e7623a325d7e707e5d783138052951562bb8dfa85953e"
+  },
+  "frozen_prediction_and_gt_sources": {
+    "camera_gt": {
+      "path": "runs/sonar-teacher-cmold-2655/ap50-followup/rgbs2k/camera-teacher/data/camera-val-coco.json",
+      "sha256": "20a31dce68d06d0fe7c324fc7d69aa8d408f7cf64bdcb3b537a48edfc85f0c45"
+    },
+    "sonar_gt": {
+      "path": "runs/sonar-teacher-cmold-2655/ap50-followup/rgbs2k-brass/sonar-data/sonar-val-coco.json",
+      "sha256": "b4bf0ca9cd3a55d9bd6280b7daeb310ae99887d97f5ea26f19dbc194f7e470ca"
+    },
+    "membership_freeze": {
+      "path": "runs/sonar-teacher-cmold-2655/ap50-followup/rgbs2k/freeze.json",
+      "sha256": "d2d691ef915f445ec6b16c98e8f97a91ca285312838d208ff5295eafd753c22d"
+    },
+    "student_weights_freeze": {
+      "path": "runs/sonar-teacher-cmold-2655/ap50-followup/rgbs2k-brass/weights-freeze.json",
+      "sha256": "fe7515d341698d9572136fa3237ca7b1ac25e57acfcd78c90570299f3837b5f4"
+    },
+    "teacher_selection": {
+      "path": "runs/sonar-teacher-cmold-2655/ap50-followup/rgbs2k-brass/student-selection.json",
+      "sha256": "0515e3459ae6c9f367795753666ea6f275ca19ef91e9476933d66c838753c8cb"
+    },
+    "arms": {
+      "camera_m": {
+        "raw_epoch_50_weight_sha256_recorded": "cdb6eae5554ba250269cc33103e15d63a5acb6f36002c83d0555287f7d01e713",
+        "completion_record": {
+          "path": "runs/sonar-teacher-cmold-2655/ap50-followup/rgbs2k-brass/camera-teacher/train/status.json",
+          "sha256": "172a34a3d51ae268c96f74f9cdde599df082059d59e7a36072a0c2b941c3ab0b"
+        },
+        "predictions": {
+          "host": "5090-training (WSL)",
+          "path": "/root/wzl/sonar-ap50-rgbs2k-brass/camera-teacher/train/monitor_val_actual_raw_epoch050/predictions.json",
+          "sha256": "5704d7ed58b7610079d97beae09afed6134b2030081071fb6f8574cbc230fbb6"
+        },
+        "reported_pooled_AP50": 0.9636805026656511
+      },
+      "sonar_a_seed0": {
+        "raw_epoch_50_weight_sha256_recorded": "4fad961923262cb914e6bd18e40112f00d6e1f7ce644fcc97171ea18816f430e",
+        "completion_record": {
+          "path": "runs/sonar-teacher-cmold-2655/ap50-followup/rgbs2k-brass/seed-0/a/train/status.json",
+          "sha256": "eddce30e628563997223d26519f5af4e1621d3eb0859eda7d5f0ed612b8be7ce"
+        },
+        "predictions": {
+          "path": "runs/sonar-teacher-cmold-2655/ap50-followup/rgbs2k-brass/seed-0/a/train/monitor_val_actual_raw_epoch050/predictions.json",
+          "sha256": "60411fa96741c5bd4805cb5f27f616d4b02ea8cf09c28a86809bd54ef90fbc98"
+        },
+        "reported_pooled_AP50": 0.8638700036256728
+      },
+      "sonar_a_seed1": {
+        "raw_epoch_50_weight_sha256_recorded": "e24972cdae17d309c66794d08d4c3df6487f651f79dbf7ead6fea7557aec5d02",
+        "completion_record": {
+          "path": "runs/sonar-teacher-cmold-2655/ap50-followup/rgbs2k-brass/seed-1/a/train/status.json",
+          "sha256": "27b99bd834e644d5aa329fc5251a276638db453fa9737a80dbca1ccd760c9989"
+        },
+        "predictions": {
+          "path": "runs/sonar-teacher-cmold-2655/ap50-followup/rgbs2k-brass/seed-1/a/train/monitor_val_actual_raw_epoch050/predictions.json",
+          "sha256": "6901b7caeaad3d93d471c3e1ee4665f3239d0fd27a371ecbe92a783c640ee2f3"
+        },
+        "reported_pooled_AP50": 0.8747901933050448
+      }
+    }
+  },
+  "seeds_share_camera_and_frames": true,
+  "results": {
+    "seed0": {
+      "pooled": {
+        "camera": {
+          "tp": 204,
+          "fn": 6,
+          "fp": 6,
+          "select_camera": 210,
+          "select_sonar": 0,
+          "wrong_class": 2,
+          "duplicate": 3,
+          "background": 1,
+          "vs_camera": {
+            "g": 0,
+            "l": 0,
+            "fp_added": 0,
+            "fp_removed": 0
+          },
+          "vs_sonar": {
+            "g": 17,
+            "l": 2,
+            "fp_added": 6,
+            "fp_removed": 15
+          }
+        },
+        "sonar": {
+          "tp": 189,
+          "fn": 21,
+          "fp": 15,
+          "select_camera": 0,
+          "select_sonar": 210,
+          "wrong_class": 1,
+          "duplicate": 1,
+          "background": 13,
+          "vs_camera": {
+            "g": 2,
+            "l": 17,
+            "fp_added": 15,
+            "fp_removed": 6
+          },
+          "vs_sonar": {
+            "g": 0,
+            "l": 0,
+            "fp_added": 0,
+            "fp_removed": 0
+          }
+        },
+        "camera_nms": {
+          "tp": 204,
+          "fn": 6,
+          "fp": 6,
+          "select_camera": 210,
+          "select_sonar": 0,
+          "wrong_class": 2,
+          "duplicate": 3,
+          "background": 1,
+          "vs_camera": {
+            "g": 0,
+            "l": 0,
+            "fp_added": 0,
+            "fp_removed": 0
+          },
+          "vs_sonar": {
+            "g": 17,
+            "l": 2,
+            "fp_added": 6,
+            "fp_removed": 15
+          }
+        },
+        "sonar_nms": {
+          "tp": 189,
+          "fn": 21,
+          "fp": 14,
+          "select_camera": 0,
+          "select_sonar": 210,
+          "wrong_class": 0,
+          "duplicate": 1,
+          "background": 13,
+          "vs_camera": {
+            "g": 2,
+            "l": 17,
+            "fp_added": 14,
+            "fp_removed": 6
+          },
+          "vs_sonar": {
+            "g": 0,
+            "l": 0,
+            "fp_added": 0,
+            "fp_removed": 1
+          }
+        },
+        "fewest": {
+          "tp": 205,
+          "fn": 5,
+          "fp": 3,
+          "select_camera": 207,
+          "select_sonar": 3,
+          "wrong_class": 2,
+          "duplicate": 0,
+          "background": 1,
+          "vs_camera": {
+            "g": 1,
+            "l": 0,
+            "fp_added": 0,
+            "fp_removed": 3
+          },
+          "vs_sonar": {
+            "g": 17,
+            "l": 1,
+            "fp_added": 3,
+            "fp_removed": 15
+          }
+        },
+        "uxo_transfer": {
+          "tp": 204,
+          "fn": 6,
+          "fp": 3,
+          "select_camera": 208,
+          "select_sonar": 2,
+          "wrong_class": 2,
+          "duplicate": 0,
+          "background": 1,
+          "vs_camera": {
+            "g": 0,
+            "l": 0,
+            "fp_added": 0,
+            "fp_removed": 3
+          },
+          "vs_sonar": {
+            "g": 17,
+            "l": 2,
+            "fp_added": 3,
+            "fp_removed": 15
+          }
+        },
+        "oracle_diagnostic": {
+          "tp": 206,
+          "fn": 4,
+          "fp": 1,
+          "select_camera": 205,
+          "select_sonar": 5,
+          "wrong_class": 0,
+          "duplicate": 0,
+          "background": 1,
+          "vs_camera": {
+            "g": 2,
+            "l": 0,
+            "fp_added": 0,
+            "fp_removed": 5
+          },
+          "vs_sonar": {
+            "g": 17,
+            "l": 0,
+            "fp_added": 1,
+            "fp_removed": 15
+          }
+        }
+      },
+      "paired_native_hits": {
+        "both": 187,
+        "camera_only": 17,
+        "sonar_only": 2,
+        "neither": 4
+      },
+      "top_class_and_cells": {
+        "unseen_uxo_cell": 3,
+        "camera_top_class_wrong": 2,
+        "camera_top_wrong_has_qualifying_correct_box": 0,
+        "camera_top_wrong_lacks_qualifying_correct_box": 2,
+        "camera_top_wrong_sonar_top_right_and_localized": 1
+      },
+      "uxo_transfer_vs_fewest": {
+        "g": 0,
+        "l": 1,
+        "fp_added": 0,
+        "fp_removed": 0
+      }
+    },
+    "seed1": {
+      "pooled": {
+        "camera": {
+          "tp": 204,
+          "fn": 6,
+          "fp": 6,
+          "select_camera": 210,
+          "select_sonar": 0,
+          "wrong_class": 2,
+          "duplicate": 3,
+          "background": 1,
+          "vs_camera": {
+            "g": 0,
+            "l": 0,
+            "fp_added": 0,
+            "fp_removed": 0
+          },
+          "vs_sonar": {
+            "g": 15,
+            "l": 3,
+            "fp_added": 6,
+            "fp_removed": 18
+          }
+        },
+        "sonar": {
+          "tp": 192,
+          "fn": 18,
+          "fp": 18,
+          "select_camera": 0,
+          "select_sonar": 210,
+          "wrong_class": 3,
+          "duplicate": 0,
+          "background": 15,
+          "vs_camera": {
+            "g": 3,
+            "l": 15,
+            "fp_added": 18,
+            "fp_removed": 6
+          },
+          "vs_sonar": {
+            "g": 0,
+            "l": 0,
+            "fp_added": 0,
+            "fp_removed": 0
+          }
+        },
+        "camera_nms": {
+          "tp": 204,
+          "fn": 6,
+          "fp": 6,
+          "select_camera": 210,
+          "select_sonar": 0,
+          "wrong_class": 2,
+          "duplicate": 3,
+          "background": 1,
+          "vs_camera": {
+            "g": 0,
+            "l": 0,
+            "fp_added": 0,
+            "fp_removed": 0
+          },
+          "vs_sonar": {
+            "g": 15,
+            "l": 3,
+            "fp_added": 6,
+            "fp_removed": 18
+          }
+        },
+        "sonar_nms": {
+          "tp": 192,
+          "fn": 18,
+          "fp": 16,
+          "select_camera": 0,
+          "select_sonar": 210,
+          "wrong_class": 2,
+          "duplicate": 0,
+          "background": 14,
+          "vs_camera": {
+            "g": 3,
+            "l": 15,
+            "fp_added": 16,
+            "fp_removed": 6
+          },
+          "vs_sonar": {
+            "g": 0,
+            "l": 0,
+            "fp_added": 0,
+            "fp_removed": 2
+          }
+        },
+        "fewest": {
+          "tp": 205,
+          "fn": 5,
+          "fp": 4,
+          "select_camera": 206,
+          "select_sonar": 4,
+          "wrong_class": 3,
+          "duplicate": 0,
+          "background": 1,
+          "vs_camera": {
+            "g": 1,
+            "l": 0,
+            "fp_added": 1,
+            "fp_removed": 3
+          },
+          "vs_sonar": {
+            "g": 15,
+            "l": 2,
+            "fp_added": 3,
+            "fp_removed": 17
+          }
+        },
+        "uxo_transfer": {
+          "tp": 204,
+          "fn": 6,
+          "fp": 3,
+          "select_camera": 208,
+          "select_sonar": 2,
+          "wrong_class": 2,
+          "duplicate": 0,
+          "background": 1,
+          "vs_camera": {
+            "g": 0,
+            "l": 0,
+            "fp_added": 0,
+            "fp_removed": 3
+          },
+          "vs_sonar": {
+            "g": 15,
+            "l": 3,
+            "fp_added": 3,
+            "fp_removed": 18
+          }
+        },
+        "oracle_diagnostic": {
+          "tp": 207,
+          "fn": 3,
+          "fp": 0,
+          "select_camera": 204,
+          "select_sonar": 6,
+          "wrong_class": 0,
+          "duplicate": 0,
+          "background": 0,
+          "vs_camera": {
+            "g": 3,
+            "l": 0,
+            "fp_added": 0,
+            "fp_removed": 6
+          },
+          "vs_sonar": {
+            "g": 15,
+            "l": 0,
+            "fp_added": 0,
+            "fp_removed": 18
+          }
+        }
+      },
+      "paired_native_hits": {
+        "both": 189,
+        "camera_only": 15,
+        "sonar_only": 3,
+        "neither": 3
+      },
+      "top_class_and_cells": {
+        "unseen_uxo_cell": 3,
+        "camera_top_class_wrong": 2,
+        "camera_top_wrong_has_qualifying_correct_box": 0,
+        "camera_top_wrong_lacks_qualifying_correct_box": 2,
+        "camera_top_wrong_sonar_top_right_and_localized": 1
+      },
+      "uxo_transfer_vs_fewest": {
+        "g": 0,
+        "l": 1,
+        "fp_added": 0,
+        "fp_removed": 1
+      }
+    }
+  },
+  "stage5_gate": {
+    "independent_recording_verified": false,
+    "ready_to_score_stage5": false,
+    "rgbs2k_val210": {
+      "grouping": "val/<GT class>, not acquisition or time",
+      "gt_boxes_per_view_per_pair": 1,
+      "eligible_source": "official Train only; existing development split"
+    },
+    "rgbs2k_train1576": {
+      "shared_two_or_more_classes": 441,
+      "rgb_empty": 0,
+      "sonar_empty": 0,
+      "val210_overlap": 0,
+      "scoring_gap": "No capture IDs, cross-view physical IDs/visibility or frozen full-pool predictions verified."
+    },
+    "seaclear_marseille_archived_metadata": {
+      "paired_frame_counts": {
+        "both_positive": 440,
+        "camera_positive_only": 51,
+        "sonar_positive_only": 0,
+        "both_empty": 0,
+        "both_multi_instance": 297,
+        "either_multi_instance": 487,
+        "any_shared_class": 0
+      },
+      "sonar_positive_by_raw_class": [
+        457,
+        0,
+        0,
+        0
+      ],
+      "scoring_gap": "No independent capture mapping; sonar only one positive class; no verified per-instance correspondence."
+    },
+    "real_30_ntu": "No localized synchronized recording and GT manifest in the project data inventory.",
+    "next_required": [
+      "traceable complete capture/time intervals isolated from development",
+      "timestamped frozen outputs and labeled native detections including explicit empty frames",
+      "event IDs for whole-passage recovery; cross-view physical object IDs and visibility for object fusion"
+    ]
+  },
+  "historical_score025_max_iou_not_comparable": {
+    "sonar_a_seed0": {
+      "common_localized": 188,
+      "both_correct": 186,
+      "sonar_wrong_camera_correct": 1,
+      "sonar_correct_camera_wrong": 1,
+      "both_wrong": 0,
+      "sonar_only": 1,
+      "camera_only": 19,
+      "neither": 2
+    },
+    "sonar_a_seed1": {
+      "common_localized": 192,
+      "both_correct": 187,
+      "sonar_wrong_camera_correct": 3,
+      "sonar_correct_camera_wrong": 2,
+      "both_wrong": 0,
+      "sonar_only": 2,
+      "camera_only": 15,
+      "neither": 1
+    }
+  }
+}

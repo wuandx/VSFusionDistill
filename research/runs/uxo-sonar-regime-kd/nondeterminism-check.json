@@ -1,0 +1,34 @@
+{
+  "purpose": "检验 train_arm_kd 在 KD 权重置 0 时是否复现 R0.train_arm（B0 配方）。结论：无法判定，因为该训练本身非确定性，且同配置重跑的离散很大。",
+  "date": "2026-12-13",
+  "command": "run_uxo_sonar_regime_kd.py train-kd --form orig --seed 1 --kd-scale 0 --stop-after 362",
+  "reference_b0_s1_first_two_epochs": {
+    "source": "runs/uxo-sonar-regime-kd/train.log 第 225-226 行（b0-sonar-seed1，由 R0.train_arm 训练）",
+    "ep1_loss": 9.2584,
+    "ep2_loss": 3.8410
+  },
+  "kd_scale_0_runs": [
+    {
+      "run": 1,
+      "ep1_loss": 9.4350,
+      "ep2_loss": 3.9335,
+      "kd_obj_ep1": 0.1775,
+      "kd_cls_ep1": 0.9301,
+      "val1531_AP50_at_step_362": 0.3231,
+      "val1531_mAP_at_step_362": 0.0961
+    },
+    {
+      "run": 2,
+      "ep1_loss": 9.3786,
+      "ep2_loss": 3.9911,
+      "kd_obj_ep1": 0.1728,
+      "kd_cls_ep1": 1.0499,
+      "val1531_AP50_at_step_362": 0.1510,
+      "val1531_mAP_at_step_362": 0.0626
+    }
+  ],
+  "finding": "两条命令、同一 seed、同一配置，ep1 损失差 0.6%，而第 362 步的 Val1531 AP50 相差 17.2 个百分点（32.31% 对 15.10%）。因此 B0-s1 的 9.2584/3.8410 与零权重对照的 9.4350/3.9335、9.3786/3.9911 之间的差距落在非确定性带内，无法据此判断两条训练路径是否等价。",
+  "why_nondeterministic": "两条路径的模型构造、init_coco、build_sgd_yolox、preload_image_bytes、SingleModalityDataset 参数、gen.manual_seed(seed*1000+ep)、DataLoader 参数、forward_head + loss_by_feat 逐项一致；差异只来自 GPU 端非确定性内核。YOLOX 的 SimOTA 分配是离散的，数值噪声可翻转正样本分配从而放大差异。",
+  "consequence_for_stage1": "阶段 1 预登记第 7 节的配对簇重采样只对 19 条验证录音重抽样，训练好的权重固定不变，因此它完全不覆盖训练运行间的方差。B0 三个种子的 Val1531 AP50 为 49.97 / 59.75 / 46.95，自身跨度 12.8 点，与 C1-B0 的成对差（-8.30 / -16.67 / -10.20 / -12.79）同量级。",
+  "followup": "kd-scale 0 对照跑满 9050 步，直接看它落在 B0-s1（59.75%）附近还是 C1 附近。"
+}

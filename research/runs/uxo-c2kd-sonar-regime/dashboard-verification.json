@@ -1,0 +1,85 @@
+{
+  "checked_at_utc": "2026-12-14T06:30:56.3026274Z",
+  "scope": "startup",
+  "public_overview": "http://dashboard.example.invalid:8420/",
+  "public_comparison": "http://dashboard.example.invalid:8420/#comparisons",
+  "public_run_count": 10,
+  "teacher_state": "training",
+  "teacher_progress": {
+    "current": 2275,
+    "total": 7450,
+    "epoch": 16,
+    "epochs": 50,
+    "percent": 30.536912751677853,
+    "steps_per_epoch": 149,
+    "seconds_per_iter": null,
+    "eta_seconds": null,
+    "in_epoch": 40,
+    "phase": "training",
+    "val_frames": null,
+    "val_total": 255,
+    "paired": 0,
+    "passed": 0
+  },
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 5060 Ti",
+    "util": 4,
+    "used_mib": 5757,
+    "total_mib": 16311
+  },
+  "comparison": {
+    "rows": [
+      {
+        "seed": 11,
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "states": [
+          "queued",
+          "queued",
+          "queued"
+        ],
+        "delta": null
+      },
+      {
+        "seed": 23,
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "states": [
+          "queued",
+          "queued",
+          "queued"
+        ],
+        "delta": null
+      },
+      {
+        "seed": 37,
+        "scores": [
+          null,
+          null,
+          null
+        ],
+        "states": [
+          "queued",
+          "queued",
+          "queued"
+        ],
+        "delta": null
+      }
+    ],
+    "completed": 0,
+    "teacher": "training",
+    "teacher_map": null,
+    "mean_delta": null,
+    "positive": null,
+    "confirmed_gate": null
+  },
+  "browser_overview_observed": true,
+  "browser_comparison_observed": true,
+  "checkpoint_saved": true
+}

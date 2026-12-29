@@ -1,0 +1,51 @@
+{
+  "purpose": "量化教师缓存中超出训练集标注的信息量，作为评估「可迁移知识分解」是否有可分解对象的前置证据",
+  "frames": 1445,
+  "cells_per_frame": {
+    "min": 7,
+    "max": 10,
+    "mean": 9.0048,
+    "frames_with_zero_cells": 0
+  },
+  "class_signal": {
+    "top1_matches_gt_label_frames": 1445,
+    "top1_matches_gt_label_rate": 1.0,
+    "mean_softmax_entropy_tau1": 2.4e-05,
+    "max_possible_entropy_3class": 1.098612,
+    "mean_softmax_entropy_tau2": 0.011472,
+    "mean_top1_minus_top2_logit_margin": 14.1242,
+    "min_top1_minus_top2_logit_margin": 10.2555,
+    "top1_class_logit_mean_by_gt_class": {
+      "100lbs_aircraft_bomb": [
+        4.4225,
+        -10.0485,
+        -11.5683
+      ],
+      "mortar_shell": [
+        -10.6295,
+        4.3039,
+        -10.7277
+      ],
+      "incindiary_grenade": [
+        -10.3197,
+        -10.2991,
+        4.5039
+      ]
+    },
+    "variance_explained_by_label": 0.97154,
+    "within_class_variance_fraction": 0.02846
+  },
+  "objectness_signal": {
+    "mean_sigmoid_over_cells": 0.992515,
+    "mean_min_sigmoid_over_cells": 0.960953
+  },
+  "within_frame": {
+    "mean_std_of_class_logits_across_cells_first400": 1.084738
+  },
+  "inputs": {
+    "teacher_cache": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/uxo-sonar-regime-kd/teacher-cache/tcam-ranked-train1445.pt",
+    "train_list": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-sonar-regime-20261212/train.txt",
+    "gt_source": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-6-2-2/sonar_train_coco.json"
+  },
+  "note": "只读分析；未训练、未改动任何既有产物。"
+}

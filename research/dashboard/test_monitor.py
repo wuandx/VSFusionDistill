@@ -220,7 +220,7 @@ class SourceTests(unittest.TestCase):
             self.assertEqual(monitor.detail('camera_l')['experiment_name'],CAMERA_L_RUN)
             self.assertEqual(overview['camera_scale_m_val445']['mAP'],.9657)
             self.assertEqual([v['id'] for v in overview['current']],
-                             ['sonar_2655_t','sonar_2655_c','sonar_2655_a','sonar_2655_b','recording_half_a','recording_half_b',
+                             ['regime_fusion_camera','regime_fusion_sweep','sonar_2655_t','sonar_2655_c','sonar_2655_a','sonar_2655_b','recording_half_a','recording_half_b',
                               'recording_resume_a','recording_resume_b','recording_a','recording_b','recording_teacher',
                               'kd_clear','kd_blur','camera_teacher','sonar_student','camera_s','camera_l'])
             self.assertTrue(remote_run_path('recording-repartition-5890/student-b').endswith('/runs/recording-repartition-5890/student-b'))

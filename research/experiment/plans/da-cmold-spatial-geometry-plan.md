@@ -3,7 +3,7 @@
 - **立项日期**：2026-12-09
 - **文档定位**：供独立新会话直接接手执行的**自包含研究方向与预登记草案**。聚焦「声呐自身的极坐标/波束几何瓶颈」与「免外参标定、零背景泄露的相机→声呐前景空间几何融合」。
 - **隔离与并行安全约定（新会话必读）**：
-  1. 先按 [`AGENTS.md`](../../ARTIFACTS.md#workflow-local-artifacts) 读完 `AGENTS.md`、[`handoff.md`](../../handoff-2026-12-09.md)、[`experiment/evaluation.md`](../evaluation-2026-12-09.md)、[`experiment/plans/da-cmold-phase25.md`](da-cmold-phase25.md) 与 [`experiment/plans/da-cmold-phase26.md`](da-cmold-phase26.md)；
+  1. 先按 [`AGENTS.md`](../../ARTIFACTS.md#workflow-local-artifacts) 读完 `AGENTS.md`、[`handoff.md`](../../handoff-2026-12-29.md)、[`experiment/evaluation.md`](../evaluation-2026-12-29.md)、[`experiment/plans/da-cmold-phase25.md`](da-cmold-phase25.md) 与 [`experiment/plans/da-cmold-phase26.md`](da-cmold-phase26.md)；
   2. 原研究目录 `/mnt/d/agent_workspace/水下/声呐目标检测` **严格只读**；**全程严禁读取或评价 `Test885`**（一切选型与消融仅在 6:2:2 的 `Train2655 / Val885` 上进行）；
   3. **严禁修改或覆盖正在运行/已归档的目录与脚本**：不要改动 `runs/da-cmold-phase1/`、`runs/da-cmold-phase2/`、`runs/da-cmold-phase25/`、`runs/da-cmold-phase26/`；本方向新增代码统一写入独立脚本 `tools/baselines/da_cmold_geom.py`，产物统一存入独立目录 `runs/da-cmold-geom/`。
 

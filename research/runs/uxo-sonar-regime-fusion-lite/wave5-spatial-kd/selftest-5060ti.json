@@ -1,0 +1,69 @@
+{
+  "protocol": "UXO-Wave5-Spatial-DABLOG-KD-selftest",
+  "deterministic": true,
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "init_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+  "gate1_teacher_sha_zero_change": {
+    "self_kd_ckpt": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/uxo-sonar-regime-fusion-lite/wave2/b0-sonaraug/seed0/raw_epoch_9050steps.pth",
+    "self_kd_sha256": "ecd399458f4d358fa351ed688a35a09f5262396f4af61f5031c6bb3b39b64ab6",
+    "dablog_kd_ckpt": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed0/raw_epoch_20.pth",
+    "dablog_kd_sha256": "31f2e96de2568425d45d46a12064ce8e495622951322fded08de4fc9d7c7233b",
+    "sha_unchanged": true,
+    "self_kd_param_max_delta": 0.0,
+    "dablog_kd_param_max_delta": 0.0
+  },
+  "gate2_flip_grid_alignment": {
+    "noaug_unflip_max_diff": 0.0,
+    "noaug_flip_max_diff": 0.0,
+    "max_pixel_mirror_err": 0.0,
+    "max_gt_center_mirror_err": 3.814697265625e-06,
+    "peaks_inside_gt": true,
+    "fg_centroid_y_max_diff_px": 3.0527464112454936,
+    "fg_centroid_x_sum_max_err_px": 10.32950993037798,
+    "train_strided_flip_count": 17,
+    "train_strided_total": 32,
+    "dablog_fast_cls_max_diff": 0.0,
+    "dablog_fast_obj_max_diff": 0.0
+  },
+  "gate3_foreground_mask_coverage_32frames": {
+    "active_frame_frac": 1.0,
+    "mean_fg_cells_per_frame": 9.15625,
+    "mean_fg_valid_frac": 0.005208518821746111,
+    "pad_leak_cells": 0,
+    "dablog_gate_mean_d0": 0.6394250988960266,
+    "dablog_vs_self_cls_max_diff": 5.0535888671875
+  },
+  "gate4_step0_loss_and_kd_grads": {
+    "self-kd": {
+      "loss_det": 96.76812744140625,
+      "loss_cls_spatial_raw": 1.0616157054901123,
+      "loss_feat_spatial_raw": 1.4392640590667725,
+      "loss_total": 98.47279357910156,
+      "grad_norm_cls_kd": 48.19379268361574,
+      "grad_norm_feat_kd": 40.62944239856087,
+      "grad_norm_total_kd": 63.05862295483865,
+      "batch_active_frac": 1.0,
+      "batch_mean_fg_cells": 9.25,
+      "teacher_gate_mean": 0.0,
+      "teacher_param_max_delta": 0.0,
+      "teacher_grad_none": true
+    },
+    "dablog-kd": {
+      "loss_det": 96.76812744140625,
+      "loss_cls_spatial_raw": 1.0687568187713623,
+      "loss_feat_spatial_raw": 1.4392640590667725,
+      "loss_total": 98.47457885742188,
+      "grad_norm_cls_kd": 47.5825865720185,
+      "grad_norm_feat_kd": 40.62944239856087,
+      "grad_norm_total_kd": 62.28069175842315,
+      "batch_active_frac": 1.0,
+      "batch_mean_fg_cells": 9.25,
+      "teacher_gate_mean": 0.6195008754730225,
+      "teacher_param_max_delta": 0.0,
+      "teacher_grad_none": true
+    }
+  },
+  "new_test_read": false,
+  "test_content_read": false,
+  "passed": true
+}

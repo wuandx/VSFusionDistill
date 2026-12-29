@@ -1,0 +1,86 @@
+{
+  "disjoint": {
+    "train_val_sample_overlap": 0,
+    "train_recordings": 17,
+    "val_recordings": 19,
+    "test_recordings": 20,
+    "train_val_recording_overlap": [],
+    "train_test_recording_overlap": [],
+    "val_test_recording_overlap": [],
+    "recordings_csv_matches_lists": true
+  },
+  "teacher": {
+    "ckpt": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/uxo-sonar-regime-shift/tcam/raw_epoch_9050steps.pth",
+    "sha256": "fb29b3916d13bae2e75cce416cd112769678170d81bd923ef705c590037d58e5",
+    "stage0_recorded_sha256": "fb29b3916d13bae2e75cce416cd112769678170d81bd923ef705c590037d58e5",
+    "matches_stage0": true,
+    "stage0_updates": 9050,
+    "stage0_arch": "m"
+  },
+  "selection_equivalence": {
+    "batches": [
+      {
+        "name": "first8",
+        "batch": 8,
+        "recordings": 1,
+        "counts_equal": true,
+        "counts_min": 9,
+        "counts_max": 9,
+        "objectness_max_abs_diff": 0.0,
+        "class_max_abs_diff": 0.0,
+        "objectness_bitwise_equal": true,
+        "class_bitwise_equal": true
+      },
+      {
+        "name": "strided64",
+        "batch": 64,
+        "recordings": 17,
+        "counts_equal": true,
+        "counts_min": 9,
+        "counts_max": 9,
+        "objectness_max_abs_diff": 0.0,
+        "class_max_abs_diff": 0.0,
+        "objectness_bitwise_equal": true,
+        "class_bitwise_equal": true
+      }
+    ]
+  },
+  "teacher_cache": {
+    "samples": 1445,
+    "train_pairs": 1445,
+    "covers_all_train": true,
+    "samples_with_zero_candidates": 0
+  },
+  "kd_smoke_step0": {
+    "orig": {
+      "loss_det": 133.62831115722656,
+      "loss_obj": 0.0,
+      "loss_cls": 0.0,
+      "all_finite": true,
+      "student_cands_mean": 0.0,
+      "teacher_cands_mean": 9.0,
+      "mean_pairs": 0.0,
+      "active_frac": 0.0,
+      "kd_only_grad_norm": 0.0
+    },
+    "zs": {
+      "loss_det": 133.62831115722656,
+      "loss_obj": 0.0,
+      "loss_cls": 0.0,
+      "all_finite": true,
+      "student_cands_mean": 0.0,
+      "teacher_cands_mean": 9.0,
+      "mean_pairs": 0.0,
+      "active_frac": 0.0,
+      "kd_only_grad_norm": 0.0
+    }
+  },
+  "kd_smoke_step0_note": "Objectness bias init is -4.595 (sigmoid 0.01), so no student cell clears the 0.10 threshold at step 0 and both KD terms are exactly 0. KD activity and non-zero KD gradient are established by kd-activity-probe.",
+  "initialisation": {
+    "student_init_ckpt": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/recording-repartition-5890/assets/yolox_s_coco.pth",
+    "student_init_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+    "loads_622_weights": false,
+    "resumes_from_b0_final": false
+  },
+  "passed": true
+}

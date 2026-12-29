@@ -1,0 +1,32 @@
+{
+  "stage": "G2-selftest",
+  "gpu": "NVIDIA GeForce RTX 5090 D v2",
+  "sonar_input_mode": "iso640",
+  "sonar_polar_mode": "none",
+  "use_convex_cls": false,
+  "params": {
+    "geo_proj_plus_spatial_film": 27686,
+    "dqe_v2": 52897,
+    "total_trainable": 80583
+  },
+  "zero_poisoning": {
+    "dinf_diff": 0.0,
+    "valid_false_diff": 0.0,
+    "noise_max_obj": 0.002974927891045809,
+    "noise_geff": 0.0,
+    "noise_diff": 0.0
+  },
+  "mirror_spatial_shift_delta": -0.3077,
+  "zero_background_leakage_in_fusion": true,
+  "step2_grad_norms": {
+    "dqe": 0.24601,
+    "geo_proj": 0.02096,
+    "spatial_film": 0.02713
+  },
+  "frozen_max_delta": {
+    "sonar": 0.0,
+    "camera": 0.0
+  },
+  "test885_accessed": false,
+  "passed": true
+}

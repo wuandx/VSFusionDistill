@@ -1,0 +1,55 @@
+{
+  "sample_disjoint": {
+    "train_val_overlap": 0,
+    "counts": {
+      "train": 1445,
+      "val": 1531
+    }
+  },
+  "recording_disjoint": {
+    "train_recordings": 17,
+    "val_recordings": 19,
+    "test_recordings": 20,
+    "train_val_overlap": [],
+    "train_test_overlap": [],
+    "val_test_overlap": [],
+    "recordings_csv_matches_lists": true
+  },
+  "source_files_opened": [
+    "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-6-2-2/sonar_train_coco.json",
+    "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-6-2-2/camera_train_coco.json",
+    "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-6-2-2/sonar_val_coco.json",
+    "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-6-2-2/camera_val_coco.json"
+  ],
+  "source_test_opened": false,
+  "new_test_list_opened": false,
+  "smoke": {
+    "s": {
+      "init_ckpt": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/recording-repartition-5890/assets/yolox_s_coco.pth",
+      "init_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+      "init_info": {
+        "backbone_tensors": 210,
+        "neck_tensors": 162
+      },
+      "loss": 111.72416687011719,
+      "loss_finite": true,
+      "params_with_nonzero_grad": 230,
+      "trainable_params": 240,
+      "trainable_param_count": 8938456
+    },
+    "m": {
+      "init_ckpt": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/recording-repartition-5890/assets/yolox_m_coco_backbone_neck.pth",
+      "init_sha256": "eaab1cad97fa5f3b404db01e75e7cd7931b6d81a21b4c0fbee7be4eefea11488",
+      "init_info": {
+        "backbone_tensors": 306,
+        "neck_tensors": 210
+      },
+      "loss": 86.24510955810547,
+      "loss_finite": true,
+      "params_with_nonzero_grad": 302,
+      "trainable_params": 312,
+      "trainable_param_count": 25281912
+    }
+  },
+  "passed": true
+}

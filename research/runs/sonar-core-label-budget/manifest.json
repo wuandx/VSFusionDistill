@@ -1,0 +1,124 @@
+{
+  "experiment": "sonar-core-label-budget",
+  "evaluation": "Val725 original sonar boxes",
+  "primary_target_ap50_pct": 90,
+  "reference": "A420",
+  "noninferiority_margin_pp": {
+    "AP50": 1,
+    "per_class_R50": 2
+  },
+  "bootstrap_repetitions": 2000,
+  "bootstrap_rng": 20261210,
+  "validation_receipt_sha256": "9c9e0dad6d1dc3ed1a776cee98e46560d98f223d5ba1f5f4a33f1ab7e694b1b7",
+  "teacher_sha256": "29f5427ade829851a0536f68f4cd87abd89d5b76818d34e50560c2ff96b4d2eb",
+  "runs": [
+    {
+      "budget": 210,
+      "seed": 0,
+      "arm": "supervised",
+      "folder": "shared/seed-0/budget-210/stage1"
+    },
+    {
+      "budget": 210,
+      "seed": 0,
+      "arm": "A",
+      "folder": "seed-0/budget-210/a"
+    },
+    {
+      "budget": 210,
+      "seed": 0,
+      "arm": "C",
+      "folder": "seed-0/budget-210/c"
+    },
+    {
+      "budget": 420,
+      "seed": 0,
+      "arm": "supervised",
+      "folder": "shared/seed-0/budget-420/stage1"
+    },
+    {
+      "budget": 420,
+      "seed": 0,
+      "arm": "A",
+      "folder": "seed-0/budget-420/a"
+    },
+    {
+      "budget": 420,
+      "seed": 0,
+      "arm": "C",
+      "folder": "seed-0/budget-420/c"
+    },
+    {
+      "budget": 210,
+      "seed": 1,
+      "arm": "supervised",
+      "folder": "shared/seed-1/budget-210/stage1"
+    },
+    {
+      "budget": 210,
+      "seed": 1,
+      "arm": "A",
+      "folder": "seed-1/budget-210/a"
+    },
+    {
+      "budget": 210,
+      "seed": 1,
+      "arm": "C",
+      "folder": "seed-1/budget-210/c"
+    },
+    {
+      "budget": 420,
+      "seed": 1,
+      "arm": "supervised",
+      "folder": "shared/seed-1/budget-420/stage1"
+    },
+    {
+      "budget": 420,
+      "seed": 1,
+      "arm": "A",
+      "folder": "seed-1/budget-420/a"
+    },
+    {
+      "budget": 420,
+      "seed": 1,
+      "arm": "C",
+      "folder": "seed-1/budget-420/c"
+    },
+    {
+      "budget": 210,
+      "seed": 2,
+      "arm": "supervised",
+      "folder": "shared/seed-2/budget-210/stage1"
+    },
+    {
+      "budget": 210,
+      "seed": 2,
+      "arm": "A",
+      "folder": "seed-2/budget-210/a"
+    },
+    {
+      "budget": 210,
+      "seed": 2,
+      "arm": "C",
+      "folder": "seed-2/budget-210/c"
+    },
+    {
+      "budget": 420,
+      "seed": 2,
+      "arm": "supervised",
+      "folder": "shared/seed-2/budget-420/stage1"
+    },
+    {
+      "budget": 420,
+      "seed": 2,
+      "arm": "A",
+      "folder": "seed-2/budget-420/a"
+    },
+    {
+      "budget": 420,
+      "seed": 2,
+      "arm": "C",
+      "folder": "seed-2/budget-420/c"
+    }
+  ]
+}

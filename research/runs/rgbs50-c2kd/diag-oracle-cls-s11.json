@@ -1,0 +1,399 @@
+{
+  "source": {
+    "sonar_eval": "runs/rgbs50-c2kd/A0-s11/evaluation",
+    "optical_eval": "runs/rgbs50-c2kd/teacher-M/evaluation",
+    "test_content_read": false
+  },
+  "breakdown": {
+    "all_val6518": {
+      "frames": 6518,
+      "total_gt": 7770,
+      "correct_cls_iou50": 3363,
+      "wrong_cls_only_iou50": 909,
+      "missed_loc_iou50": 3498,
+      "correct_rate": 0.43281853281853283,
+      "wrong_cls_rate": 0.11698841698841698,
+      "missed_rate": 0.45019305019305017,
+      "per_class": {
+        "ball_and_polyhedron": {
+          "gt": 417,
+          "correct": 0,
+          "wrong_cls": 41,
+          "missed": 376
+        },
+        "connected_polyhedron": {
+          "gt": 1365,
+          "correct": 649,
+          "wrong_cls": 33,
+          "missed": 683
+        },
+        "uuv": {
+          "gt": 1582,
+          "correct": 1185,
+          "wrong_cls": 30,
+          "missed": 367
+        },
+        "fake_person": {
+          "gt": 1417,
+          "correct": 963,
+          "wrong_cls": 133,
+          "missed": 321
+        },
+        "frustum": {
+          "gt": 1011,
+          "correct": 33,
+          "wrong_cls": 664,
+          "missed": 314
+        },
+        "iron_ball": {
+          "gt": 775,
+          "correct": 0,
+          "wrong_cls": 0,
+          "missed": 775
+        },
+        "octahedron": {
+          "gt": 1203,
+          "correct": 533,
+          "wrong_cls": 8,
+          "missed": 662
+        }
+      }
+    },
+    "dual_visible": {
+      "frames": 3945,
+      "total_gt": 4930,
+      "correct_cls_iou50": 2203,
+      "wrong_cls_only_iou50": 543,
+      "missed_loc_iou50": 2184,
+      "correct_rate": 0.4468559837728195,
+      "wrong_cls_rate": 0.11014198782961461,
+      "missed_rate": 0.4430020283975659,
+      "per_class": {
+        "ball_and_polyhedron": {
+          "gt": 265,
+          "correct": 0,
+          "wrong_cls": 36,
+          "missed": 229
+        },
+        "connected_polyhedron": {
+          "gt": 671,
+          "correct": 425,
+          "wrong_cls": 12,
+          "missed": 234
+        },
+        "uuv": {
+          "gt": 1162,
+          "correct": 895,
+          "wrong_cls": 19,
+          "missed": 248
+        },
+        "fake_person": {
+          "gt": 856,
+          "correct": 508,
+          "wrong_cls": 117,
+          "missed": 231
+        },
+        "frustum": {
+          "gt": 539,
+          "correct": 26,
+          "wrong_cls": 351,
+          "missed": 162
+        },
+        "iron_ball": {
+          "gt": 576,
+          "correct": 0,
+          "wrong_cls": 0,
+          "missed": 576
+        },
+        "octahedron": {
+          "gt": 861,
+          "correct": 349,
+          "wrong_cls": 8,
+          "missed": 504
+        }
+      }
+    },
+    "sonar_only": {
+      "frames": 2573,
+      "total_gt": 2840,
+      "correct_cls_iou50": 1160,
+      "wrong_cls_only_iou50": 366,
+      "missed_loc_iou50": 1314,
+      "correct_rate": 0.4084507042253521,
+      "wrong_cls_rate": 0.1288732394366197,
+      "missed_rate": 0.46267605633802816,
+      "per_class": {
+        "ball_and_polyhedron": {
+          "gt": 152,
+          "correct": 0,
+          "wrong_cls": 5,
+          "missed": 147
+        },
+        "connected_polyhedron": {
+          "gt": 694,
+          "correct": 224,
+          "wrong_cls": 21,
+          "missed": 449
+        },
+        "uuv": {
+          "gt": 420,
+          "correct": 290,
+          "wrong_cls": 11,
+          "missed": 119
+        },
+        "fake_person": {
+          "gt": 561,
+          "correct": 455,
+          "wrong_cls": 16,
+          "missed": 90
+        },
+        "frustum": {
+          "gt": 472,
+          "correct": 7,
+          "wrong_cls": 313,
+          "missed": 152
+        },
+        "iron_ball": {
+          "gt": 199,
+          "correct": 0,
+          "wrong_cls": 0,
+          "missed": 199
+        },
+        "octahedron": {
+          "gt": 342,
+          "correct": 184,
+          "wrong_cls": 0,
+          "missed": 158
+        }
+      }
+    }
+  },
+  "coco_eval": {
+    "all_val6518": {
+      "base_A0": {
+        "mAP": 0.10549072070229981,
+        "AP50": 0.22877699865739695,
+        "AP75": 0.08761262324446956,
+        "AR100": 0.18005117161271023,
+        "per_class_mAP": {
+          "ball_and_polyhedron": 0.0,
+          "connected_polyhedron": 0.08823821188854128,
+          "fake_person": 0.2941097879790378,
+          "frustum": 0.0004936259506491861,
+          "iron_ball": 0.0,
+          "octahedron": 0.09977742557925035,
+          "uuv": 0.25581599351862006
+        },
+        "per_class_AP50": {
+          "ball_and_polyhedron": 0.0,
+          "connected_polyhedron": 0.24085005592677236,
+          "fake_person": 0.5190962268465786,
+          "frustum": 0.0021673809171961975,
+          "iron_ball": 0.0,
+          "octahedron": 0.3004126138121249,
+          "uuv": 0.5389127130991064
+        }
+      },
+      "oracle_cls_all": {
+        "mAP": 0.15427987457169862,
+        "AP50": 0.36309072865614456,
+        "AP75": 0.11383739511144185,
+        "AR100": 0.23316592070690664,
+        "per_class_mAP": {
+          "ball_and_polyhedron": 0.007946794244115112,
+          "connected_polyhedron": 0.0920792388317429,
+          "fake_person": 0.3987349601751116,
+          "frustum": 0.20742993686684846,
+          "iron_ball": 0.0,
+          "octahedron": 0.11189247163717234,
+          "uuv": 0.2618757202468999
+        },
+        "per_class_AP50": {
+          "ball_and_polyhedron": 0.03905123638232456,
+          "connected_polyhedron": 0.25116795534312425,
+          "fake_person": 0.7370944932667027,
+          "frustum": 0.6242436040035939,
+          "iron_ball": 0.0,
+          "octahedron": 0.33560514764966315,
+          "uuv": 0.5544726639476026
+        }
+      },
+      "oracle_cls_dual_only": {
+        "mAP": 0.13189987401198242,
+        "AP50": 0.30252683828548943,
+        "AP75": 0.1010573899210187,
+        "AR100": 0.21257925385059243,
+        "per_class_mAP": {
+          "ball_and_polyhedron": 0.00666240097965822,
+          "connected_polyhedron": 0.08969340579593135,
+          "fake_person": 0.3488210664065687,
+          "frustum": 0.11145694920664982,
+          "iron_ball": 0.0,
+          "octahedron": 0.1063367305768516,
+          "uuv": 0.26032856511821734
+        },
+        "per_class_AP50": {
+          "ball_and_polyhedron": 0.03225297319647931,
+          "connected_polyhedron": 0.24575596563988397,
+          "fake_person": 0.648264635702304,
+          "frustum": 0.3189655147204541,
+          "iron_ball": 0.0,
+          "octahedron": 0.31934671675280274,
+          "uuv": 0.5531020619865017
+        }
+      },
+      "naive_opt_top1_thr025": {
+        "mAP": 0.11187570820284094,
+        "AP50": 0.24707035235377103,
+        "AP75": 0.09167464431621992,
+        "AR100": 0.18509521184496064,
+        "per_class_mAP": {
+          "ball_and_polyhedron": 0.0,
+          "connected_polyhedron": 0.07113093348001129,
+          "fake_person": 0.3355202800332025,
+          "frustum": 0.08292699094890547,
+          "iron_ball": 0.0,
+          "octahedron": 0.07614050898868077,
+          "uuv": 0.2174112439690865
+        },
+        "per_class_AP50": {
+          "ball_and_polyhedron": 0.0,
+          "connected_polyhedron": 0.20812712579612383,
+          "fake_person": 0.6168081461549947,
+          "frustum": 0.22838316424063182,
+          "iron_ball": 0.0,
+          "octahedron": 0.2281943664486115,
+          "uuv": 0.44797966383603527
+        }
+      }
+    },
+    "dual_visible": {
+      "base_A0": {
+        "mAP": 0.10636245879448857,
+        "AP50": 0.237746349822489,
+        "AP75": 0.08489198194541718,
+        "AR100": 0.1815042664874397,
+        "per_class_mAP": {
+          "ball_and_polyhedron": 0.0,
+          "connected_polyhedron": 0.1498775503669514,
+          "fake_person": 0.2563971813800582,
+          "frustum": 0.0006360428010161125,
+          "iron_ball": 0.0,
+          "octahedron": 0.09161791557767172,
+          "uuv": 0.2460085214357226
+        },
+        "per_class_AP50": {
+          "ball_and_polyhedron": 0.0,
+          "connected_polyhedron": 0.36994463134614175,
+          "fake_person": 0.46480031407810674,
+          "frustum": 0.002621443407069831,
+          "iron_ball": 0.0,
+          "octahedron": 0.28575804821278106,
+          "uuv": 0.5411000117133238
+        }
+      },
+      "oracle_cls": {
+        "mAP": 0.15405857852172855,
+        "AP50": 0.3744112146892069,
+        "AP75": 0.10806172138787057,
+        "AR100": 0.24004596431397132,
+        "per_class_mAP": {
+          "ball_and_polyhedron": 0.014334070739588067,
+          "connected_polyhedron": 0.15266245217906704,
+          "fake_person": 0.3485797433682792,
+          "frustum": 0.2117487516904241,
+          "iron_ball": 0.0,
+          "octahedron": 0.10093612925316932,
+          "uuv": 0.25014890242157195
+        },
+        "per_class_AP50": {
+          "ball_and_polyhedron": 0.07059195714893546,
+          "connected_polyhedron": 0.38024660408556427,
+          "fake_person": 0.6914821431524315,
+          "frustum": 0.6105469285886496,
+          "iron_ball": 0.0,
+          "octahedron": 0.3165363911982223,
+          "uuv": 0.5514744786506457
+        }
+      },
+      "naive_opt_top1_thr025": {
+        "mAP": 0.12192404104705862,
+        "AP50": 0.2816397451812855,
+        "AP75": 0.09342102290532789,
+        "AR100": 0.19672225097052165,
+        "per_class_mAP": {
+          "ball_and_polyhedron": 0.0,
+          "connected_polyhedron": 0.1201975689798442,
+          "fake_person": 0.32214680082409597,
+          "frustum": 0.15511937924254737,
+          "iron_ball": 0.0,
+          "octahedron": 0.05875617514294209,
+          "uuv": 0.19724836313998068
+        },
+        "per_class_AP50": {
+          "ball_and_polyhedron": 0.0,
+          "connected_polyhedron": 0.308696366261348,
+          "fake_person": 0.6233752793988466,
+          "frustum": 0.43207367673442526,
+          "iron_ball": 0.0,
+          "octahedron": 0.18571954338268898,
+          "uuv": 0.4216133504916897
+        }
+      }
+    },
+    "sonar_only": {
+      "base_A0": {
+        "mAP": 0.11702791762806534,
+        "AP50": 0.23549475444543208,
+        "AP75": 0.10649731862897849,
+        "AR100": 0.19006059526388805,
+        "per_class_mAP": {
+          "ball_and_polyhedron": 0.0,
+          "connected_polyhedron": 0.0333121201560639,
+          "fake_person": 0.3647225521038387,
+          "frustum": 0.00039272302873227425,
+          "iron_ball": 0.0,
+          "octahedron": 0.12256117343485276,
+          "uuv": 0.2982068546729697
+        },
+        "per_class_AP50": {
+          "ball_and_polyhedron": 0.0,
+          "connected_polyhedron": 0.1276455133696535,
+          "fake_person": 0.6309513007359275,
+          "frustum": 0.0012834616795012834,
+          "iron_ball": 0.0,
+          "octahedron": 0.33205703725507696,
+          "uuv": 0.5565259680778651
+        }
+      },
+      "oracle_cls": {
+        "mAP": 0.16768612200748076,
+        "AP50": 0.36787349027017646,
+        "AP75": 0.13814089033262225,
+        "AR100": 0.23550975200940694,
+        "per_class_mAP": {
+          "ball_and_polyhedron": 0.0018152038841726405,
+          "connected_polyhedron": 0.03801597000558813,
+          "fake_person": 0.47615939149912145,
+          "frustum": 0.2049070895326358,
+          "iron_ball": 0.0,
+          "octahedron": 0.14449163156207379,
+          "uuv": 0.3084135675687733
+        },
+        "per_class_AP50": {
+          "ball_and_polyhedron": 0.007254642514942738,
+          "connected_polyhedron": 0.14292262300464784,
+          "fake_person": 0.8063030433972879,
+          "frustum": 0.6481241651947932,
+          "iron_ball": 0.0,
+          "octahedron": 0.39391947649121223,
+          "uuv": 0.5765904812883513
+        }
+      }
+    }
+  },
+  "counts": {
+    "oracle_relabeled_preds": 1463,
+    "opt_top1_overridden_preds": 2413
+  }
+}

@@ -1,5 +1,7 @@
 # 声呐双人复标与伪标签训练对照
 
+[声呐标注预算与光学教师的已有对照及缺口](label-budget-evidence.md)汇总 382 张同成员对照、Core86/210/420、Train2077 及逐帧质量账本。[最小实验计划](../../plans/sonar-core-label-budget-kd.md) · [单页打印版](../../../ARTIFACTS.md#workflow-local-artifacts)
+
 Core420 的同卡初始 YOLOX-S 已完成，Val725 AP50 为 92.12%，比 Core210 高 8.84 点。[三种标注量对照与看板](core420/README.md)
 
 Core210 与 Core86 的同卡 YOLOX-S 对照已完成，见[完整 Val725 末步结果](core210/README.md)。

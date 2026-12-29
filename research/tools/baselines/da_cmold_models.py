@@ -143,6 +143,100 @@ def compute_physical_iqm_vec(img_bgr: np.ndarray) -> np.ndarray:
     ], dtype=np.float32)
 
 
+class _SpatialFreqFFTContext:
+    """Precomputed 320x180 isotropic radial 2D-FFT context for zero-param SF-DQE features."""
+
+    def __init__(self, h: int = 180, w: int = 320, n_bins: int = 36):
+        self.h = h
+        self.w = w
+        self.n_bins = n_bins
+        wy = np.hanning(h).astype(np.float32)
+        wx = np.hanning(w).astype(np.float32)
+        self.window = np.outer(wy, wx)
+
+        fy = np.fft.fftfreq(h).astype(np.float32)[:, None]
+        fx = np.fft.rfftfreq(w).astype(np.float32)[None, :]
+        fr = np.hypot(fy, fx)
+
+        mult = np.full((h, w // 2 + 1), 2.0, dtype=np.float32)
+        mult[:, 0] = 1.0
+        if w % 2 == 0:
+            mult[:, -1] = 1.0
+
+        self.m_mid = (fr > 0.04) & (fr <= 0.16)
+        self.m_ultra = (fr > 0.32) & (fr <= 0.50)
+        self.w_mid = mult[self.m_mid]
+        self.w_ultra = mult[self.m_ultra]
+
+        bin_edges = np.geomspace(0.005, 0.50, n_bins + 1).astype(np.float32)
+        bin_centers = np.sqrt(bin_edges[:-1] * bin_edges[1:])
+        log_bin_centers = np.log10(bin_centers)
+        bin_idx = np.searchsorted(bin_edges, fr, side="right") - 1
+        valid = (bin_idx >= 0) & (bin_idx < n_bins)
+        self.valid_flat = np.flatnonzero(valid)
+        self.bin_idx_valid = bin_idx.ravel()[self.valid_flat]
+        self.mult_valid = mult.ravel()[self.valid_flat]
+        self.bin_counts = np.maximum(
+            np.bincount(self.bin_idx_valid, weights=self.mult_valid, minlength=n_bins).astype(np.float64),
+            1.0,
+        )
+
+        self.slope_mask = (bin_centers >= 0.02) & (bin_centers <= 0.45)
+        xs = log_bin_centers[self.slope_mask]
+        self.slope_x_centered = xs - xs.mean()
+        self.slope_denom = float(np.sum(self.slope_x_centered ** 2))
+
+    def compute_freq3(self, img_bgr: np.ndarray) -> np.ndarray:
+        small = (
+            img_bgr
+            if (img_bgr.shape[0] == self.h and img_bgr.shape[1] == self.w)
+            else cv2.resize(img_bgr, (self.w, self.h), interpolation=cv2.INTER_AREA)
+        )
+        gray = cv2.cvtColor(small, cv2.COLOR_BGR2GRAY).astype(np.float32) / 255.0
+        mean_luma = float(gray.mean())
+        ac_var = float(np.var(gray))
+
+        F = np.fft.rfft2((gray - mean_luma) * self.window)
+        P = (F.real * F.real + F.imag * F.imag) / float(self.h * self.w)
+
+        e_mid = float(np.dot(P[self.m_mid], self.w_mid))
+        e_ultra = float(np.dot(P[self.m_ultra], self.w_ultra))
+        log_ultra_mid = math.log10((e_ultra + 1e-12) / (e_mid + 1e-12))
+        u6 = float(np.clip(log_ultra_mid, -4.0, 2.0)) / 2.0
+
+        p_valid = P.ravel()[self.valid_flat] * self.mult_valid
+        bin_sum = np.bincount(self.bin_idx_valid, weights=p_valid, minlength=self.n_bins).astype(np.float64)
+        radial_log_p = np.log10(bin_sum / self.bin_counts + 1e-12)
+        ys = radial_log_p[self.slope_mask]
+        alpha = -float(np.dot(self.slope_x_centered, ys - ys.mean()) / self.slope_denom)
+        u7 = float(np.clip(alpha, 0.0, 6.0)) / 3.0
+
+        ac_dc_log = math.log10((ac_var + 1e-8) / (mean_luma * mean_luma + 1e-4))
+        u8 = float(np.clip(ac_dc_log, -5.0, 1.0)) / 3.0
+        return np.array([u6, u7, u8], dtype=np.float32)
+
+
+_SF_FFT_CTX: Optional[_SpatialFreqFFTContext] = None
+
+
+def compute_spatial_freq_iqm_vec(img_bgr: np.ndarray) -> np.ndarray:
+    """Compute 9-dim Spatial-Frequency physical IQM vector for SF-DQE.
+
+    Dims 0..5: exact original 6-dim spatial physical IQM (`compute_physical_iqm_vec`).
+    Dims 6..8: zero-parameter 320x180 2D-FFT descriptors (ultra/mid log ratio,
+               1/f^alpha spectral roll-off slope, AC/DC log energy ratio).
+    Returns exact zeros on all-black (dinf) frames.
+    """
+    global _SF_FFT_CTX
+    if img_bgr.max() <= 0:
+        return np.zeros(9, dtype=np.float32)
+    base6 = compute_physical_iqm_vec(img_bgr)
+    if _SF_FFT_CTX is None:
+        _SF_FFT_CTX = _SpatialFreqFFTContext(h=180, w=320, n_bins=36)
+    freq3 = _SF_FFT_CTX.compute_freq3(img_bgr)
+    return np.concatenate([base6, freq3], axis=0).astype(np.float32, copy=False)
+
+
 class SingleStreamYOLOX(nn.Module):
     """Exact single-stream YOLOX-S detector (for B0 sonar or Bcam-deg camera)."""
 

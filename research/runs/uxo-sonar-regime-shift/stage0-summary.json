@@ -1,0 +1,87 @@
+{
+  "arms": {
+    "B0": {
+      "updates": 9050,
+      "AP50": 0.49962023869623123,
+      "AP75": 0.35524694053288464,
+      "mAP": 0.3068862404338816,
+      "per_class_AP50": {
+        "100lbs_aircraft_bomb": 0.6101951822583725,
+        "mortar_shell": 0.4895602063997568,
+        "incindiary_grenade": 0.3991053274305646
+      },
+      "fixed_op_overall": {
+        "frames": 1531,
+        "r50_hit": 737,
+        "wrong_top1": 428,
+        "wrong_top1_iou50": 379,
+        "miss": 384,
+        "unmatched_fp": 730,
+        "R50": 0.4813847158719791
+      }
+    },
+    "B0-stepmatched": {
+      "updates": 16600,
+      "AP50": 0.5062257515282114,
+      "AP75": 0.3529604890798177,
+      "mAP": 0.3108786025340546,
+      "per_class_AP50": {
+        "100lbs_aircraft_bomb": 0.6871191588340599,
+        "mortar_shell": 0.511620772935131,
+        "incindiary_grenade": 0.31993732281544335
+      },
+      "fixed_op_overall": {
+        "frames": 1531,
+        "r50_hit": 854,
+        "wrong_top1": 426,
+        "wrong_top1_iou50": 259,
+        "miss": 349,
+        "unmatched_fp": 1035,
+        "R50": 0.557805355976486
+      }
+    },
+    "Tcam": {
+      "updates": 9050,
+      "AP50": 0.9736428832304378,
+      "AP75": 0.9078147255312885,
+      "mAP": 0.7709058180005756,
+      "per_class_AP50": {
+        "100lbs_aircraft_bomb": 0.9632997339180212,
+        "mortar_shell": 0.9794009154730566,
+        "incindiary_grenade": 0.9782280003002354
+      },
+      "fixed_op_overall": {
+        "frames": 1531,
+        "r50_hit": 1511,
+        "wrong_top1": 86,
+        "wrong_top1_iou50": 86,
+        "miss": 0,
+        "unmatched_fp": 543,
+        "R50": 0.9869366427171783
+      }
+    }
+  },
+  "gates": {
+    "G0-a": {
+      "b0_AP50": 0.49962023869623123,
+      "threshold": 0.92,
+      "pass": true
+    },
+    "G0-b": {
+      "b0_wrong_top1_frames": 428,
+      "threshold": 15,
+      "pass": true
+    },
+    "G0-c": {
+      "tcam_AP50": 0.9736428832304378,
+      "threshold": 0.95,
+      "b0_AP50": 0.49962023869623123,
+      "pass": true
+    },
+    "all_pass": true,
+    "stepmatch_gap": {
+      "abs_AP50_gap": 0.0066055128319801315,
+      "under_1_point": true
+    }
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "purpose": "核实 compact_trainval 包与 regime 划分的样本重叠，判断是否有更多未使用的配对可用",
+  "compact_trainval": {
+    "sonar_train_images": 4201,
+    "sonar_val_images": 535,
+    "camera_train_images": 4201,
+    "camera_val_images": 535,
+    "sonar_camera_train_sample_identical": true,
+    "sonar_camera_val_sample_identical": true,
+    "train_val_overlap": 0
+  },
+  "regime_split": {
+    "train_samples": 1445,
+    "val_samples": 1531,
+    "test_list_read": false
+  },
+  "overlap": {
+    "compact_train_in_regime_train": 1136,
+    "compact_train_in_regime_val": 602,
+    "compact_train_in_regime_test_list": "not_read",
+    "regime_train_not_in_compact_train": 309,
+    "regime_val_in_compact_val": 85
+  },
+  "compact_train_by_regime_role": {
+    "val": 1050,
+    "test": 1292,
+    "train": 1859
+  },
+  "compact_val_by_regime_role": {
+    "test": 240,
+    "val": 175,
+    "train": 120
+  },
+  "extra_unused_train_samples_in_train_recordings": 1859,
+  "per_recording": {
+    "2023-09-20_171105": {
+      "role_in_regime_split": "val",
+      "compact_train_samples": 176,
+      "regime_train_samples": 0,
+      "unused_extra": null
+    },
+    "2023-09-21_160551": {
+      "role_in_regime_split": "val",
+      "compact_train_samples": 155,
+      "regime_train_samples": 0,
+      "unused_extra": null
+    },
+    "2023-09-21_155609": {
+      "role_in_regime_split": "val",
+      "compact_train_samples": 57,
+      "regime_train_samples": 0,
+      "unused_extra": null
+    },
+    "2023-09-21_102500": {
+      "role_in_regime_split": "test",
+      "compact_train_samples": 185,
+      "regime_train_samples": 0,
+      "unused_extra": null
+    },
+    "2023-09-21_103927": {
+      "role_in_regime_split": "test",
+      "compact_train_samples": 176,
+      "regime_train_samples": 0,
+      "unused_extra": null
+    },
+    "2023-09-21_125048": {
+      "role_in_regime_split": "test",
+      "compact_train_samples": 100,
+      "regime_train_samples": 0,
+      "unused_extra": null
+    },
+    "2023-09-20_180126": {
+      "role_in_regime_split": "train",
+      "compact_train_samples": 100,
+      "regime_train_samples": 0,
+      "unused_extra": 100
+    },
+    "2023-09-20_174439": {
+      "role_in_regime_split": "test",
+      "compact_train_samples": 125,
+      "regime_train_samples": 0,
+      "unused_extra": null
+    },
+    "2023-09-20_175000": {
+      "role_in_regime_split": "train",
+      "compact_train_samples": 166,
+      "regime_train_samples": 0,
+      "unused_extra": 166
+    },
+    "2023-09-21_123841": {
+      "role_in_regime_split": "train",
+      "compact_train_samples": 106,
+      "regime_train_samples": 0,
+      "unused_extra": 106
+    },
+    "2023-09-21_101840": {
+      "role_in_regime_split": "test",
+      "compact_train_samples": 157,
+      "regime_train_samples": 0,
+      "unused_extra": null
+    },
+    "2023-09-21_101416": {
+      "role_in_regime_split": "val",
+      "compact_train_samples": 120,
+      "regime_train_samples": 0,
+      "unused_extra": null
+    },
+    "2023-09-20_181139": {
+      "role_in_regime_split": "train",
+      "compact_train_samples": 131,
+      "regime_train_samples": 0,
+      "unused_extra": 131
+    },
+    "2023-09-21_124440": {
+      "role_in_regime_split": "test",
+      "compact_train_samples": 93,
+      "regime_train_samples": 0,
+      "unused_extra": null
+    },
+    "2023-09-20_174200": {
+      "role_in_regime_split": "test",
+      "compact_train_samples": 116,
+      "regime_train_samples": 0,
+      "unused_extra": null
+    },
+    "2023-09-21_105017": {
+      "role_in_regime_split": "train",
+      "compact_train_samples": 147,
+      "regime_train_samples": 0,
+      "unused_extra": 147
+    },
+    "2023-09-21_104749": {
+      "role_in_regime_split": "train",
+      "compact_train_samples": 118,
+      "regime_train_samples": 0,
+      "unused_extra": 118
+    },
+    "2023-09-21_160146": {
+      "role_in_regime_split": "val",
+      "compact_train_samples": 69,
+      "regime_train_samples": 0,
+      "unused_extra": null
+    },
+    "2023-09-21_103728": {
+      "role_in_regime_split": "val",
+      "compact_train_samples": 196,
+      "regime_train_samples": 0,
+      "unused_extra": null
+    },
+    "2023-09-21_161916": {
+      "role_in_regime_split": "test",
+      "compact_train_samples": 118,
+      "regime_train_samples": 0,
+      "unused_extra": null
+    },
+    "2023-09-20_180506": {
+      "role_in_regime_split": "train",
+      "compact_train_samples": 169,
+      "regime_train_samples": 0,
+      "unused_extra": 169
+    },
+    "2023-09-20_175905": {
+      "role_in_regime_split": "val",
+      "compact_train_samples": 155,
+      "regime_train_samples": 0,
+      "unused_extra": null
+    },
+    "2023-09-21_103140": {
+      "role_in_regime_split": "train",
+      "compact_train_samples": 128,
+      "regime_train_samples": 0,
+      "unused_extra": 128
+    },
+    "2023-09-21_125924": {
+      "role_in_regime_split": "test",
+      "compact_train_samples": 100,
+      "regime_train_samples": 0,
+      "unused_extra": null
+    },
+    "2023-09-20_180722": {
+      "role_in_regime_split": "train",
+      "compact_train_samples": 161,
+      "regime_train_samples": 0,
+      "unused_extra": 161
+    },
+    "2023-09-21_122608": {
+      "role_in_regime_split": "train",
+      "compact_train_samples": 140,
+      "regime_train_samples": 0,
+      "unused_extra": 140
+    },
+    "2023-09-21_105856": {
+      "role_in_regime_split": "val",
+      "compact_train_samples": 20,
+      "regime_train_samples": 0,
+      "unused_extra": null
+    },
+    "2023-09-20_182317": {
+      "role_in_regime_split": "train",
+      "compact_train_samples": 146,
+      "regime_train_samples": 0,
+      "unused_extra": 146
+    },
+    "2023-09-21_124735": {
+      "role_in_regime_split": "test",
+      "compact_train_samples": 59,
+      "regime_train_samples": 0,
+      "unused_extra": null
+    },
+    "2023-09-21_124039": {
+      "role_in_regime_split": "train",
+      "compact_train_samples": 106,
+      "regime_train_samples": 0,
+      "unused_extra": 106
+    },
+    "2023-09-21_124241": {
+      "role_in_regime_split": "train",
+      "compact_train_samples": 100,
+      "regime_train_samples": 0,
+      "unused_extra": 100
+    },
+    "2023-09-21_110049": {
+      "role_in_regime_split": "test",
+      "compact_train_samples": 38,
+      "regime_train_samples": 0,
+      "unused_extra": null
+    },
+    "2023-09-21_122855": {
+      "role_in_regime_split": "train",
+      "compact_train_samples": 141,
+      "regime_train_samples": 0,
+      "unused_extra": 141
+    },
+    "2023-09-21_121539": {
+      "role_in_regime_split": "val",
+      "compact_train_samples": 102,
+      "regime_train_samples": 0,
+      "unused_extra": null
+    },
+    "2023-09-21_162055": {
+      "role_in_regime_split": "test",
+      "compact_train_samples": 25,
+      "regime_train_samples": 0,
+      "unused_extra": null
+    }
+  }
+}

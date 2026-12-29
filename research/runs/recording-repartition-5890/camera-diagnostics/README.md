@@ -66,7 +66,7 @@ CMOLD 的确切评价成员未披露。历史 Train4787 / Val445 的 YOLOX-M 同
 | B 直接缩放到正方形 | 78.29% | 80.92% | 79.16% | 74.80% | 21.70% |
 | B−A，百分点 | −2.43 | −2.69 | −3.24 | −1.34 | −12.98 |
 
-B 于 01:52 完成，三类 AP 都下降，未通过续训门槛。迫击炮的 AP75 两组均为 100%，迫击炮 AP90 从 42.19% 降至 18.25%。结果支持保留等比缩放加补边为当前相机输入。结论限单 seed 和短训节点。初次部署缺少冻结清单入口，第二次 DataLoader 的 WSL 临时套接字消失，第三次指定独立临时目录后通过。已核对远端 checkpoint 与本地 raw 的哈希。 [A 完整结果](letterbox-epoch10.json) · [B 完整结果](square-resize-epoch10.json) · [完成状态](square-resize/square-resize/train/status.json) · [失败日志](square-resize/failed-resource-sharer/square-resize.log) · [训练方案](../../../experiment/plans/recording-camera-square-resize.md)
+B 于 01:52 完成，三类 AP 都下降，未通过续训门槛。迫击炮的 AP75 两组均为 100%，迫击炮 AP90 从 42.19% 降至 18.25%。结果支持保留等比缩放加补边为当前相机输入。结论限单 seed 和短训节点。初次部署缺少冻结清单入口，第二次 DataLoader 的 WSL 临时套接字消失，第三次指定独立临时目录后通过。已核对远端 checkpoint 与本地 raw 的哈希。 [A 完整结果](letterbox-epoch10.json) · [B 完整结果](square-resize-epoch10.json) · [完成状态](square-resize/square-resize/train/status.json) · [失败日志](../../../ARTIFACTS.md#workflow-local-artifacts) · [训练方案](../../../experiment/plans/recording-camera-square-resize.md)
 
 ## 结论
 

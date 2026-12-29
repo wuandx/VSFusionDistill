@@ -1,0 +1,213 @@
+{
+  "status": "passed",
+  "device": "cpu",
+  "data": "synthetic only",
+  "size": 128,
+  "seed": 17,
+  "torch": "2.7.1+cu128",
+  "mmcv": "2.1.0",
+  "mmdet": "3.3.0",
+  "arms": {
+    "A0": {
+      "student_initial": "3bce275c8c12e6f052ac3cd45da15f28b77a6d0c7e6b80e9b16f0fe150d0cb1e",
+      "steps": [
+        {
+          "progress": 0,
+          "total": 11.648295402526855,
+          "grad_norm": 347.30633544921875,
+          "teacher_updated": false,
+          "det_s": 11.648295402526855,
+          "det_v": 0,
+          "sonar_objects": 15,
+          "paired": 0,
+          "passed": 0,
+          "ramp": 0,
+          "kd": 0,
+          "weighted_kd": 0,
+          "kd_grad_norms": {}
+        },
+        {
+          "progress": 0.2,
+          "total": 11.417145729064941,
+          "grad_norm": 395.86474609375,
+          "teacher_updated": false,
+          "det_s": 11.417145729064941,
+          "det_v": 0,
+          "sonar_objects": 15,
+          "paired": 0,
+          "passed": 0,
+          "ramp": 0,
+          "kd": 0,
+          "weighted_kd": 0,
+          "kd_grad_norms": {}
+        },
+        {
+          "progress": 0.6,
+          "total": 11.44520378112793,
+          "grad_norm": 378.6369323730469,
+          "teacher_updated": false,
+          "det_s": 11.44520378112793,
+          "det_v": 0,
+          "sonar_objects": 15,
+          "paired": 0,
+          "passed": 0,
+          "ramp": 0,
+          "kd": 0,
+          "weighted_kd": 0,
+          "kd_grad_norms": {}
+        }
+      ],
+      "student_after_warmup": "b07881c827aca0eec23ee391e22be9be67a9087f969f54d11827b3acb68cdc9c",
+      "teacher_final": null,
+      "student_final": "14c1aa27b98aba38695c9b614c146c5e48ab86dd87499a36a97b4feb42029d6d",
+      "sonar_inference_frames": 6,
+      "decoded_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probe_only_score0_boxes_first_frame": 100
+    },
+    "M1": {
+      "student_initial": "3bce275c8c12e6f052ac3cd45da15f28b77a6d0c7e6b80e9b16f0fe150d0cb1e",
+      "steps": [
+        {
+          "progress": 0,
+          "total": 11.648295402526855,
+          "grad_norm": 347.30633544921875,
+          "teacher_updated": false,
+          "det_s": 11.648295402526855,
+          "det_v": 0,
+          "sonar_objects": 15,
+          "paired": 0,
+          "passed": 0,
+          "ramp": 0,
+          "kd": 0,
+          "weighted_kd": 0,
+          "kd_grad_norms": {}
+        },
+        {
+          "progress": 0.2,
+          "total": 11.428466796875,
+          "grad_norm": 396.98468017578125,
+          "teacher_updated": false,
+          "det_s": 11.417145729064941,
+          "det_v": 0,
+          "sonar_objects": 15,
+          "paired": 10,
+          "passed": 10,
+          "ramp": 0.5,
+          "kd": 0.0905660092830658,
+          "weighted_kd": 0.011320751160383224,
+          "kd_grad_norms": {
+            "sonar": 0.6924796104431152
+          }
+        },
+        {
+          "progress": 0.6,
+          "total": 11.463808059692383,
+          "grad_norm": 379.62628173828125,
+          "teacher_updated": false,
+          "det_s": 11.446840286254883,
+          "det_v": 0,
+          "sonar_objects": 15,
+          "paired": 10,
+          "passed": 10,
+          "ramp": 1,
+          "kd": 0.06787040084600449,
+          "weighted_kd": 0.01696760021150112,
+          "kd_grad_norms": {
+            "sonar": 0.5956701636314392
+          }
+        }
+      ],
+      "teacher_initial": "270eafef41d823fde2395aea9edde3831c5831162f79c4492eb7a08dd5bc0a5e",
+      "student_after_warmup": "b07881c827aca0eec23ee391e22be9be67a9087f969f54d11827b3acb68cdc9c",
+      "teacher_final": "270eafef41d823fde2395aea9edde3831c5831162f79c4492eb7a08dd5bc0a5e",
+      "student_final": "26488059b349fc39cbbf791b00691fce51ad14b547e2912c0a136715e8293f65",
+      "sonar_inference_frames": 6,
+      "decoded_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probe_only_score0_boxes_first_frame": 100
+    },
+    "M3": {
+      "student_initial": "3bce275c8c12e6f052ac3cd45da15f28b77a6d0c7e6b80e9b16f0fe150d0cb1e",
+      "steps": [
+        {
+          "progress": 0,
+          "total": 11.648295402526855,
+          "grad_norm": 347.30633544921875,
+          "teacher_updated": false,
+          "det_s": 11.648295402526855,
+          "det_v": 0,
+          "sonar_objects": 15,
+          "paired": 0,
+          "passed": 0,
+          "ramp": 0,
+          "kd": 0,
+          "weighted_kd": 0,
+          "kd_grad_norms": {}
+        },
+        {
+          "progress": 0.2,
+          "total": 22.562280654907227,
+          "grad_norm": 495.64727783203125,
+          "teacher_updated": true,
+          "det_s": 11.417145729064941,
+          "det_v": 11.143468856811523,
+          "sonar_objects": 15,
+          "paired": 10,
+          "passed": 3,
+          "ramp": 0.5,
+          "kd": 0.013326660729944706,
+          "weighted_kd": 0.0016658325912430882,
+          "kd_grad_norms": {
+            "sonar": 0.10411903262138367,
+            "optical": 0.09009326249361038
+          }
+        },
+        {
+          "progress": 0.6,
+          "total": 22.55864143371582,
+          "grad_norm": 527.3404541015625,
+          "teacher_updated": true,
+          "det_s": 11.420236587524414,
+          "det_v": 11.136075973510742,
+          "sonar_objects": 15,
+          "paired": 10,
+          "passed": 1,
+          "ramp": 1,
+          "kd": 0.00931717548519373,
+          "weighted_kd": 0.0023292938712984324,
+          "kd_grad_norms": {
+            "sonar": 0.08433867990970612,
+            "optical": 0.08107855916023254
+          }
+        }
+      ],
+      "teacher_initial": "270eafef41d823fde2395aea9edde3831c5831162f79c4492eb7a08dd5bc0a5e",
+      "student_after_warmup": "b07881c827aca0eec23ee391e22be9be67a9087f969f54d11827b3acb68cdc9c",
+      "teacher_final": "094157b33cb91965b47e4dd1cbf5faae6e08375a38ed5ffa309092952923602e",
+      "student_final": "072d2659999fb95ae81017e0c1961c05a07c9b4cae273b939aaaf82cf7c6afc3",
+      "sonar_inference_frames": 6,
+      "decoded_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probe_only_score0_boxes_first_frame": 100
+    }
+  }
+}

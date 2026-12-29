@@ -22,6 +22,7 @@ from hashlib import blake2b, sha256
 from io import StringIO
 import json
 import math
+import os
 from pathlib import Path
 import random
 import sys
@@ -94,6 +95,22 @@ def set_seed(seed: int) -> None:
     np.random.seed(seed)
     torch.manual_seed(seed)
     torch.cuda.manual_seed_all(seed)
+
+
+def enable_determinism() -> bool:
+    """Turn on deterministic kernels when UXO_DETERMINISTIC=1.
+
+    Off by default so the stage-0/1 code path is unchanged. `warn_only=True` keeps a
+    run alive when an op has no deterministic implementation; the gate compares the
+    resulting weights instead of assuming the switch worked.
+    """
+    if os.environ.get("UXO_DETERMINISTIC") != "1":
+        return False
+    os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")
+    torch.use_deterministic_algorithms(True, warn_only=True)
+    torch.backends.cudnn.deterministic = True
+    torch.backends.cudnn.benchmark = False
+    return True
 
 
 def file_sha256(path: Path) -> str:
@@ -487,10 +504,13 @@ def evaluate_single_stream(
     level: str = "d0",
     batch_size: int = 16,
     device: torch.device = torch.device("cuda"),
+    *,
+    workers: int = 4,
+    pin_memory: bool = True,
 ) -> Tuple[Dict[str, float], List[Dict[str, Any]]]:
     model.eval()
     ds = SingleModalityDataset(records, modality=modality, train=False, fixed_level=level, use_deg_aug=False, use_flip=False)
-    dl = DataLoader(ds, batch_size=batch_size, shuffle=False, num_workers=4, pin_memory=True, collate_fn=collate_single)
+    dl = DataLoader(ds, batch_size=batch_size, shuffle=False, num_workers=workers, pin_memory=pin_memory, collate_fn=collate_single)
     preds: List[Dict[str, Any]] = []
     for batch in dl:
         imgs = batch["imgs"].to(device, non_blocking=True)

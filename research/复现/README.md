@@ -1,10 +1,10 @@
 # 复现与审计
 
-先从 [论文基线表](../paper/baseline.md)、[实验结果](../experiment/results-2026-12-09.md)、[测评协议](../experiment/evaluation-2026-12-09.md) 和 [数据说明](../dataset.md) 查当前口径。当前 4,787 Train / Val445 / Test608 的运行入口为 [相机 S/M/L](../ARTIFACTS.md#workflow-local-artifacts) 和 [纯声呐 S](../ARTIFACTS.md#workflow-local-artifacts)。
+先从 [论文基线表](../paper/baseline.md)、[实验结果](../experiment/results-2026-12-29.md)、[测评协议](../experiment/evaluation-2026-12-29.md) 和 [数据说明](../dataset.md) 查当前口径。当前 4,787 Train / Val445 / Test608 的运行入口为 [相机 S/M/L](../ARTIFACTS.md#workflow-local-artifacts) 和 [纯声呐 S](../ARTIFACTS.md#workflow-local-artifacts)。
 
 | 目录 | 内容 |
 |---|---|
-| [cmold-independent/](cmold-independent/local-access-2026-12-06.md) | CMOLD 独立复现的本机数据与 5090 接入。[开训确认单](../ARTIFACTS.md#workflow-local-artifacts)组织本轮独立实现和验收。[首次预检](cmold-independent/CMOLD-independent-preflight.md)保留初次核对记录。 |
+| [cmold-independent/](cmold-independent/README.md) | CMOLD 独立复现已归档。[本机数据与 5090 接入](cmold-independent/local-access-2026-12-06.md)记录原环境。[开训确认单](../ARTIFACTS.md#workflow-local-artifacts)组织本轮独立实现和验收。[首次预检](cmold-independent/CMOLD-independent-preflight.md)保留初次核对记录。 |
 | [sonar-paper-alignment/](sonar-paper-alignment/README.md) | Train2655 声呐 A/B/C/F 的论文、实际部署与代码审计，包含 Val885 复算和全量教师软目标检查。 |
 | [camera-baseline/](camera-baseline/README.md) | 早期 camera-only teacher 复现总报告，后来积累了声呐基线、配对与标注审核、投影诊断等证据。各阶段的划分和状态以对应报告为准。 |
 | [training-dashboard/](../ARTIFACTS.md#workflow-local-artifacts) | 实验看板改版及验证。 |

@@ -1,0 +1,263 @@
+{
+  "protocol": "UXO-Wave6A-8Seed-And-Ablations",
+  "plan_doc": "experiment/plans/2026_12_18/step3_wave6a_8seed_and_ablations.md",
+  "deterministic": true,
+  "test_content_read": false,
+  "new_test_read": false,
+  "max_frozen_delta_global": 0.0,
+  "locked_hyperparams": {
+    "lr": 0.001,
+    "anchor_lambda": 0.1,
+    "gate_thr": 0.35,
+    "fg_obj_thr": 0.25,
+    "tau_z": 2.0,
+    "self_pl_thr": 0.5
+  },
+  "criteria": {
+    "A1_expand8": {
+      "sonaraug": {
+        "episodic_d0_delta_pp": 5.8989,
+        "episodic_d0_ci95": [
+          3.7631,
+          8.0348
+        ],
+        "episodic_d0_pos": "8/8",
+        "continual_4ord_delta_pp": 6.7271,
+        "continual_4ord_ci95": [
+          4.4204,
+          9.0338
+        ],
+        "continual_4ord_pos": "8/8",
+        "continual_seen_delta_pp": 0.0319,
+        "ood_snow_delta_pp": 0.0,
+        "ood_snow_updated": 0.0,
+        "ood_veil_delta_pp": 0.0,
+        "ood_veil_updated": 0.0,
+        "passed": true
+      },
+      "b0": {
+        "episodic_d0_delta_pp": 10.7178,
+        "episodic_d0_ci95": [
+          8.1466,
+          13.2889
+        ],
+        "episodic_d0_pos": "8/8",
+        "continual_4ord_delta_pp": 11.556,
+        "continual_4ord_ci95": [
+          8.0983,
+          15.0137
+        ],
+        "continual_4ord_pos": "8/8",
+        "continual_seen_delta_pp": 0.9079,
+        "ood_snow_delta_pp": 0.0,
+        "ood_snow_updated": 0.0,
+        "ood_veil_delta_pp": 0.0,
+        "ood_veil_updated": 0.0,
+        "passed": true
+      },
+      "passed": true
+    },
+    "A2_unimodal_tta": {
+      "sonaraug": {
+        "comparisons": {
+          "episodic_vs_Tent-ClsHead": {
+            "mean_pp": 6.1235,
+            "ci95": [
+              4.3657,
+              7.8813
+            ],
+            "pos": "8/8",
+            "passed": true
+          },
+          "episodic_vs_Tent-ClsBN": {
+            "mean_pp": 8.5577,
+            "ci95": [
+              6.2846,
+              10.8309
+            ],
+            "pos": "8/8",
+            "passed": true
+          },
+          "episodic_vs_Self-PL-TTA": {
+            "mean_pp": 6.566,
+            "ci95": [
+              3.8654,
+              9.2665
+            ],
+            "pos": "8/8",
+            "passed": true
+          },
+          "continual_4ord_vs_Tent-ClsHead": {
+            "mean_pp": 10.2815,
+            "ci95": [
+              7.4875,
+              13.0755
+            ],
+            "pos": "8/8",
+            "passed": true
+          },
+          "continual_4ord_vs_Tent-ClsBN": {
+            "mean_pp": 10.346,
+            "ci95": [
+              7.9374,
+              12.7546
+            ],
+            "pos": "8/8",
+            "passed": true
+          },
+          "continual_4ord_vs_Self-PL-TTA": {
+            "mean_pp": 7.369,
+            "ci95": [
+              4.4682,
+              10.2699
+            ],
+            "pos": "8/8",
+            "passed": true
+          }
+        },
+        "passed": true
+      },
+      "b0": {
+        "comparisons": {
+          "episodic_vs_Tent-ClsHead": {
+            "mean_pp": 14.1647,
+            "ci95": [
+              10.4587,
+              17.8707
+            ],
+            "pos": "8/8",
+            "passed": true
+          },
+          "episodic_vs_Tent-ClsBN": {
+            "mean_pp": 12.8805,
+            "ci95": [
+              9.8781,
+              15.8829
+            ],
+            "pos": "8/8",
+            "passed": true
+          },
+          "episodic_vs_Self-PL-TTA": {
+            "mean_pp": 11.5714,
+            "ci95": [
+              7.6442,
+              15.4986
+            ],
+            "pos": "8/8",
+            "passed": true
+          },
+          "continual_4ord_vs_Tent-ClsHead": {
+            "mean_pp": 16.8978,
+            "ci95": [
+              11.9766,
+              21.819
+            ],
+            "pos": "8/8",
+            "passed": true
+          },
+          "continual_4ord_vs_Tent-ClsBN": {
+            "mean_pp": 13.7625,
+            "ci95": [
+              9.4571,
+              18.0679
+            ],
+            "pos": "8/8",
+            "passed": true
+          },
+          "continual_4ord_vs_Self-PL-TTA": {
+            "mean_pp": 13.3906,
+            "ci95": [
+              8.0589,
+              18.7223
+            ],
+            "pos": "8/8",
+            "passed": true
+          }
+        },
+        "passed": true
+      },
+      "passed": true
+    },
+    "A3_interleaved": {
+      "sonaraug": {
+        "snow_clear_veil_poison_updated_mean": 0.0,
+        "snow_clear_veil_ep_delta_pp": 4.575,
+        "snow_clear_veil_ep_ci95": [
+          2.8525,
+          6.2975
+        ],
+        "snow_clear_veil_con4_delta_pp": 3.2881,
+        "snow_clear_veil_con4_ci95": [
+          1.6988,
+          4.8775
+        ],
+        "dqe_minus_ungated_ep_pp": -0.5001,
+        "dqe_minus_ungated_ep_ci95": [
+          -0.8556,
+          -0.1446
+        ],
+        "dqe_minus_ungated_con4_pp": -2.3242,
+        "dqe_minus_ungated_con4_ci95": [
+          -3.0983,
+          -1.5501
+        ],
+        "passed": false
+      },
+      "b0": {
+        "snow_clear_veil_poison_updated_mean": 0.0,
+        "snow_clear_veil_ep_delta_pp": 6.3079,
+        "snow_clear_veil_ep_ci95": [
+          4.2033,
+          8.4126
+        ],
+        "snow_clear_veil_con4_delta_pp": 5.7581,
+        "snow_clear_veil_con4_ci95": [
+          3.4712,
+          8.045
+        ],
+        "dqe_minus_ungated_ep_pp": -0.7111,
+        "dqe_minus_ungated_ep_ci95": [
+          -1.0083,
+          -0.4139
+        ],
+        "dqe_minus_ungated_con4_pp": -1.5717,
+        "dqe_minus_ungated_con4_ci95": [
+          -3.207,
+          0.0636
+        ],
+        "passed": false
+      },
+      "passed": false
+    },
+    "A4_budget_sweep": {
+      "sonaraug": {
+        "last_k_recovery_pct": {
+          "1": 15.54,
+          "3": 32.42,
+          "5": 43.35,
+          "10": 59.37,
+          "15": 75.02
+        },
+        "k10_recovery_pct": 59.37,
+        "min_k_ge_60pct": 15,
+        "passed": false
+      },
+      "b0": {
+        "last_k_recovery_pct": {
+          "1": 11.62,
+          "3": 25.48,
+          "5": 34.4,
+          "10": 49.36,
+          "15": 62.12
+        },
+        "k10_recovery_pct": 49.36,
+        "min_k_ge_60pct": 15,
+        "passed": false
+      },
+      "passed": false
+    }
+  },
+  "all_passed": false,
+  "verdict": "STOP_DIAGNOSTIC_REQUIRED",
+  "elapsed_seconds": null
+}

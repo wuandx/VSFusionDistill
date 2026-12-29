@@ -1,0 +1,2229 @@
+{
+  "base_type": "sonaraug",
+  "seed": 4,
+  "ckpt_sha256": "4e354c6760d9bf73d892e496147d94a11e6e12dbd59966c36dc8afd33e77fba9",
+  "frozen": {
+    "all": {
+      "AP50": 0.7073414782150124,
+      "mAP": 0.4250617458692987,
+      "AP75": 0.46556019503058577,
+      "AR100": 0.5332112216125702
+    },
+    "seen": {
+      "AP50": 0.999356293017618,
+      "mAP": 0.7040608595646761,
+      "AP75": 0.9086237034954313,
+      "AR100": 0.7420675830469645
+    },
+    "unseen": {
+      "AP50": 0.5389940850887986,
+      "mAP": 0.2907417129127815,
+      "AP75": 0.27094313361774414,
+      "AR100": 0.4196285026948642
+    },
+    "gray_fog": {
+      "AP50": 0.4897523444639989,
+      "mAP": 0.24723626839704868,
+      "AP75": 0.19471232811389652,
+      "AR100": 0.3569313725490196
+    },
+    "floor_ellipse": {
+      "AP50": 0.6234259885874728,
+      "mAP": 0.3014165689172152,
+      "AP75": 0.2602241822750042,
+      "AR100": 0.4405405405405406
+    }
+  },
+  "streams": {
+    "clear_veil_clear": {
+      "episodic": {
+        "Ungated-TTA": {
+          "metrics": {
+            "all": {
+              "AP50": 0.7560235097355891,
+              "mAP": 0.4470045886835533,
+              "AP75": 0.48410325937721854,
+              "AR100": 0.5441026896242919
+            },
+            "seen": {
+              "AP50": 0.9995285242809996,
+              "mAP": 0.7145938294265258,
+              "AP75": 0.9198654352859938,
+              "AR100": 0.747229381443299
+            },
+            "unseen": {
+              "AP50": 0.6030502253902029,
+              "mAP": 0.32548937734819383,
+              "AP75": 0.3181120325241495,
+              "AR100": 0.43255379250802584
+            },
+            "gray_fog": {
+              "AP50": 0.5535520796243817,
+              "mAP": 0.29371195759566743,
+              "AP75": 0.27576500743747234,
+              "AR100": 0.3615735294117647
+            },
+            "floor_ellipse": {
+              "AP50": 0.7156101888755344,
+              "mAP": 0.34133152009201884,
+              "AP75": 0.28869753674947524,
+              "AR100": 0.49256756756756753
+            }
+          },
+          "subsegment_stats": {
+            "level:d0": {
+              "n_frames": 298,
+              "n_updated": 297,
+              "n_skipped_gate": 0,
+              "n_skipped_no_fg": 1,
+              "update_rate": 0.996644,
+              "g_eff_mean": 0.592795,
+              "g_eff_max": 0.725636
+            },
+            "level:ood_d5_veil": {
+              "n_frames": 312,
+              "n_updated": 311,
+              "n_skipped_gate": 0,
+              "n_skipped_no_fg": 1,
+              "update_rate": 0.996795,
+              "g_eff_mean": 0.004432,
+              "g_eff_max": 0.013162
+            },
+            "role:clear": {
+              "n_frames": 298,
+              "n_updated": 297,
+              "n_skipped_gate": 0,
+              "n_skipped_no_fg": 1,
+              "update_rate": 0.996644,
+              "g_eff_mean": 0.592795,
+              "g_eff_max": 0.725636
+            },
+            "role:poison": {
+              "n_frames": 312,
+              "n_updated": 311,
+              "n_skipped_gate": 0,
+              "n_skipped_no_fg": 1,
+              "update_rate": 0.996795,
+              "g_eff_mean": 0.004432,
+              "g_eff_max": 0.013162
+            },
+            "seg:seg0_q1:d0": {
+              "n_frames": 149,
+              "n_updated": 149,
+              "n_skipped_gate": 0,
+              "n_skipped_no_fg": 0,
+              "update_rate": 1.0,
+              "g_eff_mean": 0.604685,
+              "g_eff_max": 0.725636
+            },
+            "seg:seg1_mid50:ood_d5_veil": {
+              "n_frames": 312,
+              "n_updated": 311,
+              "n_skipped_gate": 0,
+              "n_skipped_no_fg": 1,
+              "update_rate": 0.996795,
+              "g_eff_mean": 0.004432,
+              "g_eff_max": 0.013162
+            },
+            "seg:seg2_q4:d0": {
+              "n_frames": 149,
+              "n_updated": 148,
+              "n_skipped_gate": 0,
+              "n_skipped_no_fg": 1,
+              "update_rate": 0.993289,
+              "g_eff_mean": 0.580904,
+              "g_eff_max": 0.705595
+            }
+          },
+          "final_cls_drift": {
+            "l2_drift": 0.17571739899342498,
+            "max_abs_drift": 0.023060379549860954
+          },
+          "max_frozen_delta": 0.0
+        },
+        "DQE-Online-TTA-KD": {
+          "metrics": {
+            "all": {
+              "AP50": 0.7752611548236736,
+              "mAP": 0.458530730507096,
+              "AP75": 0.4962528536759791,
+              "AR100": 0.5473813461039735
+            },
+            "seen": {
+              "AP50": 0.9995285242809996,
+              "mAP": 0.7132475876800294,
+              "AP75": 0.9152763118455112,
+              "AR100": 0.7468785796105384
+            },
+            "unseen": {
+              "AP50": 0.6146401808152937,
+              "mAP": 0.3299796618474129,
+              "AP75": 0.3159727948966198,
+              "AR100": 0.4366727856430373
+            },
+            "gray_fog": {
+              "AP50": 0.5606497035514763,
+              "mAP": 0.2865807681399022,
+              "AP75": 0.24321925444248976,
+              "AR100": 0.36282352941176466
+            },
+            "floor_ellipse": {
+              "AP50": 0.7317104754232695,
+              "mAP": 0.34547466196861953,
+              "AP75": 0.29618007464487073,
+              "AR100": 0.5013513513513513
+            }
+          },
+          "subsegment_stats": {
+            "level:d0": {
+              "n_frames": 298,
+              "n_updated": 297,
+              "n_skipped_gate": 0,
+              "n_skipped_no_fg": 1,
+              "update_rate": 0.996644,
+              "g_eff_mean": 0.592795,
+              "g_eff_max": 0.725636
+            },
+            "level:ood_d5_veil": {
+              "n_frames": 312,
+              "n_updated": 0,
+              "n_skipped_gate": 312,
+              "n_skipped_no_fg": 0,
+              "update_rate": 0.0,
+              "g_eff_mean": 0.004432,
+              "g_eff_max": 0.013162
+            },
+            "role:clear": {
+              "n_frames": 298,
+              "n_updated": 297,
+              "n_skipped_gate": 0,
+              "n_skipped_no_fg": 1,
+              "update_rate": 0.996644,
+              "g_eff_mean": 0.592795,
+              "g_eff_max": 0.725636
+            },
+            "role:poison": {
+              "n_frames": 312,
+              "n_updated": 0,
+              "n_skipped_gate": 312,
+              "n_skipped_no_fg": 0,
+              "update_rate": 0.0,
+              "g_eff_mean": 0.004432,
+              "g_eff_max": 0.013162
+            },
+            "seg:seg0_q1:d0": {
+              "n_frames": 149,
+              "n_updated": 149,
+              "n_skipped_gate": 0,
+              "n_skipped_no_fg": 0,
+              "update_rate": 1.0,
+              "g_eff_mean": 0.604685,
+              "g_eff_max": 0.725636
+            },
+            "seg:seg1_mid50:ood_d5_veil": {
+              "n_frames": 312,
+              "n_updated": 0,
+              "n_skipped_gate": 312,
+              "n_skipped_no_fg": 0,
+              "update_rate": 0.0,
+              "g_eff_mean": 0.004432,
+              "g_eff_max": 0.013162
+            },
+            "seg:seg2_q4:d0": {
+              "n_frames": 149,
+              "n_updated": 148,
+              "n_skipped_gate": 0,
+              "n_skipped_no_fg": 1,
+              "update_rate": 0.993289,
+              "g_eff_mean": 0.580904,
+              "g_eff_max": 0.705595
+            }
+          },
+          "final_cls_drift": {
+            "l2_drift": 0.2323820644218797,
+            "max_abs_drift": 0.01635511964559555
+          },
+          "max_frozen_delta": 0.0
+        }
+      },
+      "continual": {
+        "Ungated-TTA": {
+          "forward": {
+            "metrics": {
+              "all": {
+                "AP50": 0.7852274438873734,
+                "mAP": 0.4506640176396379,
+                "AP75": 0.4802477056761036,
+                "AR100": 0.5689634126204773
+              },
+              "seen": {
+                "AP50": 0.9995596050833152,
+                "mAP": 0.7172771701501158,
+                "AP75": 0.9379440788550807,
+                "AR100": 0.7509879725085911
+              },
+              "unseen": {
+                "AP50": 0.6413469910638876,
+                "mAP": 0.3307128102096972,
+                "AP75": 0.30472881843978833,
+                "AR100": 0.4744746481588587
+              },
+              "gray_fog": {
+                "AP50": 0.5697365771759347,
+                "mAP": 0.275973279636033,
+                "AP75": 0.20625289580312783,
+                "AR100": 0.40053431372549025
+              },
+              "floor_ellipse": {
+                "AP50": 0.7385199350345737,
+                "mAP": 0.3486192817690985,
+                "AP75": 0.31108763337595946,
+                "AR100": 0.495945945945946
+              }
+            },
+            "subsegment_stats": {
+              "level:d0": {
+                "n_frames": 298,
+                "n_updated": 297,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996644,
+                "g_eff_mean": 0.592795,
+                "g_eff_max": 0.725636
+              },
+              "level:ood_d5_veil": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.004432,
+                "g_eff_max": 0.013162
+              },
+              "role:clear": {
+                "n_frames": 298,
+                "n_updated": 297,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996644,
+                "g_eff_mean": 0.592795,
+                "g_eff_max": 0.725636
+              },
+              "role:poison": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.004432,
+                "g_eff_max": 0.013162
+              },
+              "seg:seg0_q1:d0": {
+                "n_frames": 149,
+                "n_updated": 149,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 0,
+                "update_rate": 1.0,
+                "g_eff_mean": 0.604685,
+                "g_eff_max": 0.725636
+              },
+              "seg:seg1_mid50:ood_d5_veil": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.004432,
+                "g_eff_max": 0.013162
+              },
+              "seg:seg2_q4:d0": {
+                "n_frames": 149,
+                "n_updated": 148,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.993289,
+                "g_eff_mean": 0.580904,
+                "g_eff_max": 0.705595
+              }
+            },
+            "final_cls_drift": {
+              "l2_drift": 0.2599094764328579,
+              "max_abs_drift": 0.03848005086183548
+            },
+            "max_frozen_delta": 0.0
+          },
+          "perm1_seed101": {
+            "metrics": {
+              "all": {
+                "AP50": 0.7604874763623771,
+                "mAP": 0.452054906217742,
+                "AP75": 0.49763956544226234,
+                "AR100": 0.553767324333276
+              },
+              "seen": {
+                "AP50": 0.9993632696602993,
+                "mAP": 0.7148121389074923,
+                "AP75": 0.9210219726567129,
+                "AR100": 0.7499785223367696
+              },
+              "unseen": {
+                "AP50": 0.6032217572048268,
+                "mAP": 0.3241353137663345,
+                "AP75": 0.3188915276445029,
+                "AR100": 0.44763832658569497
+              },
+              "gray_fog": {
+                "AP50": 0.5628716484266468,
+                "mAP": 0.2892159398646883,
+                "AP75": 0.27028317452529094,
+                "AR100": 0.39274509803921565
+              },
+              "floor_ellipse": {
+                "AP50": 0.7000025794441561,
+                "mAP": 0.31730562208706353,
+                "AP75": 0.24406041151384378,
+                "AR100": 0.4966216216216216
+              }
+            },
+            "subsegment_stats": {
+              "level:d0": {
+                "n_frames": 298,
+                "n_updated": 297,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996644,
+                "g_eff_mean": 0.592795,
+                "g_eff_max": 0.725636
+              },
+              "level:ood_d5_veil": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.004432,
+                "g_eff_max": 0.013162
+              },
+              "role:clear": {
+                "n_frames": 298,
+                "n_updated": 297,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996644,
+                "g_eff_mean": 0.592795,
+                "g_eff_max": 0.725636
+              },
+              "role:poison": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.004432,
+                "g_eff_max": 0.013162
+              },
+              "seg:seg0_q1:d0": {
+                "n_frames": 149,
+                "n_updated": 149,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 0,
+                "update_rate": 1.0,
+                "g_eff_mean": 0.604685,
+                "g_eff_max": 0.725636
+              },
+              "seg:seg1_mid50:ood_d5_veil": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.004432,
+                "g_eff_max": 0.013162
+              },
+              "seg:seg2_q4:d0": {
+                "n_frames": 149,
+                "n_updated": 148,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.993289,
+                "g_eff_mean": 0.580904,
+                "g_eff_max": 0.705595
+              }
+            },
+            "final_cls_drift": {
+              "l2_drift": 0.6909104595559756,
+              "max_abs_drift": 0.08925250172615051
+            },
+            "max_frozen_delta": 0.0
+          },
+          "perm2_seed202": {
+            "metrics": {
+              "all": {
+                "AP50": 0.7295030676022055,
+                "mAP": 0.42821587242794046,
+                "AP75": 0.4639134066440721,
+                "AR100": 0.5673617234342416
+              },
+              "seen": {
+                "AP50": 0.9995285242809996,
+                "mAP": 0.7181024461334755,
+                "AP75": 0.9193892686538924,
+                "AR100": 0.7506586483390606
+              },
+              "unseen": {
+                "AP50": 0.5866694107289867,
+                "mAP": 0.30799773705669703,
+                "AP75": 0.2926379056461037,
+                "AR100": 0.4726062648259444
+              },
+              "gray_fog": {
+                "AP50": 0.6211262237372988,
+                "mAP": 0.2928589468184237,
+                "AP75": 0.23180641064669932,
+                "AR100": 0.4371470588235294
+              },
+              "floor_ellipse": {
+                "AP50": 0.715698072043606,
+                "mAP": 0.3468262077424507,
+                "AP75": 0.3157907213316075,
+                "AR100": 0.49527027027027026
+              }
+            },
+            "subsegment_stats": {
+              "level:d0": {
+                "n_frames": 298,
+                "n_updated": 297,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996644,
+                "g_eff_mean": 0.592795,
+                "g_eff_max": 0.725636
+              },
+              "level:ood_d5_veil": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.004432,
+                "g_eff_max": 0.013162
+              },
+              "role:clear": {
+                "n_frames": 298,
+                "n_updated": 297,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996644,
+                "g_eff_mean": 0.592795,
+                "g_eff_max": 0.725636
+              },
+              "role:poison": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.004432,
+                "g_eff_max": 0.013162
+              },
+              "seg:seg0_q1:d0": {
+                "n_frames": 149,
+                "n_updated": 149,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 0,
+                "update_rate": 1.0,
+                "g_eff_mean": 0.604685,
+                "g_eff_max": 0.725636
+              },
+              "seg:seg1_mid50:ood_d5_veil": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.004432,
+                "g_eff_max": 0.013162
+              },
+              "seg:seg2_q4:d0": {
+                "n_frames": 149,
+                "n_updated": 148,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.993289,
+                "g_eff_mean": 0.580904,
+                "g_eff_max": 0.705595
+              }
+            },
+            "final_cls_drift": {
+              "l2_drift": 0.5478624680227557,
+              "max_abs_drift": 0.07141046226024628
+            },
+            "max_frozen_delta": 0.0
+          },
+          "perm3_seed303": {
+            "metrics": {
+              "all": {
+                "AP50": 0.7537442523070687,
+                "mAP": 0.4328708356134888,
+                "AP75": 0.4562092273179127,
+                "AR100": 0.5583063967815033
+              },
+              "seen": {
+                "AP50": 0.999629554792214,
+                "mAP": 0.7056881065074131,
+                "AP75": 0.9078523294122675,
+                "AR100": 0.7424398625429554
+              },
+              "unseen": {
+                "AP50": 0.5912716434018634,
+                "mAP": 0.30444954414644937,
+                "AP75": 0.2734019166589709,
+                "AR100": 0.46207324330894123
+              },
+              "gray_fog": {
+                "AP50": 0.6124097143887861,
+                "mAP": 0.29803231081693377,
+                "AP75": 0.2416807639482295,
+                "AR100": 0.4235980392156863
+              },
+              "floor_ellipse": {
+                "AP50": 0.7121487562441836,
+                "mAP": 0.3365006691347292,
+                "AP75": 0.283665636316029,
+                "AR100": 0.495945945945946
+              }
+            },
+            "subsegment_stats": {
+              "level:d0": {
+                "n_frames": 298,
+                "n_updated": 297,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996644,
+                "g_eff_mean": 0.592795,
+                "g_eff_max": 0.725636
+              },
+              "level:ood_d5_veil": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.004432,
+                "g_eff_max": 0.013162
+              },
+              "role:clear": {
+                "n_frames": 298,
+                "n_updated": 297,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996644,
+                "g_eff_mean": 0.592795,
+                "g_eff_max": 0.725636
+              },
+              "role:poison": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.004432,
+                "g_eff_max": 0.013162
+              },
+              "seg:seg0_q1:d0": {
+                "n_frames": 149,
+                "n_updated": 149,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 0,
+                "update_rate": 1.0,
+                "g_eff_mean": 0.604685,
+                "g_eff_max": 0.725636
+              },
+              "seg:seg1_mid50:ood_d5_veil": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.004432,
+                "g_eff_max": 0.013162
+              },
+              "seg:seg2_q4:d0": {
+                "n_frames": 149,
+                "n_updated": 148,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.993289,
+                "g_eff_mean": 0.580904,
+                "g_eff_max": 0.705595
+              }
+            },
+            "final_cls_drift": {
+              "l2_drift": 0.7396614081313477,
+              "max_abs_drift": 0.08943277597427368
+            },
+            "max_frozen_delta": 0.0
+          }
+        },
+        "DQE-Online-TTA-KD": {
+          "forward": {
+            "metrics": {
+              "all": {
+                "AP50": 0.7568413748886911,
+                "mAP": 0.4251748070778097,
+                "AP75": 0.446041669903829,
+                "AR100": 0.5457846299690449
+              },
+              "seen": {
+                "AP50": 0.9993222689966591,
+                "mAP": 0.6942038320765035,
+                "AP75": 0.8771983662120099,
+                "AR100": 0.742139175257732
+              },
+              "unseen": {
+                "AP50": 0.6335761554909711,
+                "mAP": 0.332198734274714,
+                "AP75": 0.3137779245727555,
+                "AR100": 0.44125195932976247
+              },
+              "gray_fog": {
+                "AP50": 0.5581837587261494,
+                "mAP": 0.28215075644428467,
+                "AP75": 0.2312505395094362,
+                "AR100": 0.36453431372549017
+              },
+              "floor_ellipse": {
+                "AP50": 0.7510405841124075,
+                "mAP": 0.3443992048346411,
+                "AP75": 0.2975197311620561,
+                "AR100": 0.5013513513513514
+              }
+            },
+            "subsegment_stats": {
+              "level:d0": {
+                "n_frames": 298,
+                "n_updated": 297,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996644,
+                "g_eff_mean": 0.592795,
+                "g_eff_max": 0.725636
+              },
+              "level:ood_d5_veil": {
+                "n_frames": 312,
+                "n_updated": 0,
+                "n_skipped_gate": 312,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.004432,
+                "g_eff_max": 0.013162
+              },
+              "role:clear": {
+                "n_frames": 298,
+                "n_updated": 297,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996644,
+                "g_eff_mean": 0.592795,
+                "g_eff_max": 0.725636
+              },
+              "role:poison": {
+                "n_frames": 312,
+                "n_updated": 0,
+                "n_skipped_gate": 312,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.004432,
+                "g_eff_max": 0.013162
+              },
+              "seg:seg0_q1:d0": {
+                "n_frames": 149,
+                "n_updated": 149,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 0,
+                "update_rate": 1.0,
+                "g_eff_mean": 0.604685,
+                "g_eff_max": 0.725636
+              },
+              "seg:seg1_mid50:ood_d5_veil": {
+                "n_frames": 312,
+                "n_updated": 0,
+                "n_skipped_gate": 312,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.004432,
+                "g_eff_max": 0.013162
+              },
+              "seg:seg2_q4:d0": {
+                "n_frames": 149,
+                "n_updated": 148,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.993289,
+                "g_eff_mean": 0.580904,
+                "g_eff_max": 0.705595
+              }
+            },
+            "final_cls_drift": {
+              "l2_drift": 0.35722759056274966,
+              "max_abs_drift": 0.04638586938381195
+            },
+            "max_frozen_delta": 0.0
+          },
+          "perm1_seed101": {
+            "metrics": {
+              "all": {
+                "AP50": 0.741004255793919,
+                "mAP": 0.44566633132463485,
+                "AP75": 0.49144032919320546,
+                "AR100": 0.5414518493048898
+              },
+              "seen": {
+                "AP50": 0.9991104455916089,
+                "mAP": 0.7165139455828734,
+                "AP75": 0.903482328020825,
+                "AR100": 0.747565864833906
+              },
+              "unseen": {
+                "AP50": 0.580158405854699,
+                "mAP": 0.3169159927817276,
+                "AP75": 0.3183701496017473,
+                "AR100": 0.4285907075380759
+              },
+              "gray_fog": {
+                "AP50": 0.5106108173560313,
+                "mAP": 0.2730852117802907,
+                "AP75": 0.2713482538577413,
+                "AR100": 0.3542303921568627
+              },
+              "floor_ellipse": {
+                "AP50": 0.7236534334487961,
+                "mAP": 0.344948897194724,
+                "AP75": 0.30181613339532265,
+                "AR100": 0.49391891891891887
+              }
+            },
+            "subsegment_stats": {
+              "level:d0": {
+                "n_frames": 298,
+                "n_updated": 297,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996644,
+                "g_eff_mean": 0.592795,
+                "g_eff_max": 0.725636
+              },
+              "level:ood_d5_veil": {
+                "n_frames": 312,
+                "n_updated": 0,
+                "n_skipped_gate": 312,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.004432,
+                "g_eff_max": 0.013162
+              },
+              "role:clear": {
+                "n_frames": 298,
+                "n_updated": 297,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996644,
+                "g_eff_mean": 0.592795,
+                "g_eff_max": 0.725636
+              },
+              "role:poison": {
+                "n_frames": 312,
+                "n_updated": 0,
+                "n_skipped_gate": 312,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.004432,
+                "g_eff_max": 0.013162
+              },
+              "seg:seg0_q1:d0": {
+                "n_frames": 149,
+                "n_updated": 149,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 0,
+                "update_rate": 1.0,
+                "g_eff_mean": 0.604685,
+                "g_eff_max": 0.725636
+              },
+              "seg:seg1_mid50:ood_d5_veil": {
+                "n_frames": 312,
+                "n_updated": 0,
+                "n_skipped_gate": 312,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.004432,
+                "g_eff_max": 0.013162
+              },
+              "seg:seg2_q4:d0": {
+                "n_frames": 149,
+                "n_updated": 148,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.993289,
+                "g_eff_mean": 0.580904,
+                "g_eff_max": 0.705595
+              }
+            },
+            "final_cls_drift": {
+              "l2_drift": 0.3025161260850347,
+              "max_abs_drift": 0.03279455751180649
+            },
+            "max_frozen_delta": 0.0
+          },
+          "perm2_seed202": {
+            "metrics": {
+              "all": {
+                "AP50": 0.7449778719860058,
+                "mAP": 0.4531883894180157,
+                "AP75": 0.4964520815243718,
+                "AR100": 0.5434724719270282
+              },
+              "seen": {
+                "AP50": 0.9995285242809996,
+                "mAP": 0.7108958904662834,
+                "AP75": 0.9126346187868141,
+                "AR100": 0.7492983963344787
+              },
+              "unseen": {
+                "AP50": 0.5656550416048243,
+                "mAP": 0.30886574470396566,
+                "AP75": 0.29680543478965415,
+                "AR100": 0.43056889715928615
+              },
+              "gray_fog": {
+                "AP50": 0.480803898503505,
+                "mAP": 0.24348447862672387,
+                "AP75": 0.18179322425750724,
+                "AR100": 0.3539509803921569
+              },
+              "floor_ellipse": {
+                "AP50": 0.7333361481093039,
+                "mAP": 0.35100172730211854,
+                "AP75": 0.3197896306159782,
+                "AR100": 0.49527027027027026
+              }
+            },
+            "subsegment_stats": {
+              "level:d0": {
+                "n_frames": 298,
+                "n_updated": 297,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996644,
+                "g_eff_mean": 0.592795,
+                "g_eff_max": 0.725636
+              },
+              "level:ood_d5_veil": {
+                "n_frames": 312,
+                "n_updated": 0,
+                "n_skipped_gate": 312,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.004432,
+                "g_eff_max": 0.013162
+              },
+              "role:clear": {
+                "n_frames": 298,
+                "n_updated": 297,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996644,
+                "g_eff_mean": 0.592795,
+                "g_eff_max": 0.725636
+              },
+              "role:poison": {
+                "n_frames": 312,
+                "n_updated": 0,
+                "n_skipped_gate": 312,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.004432,
+                "g_eff_max": 0.013162
+              },
+              "seg:seg0_q1:d0": {
+                "n_frames": 149,
+                "n_updated": 149,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 0,
+                "update_rate": 1.0,
+                "g_eff_mean": 0.604685,
+                "g_eff_max": 0.725636
+              },
+              "seg:seg1_mid50:ood_d5_veil": {
+                "n_frames": 312,
+                "n_updated": 0,
+                "n_skipped_gate": 312,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.004432,
+                "g_eff_max": 0.013162
+              },
+              "seg:seg2_q4:d0": {
+                "n_frames": 149,
+                "n_updated": 148,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.993289,
+                "g_eff_mean": 0.580904,
+                "g_eff_max": 0.705595
+              }
+            },
+            "final_cls_drift": {
+              "l2_drift": 0.2086829284243822,
+              "max_abs_drift": 0.025383349508047104
+            },
+            "max_frozen_delta": 0.0
+          },
+          "perm3_seed303": {
+            "metrics": {
+              "all": {
+                "AP50": 0.7263011428379101,
+                "mAP": 0.43318022675095785,
+                "AP75": 0.4694957531374259,
+                "AR100": 0.5438734727536038
+              },
+              "seen": {
+                "AP50": 0.9994274937697852,
+                "mAP": 0.7167195417130563,
+                "AP75": 0.9162988009101529,
+                "AR100": 0.7527276632302404
+              },
+              "unseen": {
+                "AP50": 0.5437870402550242,
+                "mAP": 0.2912452089921826,
+                "AP75": 0.2734901546064115,
+                "AR100": 0.4292822356895583
+              },
+              "gray_fog": {
+                "AP50": 0.45391604095271465,
+                "mAP": 0.23331365065791337,
+                "AP75": 0.18891815421125221,
+                "AR100": 0.35151960784313724
+              },
+              "floor_ellipse": {
+                "AP50": 0.7469250017338086,
+                "mAP": 0.35604186547932415,
+                "AP75": 0.32080847206924645,
+                "AR100": 0.5013513513513513
+              }
+            },
+            "subsegment_stats": {
+              "level:d0": {
+                "n_frames": 298,
+                "n_updated": 297,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996644,
+                "g_eff_mean": 0.592795,
+                "g_eff_max": 0.725636
+              },
+              "level:ood_d5_veil": {
+                "n_frames": 312,
+                "n_updated": 0,
+                "n_skipped_gate": 312,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.004432,
+                "g_eff_max": 0.013162
+              },
+              "role:clear": {
+                "n_frames": 298,
+                "n_updated": 297,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996644,
+                "g_eff_mean": 0.592795,
+                "g_eff_max": 0.725636
+              },
+              "role:poison": {
+                "n_frames": 312,
+                "n_updated": 0,
+                "n_skipped_gate": 312,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.004432,
+                "g_eff_max": 0.013162
+              },
+              "seg:seg0_q1:d0": {
+                "n_frames": 149,
+                "n_updated": 149,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 0,
+                "update_rate": 1.0,
+                "g_eff_mean": 0.604685,
+                "g_eff_max": 0.725636
+              },
+              "seg:seg1_mid50:ood_d5_veil": {
+                "n_frames": 312,
+                "n_updated": 0,
+                "n_skipped_gate": 312,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.004432,
+                "g_eff_max": 0.013162
+              },
+              "seg:seg2_q4:d0": {
+                "n_frames": 149,
+                "n_updated": 148,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.993289,
+                "g_eff_mean": 0.580904,
+                "g_eff_max": 0.705595
+              }
+            },
+            "final_cls_drift": {
+              "l2_drift": 0.2762724686268383,
+              "max_abs_drift": 0.030864454805850983
+            },
+            "max_frozen_delta": 0.0
+          }
+        }
+      }
+    },
+    "snow_clear_veil": {
+      "episodic": {
+        "Ungated-TTA": {
+          "metrics": {
+            "all": {
+              "AP50": 0.7789909546412933,
+              "mAP": 0.46141630495288793,
+              "AP75": 0.4969067217962111,
+              "AR100": 0.5485391006159007
+            },
+            "seen": {
+              "AP50": 0.9995958779551426,
+              "mAP": 0.7160963816002395,
+              "AP75": 0.9187764819414609,
+              "AR100": 0.7527563001145475
+            },
+            "unseen": {
+              "AP50": 0.6258438075514084,
+              "mAP": 0.3338410003129942,
+              "AP75": 0.31583587440115324,
+              "AR100": 0.43654202395621156
+            },
+            "gray_fog": {
+              "AP50": 0.5661040312958554,
+              "mAP": 0.28847439769973054,
+              "AP75": 0.23507841039223176,
+              "AR100": 0.3638137254901961
+            },
+            "floor_ellipse": {
+              "AP50": 0.7008859912087843,
+              "mAP": 0.320815479648438,
+              "AP75": 0.2558881311697555,
+              "AR100": 0.5006756756756757
+            }
+          },
+          "subsegment_stats": {
+            "level:d0": {
+              "n_frames": 312,
+              "n_updated": 311,
+              "n_skipped_gate": 0,
+              "n_skipped_no_fg": 1,
+              "update_rate": 0.996795,
+              "g_eff_mean": 0.589954,
+              "g_eff_max": 0.728961
+            },
+            "level:ood_d5_veil": {
+              "n_frames": 149,
+              "n_updated": 148,
+              "n_skipped_gate": 0,
+              "n_skipped_no_fg": 1,
+              "update_rate": 0.993289,
+              "g_eff_mean": 0.004273,
+              "g_eff_max": 0.01849
+            },
+            "level:ood_marine_snow": {
+              "n_frames": 149,
+              "n_updated": 149,
+              "n_skipped_gate": 0,
+              "n_skipped_no_fg": 0,
+              "update_rate": 1.0,
+              "g_eff_mean": 0.00029,
+              "g_eff_max": 0.038727
+            },
+            "role:clear": {
+              "n_frames": 312,
+              "n_updated": 311,
+              "n_skipped_gate": 0,
+              "n_skipped_no_fg": 1,
+              "update_rate": 0.996795,
+              "g_eff_mean": 0.589954,
+              "g_eff_max": 0.728961
+            },
+            "role:poison": {
+              "n_frames": 298,
+              "n_updated": 297,
+              "n_skipped_gate": 0,
+              "n_skipped_no_fg": 1,
+              "update_rate": 0.996644,
+              "g_eff_mean": 0.002282,
+              "g_eff_max": 0.038727
+            },
+            "seg:seg0_q1:ood_marine_snow": {
+              "n_frames": 149,
+              "n_updated": 149,
+              "n_skipped_gate": 0,
+              "n_skipped_no_fg": 0,
+              "update_rate": 1.0,
+              "g_eff_mean": 0.00029,
+              "g_eff_max": 0.038727
+            },
+            "seg:seg1_mid50:d0": {
+              "n_frames": 312,
+              "n_updated": 311,
+              "n_skipped_gate": 0,
+              "n_skipped_no_fg": 1,
+              "update_rate": 0.996795,
+              "g_eff_mean": 0.589954,
+              "g_eff_max": 0.728961
+            },
+            "seg:seg2_q4:ood_d5_veil": {
+              "n_frames": 149,
+              "n_updated": 148,
+              "n_skipped_gate": 0,
+              "n_skipped_no_fg": 1,
+              "update_rate": 0.993289,
+              "g_eff_mean": 0.004273,
+              "g_eff_max": 0.01849
+            }
+          },
+          "final_cls_drift": {
+            "l2_drift": 0.256689253306785,
+            "max_abs_drift": 0.01892656832933426
+          },
+          "max_frozen_delta": 0.0
+        },
+        "DQE-Online-TTA-KD": {
+          "metrics": {
+            "all": {
+              "AP50": 0.7763001238842309,
+              "mAP": 0.4595021203893609,
+              "AP75": 0.4950347199776244,
+              "AR100": 0.5466103361763257
+            },
+            "seen": {
+              "AP50": 0.9995285242809996,
+              "mAP": 0.7134351958785633,
+              "AP75": 0.9194247780157171,
+              "AR100": 0.7482603092783504
+            },
+            "unseen": {
+              "AP50": 0.6235980890012337,
+              "mAP": 0.33379441538238425,
+              "AP75": 0.3209887013918962,
+              "AR100": 0.4352176427691301
+            },
+            "gray_fog": {
+              "AP50": 0.5639706838121743,
+              "mAP": 0.29336425914004205,
+              "AP75": 0.26049228693232995,
+              "AR100": 0.3633235294117647
+            },
+            "floor_ellipse": {
+              "AP50": 0.7128828075412809,
+              "mAP": 0.32606201637746707,
+              "AP75": 0.265155652187173,
+              "AR100": 0.497972972972973
+            }
+          },
+          "subsegment_stats": {
+            "level:d0": {
+              "n_frames": 312,
+              "n_updated": 311,
+              "n_skipped_gate": 0,
+              "n_skipped_no_fg": 1,
+              "update_rate": 0.996795,
+              "g_eff_mean": 0.589954,
+              "g_eff_max": 0.728961
+            },
+            "level:ood_d5_veil": {
+              "n_frames": 149,
+              "n_updated": 0,
+              "n_skipped_gate": 149,
+              "n_skipped_no_fg": 0,
+              "update_rate": 0.0,
+              "g_eff_mean": 0.004273,
+              "g_eff_max": 0.01849
+            },
+            "level:ood_marine_snow": {
+              "n_frames": 149,
+              "n_updated": 0,
+              "n_skipped_gate": 149,
+              "n_skipped_no_fg": 0,
+              "update_rate": 0.0,
+              "g_eff_mean": 0.00029,
+              "g_eff_max": 0.038727
+            },
+            "role:clear": {
+              "n_frames": 312,
+              "n_updated": 311,
+              "n_skipped_gate": 0,
+              "n_skipped_no_fg": 1,
+              "update_rate": 0.996795,
+              "g_eff_mean": 0.589954,
+              "g_eff_max": 0.728961
+            },
+            "role:poison": {
+              "n_frames": 298,
+              "n_updated": 0,
+              "n_skipped_gate": 298,
+              "n_skipped_no_fg": 0,
+              "update_rate": 0.0,
+              "g_eff_mean": 0.002282,
+              "g_eff_max": 0.038727
+            },
+            "seg:seg0_q1:ood_marine_snow": {
+              "n_frames": 149,
+              "n_updated": 0,
+              "n_skipped_gate": 149,
+              "n_skipped_no_fg": 0,
+              "update_rate": 0.0,
+              "g_eff_mean": 0.00029,
+              "g_eff_max": 0.038727
+            },
+            "seg:seg1_mid50:d0": {
+              "n_frames": 312,
+              "n_updated": 311,
+              "n_skipped_gate": 0,
+              "n_skipped_no_fg": 1,
+              "update_rate": 0.996795,
+              "g_eff_mean": 0.589954,
+              "g_eff_max": 0.728961
+            },
+            "seg:seg2_q4:ood_d5_veil": {
+              "n_frames": 149,
+              "n_updated": 0,
+              "n_skipped_gate": 149,
+              "n_skipped_no_fg": 0,
+              "update_rate": 0.0,
+              "g_eff_mean": 0.004273,
+              "g_eff_max": 0.01849
+            }
+          },
+          "final_cls_drift": {
+            "l2_drift": 0.2037724985386435,
+            "max_abs_drift": 0.014930039644241333
+          },
+          "max_frozen_delta": 0.0
+        }
+      },
+      "continual": {
+        "Ungated-TTA": {
+          "forward": {
+            "metrics": {
+              "all": {
+                "AP50": 0.8098528871461155,
+                "mAP": 0.4550660335527662,
+                "AP75": 0.4725391004159296,
+                "AR100": 0.5739022523454445
+              },
+              "seen": {
+                "AP50": 0.999696908466357,
+                "mAP": 0.7045119443727496,
+                "AP75": 0.917371296056898,
+                "AR100": 0.747222222222222
+              },
+              "unseen": {
+                "AP50": 0.6762310964307748,
+                "mAP": 0.34369312167998817,
+                "AP75": 0.30973460051689927,
+                "AR100": 0.4823748334045817
+              },
+              "gray_fog": {
+                "AP50": 0.6268736172063393,
+                "mAP": 0.3071214469575323,
+                "AP75": 0.2402777901859997,
+                "AR100": 0.41285294117647064
+              },
+              "floor_ellipse": {
+                "AP50": 0.7147728623211684,
+                "mAP": 0.3152421685754659,
+                "AP75": 0.22356947736232732,
+                "AR100": 0.5013513513513513
+              }
+            },
+            "subsegment_stats": {
+              "level:d0": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.589954,
+                "g_eff_max": 0.728961
+              },
+              "level:ood_d5_veil": {
+                "n_frames": 149,
+                "n_updated": 148,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.993289,
+                "g_eff_mean": 0.004273,
+                "g_eff_max": 0.01849
+              },
+              "level:ood_marine_snow": {
+                "n_frames": 149,
+                "n_updated": 149,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 0,
+                "update_rate": 1.0,
+                "g_eff_mean": 0.00029,
+                "g_eff_max": 0.038727
+              },
+              "role:clear": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.589954,
+                "g_eff_max": 0.728961
+              },
+              "role:poison": {
+                "n_frames": 298,
+                "n_updated": 297,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996644,
+                "g_eff_mean": 0.002282,
+                "g_eff_max": 0.038727
+              },
+              "seg:seg0_q1:ood_marine_snow": {
+                "n_frames": 149,
+                "n_updated": 149,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 0,
+                "update_rate": 1.0,
+                "g_eff_mean": 0.00029,
+                "g_eff_max": 0.038727
+              },
+              "seg:seg1_mid50:d0": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.589954,
+                "g_eff_max": 0.728961
+              },
+              "seg:seg2_q4:ood_d5_veil": {
+                "n_frames": 149,
+                "n_updated": 148,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.993289,
+                "g_eff_mean": 0.004273,
+                "g_eff_max": 0.01849
+              }
+            },
+            "final_cls_drift": {
+              "l2_drift": 0.3950964867043389,
+              "max_abs_drift": 0.06714402139186859
+            },
+            "max_frozen_delta": 0.0
+          },
+          "perm1_seed101": {
+            "metrics": {
+              "all": {
+                "AP50": 0.7683814369619373,
+                "mAP": 0.4548064522557215,
+                "AP75": 0.4891481486542206,
+                "AR100": 0.5544786115085344
+              },
+              "seen": {
+                "AP50": 0.9994274937697852,
+                "mAP": 0.7128578533475852,
+                "AP75": 0.9095290943378803,
+                "AR100": 0.7476016609392898
+              },
+              "unseen": {
+                "AP50": 0.6131584142038755,
+                "mAP": 0.323012634851456,
+                "AP75": 0.2976093104675131,
+                "AR100": 0.45051089261615573
+              },
+              "gray_fog": {
+                "AP50": 0.5815957527719311,
+                "mAP": 0.2951621392843161,
+                "AP75": 0.24676608992834043,
+                "AR100": 0.3922549019607843
+              },
+              "floor_ellipse": {
+                "AP50": 0.695636601531059,
+                "mAP": 0.3030982378741913,
+                "AP75": 0.21830650777403884,
+                "AR100": 0.49864864864864866
+              }
+            },
+            "subsegment_stats": {
+              "level:d0": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.589954,
+                "g_eff_max": 0.728961
+              },
+              "level:ood_d5_veil": {
+                "n_frames": 149,
+                "n_updated": 148,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.993289,
+                "g_eff_mean": 0.004273,
+                "g_eff_max": 0.01849
+              },
+              "level:ood_marine_snow": {
+                "n_frames": 149,
+                "n_updated": 149,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 0,
+                "update_rate": 1.0,
+                "g_eff_mean": 0.00029,
+                "g_eff_max": 0.038727
+              },
+              "role:clear": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.589954,
+                "g_eff_max": 0.728961
+              },
+              "role:poison": {
+                "n_frames": 298,
+                "n_updated": 297,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996644,
+                "g_eff_mean": 0.002282,
+                "g_eff_max": 0.038727
+              },
+              "seg:seg0_q1:ood_marine_snow": {
+                "n_frames": 149,
+                "n_updated": 149,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 0,
+                "update_rate": 1.0,
+                "g_eff_mean": 0.00029,
+                "g_eff_max": 0.038727
+              },
+              "seg:seg1_mid50:d0": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.589954,
+                "g_eff_max": 0.728961
+              },
+              "seg:seg2_q4:ood_d5_veil": {
+                "n_frames": 149,
+                "n_updated": 148,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.993289,
+                "g_eff_mean": 0.004273,
+                "g_eff_max": 0.01849
+              }
+            },
+            "final_cls_drift": {
+              "l2_drift": 0.7347877161012286,
+              "max_abs_drift": 0.0942997857928276
+            },
+            "max_frozen_delta": 0.0
+          },
+          "perm2_seed202": {
+            "metrics": {
+              "all": {
+                "AP50": 0.7845041567493375,
+                "mAP": 0.4622861356404863,
+                "AP75": 0.5030599653545212,
+                "AR100": 0.5638053579771337
+              },
+              "seen": {
+                "AP50": 0.9995958779551426,
+                "mAP": 0.698686219399792,
+                "AP75": 0.9115256794645932,
+                "AR100": 0.7448024054982818
+              },
+              "unseen": {
+                "AP50": 0.6347850947184048,
+                "mAP": 0.3354988772598739,
+                "AP75": 0.31755462608295343,
+                "AR100": 0.4660329754151265
+              },
+              "gray_fog": {
+                "AP50": 0.6197946474126721,
+                "mAP": 0.3098415011232002,
+                "AP75": 0.2564164537548485,
+                "AR100": 0.421436274509804
+              },
+              "floor_ellipse": {
+                "AP50": 0.7357126590336104,
+                "mAP": 0.3323259511318962,
+                "AP75": 0.27179580165014366,
+                "AR100": 0.5013513513513514
+              }
+            },
+            "subsegment_stats": {
+              "level:d0": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.589954,
+                "g_eff_max": 0.728961
+              },
+              "level:ood_d5_veil": {
+                "n_frames": 149,
+                "n_updated": 148,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.993289,
+                "g_eff_mean": 0.004273,
+                "g_eff_max": 0.01849
+              },
+              "level:ood_marine_snow": {
+                "n_frames": 149,
+                "n_updated": 149,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 0,
+                "update_rate": 1.0,
+                "g_eff_mean": 0.00029,
+                "g_eff_max": 0.038727
+              },
+              "role:clear": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.589954,
+                "g_eff_max": 0.728961
+              },
+              "role:poison": {
+                "n_frames": 298,
+                "n_updated": 297,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996644,
+                "g_eff_mean": 0.002282,
+                "g_eff_max": 0.038727
+              },
+              "seg:seg0_q1:ood_marine_snow": {
+                "n_frames": 149,
+                "n_updated": 149,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 0,
+                "update_rate": 1.0,
+                "g_eff_mean": 0.00029,
+                "g_eff_max": 0.038727
+              },
+              "seg:seg1_mid50:d0": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.589954,
+                "g_eff_max": 0.728961
+              },
+              "seg:seg2_q4:ood_d5_veil": {
+                "n_frames": 149,
+                "n_updated": 148,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.993289,
+                "g_eff_mean": 0.004273,
+                "g_eff_max": 0.01849
+              }
+            },
+            "final_cls_drift": {
+              "l2_drift": 0.5251345743396488,
+              "max_abs_drift": 0.06929118186235428
+            },
+            "max_frozen_delta": 0.0
+          },
+          "perm3_seed303": {
+            "metrics": {
+              "all": {
+                "AP50": 0.7835207968117637,
+                "mAP": 0.454470165755542,
+                "AP75": 0.4826382967977378,
+                "AR100": 0.5646807485607775
+              },
+              "seen": {
+                "AP50": 0.9994611706068567,
+                "mAP": 0.7057466588862182,
+                "AP75": 0.9082173905305155,
+                "AR100": 0.7437857961053836
+              },
+              "unseen": {
+                "AP50": 0.6288058071730279,
+                "mAP": 0.3305199666798386,
+                "AP75": 0.307037194529204,
+                "AR100": 0.4696129956999522
+              },
+              "gray_fog": {
+                "AP50": 0.6347007741153459,
+                "mAP": 0.3168958004018026,
+                "AP75": 0.2478750006144139,
+                "AR100": 0.43370098039215693
+              },
+              "floor_ellipse": {
+                "AP50": 0.7284317698993447,
+                "mAP": 0.3313355659881181,
+                "AP75": 0.260125541327705,
+                "AR100": 0.5
+              }
+            },
+            "subsegment_stats": {
+              "level:d0": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.589954,
+                "g_eff_max": 0.728961
+              },
+              "level:ood_d5_veil": {
+                "n_frames": 149,
+                "n_updated": 148,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.993289,
+                "g_eff_mean": 0.004273,
+                "g_eff_max": 0.01849
+              },
+              "level:ood_marine_snow": {
+                "n_frames": 149,
+                "n_updated": 149,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 0,
+                "update_rate": 1.0,
+                "g_eff_mean": 0.00029,
+                "g_eff_max": 0.038727
+              },
+              "role:clear": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.589954,
+                "g_eff_max": 0.728961
+              },
+              "role:poison": {
+                "n_frames": 298,
+                "n_updated": 297,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996644,
+                "g_eff_mean": 0.002282,
+                "g_eff_max": 0.038727
+              },
+              "seg:seg0_q1:ood_marine_snow": {
+                "n_frames": 149,
+                "n_updated": 149,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 0,
+                "update_rate": 1.0,
+                "g_eff_mean": 0.00029,
+                "g_eff_max": 0.038727
+              },
+              "seg:seg1_mid50:d0": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.589954,
+                "g_eff_max": 0.728961
+              },
+              "seg:seg2_q4:ood_d5_veil": {
+                "n_frames": 149,
+                "n_updated": 148,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.993289,
+                "g_eff_mean": 0.004273,
+                "g_eff_max": 0.01849
+              }
+            },
+            "final_cls_drift": {
+              "l2_drift": 0.595707799573638,
+              "max_abs_drift": 0.08454987406730652
+            },
+            "max_frozen_delta": 0.0
+          }
+        },
+        "DQE-Online-TTA-KD": {
+          "forward": {
+            "metrics": {
+              "all": {
+                "AP50": 0.7943922348490764,
+                "mAP": 0.44272082932998613,
+                "AP75": 0.46476155494548793,
+                "AR100": 0.5513415607222193
+              },
+              "seen": {
+                "AP50": 0.9995958779551426,
+                "mAP": 0.6948076887616913,
+                "AP75": 0.9028376897044622,
+                "AR100": 0.7413731386025201
+              },
+              "unseen": {
+                "AP50": 0.6621023915285211,
+                "mAP": 0.34142545903770677,
+                "AP75": 0.320273932546327,
+                "AR100": 0.4475159470582811
+              },
+              "gray_fog": {
+                "AP50": 0.5922496497984049,
+                "mAP": 0.29440308554698796,
+                "AP75": 0.237248801392724,
+                "AR100": 0.3770588235294118
+              },
+              "floor_ellipse": {
+                "AP50": 0.751987642343539,
+                "mAP": 0.3414076870246598,
+                "AP75": 0.29206134652967874,
+                "AR100": 0.4966216216216216
+              }
+            },
+            "subsegment_stats": {
+              "level:d0": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.589954,
+                "g_eff_max": 0.728961
+              },
+              "level:ood_d5_veil": {
+                "n_frames": 149,
+                "n_updated": 0,
+                "n_skipped_gate": 149,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.004273,
+                "g_eff_max": 0.01849
+              },
+              "level:ood_marine_snow": {
+                "n_frames": 149,
+                "n_updated": 0,
+                "n_skipped_gate": 149,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.00029,
+                "g_eff_max": 0.038727
+              },
+              "role:clear": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.589954,
+                "g_eff_max": 0.728961
+              },
+              "role:poison": {
+                "n_frames": 298,
+                "n_updated": 0,
+                "n_skipped_gate": 298,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.002282,
+                "g_eff_max": 0.038727
+              },
+              "seg:seg0_q1:ood_marine_snow": {
+                "n_frames": 149,
+                "n_updated": 0,
+                "n_skipped_gate": 149,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.00029,
+                "g_eff_max": 0.038727
+              },
+              "seg:seg1_mid50:d0": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.589954,
+                "g_eff_max": 0.728961
+              },
+              "seg:seg2_q4:ood_d5_veil": {
+                "n_frames": 149,
+                "n_updated": 0,
+                "n_skipped_gate": 149,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.004273,
+                "g_eff_max": 0.01849
+              }
+            },
+            "final_cls_drift": {
+              "l2_drift": 0.36182773676675,
+              "max_abs_drift": 0.04739575833082199
+            },
+            "max_frozen_delta": 0.0
+          },
+          "perm1_seed101": {
+            "metrics": {
+              "all": {
+                "AP50": 0.7544424431679737,
+                "mAP": 0.45165041615119195,
+                "AP75": 0.4947626623792903,
+                "AR100": 0.5450641761586869
+              },
+              "seen": {
+                "AP50": 0.9991104455916089,
+                "mAP": 0.7129331803302035,
+                "AP75": 0.9059212935065699,
+                "AR100": 0.7475730240549828
+              },
+              "unseen": {
+                "AP50": 0.6024584572093205,
+                "mAP": 0.3246107362716723,
+                "AP75": 0.31962183333324073,
+                "AR100": 0.4330651042321522
+              },
+              "gray_fog": {
+                "AP50": 0.533503836347021,
+                "mAP": 0.2771898660563293,
+                "AP75": 0.2385868258770422,
+                "AR100": 0.3579313725490196
+              },
+              "floor_ellipse": {
+                "AP50": 0.7155053372548806,
+                "mAP": 0.31823730814485846,
+                "AP75": 0.2399300837436273,
+                "AR100": 0.5006756756756757
+              }
+            },
+            "subsegment_stats": {
+              "level:d0": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.589954,
+                "g_eff_max": 0.728961
+              },
+              "level:ood_d5_veil": {
+                "n_frames": 149,
+                "n_updated": 0,
+                "n_skipped_gate": 149,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.004273,
+                "g_eff_max": 0.01849
+              },
+              "level:ood_marine_snow": {
+                "n_frames": 149,
+                "n_updated": 0,
+                "n_skipped_gate": 149,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.00029,
+                "g_eff_max": 0.038727
+              },
+              "role:clear": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.589954,
+                "g_eff_max": 0.728961
+              },
+              "role:poison": {
+                "n_frames": 298,
+                "n_updated": 0,
+                "n_skipped_gate": 298,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.002282,
+                "g_eff_max": 0.038727
+              },
+              "seg:seg0_q1:ood_marine_snow": {
+                "n_frames": 149,
+                "n_updated": 0,
+                "n_skipped_gate": 149,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.00029,
+                "g_eff_max": 0.038727
+              },
+              "seg:seg1_mid50:d0": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.589954,
+                "g_eff_max": 0.728961
+              },
+              "seg:seg2_q4:ood_d5_veil": {
+                "n_frames": 149,
+                "n_updated": 0,
+                "n_skipped_gate": 149,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.004273,
+                "g_eff_max": 0.01849
+              }
+            },
+            "final_cls_drift": {
+              "l2_drift": 0.48594096415785987,
+              "max_abs_drift": 0.05786588788032532
+            },
+            "max_frozen_delta": 0.0
+          },
+          "perm2_seed202": {
+            "metrics": {
+              "all": {
+                "AP50": 0.746533404397115,
+                "mAP": 0.44534600233514976,
+                "AP75": 0.4865644535190163,
+                "AR100": 0.5412016742282302
+              },
+              "seen": {
+                "AP50": 0.9995285242809996,
+                "mAP": 0.6988397441166463,
+                "AP75": 0.8866239604977374,
+                "AR100": 0.7389604810996563
+              },
+              "unseen": {
+                "AP50": 0.5944880032936277,
+                "mAP": 0.32243930344325716,
+                "AP75": 0.31654242166904784,
+                "AR100": 0.4322746665996093
+              },
+              "gray_fog": {
+                "AP50": 0.5114170803961994,
+                "mAP": 0.2578446894449046,
+                "AP75": 0.2012670461787779,
+                "AR100": 0.3566813725490196
+              },
+              "floor_ellipse": {
+                "AP50": 0.7540447163696701,
+                "mAP": 0.3548771385696442,
+                "AP75": 0.3216859131372752,
+                "AR100": 0.49662162162162166
+              }
+            },
+            "subsegment_stats": {
+              "level:d0": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.589954,
+                "g_eff_max": 0.728961
+              },
+              "level:ood_d5_veil": {
+                "n_frames": 149,
+                "n_updated": 0,
+                "n_skipped_gate": 149,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.004273,
+                "g_eff_max": 0.01849
+              },
+              "level:ood_marine_snow": {
+                "n_frames": 149,
+                "n_updated": 0,
+                "n_skipped_gate": 149,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.00029,
+                "g_eff_max": 0.038727
+              },
+              "role:clear": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.589954,
+                "g_eff_max": 0.728961
+              },
+              "role:poison": {
+                "n_frames": 298,
+                "n_updated": 0,
+                "n_skipped_gate": 298,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.002282,
+                "g_eff_max": 0.038727
+              },
+              "seg:seg0_q1:ood_marine_snow": {
+                "n_frames": 149,
+                "n_updated": 0,
+                "n_skipped_gate": 149,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.00029,
+                "g_eff_max": 0.038727
+              },
+              "seg:seg1_mid50:d0": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.589954,
+                "g_eff_max": 0.728961
+              },
+              "seg:seg2_q4:ood_d5_veil": {
+                "n_frames": 149,
+                "n_updated": 0,
+                "n_skipped_gate": 149,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.004273,
+                "g_eff_max": 0.01849
+              }
+            },
+            "final_cls_drift": {
+              "l2_drift": 0.335376089934967,
+              "max_abs_drift": 0.044726524502038956
+            },
+            "max_frozen_delta": 0.0
+          },
+          "perm3_seed303": {
+            "metrics": {
+              "all": {
+                "AP50": 0.7494959712057868,
+                "mAP": 0.43629599232495647,
+                "AP75": 0.4622812412205934,
+                "AR100": 0.5434302835513414
+              },
+              "seen": {
+                "AP50": 0.999356293017618,
+                "mAP": 0.7086496261301015,
+                "AP75": 0.9087840012391699,
+                "AR100": 0.745160366552119
+              },
+              "unseen": {
+                "AP50": 0.5840859913165157,
+                "mAP": 0.3088816896109614,
+                "AP75": 0.28039312864245836,
+                "AR100": 0.4326350994543214
+              },
+              "gray_fog": {
+                "AP50": 0.529681578865426,
+                "mAP": 0.26633786259296033,
+                "AP75": 0.1939921673324058,
+                "AR100": 0.3603627450980392
+              },
+              "floor_ellipse": {
+                "AP50": 0.7386562241123518,
+                "mAP": 0.35057357978101167,
+                "AP75": 0.31683698856980275,
+                "AR100": 0.49729729729729727
+              }
+            },
+            "subsegment_stats": {
+              "level:d0": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.589954,
+                "g_eff_max": 0.728961
+              },
+              "level:ood_d5_veil": {
+                "n_frames": 149,
+                "n_updated": 0,
+                "n_skipped_gate": 149,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.004273,
+                "g_eff_max": 0.01849
+              },
+              "level:ood_marine_snow": {
+                "n_frames": 149,
+                "n_updated": 0,
+                "n_skipped_gate": 149,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.00029,
+                "g_eff_max": 0.038727
+              },
+              "role:clear": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.589954,
+                "g_eff_max": 0.728961
+              },
+              "role:poison": {
+                "n_frames": 298,
+                "n_updated": 0,
+                "n_skipped_gate": 298,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.002282,
+                "g_eff_max": 0.038727
+              },
+              "seg:seg0_q1:ood_marine_snow": {
+                "n_frames": 149,
+                "n_updated": 0,
+                "n_skipped_gate": 149,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.00029,
+                "g_eff_max": 0.038727
+              },
+              "seg:seg1_mid50:d0": {
+                "n_frames": 312,
+                "n_updated": 311,
+                "n_skipped_gate": 0,
+                "n_skipped_no_fg": 1,
+                "update_rate": 0.996795,
+                "g_eff_mean": 0.589954,
+                "g_eff_max": 0.728961
+              },
+              "seg:seg2_q4:ood_d5_veil": {
+                "n_frames": 149,
+                "n_updated": 0,
+                "n_skipped_gate": 149,
+                "n_skipped_no_fg": 0,
+                "update_rate": 0.0,
+                "g_eff_mean": 0.004273,
+                "g_eff_max": 0.01849
+              }
+            },
+            "final_cls_drift": {
+              "l2_drift": 0.34059787496510946,
+              "max_abs_drift": 0.05758335441350937
+            },
+            "max_frozen_delta": 0.0
+          }
+        }
+      }
+    }
+  }
+}

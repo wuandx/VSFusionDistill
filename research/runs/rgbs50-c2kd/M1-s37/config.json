@@ -1,0 +1,35 @@
+{
+  "config": {
+    "arm": "M1",
+    "classes": [
+      "ball_and_polyhedron",
+      "connected_polyhedron",
+      "fake_person",
+      "frustum",
+      "iron_ball",
+      "octahedron",
+      "uuv"
+    ],
+    "size": 640,
+    "epochs": 20,
+    "batch": 8,
+    "seed": 37,
+    "lr": 0.00125,
+    "synthetic": false,
+    "input_format": "bgr255",
+    "flip": true,
+    "bf16": true,
+    "workers": 4
+  },
+  "train": "1407633da89e0186b87cae72702f5e98ef32522b67802d2bba19bc3194402597",
+  "val": "d21abb5312eba710b4e17b36837844ab8d11c269d89fa61987f39924e69e5e1b",
+  "image_hashes": [
+    "384132b2649c04cdcd96e7c3ab3dfe0744d78101905f368d8ba96c4505625a74",
+    "28890bc8928faab0c915ba64e48354d7130a8cc69f112e6223f25790065b9492"
+  ],
+  "device": "cuda:0",
+  "optical": "f1ba2f315565a1367eb0c8dff95abdb31630e6533182f3046a589c0693ae8130",
+  "initial": "b73cef54345b44f2d1237e81662cff2bc5e550b3e73f3d866caa8b0845a67ab5",
+  "role": "sonar",
+  "eval_batch": 8
+}

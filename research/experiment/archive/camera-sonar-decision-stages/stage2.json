@@ -1,0 +1,1178 @@
+{
+  "phase": 2,
+  "stage1_sha256": "06f5c61da0c3c0fd281a2a36461fab93d1d629303a1ac5f9959f2d660c0e1138",
+  "recordings_sha256": "6e43d84a97cac1ba961a060af2b4afe3902542a929b60af28d974801f55cf24c",
+  "pooled": {
+    "d0": {
+      "camera": {
+        "tp": 725,
+        "fn": 0,
+        "fp": 74,
+        "select_camera": 725,
+        "select_sonar": 0,
+        "wrong_class": 67,
+        "duplicate": 5,
+        "background": 2,
+        "vs_camera": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 0
+        },
+        "vs_sonar": {
+          "g": 22,
+          "l": 0,
+          "fp_added": 73,
+          "fp_removed": 129
+        }
+      },
+      "sonar": {
+        "tp": 703,
+        "fn": 22,
+        "fp": 130,
+        "select_camera": 0,
+        "select_sonar": 725,
+        "wrong_class": 99,
+        "duplicate": 3,
+        "background": 28,
+        "vs_camera": {
+          "g": 0,
+          "l": 22,
+          "fp_added": 129,
+          "fp_removed": 73
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 0
+        }
+      },
+      "fewer": {
+        "tp": 725,
+        "fn": 0,
+        "fp": 1,
+        "select_camera": 652,
+        "select_sonar": 73,
+        "wrong_class": 0,
+        "duplicate": 1,
+        "background": 0,
+        "vs_camera": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 73
+        },
+        "vs_sonar": {
+          "g": 22,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 129
+        }
+      },
+      "hard": {
+        "tp": 724,
+        "fn": 1,
+        "fp": 88,
+        "select_camera": 607,
+        "select_sonar": 118,
+        "wrong_class": 80,
+        "duplicate": 5,
+        "background": 3,
+        "vs_camera": {
+          "g": 0,
+          "l": 1,
+          "fp_added": 14,
+          "fp_removed": 0
+        },
+        "vs_sonar": {
+          "g": 21,
+          "l": 0,
+          "fp_added": 73,
+          "fp_removed": 115
+        }
+      },
+      "oracle": {
+        "tp": 725,
+        "fn": 0,
+        "fp": 1,
+        "select_camera": 652,
+        "select_sonar": 73,
+        "wrong_class": 0,
+        "duplicate": 1,
+        "background": 0,
+        "vs_camera": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 73
+        },
+        "vs_sonar": {
+          "g": 22,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 129
+        }
+      },
+      "camera_nms": {
+        "tp": 708,
+        "fn": 17,
+        "fp": 24,
+        "select_camera": 725,
+        "select_sonar": 0,
+        "wrong_class": 17,
+        "duplicate": 5,
+        "background": 2,
+        "vs_camera": {
+          "g": 0,
+          "l": 17,
+          "fp_added": 0,
+          "fp_removed": 50
+        },
+        "vs_sonar": {
+          "g": 22,
+          "l": 17,
+          "fp_added": 23,
+          "fp_removed": 129
+        }
+      },
+      "camera_top1": {
+        "tp": 708,
+        "fn": 17,
+        "fp": 17,
+        "select_camera": 725,
+        "select_sonar": 0,
+        "wrong_class": 17,
+        "duplicate": 0,
+        "background": 0,
+        "vs_camera": {
+          "g": 0,
+          "l": 17,
+          "fp_added": 0,
+          "fp_removed": 57
+        },
+        "vs_sonar": {
+          "g": 22,
+          "l": 17,
+          "fp_added": 17,
+          "fp_removed": 130
+        }
+      },
+      "sonar_nms": {
+        "tp": 682,
+        "fn": 43,
+        "fp": 55,
+        "select_camera": 0,
+        "select_sonar": 725,
+        "wrong_class": 26,
+        "duplicate": 3,
+        "background": 26,
+        "vs_camera": {
+          "g": 0,
+          "l": 43,
+          "fp_added": 54,
+          "fp_removed": 73
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 21,
+          "fp_added": 0,
+          "fp_removed": 75
+        }
+      },
+      "sonar_top1": {
+        "tp": 682,
+        "fn": 43,
+        "fp": 41,
+        "select_camera": 0,
+        "select_sonar": 725,
+        "wrong_class": 23,
+        "duplicate": 0,
+        "background": 18,
+        "vs_camera": {
+          "g": 0,
+          "l": 43,
+          "fp_added": 41,
+          "fp_removed": 74
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 21,
+          "fp_added": 0,
+          "fp_removed": 89
+        }
+      },
+      "lite": {
+        "tp": 703,
+        "fn": 22,
+        "fp": 124,
+        "select_camera": 0,
+        "select_sonar": 725,
+        "wrong_class": 93,
+        "duplicate": 3,
+        "background": 28,
+        "vs_camera": {
+          "g": 0,
+          "l": 22,
+          "fp_added": 123,
+          "fp_removed": 73
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 2,
+          "fp_removed": 8
+        }
+      }
+    },
+    "d3": {
+      "camera": {
+        "tp": 725,
+        "fn": 0,
+        "fp": 72,
+        "select_camera": 725,
+        "select_sonar": 0,
+        "wrong_class": 64,
+        "duplicate": 6,
+        "background": 2,
+        "vs_camera": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 0
+        },
+        "vs_sonar": {
+          "g": 22,
+          "l": 0,
+          "fp_added": 71,
+          "fp_removed": 129
+        }
+      },
+      "sonar": {
+        "tp": 703,
+        "fn": 22,
+        "fp": 130,
+        "select_camera": 0,
+        "select_sonar": 725,
+        "wrong_class": 99,
+        "duplicate": 3,
+        "background": 28,
+        "vs_camera": {
+          "g": 0,
+          "l": 22,
+          "fp_added": 129,
+          "fp_removed": 71
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 0
+        }
+      },
+      "fewer": {
+        "tp": 725,
+        "fn": 0,
+        "fp": 1,
+        "select_camera": 655,
+        "select_sonar": 70,
+        "wrong_class": 0,
+        "duplicate": 1,
+        "background": 0,
+        "vs_camera": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 71
+        },
+        "vs_sonar": {
+          "g": 22,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 129
+        }
+      },
+      "hard": {
+        "tp": 703,
+        "fn": 22,
+        "fp": 130,
+        "select_camera": 0,
+        "select_sonar": 725,
+        "wrong_class": 99,
+        "duplicate": 3,
+        "background": 28,
+        "vs_camera": {
+          "g": 0,
+          "l": 22,
+          "fp_added": 129,
+          "fp_removed": 71
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 0
+        }
+      },
+      "oracle": {
+        "tp": 725,
+        "fn": 0,
+        "fp": 1,
+        "select_camera": 655,
+        "select_sonar": 70,
+        "wrong_class": 0,
+        "duplicate": 1,
+        "background": 0,
+        "vs_camera": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 71
+        },
+        "vs_sonar": {
+          "g": 22,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 129
+        }
+      },
+      "camera_nms": {
+        "tp": 721,
+        "fn": 4,
+        "fp": 12,
+        "select_camera": 725,
+        "select_sonar": 0,
+        "wrong_class": 4,
+        "duplicate": 6,
+        "background": 2,
+        "vs_camera": {
+          "g": 0,
+          "l": 4,
+          "fp_added": 0,
+          "fp_removed": 60
+        },
+        "vs_sonar": {
+          "g": 22,
+          "l": 4,
+          "fp_added": 11,
+          "fp_removed": 129
+        }
+      },
+      "camera_top1": {
+        "tp": 721,
+        "fn": 4,
+        "fp": 4,
+        "select_camera": 725,
+        "select_sonar": 0,
+        "wrong_class": 4,
+        "duplicate": 0,
+        "background": 0,
+        "vs_camera": {
+          "g": 0,
+          "l": 4,
+          "fp_added": 0,
+          "fp_removed": 68
+        },
+        "vs_sonar": {
+          "g": 22,
+          "l": 4,
+          "fp_added": 4,
+          "fp_removed": 130
+        }
+      },
+      "sonar_nms": {
+        "tp": 682,
+        "fn": 43,
+        "fp": 55,
+        "select_camera": 0,
+        "select_sonar": 725,
+        "wrong_class": 26,
+        "duplicate": 3,
+        "background": 26,
+        "vs_camera": {
+          "g": 0,
+          "l": 43,
+          "fp_added": 54,
+          "fp_removed": 71
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 21,
+          "fp_added": 0,
+          "fp_removed": 75
+        }
+      },
+      "sonar_top1": {
+        "tp": 682,
+        "fn": 43,
+        "fp": 41,
+        "select_camera": 0,
+        "select_sonar": 725,
+        "wrong_class": 23,
+        "duplicate": 0,
+        "background": 18,
+        "vs_camera": {
+          "g": 0,
+          "l": 43,
+          "fp_added": 41,
+          "fp_removed": 72
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 21,
+          "fp_added": 0,
+          "fp_removed": 89
+        }
+      },
+      "lite": {
+        "tp": 703,
+        "fn": 22,
+        "fp": 128,
+        "select_camera": 0,
+        "select_sonar": 725,
+        "wrong_class": 96,
+        "duplicate": 3,
+        "background": 29,
+        "vs_camera": {
+          "g": 0,
+          "l": 22,
+          "fp_added": 127,
+          "fp_removed": 71
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 1,
+          "fp_removed": 3
+        }
+      }
+    },
+    "d4": {
+      "camera": {
+        "tp": 725,
+        "fn": 0,
+        "fp": 57,
+        "select_camera": 725,
+        "select_sonar": 0,
+        "wrong_class": 52,
+        "duplicate": 5,
+        "background": 0,
+        "vs_camera": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 0
+        },
+        "vs_sonar": {
+          "g": 22,
+          "l": 0,
+          "fp_added": 56,
+          "fp_removed": 129
+        }
+      },
+      "sonar": {
+        "tp": 703,
+        "fn": 22,
+        "fp": 130,
+        "select_camera": 0,
+        "select_sonar": 725,
+        "wrong_class": 99,
+        "duplicate": 3,
+        "background": 28,
+        "vs_camera": {
+          "g": 0,
+          "l": 22,
+          "fp_added": 129,
+          "fp_removed": 56
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 0
+        }
+      },
+      "fewer": {
+        "tp": 725,
+        "fn": 0,
+        "fp": 1,
+        "select_camera": 669,
+        "select_sonar": 56,
+        "wrong_class": 0,
+        "duplicate": 1,
+        "background": 0,
+        "vs_camera": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 56
+        },
+        "vs_sonar": {
+          "g": 22,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 129
+        }
+      },
+      "hard": {
+        "tp": 703,
+        "fn": 22,
+        "fp": 130,
+        "select_camera": 0,
+        "select_sonar": 725,
+        "wrong_class": 99,
+        "duplicate": 3,
+        "background": 28,
+        "vs_camera": {
+          "g": 0,
+          "l": 22,
+          "fp_added": 129,
+          "fp_removed": 56
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 0
+        }
+      },
+      "oracle": {
+        "tp": 725,
+        "fn": 0,
+        "fp": 1,
+        "select_camera": 669,
+        "select_sonar": 56,
+        "wrong_class": 0,
+        "duplicate": 1,
+        "background": 0,
+        "vs_camera": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 56
+        },
+        "vs_sonar": {
+          "g": 22,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 129
+        }
+      },
+      "camera_nms": {
+        "tp": 720,
+        "fn": 5,
+        "fp": 10,
+        "select_camera": 725,
+        "select_sonar": 0,
+        "wrong_class": 5,
+        "duplicate": 5,
+        "background": 0,
+        "vs_camera": {
+          "g": 0,
+          "l": 5,
+          "fp_added": 0,
+          "fp_removed": 47
+        },
+        "vs_sonar": {
+          "g": 22,
+          "l": 5,
+          "fp_added": 9,
+          "fp_removed": 129
+        }
+      },
+      "camera_top1": {
+        "tp": 720,
+        "fn": 5,
+        "fp": 5,
+        "select_camera": 725,
+        "select_sonar": 0,
+        "wrong_class": 5,
+        "duplicate": 0,
+        "background": 0,
+        "vs_camera": {
+          "g": 0,
+          "l": 5,
+          "fp_added": 0,
+          "fp_removed": 52
+        },
+        "vs_sonar": {
+          "g": 22,
+          "l": 5,
+          "fp_added": 5,
+          "fp_removed": 130
+        }
+      },
+      "sonar_nms": {
+        "tp": 682,
+        "fn": 43,
+        "fp": 55,
+        "select_camera": 0,
+        "select_sonar": 725,
+        "wrong_class": 26,
+        "duplicate": 3,
+        "background": 26,
+        "vs_camera": {
+          "g": 0,
+          "l": 43,
+          "fp_added": 54,
+          "fp_removed": 56
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 21,
+          "fp_added": 0,
+          "fp_removed": 75
+        }
+      },
+      "sonar_top1": {
+        "tp": 682,
+        "fn": 43,
+        "fp": 41,
+        "select_camera": 0,
+        "select_sonar": 725,
+        "wrong_class": 23,
+        "duplicate": 0,
+        "background": 18,
+        "vs_camera": {
+          "g": 0,
+          "l": 43,
+          "fp_added": 41,
+          "fp_removed": 57
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 21,
+          "fp_added": 0,
+          "fp_removed": 89
+        }
+      },
+      "lite": {
+        "tp": 703,
+        "fn": 22,
+        "fp": 131,
+        "select_camera": 0,
+        "select_sonar": 725,
+        "wrong_class": 99,
+        "duplicate": 3,
+        "background": 29,
+        "vs_camera": {
+          "g": 0,
+          "l": 22,
+          "fp_added": 130,
+          "fp_removed": 56
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 1,
+          "fp_removed": 0
+        }
+      }
+    },
+    "ood_d5_veil": {
+      "camera": {
+        "tp": 179,
+        "fn": 546,
+        "fp": 486,
+        "select_camera": 725,
+        "select_sonar": 0,
+        "wrong_class": 437,
+        "duplicate": 0,
+        "background": 49,
+        "vs_camera": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 0
+        },
+        "vs_sonar": {
+          "g": 7,
+          "l": 531,
+          "fp_added": 485,
+          "fp_removed": 129
+        }
+      },
+      "sonar": {
+        "tp": 703,
+        "fn": 22,
+        "fp": 130,
+        "select_camera": 0,
+        "select_sonar": 725,
+        "wrong_class": 99,
+        "duplicate": 3,
+        "background": 28,
+        "vs_camera": {
+          "g": 531,
+          "l": 7,
+          "fp_added": 129,
+          "fp_removed": 485
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 0
+        }
+      },
+      "fewer": {
+        "tp": 260,
+        "fn": 465,
+        "fp": 509,
+        "select_camera": 619,
+        "select_sonar": 106,
+        "wrong_class": 453,
+        "duplicate": 2,
+        "background": 54,
+        "vs_camera": {
+          "g": 81,
+          "l": 0,
+          "fp_added": 47,
+          "fp_removed": 24
+        },
+        "vs_sonar": {
+          "g": 7,
+          "l": 450,
+          "fp_added": 461,
+          "fp_removed": 82
+        }
+      },
+      "hard": {
+        "tp": 703,
+        "fn": 22,
+        "fp": 130,
+        "select_camera": 0,
+        "select_sonar": 725,
+        "wrong_class": 99,
+        "duplicate": 3,
+        "background": 28,
+        "vs_camera": {
+          "g": 531,
+          "l": 7,
+          "fp_added": 129,
+          "fp_removed": 485
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 0
+        }
+      },
+      "oracle": {
+        "tp": 710,
+        "fn": 15,
+        "fp": 108,
+        "select_camera": 171,
+        "select_sonar": 554,
+        "wrong_class": 95,
+        "duplicate": 3,
+        "background": 10,
+        "vs_camera": {
+          "g": 531,
+          "l": 0,
+          "fp_added": 96,
+          "fp_removed": 474
+        },
+        "vs_sonar": {
+          "g": 7,
+          "l": 0,
+          "fp_added": 11,
+          "fp_removed": 33
+        }
+      },
+      "camera_nms": {
+        "tp": 170,
+        "fn": 555,
+        "fp": 471,
+        "select_camera": 725,
+        "select_sonar": 0,
+        "wrong_class": 423,
+        "duplicate": 0,
+        "background": 48,
+        "vs_camera": {
+          "g": 0,
+          "l": 9,
+          "fp_added": 0,
+          "fp_removed": 15
+        },
+        "vs_sonar": {
+          "g": 7,
+          "l": 540,
+          "fp_added": 470,
+          "fp_removed": 129
+        }
+      },
+      "camera_top1": {
+        "tp": 170,
+        "fn": 555,
+        "fp": 471,
+        "select_camera": 725,
+        "select_sonar": 0,
+        "wrong_class": 423,
+        "duplicate": 0,
+        "background": 48,
+        "vs_camera": {
+          "g": 0,
+          "l": 9,
+          "fp_added": 0,
+          "fp_removed": 15
+        },
+        "vs_sonar": {
+          "g": 7,
+          "l": 540,
+          "fp_added": 470,
+          "fp_removed": 129
+        }
+      },
+      "sonar_nms": {
+        "tp": 682,
+        "fn": 43,
+        "fp": 55,
+        "select_camera": 0,
+        "select_sonar": 725,
+        "wrong_class": 26,
+        "duplicate": 3,
+        "background": 26,
+        "vs_camera": {
+          "g": 514,
+          "l": 11,
+          "fp_added": 55,
+          "fp_removed": 486
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 21,
+          "fp_added": 0,
+          "fp_removed": 75
+        }
+      },
+      "sonar_top1": {
+        "tp": 682,
+        "fn": 43,
+        "fp": 41,
+        "select_camera": 0,
+        "select_sonar": 725,
+        "wrong_class": 23,
+        "duplicate": 0,
+        "background": 18,
+        "vs_camera": {
+          "g": 514,
+          "l": 11,
+          "fp_added": 41,
+          "fp_removed": 486
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 21,
+          "fp_added": 0,
+          "fp_removed": 89
+        }
+      },
+      "lite": {
+        "tp": 703,
+        "fn": 22,
+        "fp": 130,
+        "select_camera": 0,
+        "select_sonar": 725,
+        "wrong_class": 99,
+        "duplicate": 3,
+        "background": 28,
+        "vs_camera": {
+          "g": 531,
+          "l": 7,
+          "fp_added": 129,
+          "fp_removed": 485
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 0
+        }
+      }
+    },
+    "dinf": {
+      "camera": {
+        "tp": 0,
+        "fn": 725,
+        "fp": 0,
+        "select_camera": 725,
+        "select_sonar": 0,
+        "wrong_class": 0,
+        "duplicate": 0,
+        "background": 0,
+        "vs_camera": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 0
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 703,
+          "fp_added": 0,
+          "fp_removed": 130
+        }
+      },
+      "sonar": {
+        "tp": 703,
+        "fn": 22,
+        "fp": 130,
+        "select_camera": 0,
+        "select_sonar": 725,
+        "wrong_class": 99,
+        "duplicate": 3,
+        "background": 28,
+        "vs_camera": {
+          "g": 703,
+          "l": 0,
+          "fp_added": 130,
+          "fp_removed": 0
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 0
+        }
+      },
+      "fewer": {
+        "tp": 703,
+        "fn": 22,
+        "fp": 130,
+        "select_camera": 2,
+        "select_sonar": 723,
+        "wrong_class": 99,
+        "duplicate": 3,
+        "background": 28,
+        "vs_camera": {
+          "g": 703,
+          "l": 0,
+          "fp_added": 130,
+          "fp_removed": 0
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 0
+        }
+      },
+      "hard": {
+        "tp": 703,
+        "fn": 22,
+        "fp": 130,
+        "select_camera": 0,
+        "select_sonar": 725,
+        "wrong_class": 99,
+        "duplicate": 3,
+        "background": 28,
+        "vs_camera": {
+          "g": 703,
+          "l": 0,
+          "fp_added": 130,
+          "fp_removed": 0
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 0
+        }
+      },
+      "oracle": {
+        "tp": 703,
+        "fn": 22,
+        "fp": 108,
+        "select_camera": 22,
+        "select_sonar": 703,
+        "wrong_class": 97,
+        "duplicate": 3,
+        "background": 8,
+        "vs_camera": {
+          "g": 703,
+          "l": 0,
+          "fp_added": 108,
+          "fp_removed": 0
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 22
+        }
+      },
+      "camera_nms": {
+        "tp": 0,
+        "fn": 725,
+        "fp": 0,
+        "select_camera": 725,
+        "select_sonar": 0,
+        "wrong_class": 0,
+        "duplicate": 0,
+        "background": 0,
+        "vs_camera": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 0
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 703,
+          "fp_added": 0,
+          "fp_removed": 130
+        }
+      },
+      "camera_top1": {
+        "tp": 0,
+        "fn": 725,
+        "fp": 0,
+        "select_camera": 725,
+        "select_sonar": 0,
+        "wrong_class": 0,
+        "duplicate": 0,
+        "background": 0,
+        "vs_camera": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 0
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 703,
+          "fp_added": 0,
+          "fp_removed": 130
+        }
+      },
+      "sonar_nms": {
+        "tp": 682,
+        "fn": 43,
+        "fp": 55,
+        "select_camera": 0,
+        "select_sonar": 725,
+        "wrong_class": 26,
+        "duplicate": 3,
+        "background": 26,
+        "vs_camera": {
+          "g": 682,
+          "l": 0,
+          "fp_added": 55,
+          "fp_removed": 0
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 21,
+          "fp_added": 0,
+          "fp_removed": 75
+        }
+      },
+      "sonar_top1": {
+        "tp": 682,
+        "fn": 43,
+        "fp": 41,
+        "select_camera": 0,
+        "select_sonar": 725,
+        "wrong_class": 23,
+        "duplicate": 0,
+        "background": 18,
+        "vs_camera": {
+          "g": 682,
+          "l": 0,
+          "fp_added": 41,
+          "fp_removed": 0
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 21,
+          "fp_added": 0,
+          "fp_removed": 89
+        }
+      },
+      "lite": {
+        "tp": 703,
+        "fn": 22,
+        "fp": 130,
+        "select_camera": 0,
+        "select_sonar": 725,
+        "wrong_class": 99,
+        "duplicate": 3,
+        "background": 28,
+        "vs_camera": {
+          "g": 703,
+          "l": 0,
+          "fp_added": 130,
+          "fp_removed": 0
+        },
+        "vs_sonar": {
+          "g": 0,
+          "l": 0,
+          "fp_added": 0,
+          "fp_removed": 0
+        }
+      }
+    }
+  },
+  "oracle_bounds": {
+    "d0": {
+      "camera": {
+        "max_new_hits": 0,
+        "max_fp_reduction_preserving_all_reference_hits": 73
+      },
+      "sonar": {
+        "max_new_hits": 22,
+        "max_fp_reduction_preserving_all_reference_hits": 129
+      }
+    },
+    "d3": {
+      "camera": {
+        "max_new_hits": 0,
+        "max_fp_reduction_preserving_all_reference_hits": 71
+      },
+      "sonar": {
+        "max_new_hits": 22,
+        "max_fp_reduction_preserving_all_reference_hits": 129
+      }
+    },
+    "d4": {
+      "camera": {
+        "max_new_hits": 0,
+        "max_fp_reduction_preserving_all_reference_hits": 56
+      },
+      "sonar": {
+        "max_new_hits": 22,
+        "max_fp_reduction_preserving_all_reference_hits": 129
+      }
+    },
+    "ood_d5_veil": {
+      "camera": {
+        "max_new_hits": 531,
+        "max_fp_reduction_preserving_all_reference_hits": 425
+      },
+      "sonar": {
+        "max_new_hits": 7,
+        "max_fp_reduction_preserving_all_reference_hits": 22
+      }
+    },
+    "dinf": {
+      "camera": {
+        "max_new_hits": 703,
+        "max_fp_reduction_preserving_all_reference_hits": 0
+      },
+      "sonar": {
+        "max_new_hits": 0,
+        "max_fp_reduction_preserving_all_reference_hits": 22
+      }
+    }
+  },
+  "metric": "score>=.5, native IoU>=.5, at most one correct-class match per frame",
+  "lite_levels_available": [
+    "d0",
+    "d3",
+    "d4",
+    "ood_d5_veil",
+    "dinf"
+  ],
+  "source": "frozen Val725 selection only"
+}

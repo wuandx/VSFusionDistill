@@ -1,0 +1,55 @@
+{
+  "role": "sonar",
+  "config": {
+    "arm": "M3",
+    "classes": [
+      "100lbs_aircraft_bomb",
+      "mortar_shell",
+      "incindiary_grenade"
+    ],
+    "size": 640,
+    "epochs": 50,
+    "batch": 8,
+    "seed": 23,
+    "lr": 0.00125,
+    "synthetic": false,
+    "input_format": "bgr255",
+    "flip": true,
+    "bf16": true,
+    "workers": 4
+  },
+  "synthetic": false,
+  "updates": 9050,
+  "initial": "2fb180029165aac4712faebc15d4297851f9aeb2a27b52010e554f4bda678fbb",
+  "teacher_start": "538a61eb18822a6b1ce6ed388efc5b174eb47cac8ba71e6a90ecc6665b82efc9",
+  "teacher_end": "9fa2ad2842a66e40533ce3ba9d118f6ae3752c6aa23a8ae1cde3530b0db7c8c2",
+  "state_sha256": "262dc706865f5a0f743f133af984da2c3ad60931923aae8d6a846a93edae3aed",
+  "export_sha256": "52e90ba34a36e74a2e22a24ef0400c573722333c1457674efadec8217c1746cd",
+  "reloaded": true,
+  "evaluation": "evaluation",
+  "primary": {
+    "mAP": 0.3187794488142238,
+    "AP50": 0.525850147095288,
+    "AP75": 0.3531210785689842,
+    "APsmall": null,
+    "APmedium": 0.17353233173434765,
+    "APlarge": 0.5139556095633111,
+    "AR1": 0.41029224925597213,
+    "AR10": 0.4159394380183441,
+    "AR100": 0.4159394380183441,
+    "ARsmall": null,
+    "ARmedium": 0.28112661498708014,
+    "ARlarge": 0.5745689401757512,
+    "per_class_mAP": {
+      "100lbs_aircraft_bomb": 0.49663174845724867,
+      "mortar_shell": 0.24712084436731657,
+      "incindiary_grenade": 0.2125857536181061
+    },
+    "frames": 1531,
+    "targets": 1531,
+    "predictions": 2984,
+    "score_thr": 0.01,
+    "nms_iou": 0.65,
+    "max_dets": 100
+  }
+}

@@ -16,5 +16,5 @@
 ### 验收证据
 
 - Core86 为 50 轮，Core210 为 20 轮再加 10 个批次。逐图核对实际 loader 的框、类标及成员。两组首批前权重指纹都为 `90819197…ecd2`，从配置中扣除训练清单和轮次派生字段后内容逐项相同。已核对末步 raw 与现场模型逐 tensor 相等。冻结验证框 SHA-256 为 `9c9e0dad…1b7`，两组各走完 725 张，验证样本顺序一致。[Core86 配置与指纹](evidence/core86/complete.json) · [Core210 配置与指纹](evidence/core210/complete.json)
-- 原 5060 Ti 工位 SSH 认证失败后改在当前 5060 上成对运行。训练沿用 PyTorch 2.7.1+cu128、MMEngine 0.10.7、MMDetection 3.3.0。当前主机使用 MMCV 2.1.0 lite 与原 CPU NMS 运算规则的等价实现，训练两组共用该环境。CPU NMS 对照 torchvision 通过 320 个随机用例和空输入检查。Core86 第一次尝试在模型包装时因兼容模块的导入元信息不足退出，修复后在独立尝试中完成全 550 步。[NMS 实现](cpu_nms.py) · [失败记录](evidence/core86-attempt-01.log) · [Core86 日志](evidence/core86/train.log) · [Core210 日志](evidence/core210/train.log)
+- 原 5060 Ti 工位 SSH 认证失败后改在当前 5060 上成对运行。训练沿用 PyTorch 2.7.1+cu128、MMEngine 0.10.7、MMDetection 3.3.0。当前主机使用 MMCV 2.1.0 lite 与原 CPU NMS 运算规则的等价实现，训练两组共用该环境。CPU NMS 对照 torchvision 通过 320 个随机用例和空输入检查。Core86 第一次尝试在模型包装时因兼容模块的导入元信息不足退出，修复后在独立尝试中完成全 550 步。[NMS 实现](cpu_nms.py) · [失败记录](../../../../ARTIFACTS.md#workflow-local-artifacts) · [Core86 日志](../../../../ARTIFACTS.md#workflow-local-artifacts) · [Core210 日志](../../../../ARTIFACTS.md#workflow-local-artifacts)
 - 已发布两份末步 actual raw 权重、Val725 后处理预测和训练访问清单。到此完成 210 张对照，420 张留待决定。[Core86 权重](../../../../ARTIFACTS.md#workflow-local-artifacts) · [Core210 权重](../../../../ARTIFACTS.md#workflow-local-artifacts) · [复算入口](score.py)

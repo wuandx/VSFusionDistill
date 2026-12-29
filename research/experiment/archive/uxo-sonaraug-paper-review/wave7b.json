@@ -1,0 +1,703 @@
+{
+  "split": "Train2655/Val885",
+  "epoch": 50,
+  "units": "percent and pp",
+  "sha256sum": [
+    "a080b92a651f77941ab5351a7667c1cbb341ce231ebce9a1a403dcdbb1614494  /root/wzl/uxo-sonar-regime-fusion-lite/runs/uxo-sonar-regime-fusion-lite/wave7-sonaraug-audit/b0-622/seed0/raw_epoch_50.pth",
+    "5457376cff0e8dd30a7e235f3c1d49c64eb8bbc91ddac8b2f8c15755781ceac7  /root/wzl/uxo-sonar-regime-fusion-lite/runs/uxo-sonar-regime-fusion-lite/wave7-sonaraug-audit/b0-622/seed1/raw_epoch_50.pth",
+    "cfc983dd9a49d4c25bbd6ef3d1e5afb0d943878006e07bfd39ca710861c51ddf  /root/wzl/uxo-sonar-regime-fusion-lite/runs/uxo-sonar-regime-fusion-lite/wave7-sonaraug-audit/b0-622/seed2/raw_epoch_50.pth",
+    "171eaecb536963c5519c9de393dd1e64aec0a755c4a83bf0b53ae7e463bda4d4  /root/wzl/uxo-sonar-regime-fusion-lite/runs/uxo-sonar-regime-fusion-lite/wave7-sonaraug-audit/b0-622-sonaraug/seed0/raw_epoch_50.pth",
+    "74cc70774c1ce473c0ed1c974fa0a3dc135e0e00fad24579659845262826c54b  /root/wzl/uxo-sonar-regime-fusion-lite/runs/uxo-sonar-regime-fusion-lite/wave7-sonaraug-audit/b0-622-sonaraug/seed1/raw_epoch_50.pth",
+    "353dface1991b5e66d731beab3993b48e050ca9e382e97c6384268d13d96bcba  /root/wzl/uxo-sonar-regime-fusion-lite/runs/uxo-sonar-regime-fusion-lite/wave7-sonaraug-audit/b0-622-sonaraug/seed2/raw_epoch_50.pth"
+  ],
+  "statistics": {
+    "mAP": {
+      "baseline": 61.114677191427454,
+      "augmented": 60.51738672953265,
+      "paired_delta_pp": [
+        1.6799735654178676,
+        -1.37155875381184,
+        -2.10028619729043
+      ],
+      "mean_pp": -0.5972904618948007,
+      "ci95_pp": [
+        -5.579339662745718,
+        4.3847587389561165
+      ]
+    },
+    "AP50": {
+      "baseline": 93.09146425666131,
+      "augmented": 94.77836880017938,
+      "paired_delta_pp": [
+        6.02367249209685,
+        -0.2970777611426172,
+        -0.6658811004000285
+      ],
+      "mean_pp": 1.686904543518068,
+      "ci95_pp": [
+        -7.654137408443406,
+        11.027946495479542
+      ]
+    },
+    "AP75": {
+      "baseline": 72.2903584886976,
+      "augmented": 67.77636510712856,
+      "paired_delta_pp": [
+        -0.024962785436017043,
+        -5.984790729416758,
+        -7.532226629854392
+      ],
+      "mean_pp": -4.513993381569056,
+      "ci95_pp": [
+        -14.360767535061612,
+        5.3327807719235
+      ]
+    },
+    "AR100": {
+      "baseline": 68.50105923110465,
+      "augmented": 66.1894461440211,
+      "paired_delta_pp": [
+        -1.9631655387658071,
+        -2.626721465138047,
+        -2.3449522573467902
+      ],
+      "mean_pp": -2.3116130870835483,
+      "ci95_pp": [
+        -3.1389101728904247,
+        -1.4843160012766718
+      ]
+    }
+  },
+  "statuses": [
+    {
+      "arm": "b0-622",
+      "split": "6-2-2_Train2655_Val885",
+      "aug_mode": "none",
+      "modality": "sonar",
+      "deterministic": true,
+      "epochs": 50,
+      "updates": 16600,
+      "batch_size": 8,
+      "seed": 0,
+      "use_flip": true,
+      "coco_init_ckpt": "/root/wzl/uxo-sonar-regime-fusion-lite/runs/recording-repartition-5890/assets/yolox_s_coco.pth",
+      "coco_init_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+      "init_info": {
+        "backbone_tensors": 210,
+        "neck_tensors": 162
+      },
+      "raw_ckpt": "/root/wzl/uxo-sonar-regime-fusion-lite/runs/uxo-sonar-regime-fusion-lite/wave7-sonaraug-audit/b0-622/seed0/raw_epoch_50.pth",
+      "raw_sha256": "a080b92a651f77941ab5351a7667c1cbb341ce231ebce9a1a403dcdbb1614494",
+      "elapsed_seconds": 4186.14127779007,
+      "gpu": "NVIDIA GeForce RTX 5090 D v2",
+      "val_history": {
+        "10": {
+          "d0": {
+            "mAP": 0.4882970210966306,
+            "AP50": 0.8623232089534766,
+            "AP75": 0.5021592556327706,
+            "APsmall": -1.0,
+            "APmedium": 0.38578657886693396,
+            "APlarge": 0.51935444099115,
+            "AR1": 0.5617348042396713,
+            "AR10": 0.565901342150531,
+            "AR100": 0.565901342150531,
+            "ARsmall": -1.0,
+            "ARmedium": 0.4825594208795307,
+            "ARlarge": 0.5818509075456809
+          }
+        },
+        "20": {
+          "d0": {
+            "mAP": 0.5676706355762874,
+            "AP50": 0.883541519340374,
+            "AP75": 0.6812973164614977,
+            "APsmall": -1.0,
+            "APmedium": 0.5383725011743001,
+            "APlarge": 0.5803332105212448,
+            "AR1": 0.6402248591411474,
+            "AR10": 0.6451165497563941,
+            "AR100": 0.6451165497563941,
+            "ARsmall": -1.0,
+            "ARmedium": 0.6141136725817837,
+            "ARlarge": 0.651499901583675
+          }
+        },
+        "30": {
+          "d0": {
+            "mAP": 0.5417950882099736,
+            "AP50": 0.8197669247064374,
+            "AP75": 0.6246262095784473,
+            "APsmall": -1.0,
+            "APmedium": 0.47476485234842425,
+            "APlarge": 0.5668340783754904,
+            "AR1": 0.6426073565917824,
+            "AR10": 0.6448461625619316,
+            "AR100": 0.6448461625619316,
+            "ARsmall": -1.0,
+            "ARmedium": 0.54651535187086,
+            "ARlarge": 0.666419549713121
+          }
+        },
+        "40": {
+          "d0": {
+            "mAP": 0.5617220050361217,
+            "AP50": 0.8506661005363418,
+            "AP75": 0.6602254389294752,
+            "APsmall": -1.0,
+            "APmedium": 0.48639975721386186,
+            "APlarge": 0.5968657911305904,
+            "AR1": 0.6633478569883501,
+            "AR10": 0.6640941256450665,
+            "AR100": 0.6640941256450665,
+            "ARsmall": -1.0,
+            "ARmedium": 0.5522295737355244,
+            "ARlarge": 0.6951642356914622
+          }
+        },
+        "50": {
+          "d0": {
+            "mAP": 0.5638789552786766,
+            "AP50": 0.8562513384627661,
+            "AP75": 0.6725372714324668,
+            "APsmall": -1.0,
+            "APmedium": 0.499282300400697,
+            "APlarge": 0.5969796570545799,
+            "AR1": 0.6646745568225129,
+            "AR10": 0.6654208254792292,
+            "AR100": 0.6654208254792292,
+            "ARsmall": -1.0,
+            "ARmedium": 0.5647189009410555,
+            "ARlarge": 0.6931324812503105
+          }
+        }
+      },
+      "test_content_read": false
+    },
+    {
+      "arm": "b0-622",
+      "split": "6-2-2_Train2655_Val885",
+      "aug_mode": "none",
+      "modality": "sonar",
+      "deterministic": true,
+      "epochs": 50,
+      "updates": 16600,
+      "batch_size": 8,
+      "seed": 1,
+      "use_flip": true,
+      "coco_init_ckpt": "/root/wzl/uxo-sonar-regime-fusion-lite/runs/recording-repartition-5890/assets/yolox_s_coco.pth",
+      "coco_init_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+      "init_info": {
+        "backbone_tensors": 210,
+        "neck_tensors": 162
+      },
+      "raw_ckpt": "/root/wzl/uxo-sonar-regime-fusion-lite/runs/uxo-sonar-regime-fusion-lite/wave7-sonaraug-audit/b0-622/seed1/raw_epoch_50.pth",
+      "raw_sha256": "5457376cff0e8dd30a7e235f3c1d49c64eb8bbc91ddac8b2f8c15755781ceac7",
+      "elapsed_seconds": 3904.8482327461243,
+      "gpu": "NVIDIA GeForce RTX 5090 D v2",
+      "val_history": {
+        "10": {
+          "d0": {
+            "mAP": 0.6176482693430171,
+            "AP50": 0.9497198572612958,
+            "AP75": 0.7513526657758611,
+            "APsmall": -1.0,
+            "APmedium": 0.3740316392450382,
+            "APlarge": 0.6886799308850816,
+            "AR1": 0.6839240649753303,
+            "AR10": 0.6864116271643852,
+            "AR100": 0.6864116271643852,
+            "ARsmall": -1.0,
+            "ARmedium": 0.544036951757428,
+            "ARlarge": 0.7449643309805392
+          }
+        },
+        "20": {
+          "d0": {
+            "mAP": 0.624671211789177,
+            "AP50": 0.928863241003007,
+            "AP75": 0.7559617464728129,
+            "APsmall": -1.0,
+            "APmedium": 0.3273055410134349,
+            "APlarge": 0.7039024265541511,
+            "AR1": 0.6848433814365028,
+            "AR10": 0.6854650144721527,
+            "AR100": 0.6854650144721527,
+            "ARsmall": -1.0,
+            "ARmedium": 0.47179068685019254,
+            "ARlarge": 0.7553067186157699
+          }
+        },
+        "30": {
+          "d0": {
+            "mAP": 0.6353565293917054,
+            "AP50": 0.9525535289832556,
+            "AP75": 0.7583353471866376,
+            "APsmall": -1.0,
+            "APmedium": 0.3831882996356846,
+            "APlarge": 0.7071826332939156,
+            "AR1": 0.6951144896634838,
+            "AR10": 0.6966482288351205,
+            "AR100": 0.6966482288351205,
+            "ARsmall": -1.0,
+            "ARmedium": 0.5135455100285738,
+            "ARlarge": 0.7590125163490671
+          }
+        },
+        "40": {
+          "d0": {
+            "mAP": 0.6415125826695879,
+            "AP50": 0.973122488953498,
+            "AP75": 0.7459721461042321,
+            "APsmall": -1.0,
+            "APmedium": 0.44244438354728927,
+            "APlarge": 0.7008724898268589,
+            "AR1": 0.6961419610024414,
+            "AR10": 0.6985466044518609,
+            "AR100": 0.6985466044518609,
+            "ARsmall": -1.0,
+            "ARmedium": 0.5617364521011149,
+            "ARlarge": 0.7524748762437707
+          }
+        },
+        "50": {
+          "d0": {
+            "mAP": 0.6322031607166969,
+            "AP50": 0.969209796156568,
+            "AP75": 0.7492728371887772,
+            "APsmall": -1.0,
+            "APmedium": 0.4355349250083716,
+            "APlarge": 0.6898797525792574,
+            "AR1": 0.6921041788984683,
+            "AR10": 0.6935137974722659,
+            "AR100": 0.6935137974722659,
+            "ARsmall": -1.0,
+            "ARmedium": 0.5669413851668962,
+            "ARlarge": 0.7455977550040562
+          }
+        }
+      },
+      "test_content_read": false
+    },
+    {
+      "arm": "b0-622",
+      "split": "6-2-2_Train2655_Val885",
+      "aug_mode": "none",
+      "modality": "sonar",
+      "deterministic": true,
+      "epochs": 50,
+      "updates": 16600,
+      "batch_size": 8,
+      "seed": 2,
+      "use_flip": true,
+      "coco_init_ckpt": "/root/wzl/uxo-sonar-regime-fusion-lite/runs/recording-repartition-5890/assets/yolox_s_coco.pth",
+      "coco_init_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+      "init_info": {
+        "backbone_tensors": 210,
+        "neck_tensors": 162
+      },
+      "raw_ckpt": "/root/wzl/uxo-sonar-regime-fusion-lite/runs/uxo-sonar-regime-fusion-lite/wave7-sonaraug-audit/b0-622/seed2/raw_epoch_50.pth",
+      "raw_sha256": "cfc983dd9a49d4c25bbd6ef3d1e5afb0d943878006e07bfd39ca710861c51ddf",
+      "elapsed_seconds": 4231.882485151291,
+      "gpu": "NVIDIA GeForce RTX 5090 D v2",
+      "val_history": {
+        "10": {
+          "d0": {
+            "mAP": 0.5832252019136754,
+            "AP50": 0.9715288868984022,
+            "AP75": 0.6572638050242643,
+            "APsmall": -1.0,
+            "APmedium": 0.45906933284682927,
+            "APlarge": 0.6287847211283685,
+            "AR1": 0.6401785070506681,
+            "AR10": 0.6426660692397228,
+            "AR100": 0.6426660692397228,
+            "ARsmall": -1.0,
+            "ARmedium": 0.5529695027787794,
+            "ARlarge": 0.6827552707920582
+          }
+        },
+        "20": {
+          "d0": {
+            "mAP": 0.6335802786557091,
+            "AP50": 0.9642301744565179,
+            "AP75": 0.7613768495185965,
+            "APsmall": -1.0,
+            "APmedium": 0.45068623697252835,
+            "APlarge": 0.7019433228874432,
+            "AR1": 0.6921510460121751,
+            "AR10": 0.6943898519823244,
+            "AR100": 0.6943898519823244,
+            "ARsmall": -1.0,
+            "ARmedium": 0.5619274835631259,
+            "ARlarge": 0.7508887270078312
+          }
+        },
+        "30": {
+          "d0": {
+            "mAP": 0.643737610396309,
+            "AP50": 0.9677375591555488,
+            "AP75": 0.7684378483893546,
+            "APsmall": -1.0,
+            "APmedium": 0.49435547959694637,
+            "APlarge": 0.6899814906488875,
+            "AR1": 0.6979326967646241,
+            "AR10": 0.6997569090365975,
+            "AR100": 0.6997569090365975,
+            "ARsmall": -1.0,
+            "ARmedium": 0.5909910826297765,
+            "ARlarge": 0.7424791072259657
+          }
+        },
+        "40": {
+          "d0": {
+            "mAP": 0.6449850111016024,
+            "AP50": 0.9641737179569015,
+            "AP75": 0.7510594398913648,
+            "APsmall": -1.0,
+            "APmedium": 0.4426902526395035,
+            "APlarge": 0.7084148088196891,
+            "AR1": 0.7013328801128932,
+            "AR10": 0.7033229298641369,
+            "AR100": 0.7033229298641369,
+            "ARsmall": -1.0,
+            "ARmedium": 0.5542016133258123,
+            "ARlarge": 0.7607500887586481
+          }
+        },
+        "50": {
+          "d0": {
+            "mAP": 0.63735819974745,
+            "AP50": 0.9672827930805052,
+            "AP75": 0.7469006460396844,
+            "APsmall": -1.0,
+            "APmedium": 0.44573470916653996,
+            "APlarge": 0.7025314893220699,
+            "AR1": 0.6945216979285767,
+            "AR10": 0.6960971539816445,
+            "AR100": 0.6960971539816445,
+            "ARsmall": -1.0,
+            "ARmedium": 0.5413413198201114,
+            "ARlarge": 0.7567096847182442
+          }
+        }
+      },
+      "test_content_read": false
+    },
+    {
+      "arm": "b0-622-sonaraug",
+      "split": "6-2-2_Train2655_Val885",
+      "aug_mode": "full-sonaraug",
+      "modality": "sonar",
+      "deterministic": true,
+      "epochs": 50,
+      "updates": 16600,
+      "batch_size": 8,
+      "seed": 0,
+      "use_flip": true,
+      "coco_init_ckpt": "/root/wzl/uxo-sonar-regime-fusion-lite/runs/recording-repartition-5890/assets/yolox_s_coco.pth",
+      "coco_init_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+      "init_info": {
+        "backbone_tensors": 210,
+        "neck_tensors": 162
+      },
+      "raw_ckpt": "/root/wzl/uxo-sonar-regime-fusion-lite/runs/uxo-sonar-regime-fusion-lite/wave7-sonaraug-audit/b0-622-sonaraug/seed0/raw_epoch_50.pth",
+      "raw_sha256": "171eaecb536963c5519c9de393dd1e64aec0a755c4a83bf0b53ae7e463bda4d4",
+      "elapsed_seconds": 4484.3857300281525,
+      "gpu": "NVIDIA GeForce RTX 5090 D v2",
+      "val_history": {
+        "10": {
+          "d0": {
+            "mAP": 0.5114447499952162,
+            "AP50": 0.9557477682640412,
+            "AP75": 0.46933019803660525,
+            "APsmall": -1.0,
+            "APmedium": 0.3295500128768524,
+            "APlarge": 0.5561149758828409,
+            "AR1": 0.5685016944264187,
+            "AR10": 0.5727305501478118,
+            "AR100": 0.5727305501478118,
+            "ARsmall": -1.0,
+            "ARmedium": 0.5043380863872167,
+            "ARlarge": 0.6055950784479285
+          }
+        },
+        "20": {
+          "d0": {
+            "mAP": 0.5606175277336769,
+            "AP50": 0.9567723813202693,
+            "AP75": 0.6466212548422052,
+            "APsmall": -1.0,
+            "APmedium": 0.33873682986390896,
+            "APlarge": 0.6220413411780313,
+            "AR1": 0.6218581008003459,
+            "AR10": 0.624511500468671,
+            "AR100": 0.624511500468671,
+            "ARsmall": -1.0,
+            "ARmedium": 0.5055013053945003,
+            "ARlarge": 0.6742581064699075
+          }
+        },
+        "30": {
+          "d0": {
+            "mAP": 0.5819960994422038,
+            "AP50": 0.9385850976798805,
+            "AP75": 0.6668067526794107,
+            "APsmall": -1.0,
+            "APmedium": 0.28810520657612443,
+            "APlarge": 0.6668434213195278,
+            "AR1": 0.637308797626773,
+            "AR10": 0.639816445721702,
+            "AR100": 0.639816445721702,
+            "ARsmall": -1.0,
+            "ARmedium": 0.41767592001800125,
+            "ARlarge": 0.7185889122512688
+          }
+        },
+        "40": {
+          "d0": {
+            "mAP": 0.5776852091962102,
+            "AP50": 0.9295356644876771,
+            "AP75": 0.6682764467318869,
+            "APsmall": -1.0,
+            "APmedium": 0.28741223623244755,
+            "APlarge": 0.6608027119522625,
+            "AR1": 0.6360974629955812,
+            "AR10": 0.6385845101614084,
+            "AR100": 0.6385845101614084,
+            "ARsmall": -1.0,
+            "ARmedium": 0.41535842095042586,
+            "ARlarge": 0.717429862272332
+          }
+        },
+        "50": {
+          "d0": {
+            "mAP": 0.5806786909328553,
+            "AP50": 0.9164880633837346,
+            "AP75": 0.6722876435781067,
+            "APsmall": -1.0,
+            "APmedium": 0.2611820657161208,
+            "APlarge": 0.6708239697723841,
+            "AR1": 0.6442137140385031,
+            "AR10": 0.6457891700915711,
+            "AR100": 0.6457891700915711,
+            "ARsmall": -1.0,
+            "ARmedium": 0.39451087006778185,
+            "ARlarge": 0.7321256730480916
+          }
+        }
+      },
+      "test_content_read": false
+    },
+    {
+      "arm": "b0-622-sonaraug",
+      "split": "6-2-2_Train2655_Val885",
+      "aug_mode": "full-sonaraug",
+      "modality": "sonar",
+      "deterministic": true,
+      "epochs": 50,
+      "updates": 16600,
+      "batch_size": 8,
+      "seed": 1,
+      "use_flip": true,
+      "coco_init_ckpt": "/root/wzl/uxo-sonar-regime-fusion-lite/runs/recording-repartition-5890/assets/yolox_s_coco.pth",
+      "coco_init_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+      "init_info": {
+        "backbone_tensors": 210,
+        "neck_tensors": 162
+      },
+      "raw_ckpt": "/root/wzl/uxo-sonar-regime-fusion-lite/runs/uxo-sonar-regime-fusion-lite/wave7-sonaraug-audit/b0-622-sonaraug/seed1/raw_epoch_50.pth",
+      "raw_sha256": "74cc70774c1ce473c0ed1c974fa0a3dc135e0e00fad24579659845262826c54b",
+      "elapsed_seconds": 4889.327011346817,
+      "gpu": "NVIDIA GeForce RTX 5090 D v2",
+      "val_history": {
+        "10": {
+          "d0": {
+            "mAP": 0.6008903240365263,
+            "AP50": 0.9579984321758617,
+            "AP75": 0.7121437711482738,
+            "APsmall": -1.0,
+            "APmedium": 0.4046790950547339,
+            "APlarge": 0.6635553537841372,
+            "AR1": 0.6513514209490848,
+            "AR10": 0.6536731456588691,
+            "AR100": 0.6536731456588691,
+            "ARsmall": -1.0,
+            "ARmedium": 0.5240247300592128,
+            "ARlarge": 0.7085348752504097
+          }
+        },
+        "20": {
+          "d0": {
+            "mAP": 0.6272571600215683,
+            "AP50": 0.9700887914595558,
+            "AP75": 0.720803715524326,
+            "APsmall": -1.0,
+            "APmedium": 0.40163907888054845,
+            "APlarge": 0.7019559008013213,
+            "AR1": 0.6650005665255504,
+            "AR10": 0.6705973239393097,
+            "AR100": 0.6705973239393097,
+            "ARsmall": -1.0,
+            "ARmedium": 0.4874710640121077,
+            "ARlarge": 0.7430033259199167
+          }
+        },
+        "30": {
+          "d0": {
+            "mAP": 0.6139374104224359,
+            "AP50": 0.9535279114070742,
+            "AP75": 0.7181861409507692,
+            "APsmall": -1.0,
+            "APmedium": 0.3590658208577954,
+            "APlarge": 0.6851208807387099,
+            "AR1": 0.6590407177363701,
+            "AR10": 0.6631866547181278,
+            "AR100": 0.6631866547181278,
+            "ARsmall": -1.0,
+            "ARmedium": 0.5116032155550008,
+            "ARlarge": 0.7294381163667268
+          }
+        },
+        "40": {
+          "d0": {
+            "mAP": 0.6258951156762956,
+            "AP50": 0.9660533885206508,
+            "AP75": 0.6973273630879272,
+            "APsmall": -1.0,
+            "APmedium": 0.39654232825183533,
+            "APlarge": 0.7006119193142041,
+            "AR1": 0.6673238363050176,
+            "AR10": 0.673728665162799,
+            "AR100": 0.673728665162799,
+            "ARsmall": -1.0,
+            "ARmedium": 0.49122179993403675,
+            "ARlarge": 0.7468752908800259
+          }
+        },
+        "50": {
+          "d0": {
+            "mAP": 0.6184875731785785,
+            "AP50": 0.9662390185451418,
+            "AP75": 0.6894249298946096,
+            "APsmall": -1.0,
+            "APmedium": 0.3944364187792715,
+            "APlarge": 0.6916147900994548,
+            "AR1": 0.6617955769805218,
+            "AR10": 0.6672465828208853,
+            "AR100": 0.6672465828208853,
+            "ARsmall": -1.0,
+            "ARmedium": 0.48939216701651855,
+            "ARlarge": 0.7386159445483794
+          }
+        }
+      },
+      "test_content_read": false
+    },
+    {
+      "arm": "b0-622-sonaraug",
+      "split": "6-2-2_Train2655_Val885",
+      "aug_mode": "full-sonaraug",
+      "modality": "sonar",
+      "deterministic": true,
+      "epochs": 50,
+      "updates": 16600,
+      "batch_size": 8,
+      "seed": 2,
+      "use_flip": true,
+      "coco_init_ckpt": "/root/wzl/uxo-sonar-regime-fusion-lite/runs/recording-repartition-5890/assets/yolox_s_coco.pth",
+      "coco_init_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+      "init_info": {
+        "backbone_tensors": 210,
+        "neck_tensors": 162
+      },
+      "raw_ckpt": "/root/wzl/uxo-sonar-regime-fusion-lite/runs/uxo-sonar-regime-fusion-lite/wave7-sonaraug-audit/b0-622-sonaraug/seed2/raw_epoch_50.pth",
+      "raw_sha256": "353dface1991b5e66d731beab3993b48e050ca9e382e97c6384268d13d96bcba",
+      "elapsed_seconds": 4241.9356191158295,
+      "gpu": "NVIDIA GeForce RTX 5090 D v2",
+      "val_history": {
+        "10": {
+          "d0": {
+            "mAP": 0.5597267484603524,
+            "AP50": 0.928298367786895,
+            "AP75": 0.6568369115908015,
+            "APsmall": -1.0,
+            "APmedium": 0.30719006740061483,
+            "APlarge": 0.6301853206315352,
+            "AR1": 0.6149248581111009,
+            "AR10": 0.6327359063893782,
+            "AR100": 0.6327359063893782,
+            "ARsmall": -1.0,
+            "ARmedium": 0.5023780681394352,
+            "ARlarge": 0.6831214714988164
+          }
+        },
+        "20": {
+          "d0": {
+            "mAP": 0.5913535403575922,
+            "AP50": 0.9573509707611385,
+            "AP75": 0.6462562981722387,
+            "APsmall": -1.0,
+            "APmedium": 0.40280578166782405,
+            "APlarge": 0.6656270315518629,
+            "AR1": 0.6432758567411391,
+            "AR10": 0.6504897870893979,
+            "AR100": 0.6504897870893979,
+            "ARsmall": -1.0,
+            "ARmedium": 0.4700533716783336,
+            "ARlarge": 0.7230431155481237
+          }
+        },
+        "30": {
+          "d0": {
+            "mAP": 0.6083063692645503,
+            "AP50": 0.9691657222155692,
+            "AP75": 0.6617943321782246,
+            "APsmall": -1.0,
+            "APmedium": 0.4204257002966494,
+            "APlarge": 0.6793760278571036,
+            "AR1": 0.6593090448379223,
+            "AR10": 0.6623770382044232,
+            "AR100": 0.6623770382044232,
+            "ARsmall": -1.0,
+            "ARmedium": 0.47180594470798926,
+            "ARlarge": 0.7386668451037417
+          }
+        },
+        "40": {
+          "d0": {
+            "mAP": 0.6280849924984878,
+            "AP50": 0.9575177240138213,
+            "AP75": 0.6999340298901436,
+            "APsmall": -1.0,
+            "APmedium": 0.4176174620251446,
+            "APlarge": 0.69829524358273,
+            "AR1": 0.6788799274847295,
+            "AR10": 0.6813674896737842,
+            "AR100": 0.6813674896737842,
+            "ARsmall": -1.0,
+            "ARmedium": 0.49759912213375745,
+            "ARlarge": 0.7567015906653495
+          }
+        },
+        "50": {
+          "d0": {
+            "mAP": 0.6163553377745457,
+            "AP50": 0.960623982076505,
+            "AP75": 0.6715783797411404,
+            "APsmall": -1.0,
+            "APmedium": 0.4221232648006514,
+            "APlarge": 0.6912762207939336,
+            "AR1": 0.6713209315740141,
+            "AR10": 0.6726476314081766,
+            "AR100": 0.6726476314081766,
+            "ARsmall": -1.0,
+            "ARmedium": 0.4694522274931186,
+            "ARlarge": 0.7548482916949498
+          }
+        }
+      },
+      "test_content_read": false
+    }
+  ]
+}

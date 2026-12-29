@@ -1,0 +1,4066 @@
+[
+  {
+    "epoch": 1,
+    "updates": 2378,
+    "last_lr": 0.00125,
+    "det_s": 7.841742787068386,
+    "det_v": 0.0,
+    "sonar_objects": 23325,
+    "paired": 0,
+    "passed": 0,
+    "ramp": 0.0,
+    "kd": 0.0,
+    "weighted_kd": 0.0,
+    "total": 7.841742787068386,
+    "grad_norm": 53.01906894855483,
+    "seconds_per_step": 0.14083824179815152
+  },
+  {
+    "epoch": 2,
+    "updates": 4756,
+    "last_lr": 0.0012419020238953664,
+    "det_s": 3.3833870632093026,
+    "det_v": 0.0,
+    "sonar_objects": 23325,
+    "paired": 0,
+    "passed": 0,
+    "ramp": 0.0,
+    "kd": 0.0,
+    "weighted_kd": 0.0,
+    "total": 3.3833870632093026,
+    "grad_norm": 18.926810863340872,
+    "seconds_per_step": 0.13619138659756003
+  },
+  {
+    "epoch": 3,
+    "updates": 7134,
+    "last_lr": 0.0012178289872597518,
+    "det_s": 2.9408628239262695,
+    "det_v": 0.8108749383006204,
+    "sonar_objects": 23325,
+    "paired": 12300,
+    "passed": 5789,
+    "ramp": 0.12494743481917572,
+    "kd": 0.004261569184365881,
+    "weighted_kd": 0.00017845395299106523,
+    "local_s": 3.6535781107097236,
+    "local_v": 5.23917446575614,
+    "weighted_local": 0.10056025714370877,
+    "total": 3.852476478625587,
+    "grad_norm": 29.090154582858588,
+    "seconds_per_step": 0.31222704374852883,
+    "coverage": [
+      {
+        "recording": "group-02",
+        "category": "ball_and_polyhedron",
+        "sonar": 568,
+        "paired": 158,
+        "passed": 62
+      },
+      {
+        "recording": "group-02",
+        "category": "connected_polyhedron",
+        "sonar": 488,
+        "paired": 164,
+        "passed": 126
+      },
+      {
+        "recording": "group-02",
+        "category": "uuv",
+        "sonar": 896,
+        "paired": 594,
+        "passed": 240
+      },
+      {
+        "recording": "group-04",
+        "category": "connected_polyhedron",
+        "sonar": 225,
+        "paired": 142,
+        "passed": 115
+      },
+      {
+        "recording": "group-05",
+        "category": "connected_polyhedron",
+        "sonar": 635,
+        "paired": 412,
+        "passed": 300
+      },
+      {
+        "recording": "group-08",
+        "category": "connected_polyhedron",
+        "sonar": 1961,
+        "paired": 1243,
+        "passed": 836
+      },
+      {
+        "recording": "group-08",
+        "category": "uuv",
+        "sonar": 2649,
+        "paired": 1333,
+        "passed": 267
+      },
+      {
+        "recording": "group-10",
+        "category": "connected_polyhedron",
+        "sonar": 415,
+        "paired": 370,
+        "passed": 250
+      },
+      {
+        "recording": "group-10",
+        "category": "uuv",
+        "sonar": 430,
+        "paired": 298,
+        "passed": 124
+      },
+      {
+        "recording": "group-11",
+        "category": "fake_person",
+        "sonar": 421,
+        "paired": 159,
+        "passed": 36
+      },
+      {
+        "recording": "group-13",
+        "category": "fake_person",
+        "sonar": 848,
+        "paired": 381,
+        "passed": 106
+      },
+      {
+        "recording": "group-14",
+        "category": "fake_person",
+        "sonar": 2359,
+        "paired": 1146,
+        "passed": 671
+      },
+      {
+        "recording": "group-16",
+        "category": "fake_person",
+        "sonar": 738,
+        "paired": 462,
+        "passed": 148
+      },
+      {
+        "recording": "group-18",
+        "category": "frustum",
+        "sonar": 103,
+        "paired": 103,
+        "passed": 87
+      },
+      {
+        "recording": "group-18",
+        "category": "octahedron",
+        "sonar": 249,
+        "paired": 96,
+        "passed": 40
+      },
+      {
+        "recording": "group-20",
+        "category": "frustum",
+        "sonar": 507,
+        "paired": 235,
+        "passed": 173
+      },
+      {
+        "recording": "group-21",
+        "category": "frustum",
+        "sonar": 25,
+        "paired": 25,
+        "passed": 17
+      },
+      {
+        "recording": "group-22",
+        "category": "frustum",
+        "sonar": 1233,
+        "paired": 504,
+        "passed": 307
+      },
+      {
+        "recording": "group-25",
+        "category": "frustum",
+        "sonar": 556,
+        "paired": 226,
+        "passed": 131
+      },
+      {
+        "recording": "group-27",
+        "category": "iron_ball",
+        "sonar": 1156,
+        "paired": 276,
+        "passed": 69
+      },
+      {
+        "recording": "group-27",
+        "category": "octahedron",
+        "sonar": 1634,
+        "paired": 831,
+        "passed": 500
+      },
+      {
+        "recording": "group-29",
+        "category": "octahedron",
+        "sonar": 799,
+        "paired": 367,
+        "passed": 204
+      },
+      {
+        "recording": "group-30",
+        "category": "octahedron",
+        "sonar": 650,
+        "paired": 227,
+        "passed": 120
+      },
+      {
+        "recording": "group-31",
+        "category": "octahedron",
+        "sonar": 240,
+        "paired": 91,
+        "passed": 59
+      },
+      {
+        "recording": "group-33",
+        "category": "uuv",
+        "sonar": 660,
+        "paired": 488,
+        "passed": 160
+      },
+      {
+        "recording": "group-34",
+        "category": "uuv",
+        "sonar": 751,
+        "paired": 434,
+        "passed": 124
+      },
+      {
+        "recording": "group-35",
+        "category": "uuv",
+        "sonar": 648,
+        "paired": 483,
+        "passed": 178
+      },
+      {
+        "recording": "group-36",
+        "category": "uuv",
+        "sonar": 880,
+        "paired": 451,
+        "passed": 159
+      },
+      {
+        "recording": "group-37",
+        "category": "uuv",
+        "sonar": 601,
+        "paired": 601,
+        "passed": 180
+      }
+    ]
+  },
+  {
+    "epoch": 4,
+    "updates": 9512,
+    "last_lr": 0.0011784375397788528,
+    "det_s": 2.7555788941900703,
+    "det_v": 0.827747403071446,
+    "sonar_objects": 23325,
+    "paired": 12301,
+    "passed": 12099,
+    "ramp": 0.37494743481917575,
+    "kd": 0.015178737672449658,
+    "weighted_kd": 0.0014616496553037173,
+    "local_s": 1.0126543007806708,
+    "local_v": 3.417244899012242,
+    "weighted_local": 0.1580364945029585,
+    "total": 3.742824439545255,
+    "grad_norm": 28.94156909410045,
+    "seconds_per_step": 0.310981095879309,
+    "coverage": [
+      {
+        "recording": "group-02",
+        "category": "ball_and_polyhedron",
+        "sonar": 568,
+        "paired": 160,
+        "passed": 155
+      },
+      {
+        "recording": "group-02",
+        "category": "connected_polyhedron",
+        "sonar": 488,
+        "paired": 164,
+        "passed": 164
+      },
+      {
+        "recording": "group-02",
+        "category": "uuv",
+        "sonar": 896,
+        "paired": 594,
+        "passed": 594
+      },
+      {
+        "recording": "group-04",
+        "category": "connected_polyhedron",
+        "sonar": 225,
+        "paired": 142,
+        "passed": 142
+      },
+      {
+        "recording": "group-05",
+        "category": "connected_polyhedron",
+        "sonar": 635,
+        "paired": 412,
+        "passed": 412
+      },
+      {
+        "recording": "group-08",
+        "category": "connected_polyhedron",
+        "sonar": 1961,
+        "paired": 1243,
+        "passed": 1241
+      },
+      {
+        "recording": "group-08",
+        "category": "uuv",
+        "sonar": 2649,
+        "paired": 1333,
+        "passed": 1320
+      },
+      {
+        "recording": "group-10",
+        "category": "connected_polyhedron",
+        "sonar": 415,
+        "paired": 370,
+        "passed": 370
+      },
+      {
+        "recording": "group-10",
+        "category": "uuv",
+        "sonar": 430,
+        "paired": 298,
+        "passed": 297
+      },
+      {
+        "recording": "group-11",
+        "category": "fake_person",
+        "sonar": 421,
+        "paired": 159,
+        "passed": 155
+      },
+      {
+        "recording": "group-13",
+        "category": "fake_person",
+        "sonar": 848,
+        "paired": 381,
+        "passed": 377
+      },
+      {
+        "recording": "group-14",
+        "category": "fake_person",
+        "sonar": 2359,
+        "paired": 1146,
+        "passed": 1141
+      },
+      {
+        "recording": "group-16",
+        "category": "fake_person",
+        "sonar": 738,
+        "paired": 462,
+        "passed": 449
+      },
+      {
+        "recording": "group-18",
+        "category": "frustum",
+        "sonar": 103,
+        "paired": 103,
+        "passed": 103
+      },
+      {
+        "recording": "group-18",
+        "category": "octahedron",
+        "sonar": 249,
+        "paired": 96,
+        "passed": 95
+      },
+      {
+        "recording": "group-20",
+        "category": "frustum",
+        "sonar": 507,
+        "paired": 235,
+        "passed": 235
+      },
+      {
+        "recording": "group-21",
+        "category": "frustum",
+        "sonar": 25,
+        "paired": 25,
+        "passed": 25
+      },
+      {
+        "recording": "group-22",
+        "category": "frustum",
+        "sonar": 1233,
+        "paired": 504,
+        "passed": 503
+      },
+      {
+        "recording": "group-25",
+        "category": "frustum",
+        "sonar": 556,
+        "paired": 226,
+        "passed": 226
+      },
+      {
+        "recording": "group-27",
+        "category": "iron_ball",
+        "sonar": 1156,
+        "paired": 276,
+        "passed": 168
+      },
+      {
+        "recording": "group-27",
+        "category": "octahedron",
+        "sonar": 1634,
+        "paired": 830,
+        "passed": 815
+      },
+      {
+        "recording": "group-29",
+        "category": "octahedron",
+        "sonar": 799,
+        "paired": 367,
+        "passed": 361
+      },
+      {
+        "recording": "group-30",
+        "category": "octahedron",
+        "sonar": 650,
+        "paired": 227,
+        "passed": 217
+      },
+      {
+        "recording": "group-31",
+        "category": "octahedron",
+        "sonar": 240,
+        "paired": 91,
+        "passed": 80
+      },
+      {
+        "recording": "group-33",
+        "category": "uuv",
+        "sonar": 660,
+        "paired": 488,
+        "passed": 487
+      },
+      {
+        "recording": "group-34",
+        "category": "uuv",
+        "sonar": 751,
+        "paired": 434,
+        "passed": 434
+      },
+      {
+        "recording": "group-35",
+        "category": "uuv",
+        "sonar": 648,
+        "paired": 483,
+        "passed": 483
+      },
+      {
+        "recording": "group-36",
+        "category": "uuv",
+        "sonar": 880,
+        "paired": 451,
+        "passed": 449
+      },
+      {
+        "recording": "group-37",
+        "category": "uuv",
+        "sonar": 601,
+        "paired": 601,
+        "passed": 601
+      }
+    ]
+  },
+  {
+    "epoch": 5,
+    "updates": 11890,
+    "last_lr": 0.0011248021774541087,
+    "det_s": 2.624378821095867,
+    "det_v": 0.8077436320364626,
+    "sonar_objects": 23325,
+    "paired": 12301,
+    "passed": 12191,
+    "ramp": 0.6249474348191756,
+    "kd": 0.016945161114471443,
+    "weighted_kd": 0.002659308694874477,
+    "local_s": 0.1391782696418389,
+    "local_v": 1.719692861628417,
+    "weighted_local": 0.11317922940087198,
+    "total": 3.547960993419484,
+    "grad_norm": 28.21627853536325,
+    "seconds_per_step": 0.3118809300567721,
+    "coverage": [
+      {
+        "recording": "group-02",
+        "category": "ball_and_polyhedron",
+        "sonar": 568,
+        "paired": 160,
+        "passed": 138
+      },
+      {
+        "recording": "group-02",
+        "category": "connected_polyhedron",
+        "sonar": 488,
+        "paired": 164,
+        "passed": 164
+      },
+      {
+        "recording": "group-02",
+        "category": "uuv",
+        "sonar": 896,
+        "paired": 594,
+        "passed": 594
+      },
+      {
+        "recording": "group-04",
+        "category": "connected_polyhedron",
+        "sonar": 225,
+        "paired": 142,
+        "passed": 141
+      },
+      {
+        "recording": "group-05",
+        "category": "connected_polyhedron",
+        "sonar": 635,
+        "paired": 412,
+        "passed": 411
+      },
+      {
+        "recording": "group-08",
+        "category": "connected_polyhedron",
+        "sonar": 1961,
+        "paired": 1243,
+        "passed": 1242
+      },
+      {
+        "recording": "group-08",
+        "category": "uuv",
+        "sonar": 2649,
+        "paired": 1333,
+        "passed": 1333
+      },
+      {
+        "recording": "group-10",
+        "category": "connected_polyhedron",
+        "sonar": 415,
+        "paired": 370,
+        "passed": 370
+      },
+      {
+        "recording": "group-10",
+        "category": "uuv",
+        "sonar": 430,
+        "paired": 298,
+        "passed": 297
+      },
+      {
+        "recording": "group-11",
+        "category": "fake_person",
+        "sonar": 421,
+        "paired": 159,
+        "passed": 159
+      },
+      {
+        "recording": "group-13",
+        "category": "fake_person",
+        "sonar": 848,
+        "paired": 381,
+        "passed": 381
+      },
+      {
+        "recording": "group-14",
+        "category": "fake_person",
+        "sonar": 2359,
+        "paired": 1146,
+        "passed": 1146
+      },
+      {
+        "recording": "group-16",
+        "category": "fake_person",
+        "sonar": 738,
+        "paired": 462,
+        "passed": 462
+      },
+      {
+        "recording": "group-18",
+        "category": "frustum",
+        "sonar": 103,
+        "paired": 103,
+        "passed": 103
+      },
+      {
+        "recording": "group-18",
+        "category": "octahedron",
+        "sonar": 249,
+        "paired": 96,
+        "passed": 96
+      },
+      {
+        "recording": "group-20",
+        "category": "frustum",
+        "sonar": 507,
+        "paired": 235,
+        "passed": 235
+      },
+      {
+        "recording": "group-21",
+        "category": "frustum",
+        "sonar": 25,
+        "paired": 25,
+        "passed": 25
+      },
+      {
+        "recording": "group-22",
+        "category": "frustum",
+        "sonar": 1233,
+        "paired": 504,
+        "passed": 504
+      },
+      {
+        "recording": "group-25",
+        "category": "frustum",
+        "sonar": 556,
+        "paired": 226,
+        "passed": 226
+      },
+      {
+        "recording": "group-27",
+        "category": "iron_ball",
+        "sonar": 1156,
+        "paired": 276,
+        "passed": 195
+      },
+      {
+        "recording": "group-27",
+        "category": "octahedron",
+        "sonar": 1634,
+        "paired": 830,
+        "passed": 828
+      },
+      {
+        "recording": "group-29",
+        "category": "octahedron",
+        "sonar": 799,
+        "paired": 367,
+        "passed": 367
+      },
+      {
+        "recording": "group-30",
+        "category": "octahedron",
+        "sonar": 650,
+        "paired": 227,
+        "passed": 226
+      },
+      {
+        "recording": "group-31",
+        "category": "octahedron",
+        "sonar": 240,
+        "paired": 91,
+        "passed": 91
+      },
+      {
+        "recording": "group-33",
+        "category": "uuv",
+        "sonar": 660,
+        "paired": 488,
+        "passed": 488
+      },
+      {
+        "recording": "group-34",
+        "category": "uuv",
+        "sonar": 751,
+        "paired": 434,
+        "passed": 434
+      },
+      {
+        "recording": "group-35",
+        "category": "uuv",
+        "sonar": 648,
+        "paired": 483,
+        "passed": 483
+      },
+      {
+        "recording": "group-36",
+        "category": "uuv",
+        "sonar": 880,
+        "paired": 451,
+        "passed": 451
+      },
+      {
+        "recording": "group-37",
+        "category": "uuv",
+        "sonar": 601,
+        "paired": 601,
+        "passed": 601
+      }
+    ]
+  },
+  {
+    "epoch": 6,
+    "updates": 14268,
+    "last_lr": 0.0010583859331527838,
+    "det_s": 2.53156548247205,
+    "det_v": 0.7890357101936116,
+    "sonar_objects": 23325,
+    "paired": 12302,
+    "passed": 12293,
+    "ramp": 0.8749474348191758,
+    "kd": 0.016003184610361376,
+    "weighted_kd": 0.0034936197106601513,
+    "local_s": 0.05376312106650376,
+    "local_v": 0.7893084936031002,
+    "weighted_local": 0.07247865680843793,
+    "total": 3.3965734700579118,
+    "grad_norm": 28.058039478337292,
+    "seconds_per_step": 0.3121901249247271,
+    "coverage": [
+      {
+        "recording": "group-02",
+        "category": "ball_and_polyhedron",
+        "sonar": 568,
+        "paired": 160,
+        "passed": 158
+      },
+      {
+        "recording": "group-02",
+        "category": "connected_polyhedron",
+        "sonar": 488,
+        "paired": 164,
+        "passed": 164
+      },
+      {
+        "recording": "group-02",
+        "category": "uuv",
+        "sonar": 896,
+        "paired": 594,
+        "passed": 594
+      },
+      {
+        "recording": "group-04",
+        "category": "connected_polyhedron",
+        "sonar": 225,
+        "paired": 142,
+        "passed": 142
+      },
+      {
+        "recording": "group-05",
+        "category": "connected_polyhedron",
+        "sonar": 635,
+        "paired": 412,
+        "passed": 412
+      },
+      {
+        "recording": "group-08",
+        "category": "connected_polyhedron",
+        "sonar": 1961,
+        "paired": 1243,
+        "passed": 1243
+      },
+      {
+        "recording": "group-08",
+        "category": "uuv",
+        "sonar": 2649,
+        "paired": 1333,
+        "passed": 1332
+      },
+      {
+        "recording": "group-10",
+        "category": "connected_polyhedron",
+        "sonar": 415,
+        "paired": 370,
+        "passed": 370
+      },
+      {
+        "recording": "group-10",
+        "category": "uuv",
+        "sonar": 430,
+        "paired": 298,
+        "passed": 297
+      },
+      {
+        "recording": "group-11",
+        "category": "fake_person",
+        "sonar": 421,
+        "paired": 159,
+        "passed": 159
+      },
+      {
+        "recording": "group-13",
+        "category": "fake_person",
+        "sonar": 848,
+        "paired": 381,
+        "passed": 381
+      },
+      {
+        "recording": "group-14",
+        "category": "fake_person",
+        "sonar": 2359,
+        "paired": 1146,
+        "passed": 1146
+      },
+      {
+        "recording": "group-16",
+        "category": "fake_person",
+        "sonar": 738,
+        "paired": 462,
+        "passed": 462
+      },
+      {
+        "recording": "group-18",
+        "category": "frustum",
+        "sonar": 103,
+        "paired": 103,
+        "passed": 103
+      },
+      {
+        "recording": "group-18",
+        "category": "octahedron",
+        "sonar": 249,
+        "paired": 96,
+        "passed": 96
+      },
+      {
+        "recording": "group-20",
+        "category": "frustum",
+        "sonar": 507,
+        "paired": 235,
+        "passed": 235
+      },
+      {
+        "recording": "group-21",
+        "category": "frustum",
+        "sonar": 25,
+        "paired": 25,
+        "passed": 25
+      },
+      {
+        "recording": "group-22",
+        "category": "frustum",
+        "sonar": 1233,
+        "paired": 504,
+        "passed": 504
+      },
+      {
+        "recording": "group-25",
+        "category": "frustum",
+        "sonar": 556,
+        "paired": 226,
+        "passed": 226
+      },
+      {
+        "recording": "group-27",
+        "category": "iron_ball",
+        "sonar": 1156,
+        "paired": 276,
+        "passed": 272
+      },
+      {
+        "recording": "group-27",
+        "category": "octahedron",
+        "sonar": 1634,
+        "paired": 831,
+        "passed": 831
+      },
+      {
+        "recording": "group-29",
+        "category": "octahedron",
+        "sonar": 799,
+        "paired": 367,
+        "passed": 367
+      },
+      {
+        "recording": "group-30",
+        "category": "octahedron",
+        "sonar": 650,
+        "paired": 227,
+        "passed": 227
+      },
+      {
+        "recording": "group-31",
+        "category": "octahedron",
+        "sonar": 240,
+        "paired": 91,
+        "passed": 91
+      },
+      {
+        "recording": "group-33",
+        "category": "uuv",
+        "sonar": 660,
+        "paired": 488,
+        "passed": 487
+      },
+      {
+        "recording": "group-34",
+        "category": "uuv",
+        "sonar": 751,
+        "paired": 434,
+        "passed": 434
+      },
+      {
+        "recording": "group-35",
+        "category": "uuv",
+        "sonar": 648,
+        "paired": 483,
+        "passed": 483
+      },
+      {
+        "recording": "group-36",
+        "category": "uuv",
+        "sonar": 880,
+        "paired": 451,
+        "passed": 451
+      },
+      {
+        "recording": "group-37",
+        "category": "uuv",
+        "sonar": 601,
+        "paired": 601,
+        "passed": 601
+      }
+    ]
+  },
+  {
+    "epoch": 7,
+    "updates": 16646,
+    "last_lr": 0.0009810004688851912,
+    "det_s": 2.44258365368422,
+    "det_v": 0.7644185785414092,
+    "sonar_objects": 23325,
+    "paired": 12301,
+    "passed": 12298,
+    "ramp": 1.0,
+    "kd": 0.013777471657186301,
+    "weighted_kd": 0.0034443679142965753,
+    "local_s": 0.04128834067155937,
+    "local_v": 0.42831197368127255,
+    "weighted_local": 0.04696003146296485,
+    "total": 3.257406629966627,
+    "grad_norm": 28.72850074238693,
+    "seconds_per_step": 0.31182437208368474,
+    "coverage": [
+      {
+        "recording": "group-02",
+        "category": "ball_and_polyhedron",
+        "sonar": 568,
+        "paired": 160,
+        "passed": 160
+      },
+      {
+        "recording": "group-02",
+        "category": "connected_polyhedron",
+        "sonar": 488,
+        "paired": 164,
+        "passed": 164
+      },
+      {
+        "recording": "group-02",
+        "category": "uuv",
+        "sonar": 896,
+        "paired": 594,
+        "passed": 594
+      },
+      {
+        "recording": "group-04",
+        "category": "connected_polyhedron",
+        "sonar": 225,
+        "paired": 142,
+        "passed": 142
+      },
+      {
+        "recording": "group-05",
+        "category": "connected_polyhedron",
+        "sonar": 635,
+        "paired": 412,
+        "passed": 412
+      },
+      {
+        "recording": "group-08",
+        "category": "connected_polyhedron",
+        "sonar": 1961,
+        "paired": 1243,
+        "passed": 1243
+      },
+      {
+        "recording": "group-08",
+        "category": "uuv",
+        "sonar": 2649,
+        "paired": 1333,
+        "passed": 1333
+      },
+      {
+        "recording": "group-10",
+        "category": "connected_polyhedron",
+        "sonar": 415,
+        "paired": 370,
+        "passed": 370
+      },
+      {
+        "recording": "group-10",
+        "category": "uuv",
+        "sonar": 430,
+        "paired": 298,
+        "passed": 297
+      },
+      {
+        "recording": "group-11",
+        "category": "fake_person",
+        "sonar": 421,
+        "paired": 159,
+        "passed": 159
+      },
+      {
+        "recording": "group-13",
+        "category": "fake_person",
+        "sonar": 848,
+        "paired": 381,
+        "passed": 381
+      },
+      {
+        "recording": "group-14",
+        "category": "fake_person",
+        "sonar": 2359,
+        "paired": 1146,
+        "passed": 1146
+      },
+      {
+        "recording": "group-16",
+        "category": "fake_person",
+        "sonar": 738,
+        "paired": 462,
+        "passed": 462
+      },
+      {
+        "recording": "group-18",
+        "category": "frustum",
+        "sonar": 103,
+        "paired": 103,
+        "passed": 103
+      },
+      {
+        "recording": "group-18",
+        "category": "octahedron",
+        "sonar": 249,
+        "paired": 96,
+        "passed": 96
+      },
+      {
+        "recording": "group-20",
+        "category": "frustum",
+        "sonar": 507,
+        "paired": 235,
+        "passed": 235
+      },
+      {
+        "recording": "group-21",
+        "category": "frustum",
+        "sonar": 25,
+        "paired": 25,
+        "passed": 25
+      },
+      {
+        "recording": "group-22",
+        "category": "frustum",
+        "sonar": 1233,
+        "paired": 504,
+        "passed": 504
+      },
+      {
+        "recording": "group-25",
+        "category": "frustum",
+        "sonar": 556,
+        "paired": 226,
+        "passed": 226
+      },
+      {
+        "recording": "group-27",
+        "category": "iron_ball",
+        "sonar": 1156,
+        "paired": 276,
+        "passed": 275
+      },
+      {
+        "recording": "group-27",
+        "category": "octahedron",
+        "sonar": 1634,
+        "paired": 830,
+        "passed": 830
+      },
+      {
+        "recording": "group-29",
+        "category": "octahedron",
+        "sonar": 799,
+        "paired": 367,
+        "passed": 367
+      },
+      {
+        "recording": "group-30",
+        "category": "octahedron",
+        "sonar": 650,
+        "paired": 227,
+        "passed": 227
+      },
+      {
+        "recording": "group-31",
+        "category": "octahedron",
+        "sonar": 240,
+        "paired": 91,
+        "passed": 91
+      },
+      {
+        "recording": "group-33",
+        "category": "uuv",
+        "sonar": 660,
+        "paired": 488,
+        "passed": 487
+      },
+      {
+        "recording": "group-34",
+        "category": "uuv",
+        "sonar": 751,
+        "paired": 434,
+        "passed": 434
+      },
+      {
+        "recording": "group-35",
+        "category": "uuv",
+        "sonar": 648,
+        "paired": 483,
+        "passed": 483
+      },
+      {
+        "recording": "group-36",
+        "category": "uuv",
+        "sonar": 880,
+        "paired": 451,
+        "passed": 451
+      },
+      {
+        "recording": "group-37",
+        "category": "uuv",
+        "sonar": 601,
+        "paired": 601,
+        "passed": 601
+      }
+    ]
+  },
+  {
+    "epoch": 8,
+    "updates": 19024,
+    "last_lr": 0.0008947566583877008,
+    "det_s": 2.3636609133398765,
+    "det_v": 0.7459427532375711,
+    "sonar_objects": 23325,
+    "paired": 12301,
+    "passed": 12295,
+    "ramp": 1.0,
+    "kd": 0.010931377071999534,
+    "weighted_kd": 0.0027328442679998835,
+    "local_s": 0.032495641802079055,
+    "local_v": 0.30152051461654145,
+    "weighted_local": 0.03340161566694422,
+    "total": 3.145738128155996,
+    "grad_norm": 28.719949138375068,
+    "seconds_per_step": 0.309256174208159,
+    "coverage": [
+      {
+        "recording": "group-02",
+        "category": "ball_and_polyhedron",
+        "sonar": 568,
+        "paired": 160,
+        "passed": 160
+      },
+      {
+        "recording": "group-02",
+        "category": "connected_polyhedron",
+        "sonar": 488,
+        "paired": 164,
+        "passed": 164
+      },
+      {
+        "recording": "group-02",
+        "category": "uuv",
+        "sonar": 896,
+        "paired": 594,
+        "passed": 594
+      },
+      {
+        "recording": "group-04",
+        "category": "connected_polyhedron",
+        "sonar": 225,
+        "paired": 142,
+        "passed": 142
+      },
+      {
+        "recording": "group-05",
+        "category": "connected_polyhedron",
+        "sonar": 635,
+        "paired": 412,
+        "passed": 412
+      },
+      {
+        "recording": "group-08",
+        "category": "connected_polyhedron",
+        "sonar": 1961,
+        "paired": 1243,
+        "passed": 1243
+      },
+      {
+        "recording": "group-08",
+        "category": "uuv",
+        "sonar": 2649,
+        "paired": 1333,
+        "passed": 1330
+      },
+      {
+        "recording": "group-10",
+        "category": "connected_polyhedron",
+        "sonar": 415,
+        "paired": 370,
+        "passed": 370
+      },
+      {
+        "recording": "group-10",
+        "category": "uuv",
+        "sonar": 430,
+        "paired": 298,
+        "passed": 297
+      },
+      {
+        "recording": "group-11",
+        "category": "fake_person",
+        "sonar": 421,
+        "paired": 159,
+        "passed": 159
+      },
+      {
+        "recording": "group-13",
+        "category": "fake_person",
+        "sonar": 848,
+        "paired": 381,
+        "passed": 381
+      },
+      {
+        "recording": "group-14",
+        "category": "fake_person",
+        "sonar": 2359,
+        "paired": 1146,
+        "passed": 1146
+      },
+      {
+        "recording": "group-16",
+        "category": "fake_person",
+        "sonar": 738,
+        "paired": 462,
+        "passed": 462
+      },
+      {
+        "recording": "group-18",
+        "category": "frustum",
+        "sonar": 103,
+        "paired": 103,
+        "passed": 103
+      },
+      {
+        "recording": "group-18",
+        "category": "octahedron",
+        "sonar": 249,
+        "paired": 96,
+        "passed": 96
+      },
+      {
+        "recording": "group-20",
+        "category": "frustum",
+        "sonar": 507,
+        "paired": 235,
+        "passed": 235
+      },
+      {
+        "recording": "group-21",
+        "category": "frustum",
+        "sonar": 25,
+        "paired": 25,
+        "passed": 25
+      },
+      {
+        "recording": "group-22",
+        "category": "frustum",
+        "sonar": 1233,
+        "paired": 504,
+        "passed": 504
+      },
+      {
+        "recording": "group-25",
+        "category": "frustum",
+        "sonar": 556,
+        "paired": 226,
+        "passed": 226
+      },
+      {
+        "recording": "group-27",
+        "category": "iron_ball",
+        "sonar": 1156,
+        "paired": 276,
+        "passed": 276
+      },
+      {
+        "recording": "group-27",
+        "category": "octahedron",
+        "sonar": 1634,
+        "paired": 830,
+        "passed": 830
+      },
+      {
+        "recording": "group-29",
+        "category": "octahedron",
+        "sonar": 799,
+        "paired": 367,
+        "passed": 367
+      },
+      {
+        "recording": "group-30",
+        "category": "octahedron",
+        "sonar": 650,
+        "paired": 227,
+        "passed": 227
+      },
+      {
+        "recording": "group-31",
+        "category": "octahedron",
+        "sonar": 240,
+        "paired": 91,
+        "passed": 91
+      },
+      {
+        "recording": "group-33",
+        "category": "uuv",
+        "sonar": 660,
+        "paired": 488,
+        "passed": 486
+      },
+      {
+        "recording": "group-34",
+        "category": "uuv",
+        "sonar": 751,
+        "paired": 434,
+        "passed": 434
+      },
+      {
+        "recording": "group-35",
+        "category": "uuv",
+        "sonar": 648,
+        "paired": 483,
+        "passed": 483
+      },
+      {
+        "recording": "group-36",
+        "category": "uuv",
+        "sonar": 880,
+        "paired": 451,
+        "passed": 451
+      },
+      {
+        "recording": "group-37",
+        "category": "uuv",
+        "sonar": 601,
+        "paired": 601,
+        "passed": 601
+      }
+    ]
+  },
+  {
+    "epoch": 9,
+    "updates": 21402,
+    "last_lr": 0.0008020070079898496,
+    "det_s": 2.2904680164748625,
+    "det_v": 0.7254876217564381,
+    "sonar_objects": 23325,
+    "paired": 12300,
+    "passed": 12297,
+    "ramp": 1.0,
+    "kd": 0.00921262291346494,
+    "weighted_kd": 0.002303155728366235,
+    "local_s": 0.028379045287739522,
+    "local_v": 0.23556064790360712,
+    "weighted_local": 0.026393969279742906,
+    "total": 3.04465276053014,
+    "grad_norm": 28.605090714784307,
+    "seconds_per_step": 0.31110888504331424,
+    "coverage": [
+      {
+        "recording": "group-02",
+        "category": "ball_and_polyhedron",
+        "sonar": 568,
+        "paired": 160,
+        "passed": 160
+      },
+      {
+        "recording": "group-02",
+        "category": "connected_polyhedron",
+        "sonar": 488,
+        "paired": 164,
+        "passed": 164
+      },
+      {
+        "recording": "group-02",
+        "category": "uuv",
+        "sonar": 896,
+        "paired": 594,
+        "passed": 594
+      },
+      {
+        "recording": "group-04",
+        "category": "connected_polyhedron",
+        "sonar": 225,
+        "paired": 142,
+        "passed": 142
+      },
+      {
+        "recording": "group-05",
+        "category": "connected_polyhedron",
+        "sonar": 635,
+        "paired": 412,
+        "passed": 412
+      },
+      {
+        "recording": "group-08",
+        "category": "connected_polyhedron",
+        "sonar": 1961,
+        "paired": 1243,
+        "passed": 1243
+      },
+      {
+        "recording": "group-08",
+        "category": "uuv",
+        "sonar": 2649,
+        "paired": 1333,
+        "passed": 1331
+      },
+      {
+        "recording": "group-10",
+        "category": "connected_polyhedron",
+        "sonar": 415,
+        "paired": 370,
+        "passed": 370
+      },
+      {
+        "recording": "group-10",
+        "category": "uuv",
+        "sonar": 430,
+        "paired": 298,
+        "passed": 298
+      },
+      {
+        "recording": "group-11",
+        "category": "fake_person",
+        "sonar": 421,
+        "paired": 159,
+        "passed": 159
+      },
+      {
+        "recording": "group-13",
+        "category": "fake_person",
+        "sonar": 848,
+        "paired": 381,
+        "passed": 381
+      },
+      {
+        "recording": "group-14",
+        "category": "fake_person",
+        "sonar": 2359,
+        "paired": 1146,
+        "passed": 1146
+      },
+      {
+        "recording": "group-16",
+        "category": "fake_person",
+        "sonar": 738,
+        "paired": 462,
+        "passed": 462
+      },
+      {
+        "recording": "group-18",
+        "category": "frustum",
+        "sonar": 103,
+        "paired": 103,
+        "passed": 103
+      },
+      {
+        "recording": "group-18",
+        "category": "octahedron",
+        "sonar": 249,
+        "paired": 96,
+        "passed": 96
+      },
+      {
+        "recording": "group-20",
+        "category": "frustum",
+        "sonar": 507,
+        "paired": 235,
+        "passed": 235
+      },
+      {
+        "recording": "group-21",
+        "category": "frustum",
+        "sonar": 25,
+        "paired": 25,
+        "passed": 25
+      },
+      {
+        "recording": "group-22",
+        "category": "frustum",
+        "sonar": 1233,
+        "paired": 504,
+        "passed": 504
+      },
+      {
+        "recording": "group-25",
+        "category": "frustum",
+        "sonar": 556,
+        "paired": 226,
+        "passed": 226
+      },
+      {
+        "recording": "group-27",
+        "category": "iron_ball",
+        "sonar": 1156,
+        "paired": 276,
+        "passed": 276
+      },
+      {
+        "recording": "group-27",
+        "category": "octahedron",
+        "sonar": 1634,
+        "paired": 829,
+        "passed": 829
+      },
+      {
+        "recording": "group-29",
+        "category": "octahedron",
+        "sonar": 799,
+        "paired": 367,
+        "passed": 367
+      },
+      {
+        "recording": "group-30",
+        "category": "octahedron",
+        "sonar": 650,
+        "paired": 227,
+        "passed": 227
+      },
+      {
+        "recording": "group-31",
+        "category": "octahedron",
+        "sonar": 240,
+        "paired": 91,
+        "passed": 91
+      },
+      {
+        "recording": "group-33",
+        "category": "uuv",
+        "sonar": 660,
+        "paired": 488,
+        "passed": 487
+      },
+      {
+        "recording": "group-34",
+        "category": "uuv",
+        "sonar": 751,
+        "paired": 434,
+        "passed": 434
+      },
+      {
+        "recording": "group-35",
+        "category": "uuv",
+        "sonar": 648,
+        "paired": 483,
+        "passed": 483
+      },
+      {
+        "recording": "group-36",
+        "category": "uuv",
+        "sonar": 880,
+        "paired": 451,
+        "passed": 451
+      },
+      {
+        "recording": "group-37",
+        "category": "uuv",
+        "sonar": 601,
+        "paired": 601,
+        "passed": 601
+      }
+    ]
+  },
+  {
+    "epoch": 10,
+    "updates": 23780,
+    "last_lr": 0.0007052814863741974,
+    "det_s": 2.227894343579888,
+    "det_v": 0.7097273438893215,
+    "sonar_objects": 23325,
+    "paired": 12301,
+    "passed": 12299,
+    "ramp": 1.0,
+    "kd": 0.008216373587338798,
+    "weighted_kd": 0.0020540933968346995,
+    "local_s": 0.025338801328208153,
+    "local_v": 0.19327233218376155,
+    "weighted_local": 0.021861113342340987,
+    "total": 2.9615368952863452,
+    "grad_norm": 28.843335808576708,
+    "seconds_per_step": 0.3088282379394422,
+    "coverage": [
+      {
+        "recording": "group-02",
+        "category": "ball_and_polyhedron",
+        "sonar": 568,
+        "paired": 160,
+        "passed": 160
+      },
+      {
+        "recording": "group-02",
+        "category": "connected_polyhedron",
+        "sonar": 488,
+        "paired": 164,
+        "passed": 164
+      },
+      {
+        "recording": "group-02",
+        "category": "uuv",
+        "sonar": 896,
+        "paired": 594,
+        "passed": 594
+      },
+      {
+        "recording": "group-04",
+        "category": "connected_polyhedron",
+        "sonar": 225,
+        "paired": 142,
+        "passed": 142
+      },
+      {
+        "recording": "group-05",
+        "category": "connected_polyhedron",
+        "sonar": 635,
+        "paired": 412,
+        "passed": 412
+      },
+      {
+        "recording": "group-08",
+        "category": "connected_polyhedron",
+        "sonar": 1961,
+        "paired": 1243,
+        "passed": 1243
+      },
+      {
+        "recording": "group-08",
+        "category": "uuv",
+        "sonar": 2649,
+        "paired": 1333,
+        "passed": 1333
+      },
+      {
+        "recording": "group-10",
+        "category": "connected_polyhedron",
+        "sonar": 415,
+        "paired": 370,
+        "passed": 370
+      },
+      {
+        "recording": "group-10",
+        "category": "uuv",
+        "sonar": 430,
+        "paired": 298,
+        "passed": 298
+      },
+      {
+        "recording": "group-11",
+        "category": "fake_person",
+        "sonar": 421,
+        "paired": 159,
+        "passed": 159
+      },
+      {
+        "recording": "group-13",
+        "category": "fake_person",
+        "sonar": 848,
+        "paired": 381,
+        "passed": 381
+      },
+      {
+        "recording": "group-14",
+        "category": "fake_person",
+        "sonar": 2359,
+        "paired": 1146,
+        "passed": 1146
+      },
+      {
+        "recording": "group-16",
+        "category": "fake_person",
+        "sonar": 738,
+        "paired": 462,
+        "passed": 462
+      },
+      {
+        "recording": "group-18",
+        "category": "frustum",
+        "sonar": 103,
+        "paired": 103,
+        "passed": 103
+      },
+      {
+        "recording": "group-18",
+        "category": "octahedron",
+        "sonar": 249,
+        "paired": 96,
+        "passed": 96
+      },
+      {
+        "recording": "group-20",
+        "category": "frustum",
+        "sonar": 507,
+        "paired": 235,
+        "passed": 235
+      },
+      {
+        "recording": "group-21",
+        "category": "frustum",
+        "sonar": 25,
+        "paired": 25,
+        "passed": 25
+      },
+      {
+        "recording": "group-22",
+        "category": "frustum",
+        "sonar": 1233,
+        "paired": 504,
+        "passed": 504
+      },
+      {
+        "recording": "group-25",
+        "category": "frustum",
+        "sonar": 556,
+        "paired": 226,
+        "passed": 226
+      },
+      {
+        "recording": "group-27",
+        "category": "iron_ball",
+        "sonar": 1156,
+        "paired": 276,
+        "passed": 276
+      },
+      {
+        "recording": "group-27",
+        "category": "octahedron",
+        "sonar": 1634,
+        "paired": 830,
+        "passed": 830
+      },
+      {
+        "recording": "group-29",
+        "category": "octahedron",
+        "sonar": 799,
+        "paired": 367,
+        "passed": 367
+      },
+      {
+        "recording": "group-30",
+        "category": "octahedron",
+        "sonar": 650,
+        "paired": 227,
+        "passed": 227
+      },
+      {
+        "recording": "group-31",
+        "category": "octahedron",
+        "sonar": 240,
+        "paired": 91,
+        "passed": 91
+      },
+      {
+        "recording": "group-33",
+        "category": "uuv",
+        "sonar": 660,
+        "paired": 488,
+        "passed": 486
+      },
+      {
+        "recording": "group-34",
+        "category": "uuv",
+        "sonar": 751,
+        "paired": 434,
+        "passed": 434
+      },
+      {
+        "recording": "group-35",
+        "category": "uuv",
+        "sonar": 648,
+        "paired": 483,
+        "passed": 483
+      },
+      {
+        "recording": "group-36",
+        "category": "uuv",
+        "sonar": 880,
+        "paired": 451,
+        "passed": 451
+      },
+      {
+        "recording": "group-37",
+        "category": "uuv",
+        "sonar": 601,
+        "paired": 601,
+        "passed": 601
+      }
+    ]
+  },
+  {
+    "epoch": 11,
+    "updates": 26158,
+    "last_lr": 0.0006072185136258028,
+    "det_s": 2.1560382826975957,
+    "det_v": 0.6848634488072287,
+    "sonar_objects": 23325,
+    "paired": 12302,
+    "passed": 12301,
+    "ramp": 1.0,
+    "kd": 0.007532533314210491,
+    "weighted_kd": 0.0018831333285526228,
+    "local_s": 0.020399225186985424,
+    "local_v": 0.1638206540118876,
+    "weighted_local": 0.01842198793430126,
+    "total": 2.861206854312133,
+    "grad_norm": 29.338618833543475,
+    "seconds_per_step": 0.31184576710681033,
+    "coverage": [
+      {
+        "recording": "group-02",
+        "category": "ball_and_polyhedron",
+        "sonar": 568,
+        "paired": 160,
+        "passed": 160
+      },
+      {
+        "recording": "group-02",
+        "category": "connected_polyhedron",
+        "sonar": 488,
+        "paired": 164,
+        "passed": 164
+      },
+      {
+        "recording": "group-02",
+        "category": "uuv",
+        "sonar": 896,
+        "paired": 594,
+        "passed": 594
+      },
+      {
+        "recording": "group-04",
+        "category": "connected_polyhedron",
+        "sonar": 225,
+        "paired": 142,
+        "passed": 142
+      },
+      {
+        "recording": "group-05",
+        "category": "connected_polyhedron",
+        "sonar": 635,
+        "paired": 412,
+        "passed": 412
+      },
+      {
+        "recording": "group-08",
+        "category": "connected_polyhedron",
+        "sonar": 1961,
+        "paired": 1243,
+        "passed": 1243
+      },
+      {
+        "recording": "group-08",
+        "category": "uuv",
+        "sonar": 2649,
+        "paired": 1333,
+        "passed": 1333
+      },
+      {
+        "recording": "group-10",
+        "category": "connected_polyhedron",
+        "sonar": 415,
+        "paired": 370,
+        "passed": 370
+      },
+      {
+        "recording": "group-10",
+        "category": "uuv",
+        "sonar": 430,
+        "paired": 298,
+        "passed": 298
+      },
+      {
+        "recording": "group-11",
+        "category": "fake_person",
+        "sonar": 421,
+        "paired": 159,
+        "passed": 159
+      },
+      {
+        "recording": "group-13",
+        "category": "fake_person",
+        "sonar": 848,
+        "paired": 381,
+        "passed": 381
+      },
+      {
+        "recording": "group-14",
+        "category": "fake_person",
+        "sonar": 2359,
+        "paired": 1146,
+        "passed": 1146
+      },
+      {
+        "recording": "group-16",
+        "category": "fake_person",
+        "sonar": 738,
+        "paired": 462,
+        "passed": 462
+      },
+      {
+        "recording": "group-18",
+        "category": "frustum",
+        "sonar": 103,
+        "paired": 103,
+        "passed": 103
+      },
+      {
+        "recording": "group-18",
+        "category": "octahedron",
+        "sonar": 249,
+        "paired": 96,
+        "passed": 96
+      },
+      {
+        "recording": "group-20",
+        "category": "frustum",
+        "sonar": 507,
+        "paired": 235,
+        "passed": 235
+      },
+      {
+        "recording": "group-21",
+        "category": "frustum",
+        "sonar": 25,
+        "paired": 25,
+        "passed": 25
+      },
+      {
+        "recording": "group-22",
+        "category": "frustum",
+        "sonar": 1233,
+        "paired": 504,
+        "passed": 504
+      },
+      {
+        "recording": "group-25",
+        "category": "frustum",
+        "sonar": 556,
+        "paired": 226,
+        "passed": 226
+      },
+      {
+        "recording": "group-27",
+        "category": "iron_ball",
+        "sonar": 1156,
+        "paired": 276,
+        "passed": 276
+      },
+      {
+        "recording": "group-27",
+        "category": "octahedron",
+        "sonar": 1634,
+        "paired": 831,
+        "passed": 831
+      },
+      {
+        "recording": "group-29",
+        "category": "octahedron",
+        "sonar": 799,
+        "paired": 367,
+        "passed": 367
+      },
+      {
+        "recording": "group-30",
+        "category": "octahedron",
+        "sonar": 650,
+        "paired": 227,
+        "passed": 227
+      },
+      {
+        "recording": "group-31",
+        "category": "octahedron",
+        "sonar": 240,
+        "paired": 91,
+        "passed": 91
+      },
+      {
+        "recording": "group-33",
+        "category": "uuv",
+        "sonar": 660,
+        "paired": 488,
+        "passed": 487
+      },
+      {
+        "recording": "group-34",
+        "category": "uuv",
+        "sonar": 751,
+        "paired": 434,
+        "passed": 434
+      },
+      {
+        "recording": "group-35",
+        "category": "uuv",
+        "sonar": 648,
+        "paired": 483,
+        "passed": 483
+      },
+      {
+        "recording": "group-36",
+        "category": "uuv",
+        "sonar": 880,
+        "paired": 451,
+        "passed": 451
+      },
+      {
+        "recording": "group-37",
+        "category": "uuv",
+        "sonar": 601,
+        "paired": 601,
+        "passed": 601
+      }
+    ]
+  },
+  {
+    "epoch": 12,
+    "updates": 28536,
+    "last_lr": 0.0005104929920101505,
+    "det_s": 2.0832955263761836,
+    "det_v": 0.6654707570791345,
+    "sonar_objects": 23325,
+    "paired": 12302,
+    "passed": 12302,
+    "ramp": 1.0,
+    "kd": 0.0071023837261739945,
+    "weighted_kd": 0.0017755959315434986,
+    "local_s": 0.01965095133193055,
+    "local_v": 0.1477180600293029,
+    "weighted_local": 0.016736901134729924,
+    "total": 2.7672787806985757,
+    "grad_norm": 29.187478542728922,
+    "seconds_per_step": 0.31075084200210423,
+    "coverage": [
+      {
+        "recording": "group-02",
+        "category": "ball_and_polyhedron",
+        "sonar": 568,
+        "paired": 160,
+        "passed": 160
+      },
+      {
+        "recording": "group-02",
+        "category": "connected_polyhedron",
+        "sonar": 488,
+        "paired": 164,
+        "passed": 164
+      },
+      {
+        "recording": "group-02",
+        "category": "uuv",
+        "sonar": 896,
+        "paired": 594,
+        "passed": 594
+      },
+      {
+        "recording": "group-04",
+        "category": "connected_polyhedron",
+        "sonar": 225,
+        "paired": 142,
+        "passed": 142
+      },
+      {
+        "recording": "group-05",
+        "category": "connected_polyhedron",
+        "sonar": 635,
+        "paired": 412,
+        "passed": 412
+      },
+      {
+        "recording": "group-08",
+        "category": "connected_polyhedron",
+        "sonar": 1961,
+        "paired": 1243,
+        "passed": 1243
+      },
+      {
+        "recording": "group-08",
+        "category": "uuv",
+        "sonar": 2649,
+        "paired": 1333,
+        "passed": 1333
+      },
+      {
+        "recording": "group-10",
+        "category": "connected_polyhedron",
+        "sonar": 415,
+        "paired": 370,
+        "passed": 370
+      },
+      {
+        "recording": "group-10",
+        "category": "uuv",
+        "sonar": 430,
+        "paired": 298,
+        "passed": 298
+      },
+      {
+        "recording": "group-11",
+        "category": "fake_person",
+        "sonar": 421,
+        "paired": 159,
+        "passed": 159
+      },
+      {
+        "recording": "group-13",
+        "category": "fake_person",
+        "sonar": 848,
+        "paired": 381,
+        "passed": 381
+      },
+      {
+        "recording": "group-14",
+        "category": "fake_person",
+        "sonar": 2359,
+        "paired": 1146,
+        "passed": 1146
+      },
+      {
+        "recording": "group-16",
+        "category": "fake_person",
+        "sonar": 738,
+        "paired": 462,
+        "passed": 462
+      },
+      {
+        "recording": "group-18",
+        "category": "frustum",
+        "sonar": 103,
+        "paired": 103,
+        "passed": 103
+      },
+      {
+        "recording": "group-18",
+        "category": "octahedron",
+        "sonar": 249,
+        "paired": 96,
+        "passed": 96
+      },
+      {
+        "recording": "group-20",
+        "category": "frustum",
+        "sonar": 507,
+        "paired": 235,
+        "passed": 235
+      },
+      {
+        "recording": "group-21",
+        "category": "frustum",
+        "sonar": 25,
+        "paired": 25,
+        "passed": 25
+      },
+      {
+        "recording": "group-22",
+        "category": "frustum",
+        "sonar": 1233,
+        "paired": 504,
+        "passed": 504
+      },
+      {
+        "recording": "group-25",
+        "category": "frustum",
+        "sonar": 556,
+        "paired": 226,
+        "passed": 226
+      },
+      {
+        "recording": "group-27",
+        "category": "iron_ball",
+        "sonar": 1156,
+        "paired": 276,
+        "passed": 276
+      },
+      {
+        "recording": "group-27",
+        "category": "octahedron",
+        "sonar": 1634,
+        "paired": 831,
+        "passed": 831
+      },
+      {
+        "recording": "group-29",
+        "category": "octahedron",
+        "sonar": 799,
+        "paired": 367,
+        "passed": 367
+      },
+      {
+        "recording": "group-30",
+        "category": "octahedron",
+        "sonar": 650,
+        "paired": 227,
+        "passed": 227
+      },
+      {
+        "recording": "group-31",
+        "category": "octahedron",
+        "sonar": 240,
+        "paired": 91,
+        "passed": 91
+      },
+      {
+        "recording": "group-33",
+        "category": "uuv",
+        "sonar": 660,
+        "paired": 488,
+        "passed": 488
+      },
+      {
+        "recording": "group-34",
+        "category": "uuv",
+        "sonar": 751,
+        "paired": 434,
+        "passed": 434
+      },
+      {
+        "recording": "group-35",
+        "category": "uuv",
+        "sonar": 648,
+        "paired": 483,
+        "passed": 483
+      },
+      {
+        "recording": "group-36",
+        "category": "uuv",
+        "sonar": 880,
+        "paired": 451,
+        "passed": 451
+      },
+      {
+        "recording": "group-37",
+        "category": "uuv",
+        "sonar": 601,
+        "paired": 601,
+        "passed": 601
+      }
+    ]
+  },
+  {
+    "epoch": 13,
+    "updates": 30914,
+    "last_lr": 0.0004177433416122995,
+    "det_s": 2.0173734668626615,
+    "det_v": 0.6445063761896802,
+    "sonar_objects": 23325,
+    "paired": 12301,
+    "passed": 12301,
+    "ramp": 1.0,
+    "kd": 0.006466097223516232,
+    "weighted_kd": 0.001616524305879058,
+    "local_s": 0.018608805382491305,
+    "local_v": 0.14053542846842193,
+    "weighted_local": 0.015914423401111873,
+    "total": 2.6794107889206695,
+    "grad_norm": 29.02769281605495,
+    "seconds_per_step": 0.3078918452788063,
+    "coverage": [
+      {
+        "recording": "group-02",
+        "category": "ball_and_polyhedron",
+        "sonar": 568,
+        "paired": 160,
+        "passed": 160
+      },
+      {
+        "recording": "group-02",
+        "category": "connected_polyhedron",
+        "sonar": 488,
+        "paired": 164,
+        "passed": 164
+      },
+      {
+        "recording": "group-02",
+        "category": "uuv",
+        "sonar": 896,
+        "paired": 594,
+        "passed": 594
+      },
+      {
+        "recording": "group-04",
+        "category": "connected_polyhedron",
+        "sonar": 225,
+        "paired": 142,
+        "passed": 142
+      },
+      {
+        "recording": "group-05",
+        "category": "connected_polyhedron",
+        "sonar": 635,
+        "paired": 412,
+        "passed": 412
+      },
+      {
+        "recording": "group-08",
+        "category": "connected_polyhedron",
+        "sonar": 1961,
+        "paired": 1243,
+        "passed": 1243
+      },
+      {
+        "recording": "group-08",
+        "category": "uuv",
+        "sonar": 2649,
+        "paired": 1333,
+        "passed": 1333
+      },
+      {
+        "recording": "group-10",
+        "category": "connected_polyhedron",
+        "sonar": 415,
+        "paired": 370,
+        "passed": 370
+      },
+      {
+        "recording": "group-10",
+        "category": "uuv",
+        "sonar": 430,
+        "paired": 298,
+        "passed": 298
+      },
+      {
+        "recording": "group-11",
+        "category": "fake_person",
+        "sonar": 421,
+        "paired": 159,
+        "passed": 159
+      },
+      {
+        "recording": "group-13",
+        "category": "fake_person",
+        "sonar": 848,
+        "paired": 381,
+        "passed": 381
+      },
+      {
+        "recording": "group-14",
+        "category": "fake_person",
+        "sonar": 2359,
+        "paired": 1146,
+        "passed": 1146
+      },
+      {
+        "recording": "group-16",
+        "category": "fake_person",
+        "sonar": 738,
+        "paired": 462,
+        "passed": 462
+      },
+      {
+        "recording": "group-18",
+        "category": "frustum",
+        "sonar": 103,
+        "paired": 103,
+        "passed": 103
+      },
+      {
+        "recording": "group-18",
+        "category": "octahedron",
+        "sonar": 249,
+        "paired": 96,
+        "passed": 96
+      },
+      {
+        "recording": "group-20",
+        "category": "frustum",
+        "sonar": 507,
+        "paired": 235,
+        "passed": 235
+      },
+      {
+        "recording": "group-21",
+        "category": "frustum",
+        "sonar": 25,
+        "paired": 25,
+        "passed": 25
+      },
+      {
+        "recording": "group-22",
+        "category": "frustum",
+        "sonar": 1233,
+        "paired": 504,
+        "passed": 504
+      },
+      {
+        "recording": "group-25",
+        "category": "frustum",
+        "sonar": 556,
+        "paired": 226,
+        "passed": 226
+      },
+      {
+        "recording": "group-27",
+        "category": "iron_ball",
+        "sonar": 1156,
+        "paired": 276,
+        "passed": 276
+      },
+      {
+        "recording": "group-27",
+        "category": "octahedron",
+        "sonar": 1634,
+        "paired": 830,
+        "passed": 830
+      },
+      {
+        "recording": "group-29",
+        "category": "octahedron",
+        "sonar": 799,
+        "paired": 367,
+        "passed": 367
+      },
+      {
+        "recording": "group-30",
+        "category": "octahedron",
+        "sonar": 650,
+        "paired": 227,
+        "passed": 227
+      },
+      {
+        "recording": "group-31",
+        "category": "octahedron",
+        "sonar": 240,
+        "paired": 91,
+        "passed": 91
+      },
+      {
+        "recording": "group-33",
+        "category": "uuv",
+        "sonar": 660,
+        "paired": 488,
+        "passed": 488
+      },
+      {
+        "recording": "group-34",
+        "category": "uuv",
+        "sonar": 751,
+        "paired": 434,
+        "passed": 434
+      },
+      {
+        "recording": "group-35",
+        "category": "uuv",
+        "sonar": 648,
+        "paired": 483,
+        "passed": 483
+      },
+      {
+        "recording": "group-36",
+        "category": "uuv",
+        "sonar": 880,
+        "paired": 451,
+        "passed": 451
+      },
+      {
+        "recording": "group-37",
+        "category": "uuv",
+        "sonar": 601,
+        "paired": 601,
+        "passed": 601
+      }
+    ]
+  },
+  {
+    "epoch": 14,
+    "updates": 33292,
+    "last_lr": 0.0003314995311148091,
+    "det_s": 1.9485281269724777,
+    "det_v": 0.626255252927266,
+    "sonar_objects": 23325,
+    "paired": 12301,
+    "passed": 12301,
+    "ramp": 1.0,
+    "kd": 0.0063967404440542,
+    "weighted_kd": 0.00159918511101355,
+    "local_s": 0.016800544577694983,
+    "local_v": 0.12573101739517606,
+    "weighted_local": 0.014253156205002419,
+    "total": 2.5906357182185125,
+    "grad_norm": 30.52671703999538,
+    "seconds_per_step": 0.3083508070925167,
+    "coverage": [
+      {
+        "recording": "group-02",
+        "category": "ball_and_polyhedron",
+        "sonar": 568,
+        "paired": 160,
+        "passed": 160
+      },
+      {
+        "recording": "group-02",
+        "category": "connected_polyhedron",
+        "sonar": 488,
+        "paired": 164,
+        "passed": 164
+      },
+      {
+        "recording": "group-02",
+        "category": "uuv",
+        "sonar": 896,
+        "paired": 594,
+        "passed": 594
+      },
+      {
+        "recording": "group-04",
+        "category": "connected_polyhedron",
+        "sonar": 225,
+        "paired": 142,
+        "passed": 142
+      },
+      {
+        "recording": "group-05",
+        "category": "connected_polyhedron",
+        "sonar": 635,
+        "paired": 412,
+        "passed": 412
+      },
+      {
+        "recording": "group-08",
+        "category": "connected_polyhedron",
+        "sonar": 1961,
+        "paired": 1243,
+        "passed": 1243
+      },
+      {
+        "recording": "group-08",
+        "category": "uuv",
+        "sonar": 2649,
+        "paired": 1333,
+        "passed": 1333
+      },
+      {
+        "recording": "group-10",
+        "category": "connected_polyhedron",
+        "sonar": 415,
+        "paired": 370,
+        "passed": 370
+      },
+      {
+        "recording": "group-10",
+        "category": "uuv",
+        "sonar": 430,
+        "paired": 298,
+        "passed": 298
+      },
+      {
+        "recording": "group-11",
+        "category": "fake_person",
+        "sonar": 421,
+        "paired": 159,
+        "passed": 159
+      },
+      {
+        "recording": "group-13",
+        "category": "fake_person",
+        "sonar": 848,
+        "paired": 381,
+        "passed": 381
+      },
+      {
+        "recording": "group-14",
+        "category": "fake_person",
+        "sonar": 2359,
+        "paired": 1146,
+        "passed": 1146
+      },
+      {
+        "recording": "group-16",
+        "category": "fake_person",
+        "sonar": 738,
+        "paired": 462,
+        "passed": 462
+      },
+      {
+        "recording": "group-18",
+        "category": "frustum",
+        "sonar": 103,
+        "paired": 103,
+        "passed": 103
+      },
+      {
+        "recording": "group-18",
+        "category": "octahedron",
+        "sonar": 249,
+        "paired": 96,
+        "passed": 96
+      },
+      {
+        "recording": "group-20",
+        "category": "frustum",
+        "sonar": 507,
+        "paired": 235,
+        "passed": 235
+      },
+      {
+        "recording": "group-21",
+        "category": "frustum",
+        "sonar": 25,
+        "paired": 25,
+        "passed": 25
+      },
+      {
+        "recording": "group-22",
+        "category": "frustum",
+        "sonar": 1233,
+        "paired": 504,
+        "passed": 504
+      },
+      {
+        "recording": "group-25",
+        "category": "frustum",
+        "sonar": 556,
+        "paired": 226,
+        "passed": 226
+      },
+      {
+        "recording": "group-27",
+        "category": "iron_ball",
+        "sonar": 1156,
+        "paired": 276,
+        "passed": 276
+      },
+      {
+        "recording": "group-27",
+        "category": "octahedron",
+        "sonar": 1634,
+        "paired": 830,
+        "passed": 830
+      },
+      {
+        "recording": "group-29",
+        "category": "octahedron",
+        "sonar": 799,
+        "paired": 367,
+        "passed": 367
+      },
+      {
+        "recording": "group-30",
+        "category": "octahedron",
+        "sonar": 650,
+        "paired": 227,
+        "passed": 227
+      },
+      {
+        "recording": "group-31",
+        "category": "octahedron",
+        "sonar": 240,
+        "paired": 91,
+        "passed": 91
+      },
+      {
+        "recording": "group-33",
+        "category": "uuv",
+        "sonar": 660,
+        "paired": 488,
+        "passed": 488
+      },
+      {
+        "recording": "group-34",
+        "category": "uuv",
+        "sonar": 751,
+        "paired": 434,
+        "passed": 434
+      },
+      {
+        "recording": "group-35",
+        "category": "uuv",
+        "sonar": 648,
+        "paired": 483,
+        "passed": 483
+      },
+      {
+        "recording": "group-36",
+        "category": "uuv",
+        "sonar": 880,
+        "paired": 451,
+        "passed": 451
+      },
+      {
+        "recording": "group-37",
+        "category": "uuv",
+        "sonar": 601,
+        "paired": 601,
+        "passed": 601
+      }
+    ]
+  },
+  {
+    "epoch": 15,
+    "updates": 35670,
+    "last_lr": 0.0002541140668472164,
+    "det_s": 1.8841460159187862,
+    "det_v": 0.6137768013811693,
+    "sonar_objects": 23325,
+    "paired": 12301,
+    "passed": 12300,
+    "ramp": 1.0,
+    "kd": 0.005770906240798156,
+    "weighted_kd": 0.001442726560199539,
+    "local_s": 0.01610241745015265,
+    "local_v": 0.12316194918699178,
+    "weighted_local": 0.013926436676112331,
+    "total": 2.5132919805104037,
+    "grad_norm": 30.122215660807463,
+    "seconds_per_step": 0.316075407864592,
+    "coverage": [
+      {
+        "recording": "group-02",
+        "category": "ball_and_polyhedron",
+        "sonar": 568,
+        "paired": 160,
+        "passed": 160
+      },
+      {
+        "recording": "group-02",
+        "category": "connected_polyhedron",
+        "sonar": 488,
+        "paired": 164,
+        "passed": 164
+      },
+      {
+        "recording": "group-02",
+        "category": "uuv",
+        "sonar": 896,
+        "paired": 594,
+        "passed": 594
+      },
+      {
+        "recording": "group-04",
+        "category": "connected_polyhedron",
+        "sonar": 225,
+        "paired": 142,
+        "passed": 142
+      },
+      {
+        "recording": "group-05",
+        "category": "connected_polyhedron",
+        "sonar": 635,
+        "paired": 412,
+        "passed": 412
+      },
+      {
+        "recording": "group-08",
+        "category": "connected_polyhedron",
+        "sonar": 1961,
+        "paired": 1243,
+        "passed": 1243
+      },
+      {
+        "recording": "group-08",
+        "category": "uuv",
+        "sonar": 2649,
+        "paired": 1333,
+        "passed": 1333
+      },
+      {
+        "recording": "group-10",
+        "category": "connected_polyhedron",
+        "sonar": 415,
+        "paired": 370,
+        "passed": 370
+      },
+      {
+        "recording": "group-10",
+        "category": "uuv",
+        "sonar": 430,
+        "paired": 298,
+        "passed": 298
+      },
+      {
+        "recording": "group-11",
+        "category": "fake_person",
+        "sonar": 421,
+        "paired": 159,
+        "passed": 159
+      },
+      {
+        "recording": "group-13",
+        "category": "fake_person",
+        "sonar": 848,
+        "paired": 381,
+        "passed": 381
+      },
+      {
+        "recording": "group-14",
+        "category": "fake_person",
+        "sonar": 2359,
+        "paired": 1146,
+        "passed": 1146
+      },
+      {
+        "recording": "group-16",
+        "category": "fake_person",
+        "sonar": 738,
+        "paired": 462,
+        "passed": 462
+      },
+      {
+        "recording": "group-18",
+        "category": "frustum",
+        "sonar": 103,
+        "paired": 103,
+        "passed": 103
+      },
+      {
+        "recording": "group-18",
+        "category": "octahedron",
+        "sonar": 249,
+        "paired": 96,
+        "passed": 96
+      },
+      {
+        "recording": "group-20",
+        "category": "frustum",
+        "sonar": 507,
+        "paired": 235,
+        "passed": 235
+      },
+      {
+        "recording": "group-21",
+        "category": "frustum",
+        "sonar": 25,
+        "paired": 25,
+        "passed": 25
+      },
+      {
+        "recording": "group-22",
+        "category": "frustum",
+        "sonar": 1233,
+        "paired": 504,
+        "passed": 504
+      },
+      {
+        "recording": "group-25",
+        "category": "frustum",
+        "sonar": 556,
+        "paired": 226,
+        "passed": 226
+      },
+      {
+        "recording": "group-27",
+        "category": "iron_ball",
+        "sonar": 1156,
+        "paired": 276,
+        "passed": 275
+      },
+      {
+        "recording": "group-27",
+        "category": "octahedron",
+        "sonar": 1634,
+        "paired": 830,
+        "passed": 830
+      },
+      {
+        "recording": "group-29",
+        "category": "octahedron",
+        "sonar": 799,
+        "paired": 367,
+        "passed": 367
+      },
+      {
+        "recording": "group-30",
+        "category": "octahedron",
+        "sonar": 650,
+        "paired": 227,
+        "passed": 227
+      },
+      {
+        "recording": "group-31",
+        "category": "octahedron",
+        "sonar": 240,
+        "paired": 91,
+        "passed": 91
+      },
+      {
+        "recording": "group-33",
+        "category": "uuv",
+        "sonar": 660,
+        "paired": 488,
+        "passed": 488
+      },
+      {
+        "recording": "group-34",
+        "category": "uuv",
+        "sonar": 751,
+        "paired": 434,
+        "passed": 434
+      },
+      {
+        "recording": "group-35",
+        "category": "uuv",
+        "sonar": 648,
+        "paired": 483,
+        "passed": 483
+      },
+      {
+        "recording": "group-36",
+        "category": "uuv",
+        "sonar": 880,
+        "paired": 451,
+        "passed": 451
+      },
+      {
+        "recording": "group-37",
+        "category": "uuv",
+        "sonar": 601,
+        "paired": 601,
+        "passed": 601
+      }
+    ]
+  },
+  {
+    "epoch": 16,
+    "updates": 38048,
+    "last_lr": 0.00018769782254589141,
+    "det_s": 1.8173987368157773,
+    "det_v": 0.594145635899573,
+    "sonar_objects": 23325,
+    "paired": 12301,
+    "passed": 12300,
+    "ramp": 1.0,
+    "kd": 0.0058584844689924965,
+    "weighted_kd": 0.0014646211172481241,
+    "local_s": 0.015118353584179336,
+    "local_v": 0.11795785184205518,
+    "weighted_local": 0.013307620546407703,
+    "total": 2.4263166125528546,
+    "grad_norm": 29.854721291512377,
+    "seconds_per_step": 0.314242634679984,
+    "coverage": [
+      {
+        "recording": "group-02",
+        "category": "ball_and_polyhedron",
+        "sonar": 568,
+        "paired": 160,
+        "passed": 160
+      },
+      {
+        "recording": "group-02",
+        "category": "connected_polyhedron",
+        "sonar": 488,
+        "paired": 164,
+        "passed": 164
+      },
+      {
+        "recording": "group-02",
+        "category": "uuv",
+        "sonar": 896,
+        "paired": 594,
+        "passed": 594
+      },
+      {
+        "recording": "group-04",
+        "category": "connected_polyhedron",
+        "sonar": 225,
+        "paired": 142,
+        "passed": 142
+      },
+      {
+        "recording": "group-05",
+        "category": "connected_polyhedron",
+        "sonar": 635,
+        "paired": 412,
+        "passed": 412
+      },
+      {
+        "recording": "group-08",
+        "category": "connected_polyhedron",
+        "sonar": 1961,
+        "paired": 1243,
+        "passed": 1243
+      },
+      {
+        "recording": "group-08",
+        "category": "uuv",
+        "sonar": 2649,
+        "paired": 1333,
+        "passed": 1333
+      },
+      {
+        "recording": "group-10",
+        "category": "connected_polyhedron",
+        "sonar": 415,
+        "paired": 370,
+        "passed": 370
+      },
+      {
+        "recording": "group-10",
+        "category": "uuv",
+        "sonar": 430,
+        "paired": 298,
+        "passed": 298
+      },
+      {
+        "recording": "group-11",
+        "category": "fake_person",
+        "sonar": 421,
+        "paired": 159,
+        "passed": 159
+      },
+      {
+        "recording": "group-13",
+        "category": "fake_person",
+        "sonar": 848,
+        "paired": 381,
+        "passed": 381
+      },
+      {
+        "recording": "group-14",
+        "category": "fake_person",
+        "sonar": 2359,
+        "paired": 1146,
+        "passed": 1146
+      },
+      {
+        "recording": "group-16",
+        "category": "fake_person",
+        "sonar": 738,
+        "paired": 462,
+        "passed": 462
+      },
+      {
+        "recording": "group-18",
+        "category": "frustum",
+        "sonar": 103,
+        "paired": 103,
+        "passed": 103
+      },
+      {
+        "recording": "group-18",
+        "category": "octahedron",
+        "sonar": 249,
+        "paired": 96,
+        "passed": 96
+      },
+      {
+        "recording": "group-20",
+        "category": "frustum",
+        "sonar": 507,
+        "paired": 235,
+        "passed": 235
+      },
+      {
+        "recording": "group-21",
+        "category": "frustum",
+        "sonar": 25,
+        "paired": 25,
+        "passed": 25
+      },
+      {
+        "recording": "group-22",
+        "category": "frustum",
+        "sonar": 1233,
+        "paired": 504,
+        "passed": 504
+      },
+      {
+        "recording": "group-25",
+        "category": "frustum",
+        "sonar": 556,
+        "paired": 226,
+        "passed": 226
+      },
+      {
+        "recording": "group-27",
+        "category": "iron_ball",
+        "sonar": 1156,
+        "paired": 276,
+        "passed": 275
+      },
+      {
+        "recording": "group-27",
+        "category": "octahedron",
+        "sonar": 1634,
+        "paired": 830,
+        "passed": 830
+      },
+      {
+        "recording": "group-29",
+        "category": "octahedron",
+        "sonar": 799,
+        "paired": 367,
+        "passed": 367
+      },
+      {
+        "recording": "group-30",
+        "category": "octahedron",
+        "sonar": 650,
+        "paired": 227,
+        "passed": 227
+      },
+      {
+        "recording": "group-31",
+        "category": "octahedron",
+        "sonar": 240,
+        "paired": 91,
+        "passed": 91
+      },
+      {
+        "recording": "group-33",
+        "category": "uuv",
+        "sonar": 660,
+        "paired": 488,
+        "passed": 488
+      },
+      {
+        "recording": "group-34",
+        "category": "uuv",
+        "sonar": 751,
+        "paired": 434,
+        "passed": 434
+      },
+      {
+        "recording": "group-35",
+        "category": "uuv",
+        "sonar": 648,
+        "paired": 483,
+        "passed": 483
+      },
+      {
+        "recording": "group-36",
+        "category": "uuv",
+        "sonar": 880,
+        "paired": 451,
+        "passed": 451
+      },
+      {
+        "recording": "group-37",
+        "category": "uuv",
+        "sonar": 601,
+        "paired": 601,
+        "passed": 601
+      }
+    ]
+  },
+  {
+    "epoch": 17,
+    "updates": 40426,
+    "last_lr": 0.0001340624602211472,
+    "det_s": 1.7556108440843523,
+    "det_v": 0.58679309612668,
+    "sonar_objects": 23325,
+    "paired": 12301,
+    "passed": 12301,
+    "ramp": 1.0,
+    "kd": 0.005640355580264296,
+    "weighted_kd": 0.001410088895066074,
+    "local_s": 0.014299838902328683,
+    "local_v": 0.10821448065371557,
+    "weighted_local": 0.012251431955501633,
+    "total": 2.3560654609217373,
+    "grad_norm": 30.5089630402869,
+    "seconds_per_step": 0.3136847087762829,
+    "coverage": [
+      {
+        "recording": "group-02",
+        "category": "ball_and_polyhedron",
+        "sonar": 568,
+        "paired": 160,
+        "passed": 160
+      },
+      {
+        "recording": "group-02",
+        "category": "connected_polyhedron",
+        "sonar": 488,
+        "paired": 164,
+        "passed": 164
+      },
+      {
+        "recording": "group-02",
+        "category": "uuv",
+        "sonar": 896,
+        "paired": 594,
+        "passed": 594
+      },
+      {
+        "recording": "group-04",
+        "category": "connected_polyhedron",
+        "sonar": 225,
+        "paired": 142,
+        "passed": 142
+      },
+      {
+        "recording": "group-05",
+        "category": "connected_polyhedron",
+        "sonar": 635,
+        "paired": 412,
+        "passed": 412
+      },
+      {
+        "recording": "group-08",
+        "category": "connected_polyhedron",
+        "sonar": 1961,
+        "paired": 1243,
+        "passed": 1243
+      },
+      {
+        "recording": "group-08",
+        "category": "uuv",
+        "sonar": 2649,
+        "paired": 1333,
+        "passed": 1333
+      },
+      {
+        "recording": "group-10",
+        "category": "connected_polyhedron",
+        "sonar": 415,
+        "paired": 370,
+        "passed": 370
+      },
+      {
+        "recording": "group-10",
+        "category": "uuv",
+        "sonar": 430,
+        "paired": 298,
+        "passed": 298
+      },
+      {
+        "recording": "group-11",
+        "category": "fake_person",
+        "sonar": 421,
+        "paired": 159,
+        "passed": 159
+      },
+      {
+        "recording": "group-13",
+        "category": "fake_person",
+        "sonar": 848,
+        "paired": 381,
+        "passed": 381
+      },
+      {
+        "recording": "group-14",
+        "category": "fake_person",
+        "sonar": 2359,
+        "paired": 1146,
+        "passed": 1146
+      },
+      {
+        "recording": "group-16",
+        "category": "fake_person",
+        "sonar": 738,
+        "paired": 462,
+        "passed": 462
+      },
+      {
+        "recording": "group-18",
+        "category": "frustum",
+        "sonar": 103,
+        "paired": 103,
+        "passed": 103
+      },
+      {
+        "recording": "group-18",
+        "category": "octahedron",
+        "sonar": 249,
+        "paired": 96,
+        "passed": 96
+      },
+      {
+        "recording": "group-20",
+        "category": "frustum",
+        "sonar": 507,
+        "paired": 235,
+        "passed": 235
+      },
+      {
+        "recording": "group-21",
+        "category": "frustum",
+        "sonar": 25,
+        "paired": 25,
+        "passed": 25
+      },
+      {
+        "recording": "group-22",
+        "category": "frustum",
+        "sonar": 1233,
+        "paired": 504,
+        "passed": 504
+      },
+      {
+        "recording": "group-25",
+        "category": "frustum",
+        "sonar": 556,
+        "paired": 226,
+        "passed": 226
+      },
+      {
+        "recording": "group-27",
+        "category": "iron_ball",
+        "sonar": 1156,
+        "paired": 276,
+        "passed": 276
+      },
+      {
+        "recording": "group-27",
+        "category": "octahedron",
+        "sonar": 1634,
+        "paired": 830,
+        "passed": 830
+      },
+      {
+        "recording": "group-29",
+        "category": "octahedron",
+        "sonar": 799,
+        "paired": 367,
+        "passed": 367
+      },
+      {
+        "recording": "group-30",
+        "category": "octahedron",
+        "sonar": 650,
+        "paired": 227,
+        "passed": 227
+      },
+      {
+        "recording": "group-31",
+        "category": "octahedron",
+        "sonar": 240,
+        "paired": 91,
+        "passed": 91
+      },
+      {
+        "recording": "group-33",
+        "category": "uuv",
+        "sonar": 660,
+        "paired": 488,
+        "passed": 488
+      },
+      {
+        "recording": "group-34",
+        "category": "uuv",
+        "sonar": 751,
+        "paired": 434,
+        "passed": 434
+      },
+      {
+        "recording": "group-35",
+        "category": "uuv",
+        "sonar": 648,
+        "paired": 483,
+        "passed": 483
+      },
+      {
+        "recording": "group-36",
+        "category": "uuv",
+        "sonar": 880,
+        "paired": 451,
+        "passed": 451
+      },
+      {
+        "recording": "group-37",
+        "category": "uuv",
+        "sonar": 601,
+        "paired": 601,
+        "passed": 601
+      }
+    ]
+  },
+  {
+    "epoch": 18,
+    "updates": 42804,
+    "last_lr": 9.467101274024819e-05,
+    "det_s": 1.7006231918617694,
+    "det_v": 0.5727499591968358,
+    "sonar_objects": 23325,
+    "paired": 12301,
+    "passed": 12300,
+    "ramp": 1.0,
+    "kd": 0.005469884257812579,
+    "weighted_kd": 0.0013674710644531447,
+    "local_s": 0.01398530777097704,
+    "local_v": 0.11410570176006027,
+    "weighted_local": 0.012809100951515742,
+    "total": 2.287549725042059,
+    "grad_norm": 30.11832771910851,
+    "seconds_per_step": 0.313785929657696,
+    "coverage": [
+      {
+        "recording": "group-02",
+        "category": "ball_and_polyhedron",
+        "sonar": 568,
+        "paired": 160,
+        "passed": 160
+      },
+      {
+        "recording": "group-02",
+        "category": "connected_polyhedron",
+        "sonar": 488,
+        "paired": 164,
+        "passed": 164
+      },
+      {
+        "recording": "group-02",
+        "category": "uuv",
+        "sonar": 896,
+        "paired": 594,
+        "passed": 594
+      },
+      {
+        "recording": "group-04",
+        "category": "connected_polyhedron",
+        "sonar": 225,
+        "paired": 142,
+        "passed": 142
+      },
+      {
+        "recording": "group-05",
+        "category": "connected_polyhedron",
+        "sonar": 635,
+        "paired": 412,
+        "passed": 412
+      },
+      {
+        "recording": "group-08",
+        "category": "connected_polyhedron",
+        "sonar": 1961,
+        "paired": 1243,
+        "passed": 1243
+      },
+      {
+        "recording": "group-08",
+        "category": "uuv",
+        "sonar": 2649,
+        "paired": 1333,
+        "passed": 1333
+      },
+      {
+        "recording": "group-10",
+        "category": "connected_polyhedron",
+        "sonar": 415,
+        "paired": 370,
+        "passed": 370
+      },
+      {
+        "recording": "group-10",
+        "category": "uuv",
+        "sonar": 430,
+        "paired": 298,
+        "passed": 298
+      },
+      {
+        "recording": "group-11",
+        "category": "fake_person",
+        "sonar": 421,
+        "paired": 159,
+        "passed": 159
+      },
+      {
+        "recording": "group-13",
+        "category": "fake_person",
+        "sonar": 848,
+        "paired": 381,
+        "passed": 381
+      },
+      {
+        "recording": "group-14",
+        "category": "fake_person",
+        "sonar": 2359,
+        "paired": 1146,
+        "passed": 1146
+      },
+      {
+        "recording": "group-16",
+        "category": "fake_person",
+        "sonar": 738,
+        "paired": 462,
+        "passed": 462
+      },
+      {
+        "recording": "group-18",
+        "category": "frustum",
+        "sonar": 103,
+        "paired": 103,
+        "passed": 103
+      },
+      {
+        "recording": "group-18",
+        "category": "octahedron",
+        "sonar": 249,
+        "paired": 96,
+        "passed": 96
+      },
+      {
+        "recording": "group-20",
+        "category": "frustum",
+        "sonar": 507,
+        "paired": 235,
+        "passed": 235
+      },
+      {
+        "recording": "group-21",
+        "category": "frustum",
+        "sonar": 25,
+        "paired": 25,
+        "passed": 25
+      },
+      {
+        "recording": "group-22",
+        "category": "frustum",
+        "sonar": 1233,
+        "paired": 504,
+        "passed": 504
+      },
+      {
+        "recording": "group-25",
+        "category": "frustum",
+        "sonar": 556,
+        "paired": 226,
+        "passed": 226
+      },
+      {
+        "recording": "group-27",
+        "category": "iron_ball",
+        "sonar": 1156,
+        "paired": 276,
+        "passed": 276
+      },
+      {
+        "recording": "group-27",
+        "category": "octahedron",
+        "sonar": 1634,
+        "paired": 830,
+        "passed": 830
+      },
+      {
+        "recording": "group-29",
+        "category": "octahedron",
+        "sonar": 799,
+        "paired": 367,
+        "passed": 367
+      },
+      {
+        "recording": "group-30",
+        "category": "octahedron",
+        "sonar": 650,
+        "paired": 227,
+        "passed": 227
+      },
+      {
+        "recording": "group-31",
+        "category": "octahedron",
+        "sonar": 240,
+        "paired": 91,
+        "passed": 91
+      },
+      {
+        "recording": "group-33",
+        "category": "uuv",
+        "sonar": 660,
+        "paired": 488,
+        "passed": 487
+      },
+      {
+        "recording": "group-34",
+        "category": "uuv",
+        "sonar": 751,
+        "paired": 434,
+        "passed": 434
+      },
+      {
+        "recording": "group-35",
+        "category": "uuv",
+        "sonar": 648,
+        "paired": 483,
+        "passed": 483
+      },
+      {
+        "recording": "group-36",
+        "category": "uuv",
+        "sonar": 880,
+        "paired": 451,
+        "passed": 451
+      },
+      {
+        "recording": "group-37",
+        "category": "uuv",
+        "sonar": 601,
+        "paired": 601,
+        "passed": 601
+      }
+    ]
+  },
+  {
+    "epoch": 19,
+    "updates": 45182,
+    "last_lr": 7.059797610463363e-05,
+    "det_s": 1.6541837971936364,
+    "det_v": 0.5663508578721368,
+    "sonar_objects": 23325,
+    "paired": 12301,
+    "passed": 12297,
+    "ramp": 1.0,
+    "kd": 0.005485701880948585,
+    "weighted_kd": 0.0013714254702371462,
+    "local_s": 0.013921471624388426,
+    "local_v": 0.11374718837359948,
+    "weighted_local": 0.012766866006583336,
+    "total": 2.2346729464246207,
+    "grad_norm": 30.908851764701414,
+    "seconds_per_step": 0.31408352277460133,
+    "coverage": [
+      {
+        "recording": "group-02",
+        "category": "ball_and_polyhedron",
+        "sonar": 568,
+        "paired": 160,
+        "passed": 160
+      },
+      {
+        "recording": "group-02",
+        "category": "connected_polyhedron",
+        "sonar": 488,
+        "paired": 164,
+        "passed": 164
+      },
+      {
+        "recording": "group-02",
+        "category": "uuv",
+        "sonar": 896,
+        "paired": 594,
+        "passed": 594
+      },
+      {
+        "recording": "group-04",
+        "category": "connected_polyhedron",
+        "sonar": 225,
+        "paired": 142,
+        "passed": 142
+      },
+      {
+        "recording": "group-05",
+        "category": "connected_polyhedron",
+        "sonar": 635,
+        "paired": 412,
+        "passed": 412
+      },
+      {
+        "recording": "group-08",
+        "category": "connected_polyhedron",
+        "sonar": 1961,
+        "paired": 1243,
+        "passed": 1243
+      },
+      {
+        "recording": "group-08",
+        "category": "uuv",
+        "sonar": 2649,
+        "paired": 1333,
+        "passed": 1333
+      },
+      {
+        "recording": "group-10",
+        "category": "connected_polyhedron",
+        "sonar": 415,
+        "paired": 370,
+        "passed": 370
+      },
+      {
+        "recording": "group-10",
+        "category": "uuv",
+        "sonar": 430,
+        "paired": 298,
+        "passed": 298
+      },
+      {
+        "recording": "group-11",
+        "category": "fake_person",
+        "sonar": 421,
+        "paired": 159,
+        "passed": 159
+      },
+      {
+        "recording": "group-13",
+        "category": "fake_person",
+        "sonar": 848,
+        "paired": 381,
+        "passed": 381
+      },
+      {
+        "recording": "group-14",
+        "category": "fake_person",
+        "sonar": 2359,
+        "paired": 1146,
+        "passed": 1146
+      },
+      {
+        "recording": "group-16",
+        "category": "fake_person",
+        "sonar": 738,
+        "paired": 462,
+        "passed": 462
+      },
+      {
+        "recording": "group-18",
+        "category": "frustum",
+        "sonar": 103,
+        "paired": 103,
+        "passed": 103
+      },
+      {
+        "recording": "group-18",
+        "category": "octahedron",
+        "sonar": 249,
+        "paired": 96,
+        "passed": 96
+      },
+      {
+        "recording": "group-20",
+        "category": "frustum",
+        "sonar": 507,
+        "paired": 235,
+        "passed": 235
+      },
+      {
+        "recording": "group-21",
+        "category": "frustum",
+        "sonar": 25,
+        "paired": 25,
+        "passed": 25
+      },
+      {
+        "recording": "group-22",
+        "category": "frustum",
+        "sonar": 1233,
+        "paired": 504,
+        "passed": 504
+      },
+      {
+        "recording": "group-25",
+        "category": "frustum",
+        "sonar": 556,
+        "paired": 226,
+        "passed": 226
+      },
+      {
+        "recording": "group-27",
+        "category": "iron_ball",
+        "sonar": 1156,
+        "paired": 276,
+        "passed": 274
+      },
+      {
+        "recording": "group-27",
+        "category": "octahedron",
+        "sonar": 1634,
+        "paired": 830,
+        "passed": 830
+      },
+      {
+        "recording": "group-29",
+        "category": "octahedron",
+        "sonar": 799,
+        "paired": 367,
+        "passed": 367
+      },
+      {
+        "recording": "group-30",
+        "category": "octahedron",
+        "sonar": 650,
+        "paired": 227,
+        "passed": 227
+      },
+      {
+        "recording": "group-31",
+        "category": "octahedron",
+        "sonar": 240,
+        "paired": 91,
+        "passed": 91
+      },
+      {
+        "recording": "group-33",
+        "category": "uuv",
+        "sonar": 660,
+        "paired": 488,
+        "passed": 486
+      },
+      {
+        "recording": "group-34",
+        "category": "uuv",
+        "sonar": 751,
+        "paired": 434,
+        "passed": 434
+      },
+      {
+        "recording": "group-35",
+        "category": "uuv",
+        "sonar": 648,
+        "paired": 483,
+        "passed": 483
+      },
+      {
+        "recording": "group-36",
+        "category": "uuv",
+        "sonar": 880,
+        "paired": 451,
+        "passed": 451
+      },
+      {
+        "recording": "group-37",
+        "category": "uuv",
+        "sonar": 601,
+        "paired": 601,
+        "passed": 601
+      }
+    ]
+  },
+  {
+    "epoch": 20,
+    "updates": 47560,
+    "last_lr": 6.25e-05,
+    "det_s": 1.6239831588216145,
+    "det_v": 0.5617919717331811,
+    "sonar_objects": 23325,
+    "paired": 12301,
+    "passed": 12298,
+    "ramp": 1.0,
+    "kd": 0.00526931606332297,
+    "weighted_kd": 0.0013173290158307424,
+    "local_s": 0.013278641574903485,
+    "local_v": 0.11008774792793918,
+    "weighted_local": 0.012336638935996708,
+    "total": 2.199429098300517,
+    "grad_norm": 30.344972190183185,
+    "seconds_per_step": 0.31461791211984913,
+    "coverage": [
+      {
+        "recording": "group-02",
+        "category": "ball_and_polyhedron",
+        "sonar": 568,
+        "paired": 160,
+        "passed": 160
+      },
+      {
+        "recording": "group-02",
+        "category": "connected_polyhedron",
+        "sonar": 488,
+        "paired": 164,
+        "passed": 164
+      },
+      {
+        "recording": "group-02",
+        "category": "uuv",
+        "sonar": 896,
+        "paired": 594,
+        "passed": 594
+      },
+      {
+        "recording": "group-04",
+        "category": "connected_polyhedron",
+        "sonar": 225,
+        "paired": 142,
+        "passed": 142
+      },
+      {
+        "recording": "group-05",
+        "category": "connected_polyhedron",
+        "sonar": 635,
+        "paired": 412,
+        "passed": 412
+      },
+      {
+        "recording": "group-08",
+        "category": "connected_polyhedron",
+        "sonar": 1961,
+        "paired": 1243,
+        "passed": 1243
+      },
+      {
+        "recording": "group-08",
+        "category": "uuv",
+        "sonar": 2649,
+        "paired": 1333,
+        "passed": 1333
+      },
+      {
+        "recording": "group-10",
+        "category": "connected_polyhedron",
+        "sonar": 415,
+        "paired": 370,
+        "passed": 370
+      },
+      {
+        "recording": "group-10",
+        "category": "uuv",
+        "sonar": 430,
+        "paired": 298,
+        "passed": 298
+      },
+      {
+        "recording": "group-11",
+        "category": "fake_person",
+        "sonar": 421,
+        "paired": 159,
+        "passed": 159
+      },
+      {
+        "recording": "group-13",
+        "category": "fake_person",
+        "sonar": 848,
+        "paired": 381,
+        "passed": 381
+      },
+      {
+        "recording": "group-14",
+        "category": "fake_person",
+        "sonar": 2359,
+        "paired": 1146,
+        "passed": 1146
+      },
+      {
+        "recording": "group-16",
+        "category": "fake_person",
+        "sonar": 738,
+        "paired": 462,
+        "passed": 462
+      },
+      {
+        "recording": "group-18",
+        "category": "frustum",
+        "sonar": 103,
+        "paired": 103,
+        "passed": 103
+      },
+      {
+        "recording": "group-18",
+        "category": "octahedron",
+        "sonar": 249,
+        "paired": 96,
+        "passed": 96
+      },
+      {
+        "recording": "group-20",
+        "category": "frustum",
+        "sonar": 507,
+        "paired": 235,
+        "passed": 235
+      },
+      {
+        "recording": "group-21",
+        "category": "frustum",
+        "sonar": 25,
+        "paired": 25,
+        "passed": 25
+      },
+      {
+        "recording": "group-22",
+        "category": "frustum",
+        "sonar": 1233,
+        "paired": 504,
+        "passed": 504
+      },
+      {
+        "recording": "group-25",
+        "category": "frustum",
+        "sonar": 556,
+        "paired": 226,
+        "passed": 226
+      },
+      {
+        "recording": "group-27",
+        "category": "iron_ball",
+        "sonar": 1156,
+        "paired": 276,
+        "passed": 273
+      },
+      {
+        "recording": "group-27",
+        "category": "octahedron",
+        "sonar": 1634,
+        "paired": 830,
+        "passed": 830
+      },
+      {
+        "recording": "group-29",
+        "category": "octahedron",
+        "sonar": 799,
+        "paired": 367,
+        "passed": 367
+      },
+      {
+        "recording": "group-30",
+        "category": "octahedron",
+        "sonar": 650,
+        "paired": 227,
+        "passed": 227
+      },
+      {
+        "recording": "group-31",
+        "category": "octahedron",
+        "sonar": 240,
+        "paired": 91,
+        "passed": 91
+      },
+      {
+        "recording": "group-33",
+        "category": "uuv",
+        "sonar": 660,
+        "paired": 488,
+        "passed": 488
+      },
+      {
+        "recording": "group-34",
+        "category": "uuv",
+        "sonar": 751,
+        "paired": 434,
+        "passed": 434
+      },
+      {
+        "recording": "group-35",
+        "category": "uuv",
+        "sonar": 648,
+        "paired": 483,
+        "passed": 483
+      },
+      {
+        "recording": "group-36",
+        "category": "uuv",
+        "sonar": 880,
+        "paired": 451,
+        "passed": 451
+      },
+      {
+        "recording": "group-37",
+        "category": "uuv",
+        "sonar": 601,
+        "paired": 601,
+        "passed": 601
+      }
+    ]
+  }
+]

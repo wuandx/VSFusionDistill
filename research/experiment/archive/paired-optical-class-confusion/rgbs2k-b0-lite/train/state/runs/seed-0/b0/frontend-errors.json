@@ -1,0 +1,4088 @@
+{
+  "modality": "sonar",
+  "seed": 0,
+  "epochs": 50,
+  "updates": 7900,
+  "raw_sha256": "5fb71ea657bfacd730975dba05fb3314a534026caf809e4237545f703021f503",
+  "freeze_sha256": "7ff743d097e392084fdca5117b91afd44c9c4ac016142179fbbdfbbe7dce84ca",
+  "gt_sha256": "e34a6eaafbb7ed6e875e2385a24294e42921ab17a37d0db8661e1adadf4a70d9",
+  "image_cache_sha256": "f5ef360e0d809fc11cb0980cf1d5de22262a808f0d94bf1d71c4646bef049ca6",
+  "script_sha256": "7c0938b47400784dcd8d7b18f64287da1b246107c69971002c4c39280704f8c8",
+  "evaluator_sha256": "3af4074add8a12f8761b573b66d2942e336e0d40c6797da808ab4a2309075131",
+  "grid_export_sha256": "b82a52b3b82c20ff8284219303c73c5be2d62e399f981f6dbc240a729bc46c09",
+  "categories": [
+    {
+      "id": 1,
+      "name": "Bucket"
+    },
+    {
+      "id": 2,
+      "name": "Cable"
+    },
+    {
+      "id": 3,
+      "name": "Chain"
+    },
+    {
+      "id": 4,
+      "name": "Cube"
+    },
+    {
+      "id": 5,
+      "name": "Cylinder"
+    },
+    {
+      "id": 6,
+      "name": "Mannequin"
+    },
+    {
+      "id": 7,
+      "name": "Paddle"
+    },
+    {
+      "id": 8,
+      "name": "PipeFitting"
+    },
+    {
+      "id": 9,
+      "name": "Sphere"
+    },
+    {
+      "id": 10,
+      "name": "Tire"
+    }
+  ],
+  "input_condition": "native d0",
+  "AP50_score_floor": 0.01,
+  "operating_score_floor": 0.25,
+  "nms_iou": 0.65,
+  "matching_iou": 0.5,
+  "operating_max_boxes": 100,
+  "flagged_samples": [
+    "MO_535",
+    "MO_536",
+    "MO_537",
+    "MO_538",
+    "MO_602"
+  ],
+  "flagged_definition": "Multiple connected components of the same class in either native mask.",
+  "target_unit": "Native mask component; no physical instance matching across sensors.",
+  "class_counting": "GT, localized, correct and wrong_class are by GT class; false positives and predictions by predicted class.",
+  "training_validation_AP50": 0.6417462693662472,
+  "groups": {
+    "all": {
+      "frames": 92,
+      "gt": 319,
+      "localized": 237,
+      "correct": 233,
+      "predictions": 300,
+      "unmatched_predictions": 63,
+      "class_false_positives": 67,
+      "empty_frames": 0,
+      "empty_predictions": 0,
+      "empty_alarm_frames": 0,
+      "localization_recall": 0.7429467084639498,
+      "correct_class_recall": 0.7304075235109718,
+      "unmatched_predictions_per_frame": 0.6847826086956522,
+      "class_false_positives_per_frame": 0.7282608695652174,
+      "false_alarms_per_empty_frame": null,
+      "fraction_empty_frames_with_alarms": null,
+      "wrong_class": 4,
+      "wrong_class_among_localized": 0.016877637130801686,
+      "AP50": 0.6417462693662473,
+      "by_category_id": {
+        "1": {
+          "gt": 20,
+          "localized": 10,
+          "correct": 10,
+          "wrong_class": 0,
+          "wrong_class_among_localized": 0.0,
+          "localization_recall": 0.5,
+          "correct_class_recall": 0.5,
+          "predictions": 27,
+          "unmatched_predictions": 14,
+          "class_false_positives": 17,
+          "AP50": 0.252029787019449
+        },
+        "2": {
+          "gt": 61,
+          "localized": 45,
+          "correct": 45,
+          "wrong_class": 0,
+          "wrong_class_among_localized": 0.0,
+          "localization_recall": 0.7377049180327869,
+          "correct_class_recall": 0.7377049180327869,
+          "predictions": 50,
+          "unmatched_predictions": 5,
+          "class_false_positives": 5,
+          "AP50": 0.7665166516651667
+        },
+        "3": {
+          "gt": 27,
+          "localized": 24,
+          "correct": 24,
+          "wrong_class": 0,
+          "wrong_class_among_localized": 0.0,
+          "localization_recall": 0.8888888888888888,
+          "correct_class_recall": 0.8888888888888888,
+          "predictions": 26,
+          "unmatched_predictions": 1,
+          "class_false_positives": 2,
+          "AP50": 0.8789032749428788
+        },
+        "4": {
+          "gt": 32,
+          "localized": 25,
+          "correct": 23,
+          "wrong_class": 2,
+          "wrong_class_among_localized": 0.08,
+          "localization_recall": 0.78125,
+          "correct_class_recall": 0.71875,
+          "predictions": 26,
+          "unmatched_predictions": 3,
+          "class_false_positives": 3,
+          "AP50": 0.7345454545454548
+        },
+        "5": {
+          "gt": 6,
+          "localized": 0,
+          "correct": 0,
+          "wrong_class": 0,
+          "wrong_class_among_localized": null,
+          "localization_recall": 0.0,
+          "correct_class_recall": 0.0,
+          "predictions": 1,
+          "unmatched_predictions": 1,
+          "class_false_positives": 1,
+          "AP50": 0.0
+        },
+        "6": {
+          "gt": 29,
+          "localized": 22,
+          "correct": 22,
+          "wrong_class": 0,
+          "wrong_class_among_localized": 0.0,
+          "localization_recall": 0.7586206896551724,
+          "correct_class_recall": 0.7586206896551724,
+          "predictions": 31,
+          "unmatched_predictions": 9,
+          "class_false_positives": 9,
+          "AP50": 0.8023689008576973
+        },
+        "7": {
+          "gt": 7,
+          "localized": 6,
+          "correct": 5,
+          "wrong_class": 1,
+          "wrong_class_among_localized": 0.16666666666666666,
+          "localization_recall": 0.8571428571428571,
+          "correct_class_recall": 0.7142857142857143,
+          "predictions": 7,
+          "unmatched_predictions": 2,
+          "class_false_positives": 2,
+          "AP50": 0.7722772277227724
+        },
+        "8": {
+          "gt": 30,
+          "localized": 21,
+          "correct": 20,
+          "wrong_class": 1,
+          "wrong_class_among_localized": 0.047619047619047616,
+          "localization_recall": 0.7,
+          "correct_class_recall": 0.6666666666666666,
+          "predictions": 28,
+          "unmatched_predictions": 8,
+          "class_false_positives": 8,
+          "AP50": 0.6765144862853905
+        },
+        "9": {
+          "gt": 47,
+          "localized": 32,
+          "correct": 32,
+          "wrong_class": 0,
+          "wrong_class_among_localized": 0.0,
+          "localization_recall": 0.6808510638297872,
+          "correct_class_recall": 0.6808510638297872,
+          "predictions": 45,
+          "unmatched_predictions": 13,
+          "class_false_positives": 13,
+          "AP50": 0.6889005751183195
+        },
+        "10": {
+          "gt": 60,
+          "localized": 52,
+          "correct": 52,
+          "wrong_class": 0,
+          "wrong_class_among_localized": 0.0,
+          "localization_recall": 0.8666666666666667,
+          "correct_class_recall": 0.8666666666666667,
+          "predictions": 59,
+          "unmatched_predictions": 7,
+          "class_false_positives": 7,
+          "AP50": 0.845406335505345
+        }
+      },
+      "wrong_class_pairs": [
+        {
+          "gt_category_id": 4,
+          "predicted_category_id": 1,
+          "count": 2
+        },
+        {
+          "gt_category_id": 7,
+          "predicted_category_id": 3,
+          "count": 1
+        },
+        {
+          "gt_category_id": 8,
+          "predicted_category_id": 1,
+          "count": 1
+        }
+      ]
+    },
+    "complex_shared_multiclass": {
+      "frames": 90,
+      "gt": 314,
+      "localized": 235,
+      "correct": 231,
+      "predictions": 296,
+      "unmatched_predictions": 61,
+      "class_false_positives": 65,
+      "empty_frames": 0,
+      "empty_predictions": 0,
+      "empty_alarm_frames": 0,
+      "localization_recall": 0.7484076433121019,
+      "correct_class_recall": 0.7356687898089171,
+      "unmatched_predictions_per_frame": 0.6777777777777778,
+      "class_false_positives_per_frame": 0.7222222222222222,
+      "false_alarms_per_empty_frame": null,
+      "fraction_empty_frames_with_alarms": null,
+      "wrong_class": 4,
+      "wrong_class_among_localized": 0.01702127659574468,
+      "AP50": 0.6463556408997673,
+      "by_category_id": {
+        "1": {
+          "gt": 19,
+          "localized": 10,
+          "correct": 10,
+          "wrong_class": 0,
+          "wrong_class_among_localized": 0.0,
+          "localization_recall": 0.5263157894736842,
+          "correct_class_recall": 0.5263157894736842,
+          "predictions": 26,
+          "unmatched_predictions": 13,
+          "class_false_positives": 16,
+          "AP50": 0.26290974962157865
+        },
+        "2": {
+          "gt": 61,
+          "localized": 45,
+          "correct": 45,
+          "wrong_class": 0,
+          "wrong_class_among_localized": 0.0,
+          "localization_recall": 0.7377049180327869,
+          "correct_class_recall": 0.7377049180327869,
+          "predictions": 50,
+          "unmatched_predictions": 5,
+          "class_false_positives": 5,
+          "AP50": 0.7665166516651667
+        },
+        "3": {
+          "gt": 27,
+          "localized": 24,
+          "correct": 24,
+          "wrong_class": 0,
+          "wrong_class_among_localized": 0.0,
+          "localization_recall": 0.8888888888888888,
+          "correct_class_recall": 0.8888888888888888,
+          "predictions": 26,
+          "unmatched_predictions": 1,
+          "class_false_positives": 2,
+          "AP50": 0.8789032749428788
+        },
+        "4": {
+          "gt": 32,
+          "localized": 25,
+          "correct": 23,
+          "wrong_class": 2,
+          "wrong_class_among_localized": 0.08,
+          "localization_recall": 0.78125,
+          "correct_class_recall": 0.71875,
+          "predictions": 26,
+          "unmatched_predictions": 3,
+          "class_false_positives": 3,
+          "AP50": 0.7345454545454548
+        },
+        "5": {
+          "gt": 6,
+          "localized": 0,
+          "correct": 0,
+          "wrong_class": 0,
+          "wrong_class_among_localized": null,
+          "localization_recall": 0.0,
+          "correct_class_recall": 0.0,
+          "predictions": 1,
+          "unmatched_predictions": 1,
+          "class_false_positives": 1,
+          "AP50": 0.0
+        },
+        "6": {
+          "gt": 28,
+          "localized": 22,
+          "correct": 22,
+          "wrong_class": 0,
+          "wrong_class_among_localized": 0.0,
+          "localization_recall": 0.7857142857142857,
+          "correct_class_recall": 0.7857142857142857,
+          "predictions": 30,
+          "unmatched_predictions": 8,
+          "class_false_positives": 8,
+          "AP50": 0.8343794181912993
+        },
+        "7": {
+          "gt": 7,
+          "localized": 6,
+          "correct": 5,
+          "wrong_class": 1,
+          "wrong_class_among_localized": 0.16666666666666666,
+          "localization_recall": 0.8571428571428571,
+          "correct_class_recall": 0.7142857142857143,
+          "predictions": 7,
+          "unmatched_predictions": 2,
+          "class_false_positives": 2,
+          "AP50": 0.7722772277227724
+        },
+        "8": {
+          "gt": 29,
+          "localized": 20,
+          "correct": 19,
+          "wrong_class": 1,
+          "wrong_class_among_localized": 0.05,
+          "localization_recall": 0.6896551724137931,
+          "correct_class_recall": 0.6551724137931034,
+          "predictions": 27,
+          "unmatched_predictions": 8,
+          "class_false_positives": 8,
+          "AP50": 0.6627634746233244
+        },
+        "9": {
+          "gt": 46,
+          "localized": 32,
+          "correct": 32,
+          "wrong_class": 0,
+          "wrong_class_among_localized": 0.0,
+          "localization_recall": 0.6956521739130435,
+          "correct_class_recall": 0.6956521739130435,
+          "predictions": 45,
+          "unmatched_predictions": 13,
+          "class_false_positives": 13,
+          "AP50": 0.7063473655290678
+        },
+        "10": {
+          "gt": 59,
+          "localized": 51,
+          "correct": 51,
+          "wrong_class": 0,
+          "wrong_class_among_localized": 0.0,
+          "localization_recall": 0.864406779661017,
+          "correct_class_recall": 0.864406779661017,
+          "predictions": 58,
+          "unmatched_predictions": 7,
+          "class_false_positives": 7,
+          "AP50": 0.8449137921561303
+        }
+      },
+      "wrong_class_pairs": [
+        {
+          "gt_category_id": 4,
+          "predicted_category_id": 1,
+          "count": 2
+        },
+        {
+          "gt_category_id": 7,
+          "predicted_category_id": 3,
+          "count": 1
+        },
+        {
+          "gt_category_id": 8,
+          "predicted_category_id": 1,
+          "count": 1
+        }
+      ]
+    },
+    "without_flagged_components": {
+      "frames": 87,
+      "gt": 299,
+      "localized": 219,
+      "correct": 215,
+      "predictions": 280,
+      "unmatched_predictions": 61,
+      "class_false_positives": 65,
+      "empty_frames": 0,
+      "empty_predictions": 0,
+      "empty_alarm_frames": 0,
+      "localization_recall": 0.7324414715719063,
+      "correct_class_recall": 0.7190635451505016,
+      "unmatched_predictions_per_frame": 0.7011494252873564,
+      "class_false_positives_per_frame": 0.7471264367816092,
+      "false_alarms_per_empty_frame": null,
+      "fraction_empty_frames_with_alarms": null,
+      "wrong_class": 4,
+      "wrong_class_among_localized": 0.0182648401826484,
+      "AP50": 0.6265333328611316,
+      "by_category_id": {
+        "1": {
+          "gt": 15,
+          "localized": 6,
+          "correct": 6,
+          "wrong_class": 0,
+          "wrong_class_among_localized": 0.0,
+          "localization_recall": 0.4,
+          "correct_class_recall": 0.4,
+          "predictions": 21,
+          "unmatched_predictions": 12,
+          "class_false_positives": 15,
+          "AP50": 0.15666195190947668
+        },
+        "2": {
+          "gt": 56,
+          "localized": 40,
+          "correct": 40,
+          "wrong_class": 0,
+          "wrong_class_among_localized": 0.0,
+          "localization_recall": 0.7142857142857143,
+          "correct_class_recall": 0.7142857142857143,
+          "predictions": 45,
+          "unmatched_predictions": 5,
+          "class_false_positives": 5,
+          "AP50": 0.7461386138613862
+        },
+        "3": {
+          "gt": 27,
+          "localized": 24,
+          "correct": 24,
+          "wrong_class": 0,
+          "wrong_class_among_localized": 0.0,
+          "localization_recall": 0.8888888888888888,
+          "correct_class_recall": 0.8888888888888888,
+          "predictions": 26,
+          "unmatched_predictions": 1,
+          "class_false_positives": 2,
+          "AP50": 0.8789032749428788
+        },
+        "4": {
+          "gt": 32,
+          "localized": 25,
+          "correct": 23,
+          "wrong_class": 2,
+          "wrong_class_among_localized": 0.08,
+          "localization_recall": 0.78125,
+          "correct_class_recall": 0.71875,
+          "predictions": 26,
+          "unmatched_predictions": 3,
+          "class_false_positives": 3,
+          "AP50": 0.7345454545454548
+        },
+        "5": {
+          "gt": 6,
+          "localized": 0,
+          "correct": 0,
+          "wrong_class": 0,
+          "wrong_class_among_localized": null,
+          "localization_recall": 0.0,
+          "correct_class_recall": 0.0,
+          "predictions": 1,
+          "unmatched_predictions": 1,
+          "class_false_positives": 1,
+          "AP50": 0.0
+        },
+        "6": {
+          "gt": 29,
+          "localized": 22,
+          "correct": 22,
+          "wrong_class": 0,
+          "wrong_class_among_localized": 0.0,
+          "localization_recall": 0.7586206896551724,
+          "correct_class_recall": 0.7586206896551724,
+          "predictions": 31,
+          "unmatched_predictions": 9,
+          "class_false_positives": 9,
+          "AP50": 0.8023689008576973
+        },
+        "7": {
+          "gt": 7,
+          "localized": 6,
+          "correct": 5,
+          "wrong_class": 1,
+          "wrong_class_among_localized": 0.16666666666666666,
+          "localization_recall": 0.8571428571428571,
+          "correct_class_recall": 0.7142857142857143,
+          "predictions": 7,
+          "unmatched_predictions": 2,
+          "class_false_positives": 2,
+          "AP50": 0.7722772277227724
+        },
+        "8": {
+          "gt": 30,
+          "localized": 21,
+          "correct": 20,
+          "wrong_class": 1,
+          "wrong_class_among_localized": 0.047619047619047616,
+          "localization_recall": 0.7,
+          "correct_class_recall": 0.6666666666666666,
+          "predictions": 28,
+          "unmatched_predictions": 8,
+          "class_false_positives": 8,
+          "AP50": 0.6765144862853905
+        },
+        "9": {
+          "gt": 42,
+          "localized": 28,
+          "correct": 28,
+          "wrong_class": 0,
+          "wrong_class_among_localized": 0.0,
+          "localization_recall": 0.6666666666666666,
+          "correct_class_recall": 0.6666666666666666,
+          "predictions": 41,
+          "unmatched_predictions": 13,
+          "class_false_positives": 13,
+          "AP50": 0.6645205818934372
+        },
+        "10": {
+          "gt": 55,
+          "localized": 47,
+          "correct": 47,
+          "wrong_class": 0,
+          "wrong_class_among_localized": 0.0,
+          "localization_recall": 0.8545454545454545,
+          "correct_class_recall": 0.8545454545454545,
+          "predictions": 54,
+          "unmatched_predictions": 7,
+          "class_false_positives": 7,
+          "AP50": 0.8334028365928212
+        }
+      },
+      "wrong_class_pairs": [
+        {
+          "gt_category_id": 4,
+          "predicted_category_id": 1,
+          "count": 2
+        },
+        {
+          "gt_category_id": 7,
+          "predicted_category_id": 3,
+          "count": 1
+        },
+        {
+          "gt_category_id": 8,
+          "predicted_category_id": 1,
+          "count": 1
+        }
+      ]
+    },
+    "complex_without_flagged_components": {
+      "frames": 85,
+      "gt": 294,
+      "localized": 217,
+      "correct": 213,
+      "predictions": 276,
+      "unmatched_predictions": 59,
+      "class_false_positives": 63,
+      "empty_frames": 0,
+      "empty_predictions": 0,
+      "empty_alarm_frames": 0,
+      "localization_recall": 0.7380952380952381,
+      "correct_class_recall": 0.7244897959183674,
+      "unmatched_predictions_per_frame": 0.6941176470588235,
+      "class_false_positives_per_frame": 0.7411764705882353,
+      "false_alarms_per_empty_frame": null,
+      "fraction_empty_frames_with_alarms": null,
+      "wrong_class": 4,
+      "wrong_class_among_localized": 0.018433179723502304,
+      "AP50": 0.6309773736154526,
+      "by_category_id": {
+        "1": {
+          "gt": 14,
+          "localized": 6,
+          "correct": 6,
+          "wrong_class": 0,
+          "wrong_class_among_localized": 0.0,
+          "localization_recall": 0.42857142857142855,
+          "correct_class_recall": 0.42857142857142855,
+          "predictions": 20,
+          "unmatched_predictions": 11,
+          "class_false_positives": 14,
+          "AP50": 0.16584158415841585
+        },
+        "2": {
+          "gt": 56,
+          "localized": 40,
+          "correct": 40,
+          "wrong_class": 0,
+          "wrong_class_among_localized": 0.0,
+          "localization_recall": 0.7142857142857143,
+          "correct_class_recall": 0.7142857142857143,
+          "predictions": 45,
+          "unmatched_predictions": 5,
+          "class_false_positives": 5,
+          "AP50": 0.7461386138613862
+        },
+        "3": {
+          "gt": 27,
+          "localized": 24,
+          "correct": 24,
+          "wrong_class": 0,
+          "wrong_class_among_localized": 0.0,
+          "localization_recall": 0.8888888888888888,
+          "correct_class_recall": 0.8888888888888888,
+          "predictions": 26,
+          "unmatched_predictions": 1,
+          "class_false_positives": 2,
+          "AP50": 0.8789032749428788
+        },
+        "4": {
+          "gt": 32,
+          "localized": 25,
+          "correct": 23,
+          "wrong_class": 2,
+          "wrong_class_among_localized": 0.08,
+          "localization_recall": 0.78125,
+          "correct_class_recall": 0.71875,
+          "predictions": 26,
+          "unmatched_predictions": 3,
+          "class_false_positives": 3,
+          "AP50": 0.7345454545454548
+        },
+        "5": {
+          "gt": 6,
+          "localized": 0,
+          "correct": 0,
+          "wrong_class": 0,
+          "wrong_class_among_localized": null,
+          "localization_recall": 0.0,
+          "correct_class_recall": 0.0,
+          "predictions": 1,
+          "unmatched_predictions": 1,
+          "class_false_positives": 1,
+          "AP50": 0.0
+        },
+        "6": {
+          "gt": 28,
+          "localized": 22,
+          "correct": 22,
+          "wrong_class": 0,
+          "wrong_class_among_localized": 0.0,
+          "localization_recall": 0.7857142857142857,
+          "correct_class_recall": 0.7857142857142857,
+          "predictions": 30,
+          "unmatched_predictions": 8,
+          "class_false_positives": 8,
+          "AP50": 0.8343794181912993
+        },
+        "7": {
+          "gt": 7,
+          "localized": 6,
+          "correct": 5,
+          "wrong_class": 1,
+          "wrong_class_among_localized": 0.16666666666666666,
+          "localization_recall": 0.8571428571428571,
+          "correct_class_recall": 0.7142857142857143,
+          "predictions": 7,
+          "unmatched_predictions": 2,
+          "class_false_positives": 2,
+          "AP50": 0.7722772277227724
+        },
+        "8": {
+          "gt": 29,
+          "localized": 20,
+          "correct": 19,
+          "wrong_class": 1,
+          "wrong_class_among_localized": 0.05,
+          "localization_recall": 0.6896551724137931,
+          "correct_class_recall": 0.6551724137931034,
+          "predictions": 27,
+          "unmatched_predictions": 8,
+          "class_false_positives": 8,
+          "AP50": 0.6627634746233244
+        },
+        "9": {
+          "gt": 41,
+          "localized": 28,
+          "correct": 28,
+          "wrong_class": 0,
+          "wrong_class_among_localized": 0.0,
+          "localization_recall": 0.6829268292682927,
+          "correct_class_recall": 0.6829268292682927,
+          "predictions": 41,
+          "unmatched_predictions": 13,
+          "class_false_positives": 13,
+          "AP50": 0.6819142131484546
+        },
+        "10": {
+          "gt": 54,
+          "localized": 46,
+          "correct": 46,
+          "wrong_class": 0,
+          "wrong_class_among_localized": 0.0,
+          "localization_recall": 0.8518518518518519,
+          "correct_class_recall": 0.8518518518518519,
+          "predictions": 53,
+          "unmatched_predictions": 7,
+          "class_false_positives": 7,
+          "AP50": 0.8330104749605396
+        }
+      },
+      "wrong_class_pairs": [
+        {
+          "gt_category_id": 4,
+          "predicted_category_id": 1,
+          "count": 2
+        },
+        {
+          "gt_category_id": 7,
+          "predicted_category_id": 3,
+          "count": 1
+        },
+        {
+          "gt_category_id": 8,
+          "predicted_category_id": 1,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "per_frame": [
+    {
+      "image_id": 747,
+      "sample_id": "MO_161",
+      "gt": [
+        {
+          "annotation_id": 1,
+          "category_id": 1,
+          "match": null
+        },
+        {
+          "annotation_id": 2,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 2214,
+            "category_id": 2,
+            "score": 0.9618698954582214,
+            "iou": 0.8466807088576068
+          }
+        },
+        {
+          "annotation_id": 3,
+          "category_id": 5,
+          "match": null
+        },
+        {
+          "annotation_id": 4,
+          "category_id": 7,
+          "match": null
+        },
+        {
+          "annotation_id": 5,
+          "category_id": 9,
+          "match": null
+        },
+        {
+          "annotation_id": 6,
+          "category_id": 10,
+          "match": null
+        }
+      ]
+    },
+    {
+      "image_id": 748,
+      "sample_id": "MO_163",
+      "gt": [
+        {
+          "annotation_id": 7,
+          "category_id": 2,
+          "match": null
+        },
+        {
+          "annotation_id": 8,
+          "category_id": 7,
+          "match": {
+            "candidate_id": 2757,
+            "category_id": 7,
+            "score": 0.9177077412605286,
+            "iou": 0.5705412467604922
+          }
+        },
+        {
+          "annotation_id": 9,
+          "category_id": 9,
+          "match": null
+        },
+        {
+          "annotation_id": 10,
+          "category_id": 10,
+          "match": null
+        }
+      ]
+    },
+    {
+      "image_id": 749,
+      "sample_id": "MO_164",
+      "gt": [
+        {
+          "annotation_id": 11,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 1877,
+            "category_id": 2,
+            "score": 0.9592376947402954,
+            "iou": 0.7889925511044262
+          }
+        },
+        {
+          "annotation_id": 12,
+          "category_id": 4,
+          "match": {
+            "candidate_id": 2584,
+            "category_id": 4,
+            "score": 0.4896833598613739,
+            "iou": 0.5091279355454379
+          }
+        },
+        {
+          "annotation_id": 13,
+          "category_id": 7,
+          "match": {
+            "candidate_id": 1565,
+            "category_id": 7,
+            "score": 0.7897638082504272,
+            "iou": 0.5459424204708528
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 750,
+      "sample_id": "MO_165",
+      "gt": [
+        {
+          "annotation_id": 14,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 2036,
+            "category_id": 2,
+            "score": 0.9614063501358032,
+            "iou": 0.9033610926650494
+          }
+        },
+        {
+          "annotation_id": 15,
+          "category_id": 4,
+          "match": {
+            "candidate_id": 2662,
+            "category_id": 4,
+            "score": 0.6302796006202698,
+            "iou": 0.6769145244865874
+          }
+        },
+        {
+          "annotation_id": 16,
+          "category_id": 7,
+          "match": {
+            "candidate_id": 1485,
+            "category_id": 3,
+            "score": 0.8638972640037537,
+            "iou": 0.8127783090240759
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 751,
+      "sample_id": "MO_166",
+      "gt": [
+        {
+          "annotation_id": 17,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 2277,
+            "category_id": 2,
+            "score": 0.9606255292892456,
+            "iou": 0.759802817569031
+          }
+        },
+        {
+          "annotation_id": 18,
+          "category_id": 4,
+          "match": {
+            "candidate_id": 2744,
+            "category_id": 4,
+            "score": 0.5885173678398132,
+            "iou": 0.7457523936313869
+          }
+        },
+        {
+          "annotation_id": 19,
+          "category_id": 7,
+          "match": {
+            "candidate_id": 1886,
+            "category_id": 7,
+            "score": 0.95674067735672,
+            "iou": 0.7859508525981825
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 752,
+      "sample_id": "MO_167",
+      "gt": [
+        {
+          "annotation_id": 20,
+          "category_id": 1,
+          "match": null
+        },
+        {
+          "annotation_id": 21,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 2513,
+            "category_id": 2,
+            "score": 0.9602391719818115,
+            "iou": 0.7695355490203036
+          }
+        },
+        {
+          "annotation_id": 22,
+          "category_id": 7,
+          "match": {
+            "candidate_id": 2040,
+            "category_id": 7,
+            "score": 0.956273078918457,
+            "iou": 0.7893489989743936
+          }
+        },
+        {
+          "annotation_id": 23,
+          "category_id": 9,
+          "match": null
+        }
+      ]
+    },
+    {
+      "image_id": 753,
+      "sample_id": "MO_168",
+      "gt": [
+        {
+          "annotation_id": 24,
+          "category_id": 1,
+          "match": null
+        },
+        {
+          "annotation_id": 25,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 2752,
+            "category_id": 2,
+            "score": 0.9107161164283752,
+            "iou": 0.8218803730032789
+          }
+        },
+        {
+          "annotation_id": 26,
+          "category_id": 7,
+          "match": {
+            "candidate_id": 2279,
+            "category_id": 7,
+            "score": 0.968880295753479,
+            "iou": 0.8563713636442928
+          }
+        },
+        {
+          "annotation_id": 27,
+          "category_id": 9,
+          "match": null
+        }
+      ]
+    },
+    {
+      "image_id": 754,
+      "sample_id": "MO_169",
+      "gt": [
+        {
+          "annotation_id": 28,
+          "category_id": 1,
+          "match": null
+        },
+        {
+          "annotation_id": 29,
+          "category_id": 8,
+          "match": {
+            "candidate_id": 1947,
+            "category_id": 8,
+            "score": 0.855006217956543,
+            "iou": 0.7589382637465536
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 755,
+      "sample_id": "MO_172",
+      "gt": [
+        {
+          "annotation_id": 30,
+          "category_id": 1,
+          "match": {
+            "candidate_id": 2743,
+            "category_id": 1,
+            "score": 0.2519916594028473,
+            "iou": 0.6171068261670377
+          }
+        },
+        {
+          "annotation_id": 31,
+          "category_id": 3,
+          "match": {
+            "candidate_id": 1478,
+            "category_id": 3,
+            "score": 0.9670900702476501,
+            "iou": 0.9514875434239963
+          }
+        },
+        {
+          "annotation_id": 32,
+          "category_id": 8,
+          "match": null
+        }
+      ]
+    },
+    {
+      "image_id": 756,
+      "sample_id": "MO_173",
+      "gt": [
+        {
+          "annotation_id": 33,
+          "category_id": 1,
+          "match": null
+        },
+        {
+          "annotation_id": 34,
+          "category_id": 3,
+          "match": {
+            "candidate_id": 2850,
+            "category_id": 3,
+            "score": 0.9524000883102417,
+            "iou": 0.8626272873153719
+          }
+        },
+        {
+          "annotation_id": 35,
+          "category_id": 5,
+          "match": null
+        },
+        {
+          "annotation_id": 36,
+          "category_id": 8,
+          "match": {
+            "candidate_id": 2678,
+            "category_id": 8,
+            "score": 0.9321810603141785,
+            "iou": 0.6302342041554339
+          }
+        },
+        {
+          "annotation_id": 37,
+          "category_id": 10,
+          "match": null
+        }
+      ]
+    },
+    {
+      "image_id": 757,
+      "sample_id": "MO_174",
+      "gt": [
+        {
+          "annotation_id": 38,
+          "category_id": 3,
+          "match": {
+            "candidate_id": 3004,
+            "category_id": 3,
+            "score": 0.9703773856163025,
+            "iou": 0.8055887634772485
+          }
+        },
+        {
+          "annotation_id": 39,
+          "category_id": 5,
+          "match": null
+        },
+        {
+          "annotation_id": 40,
+          "category_id": 8,
+          "match": {
+            "candidate_id": 2991,
+            "category_id": 8,
+            "score": 0.7002050876617432,
+            "iou": 0.6918629604112815
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 758,
+      "sample_id": "MO_175",
+      "gt": [
+        {
+          "annotation_id": 41,
+          "category_id": 3,
+          "match": {
+            "candidate_id": 3084,
+            "category_id": 3,
+            "score": 0.6655336618423462,
+            "iou": 0.8052912659165715
+          }
+        },
+        {
+          "annotation_id": 42,
+          "category_id": 5,
+          "match": null
+        },
+        {
+          "annotation_id": 43,
+          "category_id": 8,
+          "match": {
+            "candidate_id": 2992,
+            "category_id": 8,
+            "score": 0.31128576397895813,
+            "iou": 0.6658374373277184
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 759,
+      "sample_id": "MO_176",
+      "gt": [
+        {
+          "annotation_id": 44,
+          "category_id": 3,
+          "match": {
+            "candidate_id": 2519,
+            "category_id": 3,
+            "score": 0.9763794541358948,
+            "iou": 0.8551784337886195
+          }
+        },
+        {
+          "annotation_id": 45,
+          "category_id": 5,
+          "match": null
+        },
+        {
+          "annotation_id": 46,
+          "category_id": 8,
+          "match": {
+            "candidate_id": 2748,
+            "category_id": 8,
+            "score": 0.26198554039001465,
+            "iou": 0.5123276077615423
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 760,
+      "sample_id": "MO_179",
+      "gt": [
+        {
+          "annotation_id": 47,
+          "category_id": 3,
+          "match": {
+            "candidate_id": 1480,
+            "category_id": 3,
+            "score": 0.9712858200073242,
+            "iou": 0.9292095383559517
+          }
+        },
+        {
+          "annotation_id": 48,
+          "category_id": 5,
+          "match": null
+        },
+        {
+          "annotation_id": 49,
+          "category_id": 8,
+          "match": {
+            "candidate_id": 2192,
+            "category_id": 8,
+            "score": 0.9736315011978149,
+            "iou": 0.9000994653245815
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 761,
+      "sample_id": "MO_180",
+      "gt": [
+        {
+          "annotation_id": 50,
+          "category_id": 3,
+          "match": {
+            "candidate_id": 1477,
+            "category_id": 3,
+            "score": 0.9582184553146362,
+            "iou": 0.8723833120216332
+          }
+        },
+        {
+          "annotation_id": 51,
+          "category_id": 8,
+          "match": {
+            "candidate_id": 2429,
+            "category_id": 8,
+            "score": 0.965565025806427,
+            "iou": 0.612536633485422
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 779,
+      "sample_id": "MO_201",
+      "gt": [
+        {
+          "annotation_id": 52,
+          "category_id": 3,
+          "match": {
+            "candidate_id": 2364,
+            "category_id": 3,
+            "score": 0.9698914885520935,
+            "iou": 0.7520996306532883
+          }
+        },
+        {
+          "annotation_id": 53,
+          "category_id": 8,
+          "match": {
+            "candidate_id": 2269,
+            "category_id": 8,
+            "score": 0.7844074368476868,
+            "iou": 0.7351073168533816
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 780,
+      "sample_id": "MO_202",
+      "gt": [
+        {
+          "annotation_id": 54,
+          "category_id": 3,
+          "match": {
+            "candidate_id": 2281,
+            "category_id": 3,
+            "score": 0.9698213338851929,
+            "iou": 0.8552756412939714
+          }
+        },
+        {
+          "annotation_id": 55,
+          "category_id": 8,
+          "match": {
+            "candidate_id": 2267,
+            "category_id": 8,
+            "score": 0.9428067803382874,
+            "iou": 0.8877894966041268
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 781,
+      "sample_id": "MO_203",
+      "gt": [
+        {
+          "annotation_id": 56,
+          "category_id": 3,
+          "match": {
+            "candidate_id": 2280,
+            "category_id": 3,
+            "score": 0.9572360515594482,
+            "iou": 0.9015939462479641
+          }
+        },
+        {
+          "annotation_id": 57,
+          "category_id": 8,
+          "match": {
+            "candidate_id": 2266,
+            "category_id": 8,
+            "score": 0.942093551158905,
+            "iou": 0.8643000204722991
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 782,
+      "sample_id": "MO_205",
+      "gt": [
+        {
+          "annotation_id": 58,
+          "category_id": 3,
+          "match": {
+            "candidate_id": 2124,
+            "category_id": 3,
+            "score": 0.9496740102767944,
+            "iou": 0.8984260381330968
+          }
+        },
+        {
+          "annotation_id": 59,
+          "category_id": 8,
+          "match": {
+            "candidate_id": 2030,
+            "category_id": 8,
+            "score": 0.9624810218811035,
+            "iou": 0.5241632188656862
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 783,
+      "sample_id": "MO_206",
+      "gt": [
+        {
+          "annotation_id": 60,
+          "category_id": 3,
+          "match": {
+            "candidate_id": 2124,
+            "category_id": 3,
+            "score": 0.9719489216804504,
+            "iou": 0.9386339768581752
+          }
+        },
+        {
+          "annotation_id": 61,
+          "category_id": 8,
+          "match": {
+            "candidate_id": 2352,
+            "category_id": 8,
+            "score": 0.956155002117157,
+            "iou": 0.5907520721674063
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 784,
+      "sample_id": "MO_208",
+      "gt": [
+        {
+          "annotation_id": 62,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 1887,
+            "category_id": 2,
+            "score": 0.966267466545105,
+            "iou": 0.8174455517879465
+          }
+        },
+        {
+          "annotation_id": 63,
+          "category_id": 4,
+          "match": {
+            "candidate_id": 2111,
+            "category_id": 4,
+            "score": 0.9770843386650085,
+            "iou": 0.8663242950395735
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 785,
+      "sample_id": "MO_209",
+      "gt": [
+        {
+          "annotation_id": 64,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 2287,
+            "category_id": 2,
+            "score": 0.9735192060470581,
+            "iou": 0.8779272733425134
+          }
+        },
+        {
+          "annotation_id": 65,
+          "category_id": 4,
+          "match": {
+            "candidate_id": 2432,
+            "category_id": 4,
+            "score": 0.9739413261413574,
+            "iou": 0.7944598080822077
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 786,
+      "sample_id": "MO_210",
+      "gt": [
+        {
+          "annotation_id": 66,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 2369,
+            "category_id": 2,
+            "score": 0.9712305068969727,
+            "iou": 0.7735667280591609
+          }
+        },
+        {
+          "annotation_id": 67,
+          "category_id": 4,
+          "match": {
+            "candidate_id": 2434,
+            "category_id": 4,
+            "score": 0.9808968305587769,
+            "iou": 0.9272848727957577
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 787,
+      "sample_id": "MO_211",
+      "gt": [
+        {
+          "annotation_id": 68,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 2049,
+            "category_id": 2,
+            "score": 0.9683358669281006,
+            "iou": 0.7851798719808198
+          }
+        },
+        {
+          "annotation_id": 69,
+          "category_id": 4,
+          "match": {
+            "candidate_id": 2274,
+            "category_id": 4,
+            "score": 0.9136320948600769,
+            "iou": 0.8931880110484063
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 788,
+      "sample_id": "MO_212",
+      "gt": [
+        {
+          "annotation_id": 70,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 1724,
+            "category_id": 2,
+            "score": 0.9536870121955872,
+            "iou": 0.8320962369617976
+          }
+        },
+        {
+          "annotation_id": 71,
+          "category_id": 4,
+          "match": {
+            "candidate_id": 2193,
+            "category_id": 1,
+            "score": 0.9564673900604248,
+            "iou": 0.5161249780413454
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 789,
+      "sample_id": "MO_213",
+      "gt": [
+        {
+          "annotation_id": 72,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 1969,
+            "category_id": 2,
+            "score": 0.9708048701286316,
+            "iou": 0.6876782481009431
+          }
+        },
+        {
+          "annotation_id": 73,
+          "category_id": 4,
+          "match": null
+        }
+      ]
+    },
+    {
+      "image_id": 790,
+      "sample_id": "MO_214",
+      "gt": [
+        {
+          "annotation_id": 74,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 2132,
+            "category_id": 2,
+            "score": 0.955989420413971,
+            "iou": 0.9308983769229984
+          }
+        },
+        {
+          "annotation_id": 75,
+          "category_id": 4,
+          "match": {
+            "candidate_id": 2441,
+            "category_id": 4,
+            "score": 0.9714891910552979,
+            "iou": 0.8778563637485345
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 791,
+      "sample_id": "MO_215",
+      "gt": [
+        {
+          "annotation_id": 76,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 1972,
+            "category_id": 2,
+            "score": 0.9461020827293396,
+            "iou": 0.7807461739984292
+          }
+        },
+        {
+          "annotation_id": 77,
+          "category_id": 4,
+          "match": {
+            "candidate_id": 2438,
+            "category_id": 4,
+            "score": 0.962579071521759,
+            "iou": 0.78641919852457
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 792,
+      "sample_id": "MO_217",
+      "gt": [
+        {
+          "annotation_id": 78,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 2533,
+            "category_id": 2,
+            "score": 0.9607269763946533,
+            "iou": 0.7715925893308357
+          }
+        },
+        {
+          "annotation_id": 79,
+          "category_id": 4,
+          "match": null
+        }
+      ]
+    },
+    {
+      "image_id": 793,
+      "sample_id": "MO_218",
+      "gt": [
+        {
+          "annotation_id": 80,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 2613,
+            "category_id": 2,
+            "score": 0.9578455686569214,
+            "iou": 0.8495466306607015
+          }
+        },
+        {
+          "annotation_id": 81,
+          "category_id": 4,
+          "match": null
+        }
+      ]
+    },
+    {
+      "image_id": 794,
+      "sample_id": "MO_219",
+      "gt": [
+        {
+          "annotation_id": 82,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 1965,
+            "category_id": 2,
+            "score": 0.9583163261413574,
+            "iou": 0.8075368934955351
+          }
+        },
+        {
+          "annotation_id": 83,
+          "category_id": 4,
+          "match": null
+        }
+      ]
+    },
+    {
+      "image_id": 795,
+      "sample_id": "MO_220",
+      "gt": [
+        {
+          "annotation_id": 84,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 1881,
+            "category_id": 2,
+            "score": 0.9684470295906067,
+            "iou": 0.9090636823357139
+          }
+        },
+        {
+          "annotation_id": 85,
+          "category_id": 4,
+          "match": {
+            "candidate_id": 2832,
+            "category_id": 1,
+            "score": 0.8259698152542114,
+            "iou": 0.6086084122372813
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 921,
+      "sample_id": "MO_381",
+      "gt": [
+        {
+          "annotation_id": 86,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 1081,
+            "category_id": 2,
+            "score": 0.9654163122177124,
+            "iou": 0.8325912498116869
+          }
+        },
+        {
+          "annotation_id": 87,
+          "category_id": 6,
+          "match": null
+        },
+        {
+          "annotation_id": 88,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 1468,
+            "category_id": 9,
+            "score": 0.8601497411727905,
+            "iou": 0.6386239237262412
+          }
+        },
+        {
+          "annotation_id": 89,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 1888,
+            "category_id": 10,
+            "score": 0.9356256127357483,
+            "iou": 0.8487058545295616
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 922,
+      "sample_id": "MO_382",
+      "gt": [
+        {
+          "annotation_id": 90,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 1157,
+            "category_id": 2,
+            "score": 0.9613447189331055,
+            "iou": 0.9025078629422209
+          }
+        },
+        {
+          "annotation_id": 91,
+          "category_id": 6,
+          "match": {
+            "candidate_id": 2515,
+            "category_id": 6,
+            "score": 0.935424268245697,
+            "iou": 0.730134603769447
+          }
+        },
+        {
+          "annotation_id": 92,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 1545,
+            "category_id": 9,
+            "score": 0.9133365750312805,
+            "iou": 0.8108705223643701
+          }
+        },
+        {
+          "annotation_id": 93,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 1803,
+            "category_id": 10,
+            "score": 0.9590696096420288,
+            "iou": 0.9088580936296303
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 923,
+      "sample_id": "MO_383",
+      "gt": [
+        {
+          "annotation_id": 94,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 1081,
+            "category_id": 2,
+            "score": 0.9686631560325623,
+            "iou": 0.9116714169791809
+          }
+        },
+        {
+          "annotation_id": 95,
+          "category_id": 6,
+          "match": {
+            "candidate_id": 2520,
+            "category_id": 6,
+            "score": 0.9631057381629944,
+            "iou": 0.8407122145367643
+          }
+        },
+        {
+          "annotation_id": 96,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 1548,
+            "category_id": 9,
+            "score": 0.938640832901001,
+            "iou": 0.9368032141159638
+          }
+        },
+        {
+          "annotation_id": 97,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 1806,
+            "category_id": 10,
+            "score": 0.9531669616699219,
+            "iou": 0.7676981819040951
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 924,
+      "sample_id": "MO_384",
+      "gt": [
+        {
+          "annotation_id": 98,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 1083,
+            "category_id": 2,
+            "score": 0.9678806662559509,
+            "iou": 0.9071158001773422
+          }
+        },
+        {
+          "annotation_id": 99,
+          "category_id": 6,
+          "match": {
+            "candidate_id": 2521,
+            "category_id": 6,
+            "score": 0.9750398993492126,
+            "iou": 0.8587614386298628
+          }
+        },
+        {
+          "annotation_id": 100,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 1551,
+            "category_id": 9,
+            "score": 0.9322208762168884,
+            "iou": 0.5376003314677016
+          }
+        },
+        {
+          "annotation_id": 101,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 1730,
+            "category_id": 10,
+            "score": 0.9692755341529846,
+            "iou": 0.9110308952853539
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 925,
+      "sample_id": "MO_385",
+      "gt": [
+        {
+          "annotation_id": 102,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 1004,
+            "category_id": 2,
+            "score": 0.9606127738952637,
+            "iou": 0.8364605823738246
+          }
+        },
+        {
+          "annotation_id": 103,
+          "category_id": 6,
+          "match": {
+            "candidate_id": 2363,
+            "category_id": 6,
+            "score": 0.9730900526046753,
+            "iou": 0.9348892470991962
+          }
+        },
+        {
+          "annotation_id": 104,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 1473,
+            "category_id": 9,
+            "score": 0.9213829636573792,
+            "iou": 0.7737641022149954
+          }
+        },
+        {
+          "annotation_id": 105,
+          "category_id": 10,
+          "match": null
+        }
+      ]
+    },
+    {
+      "image_id": 926,
+      "sample_id": "MO_386",
+      "gt": [
+        {
+          "annotation_id": 106,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 1009,
+            "category_id": 2,
+            "score": 0.9688546061515808,
+            "iou": 0.8652934928646698
+          }
+        },
+        {
+          "annotation_id": 107,
+          "category_id": 6,
+          "match": {
+            "candidate_id": 2366,
+            "category_id": 6,
+            "score": 0.9819220304489136,
+            "iou": 0.8756754311038752
+          }
+        },
+        {
+          "annotation_id": 108,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 6778,
+            "category_id": 9,
+            "score": 0.9528776407241821,
+            "iou": 0.7713951847828493
+          }
+        },
+        {
+          "annotation_id": 109,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 1736,
+            "category_id": 10,
+            "score": 0.9384586811065674,
+            "iou": 0.9000193551677278
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 927,
+      "sample_id": "MO_387",
+      "gt": [
+        {
+          "annotation_id": 110,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 848,
+            "category_id": 2,
+            "score": 0.9686126708984375,
+            "iou": 0.8731205651623153
+          }
+        },
+        {
+          "annotation_id": 111,
+          "category_id": 6,
+          "match": {
+            "candidate_id": 2368,
+            "category_id": 6,
+            "score": 0.9820095896720886,
+            "iou": 0.7341833798078448
+          }
+        },
+        {
+          "annotation_id": 112,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 1476,
+            "category_id": 9,
+            "score": 0.934422492980957,
+            "iou": 0.710274047532383
+          }
+        },
+        {
+          "annotation_id": 113,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 1575,
+            "category_id": 10,
+            "score": 0.9633532762527466,
+            "iou": 0.8690985671446474
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 928,
+      "sample_id": "MO_388",
+      "gt": [
+        {
+          "annotation_id": 114,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 915,
+            "category_id": 2,
+            "score": 0.9694951772689819,
+            "iou": 0.8417093441806908
+          }
+        },
+        {
+          "annotation_id": 115,
+          "category_id": 6,
+          "match": {
+            "candidate_id": 2123,
+            "category_id": 6,
+            "score": 0.973707914352417,
+            "iou": 0.914317619141163
+          }
+        },
+        {
+          "annotation_id": 116,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 1706,
+            "category_id": 9,
+            "score": 0.9420651197433472,
+            "iou": 0.6569403444589987
+          }
+        },
+        {
+          "annotation_id": 117,
+          "category_id": 10,
+          "match": null
+        }
+      ]
+    },
+    {
+      "image_id": 929,
+      "sample_id": "MO_389",
+      "gt": [
+        {
+          "annotation_id": 118,
+          "category_id": 2,
+          "match": null
+        },
+        {
+          "annotation_id": 119,
+          "category_id": 6,
+          "match": {
+            "candidate_id": 1311,
+            "category_id": 6,
+            "score": 0.952593982219696,
+            "iou": 0.6806220045144842
+          }
+        },
+        {
+          "annotation_id": 120,
+          "category_id": 9,
+          "match": null
+        },
+        {
+          "annotation_id": 121,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 1949,
+            "category_id": 10,
+            "score": 0.9593185782432556,
+            "iou": 0.7169859187047853
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 930,
+      "sample_id": "MO_390",
+      "gt": [
+        {
+          "annotation_id": 122,
+          "category_id": 2,
+          "match": null
+        },
+        {
+          "annotation_id": 123,
+          "category_id": 6,
+          "match": null
+        },
+        {
+          "annotation_id": 124,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 1801,
+            "category_id": 9,
+            "score": 0.8623996376991272,
+            "iou": 0.6264696549666611
+          }
+        },
+        {
+          "annotation_id": 125,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 6896,
+            "category_id": 10,
+            "score": 0.9447481036186218,
+            "iou": 0.7452009053646235
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 931,
+      "sample_id": "MO_391",
+      "gt": [
+        {
+          "annotation_id": 126,
+          "category_id": 2,
+          "match": null
+        },
+        {
+          "annotation_id": 127,
+          "category_id": 6,
+          "match": {
+            "candidate_id": 1546,
+            "category_id": 6,
+            "score": 0.7148262858390808,
+            "iou": 0.5966052321938494
+          }
+        },
+        {
+          "annotation_id": 128,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 1472,
+            "category_id": 9,
+            "score": 0.9185972213745117,
+            "iou": 0.5671458683597004
+          }
+        },
+        {
+          "annotation_id": 129,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 6893,
+            "category_id": 10,
+            "score": 0.9739720821380615,
+            "iou": 0.9002883584511785
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 932,
+      "sample_id": "MO_393",
+      "gt": [
+        {
+          "annotation_id": 130,
+          "category_id": 6,
+          "match": null
+        },
+        {
+          "annotation_id": 131,
+          "category_id": 9,
+          "match": null
+        },
+        {
+          "annotation_id": 132,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 6946,
+            "category_id": 10,
+            "score": 0.9567728638648987,
+            "iou": 0.8409838025619604
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 933,
+      "sample_id": "MO_394",
+      "gt": [
+        {
+          "annotation_id": 133,
+          "category_id": 2,
+          "match": null
+        },
+        {
+          "annotation_id": 134,
+          "category_id": 6,
+          "match": {
+            "candidate_id": 1152,
+            "category_id": 6,
+            "score": 0.9662774801254272,
+            "iou": 0.8214824214299642
+          }
+        },
+        {
+          "annotation_id": 135,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 917,
+            "category_id": 9,
+            "score": 0.8691617846488953,
+            "iou": 0.6206910305475034
+          }
+        },
+        {
+          "annotation_id": 136,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 6778,
+            "category_id": 10,
+            "score": 0.9649176001548767,
+            "iou": 0.8423994547480222
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 934,
+      "sample_id": "MO_395",
+      "gt": [
+        {
+          "annotation_id": 137,
+          "category_id": 2,
+          "match": null
+        },
+        {
+          "annotation_id": 138,
+          "category_id": 6,
+          "match": {
+            "candidate_id": 912,
+            "category_id": 6,
+            "score": 0.9732301831245422,
+            "iou": 0.7797006544959867
+          }
+        },
+        {
+          "annotation_id": 139,
+          "category_id": 9,
+          "match": null
+        },
+        {
+          "annotation_id": 140,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 1477,
+            "category_id": 10,
+            "score": 0.9528584480285645,
+            "iou": 0.958693413171688
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 935,
+      "sample_id": "MO_396",
+      "gt": [
+        {
+          "annotation_id": 141,
+          "category_id": 2,
+          "match": null
+        },
+        {
+          "annotation_id": 142,
+          "category_id": 6,
+          "match": {
+            "candidate_id": 992,
+            "category_id": 6,
+            "score": 0.9712106585502625,
+            "iou": 0.768525472685401
+          }
+        },
+        {
+          "annotation_id": 143,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 758,
+            "category_id": 9,
+            "score": 0.8741983771324158,
+            "iou": 0.5795000225422491
+          }
+        },
+        {
+          "annotation_id": 144,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 1555,
+            "category_id": 10,
+            "score": 0.9454988837242126,
+            "iou": 0.7143724693054402
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 936,
+      "sample_id": "MO_397",
+      "gt": [
+        {
+          "annotation_id": 145,
+          "category_id": 2,
+          "match": null
+        },
+        {
+          "annotation_id": 146,
+          "category_id": 6,
+          "match": {
+            "candidate_id": 994,
+            "category_id": 6,
+            "score": 0.9720525741577148,
+            "iou": 0.8398044758155792
+          }
+        },
+        {
+          "annotation_id": 147,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 919,
+            "category_id": 9,
+            "score": 0.3506931662559509,
+            "iou": 0.5793610108765433
+          }
+        },
+        {
+          "annotation_id": 148,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 1558,
+            "category_id": 10,
+            "score": 0.9599810838699341,
+            "iou": 0.8773214248822183
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 937,
+      "sample_id": "MO_398",
+      "gt": [
+        {
+          "annotation_id": 149,
+          "category_id": 2,
+          "match": null
+        },
+        {
+          "annotation_id": 150,
+          "category_id": 6,
+          "match": {
+            "candidate_id": 1154,
+            "category_id": 6,
+            "score": 0.972324013710022,
+            "iou": 0.8608862481229589
+          }
+        },
+        {
+          "annotation_id": 151,
+          "category_id": 9,
+          "match": null
+        },
+        {
+          "annotation_id": 152,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 1558,
+            "category_id": 10,
+            "score": 0.9577842950820923,
+            "iou": 0.8848957354084978
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 938,
+      "sample_id": "MO_399",
+      "gt": [
+        {
+          "annotation_id": 153,
+          "category_id": 2,
+          "match": null
+        },
+        {
+          "annotation_id": 154,
+          "category_id": 6,
+          "match": {
+            "candidate_id": 1074,
+            "category_id": 6,
+            "score": 0.9700897336006165,
+            "iou": 0.7901257682587997
+          }
+        },
+        {
+          "annotation_id": 155,
+          "category_id": 9,
+          "match": null
+        },
+        {
+          "annotation_id": 156,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 1638,
+            "category_id": 10,
+            "score": 0.953813374042511,
+            "iou": 0.881640061471291
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 969,
+      "sample_id": "MO_441",
+      "gt": [
+        {
+          "annotation_id": 157,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 1888,
+            "category_id": 2,
+            "score": 0.958131730556488,
+            "iou": 0.934343573013877
+          }
+        },
+        {
+          "annotation_id": 158,
+          "category_id": 6,
+          "match": {
+            "candidate_id": 1391,
+            "category_id": 6,
+            "score": 0.8551332950592041,
+            "iou": 0.8420834718822655
+          }
+        },
+        {
+          "annotation_id": 159,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 2033,
+            "category_id": 9,
+            "score": 0.9532651901245117,
+            "iou": 0.5888501172152063
+          }
+        },
+        {
+          "annotation_id": 160,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 1701,
+            "category_id": 10,
+            "score": 0.9219879508018494,
+            "iou": 0.6205137470429019
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 970,
+      "sample_id": "MO_442",
+      "gt": [
+        {
+          "annotation_id": 161,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 2050,
+            "category_id": 2,
+            "score": 0.9619871377944946,
+            "iou": 0.9281325706245499
+          }
+        },
+        {
+          "annotation_id": 162,
+          "category_id": 6,
+          "match": {
+            "candidate_id": 1312,
+            "category_id": 6,
+            "score": 0.9320557117462158,
+            "iou": 0.8492541776846496
+          }
+        },
+        {
+          "annotation_id": 163,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 1956,
+            "category_id": 9,
+            "score": 0.9373303651809692,
+            "iou": 0.9390790715292336
+          }
+        },
+        {
+          "annotation_id": 164,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 1464,
+            "category_id": 10,
+            "score": 0.9776775240898132,
+            "iou": 0.8918177757667785
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 971,
+      "sample_id": "MO_443",
+      "gt": [
+        {
+          "annotation_id": 165,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 2208,
+            "category_id": 2,
+            "score": 0.9649924039840698,
+            "iou": 0.8968602748989675
+          }
+        },
+        {
+          "annotation_id": 166,
+          "category_id": 6,
+          "match": null
+        },
+        {
+          "annotation_id": 167,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 2276,
+            "category_id": 9,
+            "score": 0.9314365983009338,
+            "iou": 0.7307159681740412
+          }
+        },
+        {
+          "annotation_id": 168,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 1865,
+            "category_id": 10,
+            "score": 0.9637344479560852,
+            "iou": 0.840962913082582
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 972,
+      "sample_id": "MO_444",
+      "gt": [
+        {
+          "annotation_id": 169,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 2368,
+            "category_id": 2,
+            "score": 0.9742937684059143,
+            "iou": 0.8504418911169992
+          }
+        },
+        {
+          "annotation_id": 170,
+          "category_id": 6,
+          "match": null
+        },
+        {
+          "annotation_id": 171,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 2437,
+            "category_id": 9,
+            "score": 0.9003929495811462,
+            "iou": 0.6418291349436488
+          }
+        },
+        {
+          "annotation_id": 172,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 2027,
+            "category_id": 10,
+            "score": 0.9498869180679321,
+            "iou": 0.8268737682015869
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 973,
+      "sample_id": "MO_445",
+      "gt": [
+        {
+          "annotation_id": 173,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 2367,
+            "category_id": 2,
+            "score": 0.9686842560768127,
+            "iou": 0.7892342493769848
+          }
+        },
+        {
+          "annotation_id": 174,
+          "category_id": 6,
+          "match": null
+        },
+        {
+          "annotation_id": 175,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 2437,
+            "category_id": 9,
+            "score": 0.9256752133369446,
+            "iou": 0.702575441128952
+          }
+        },
+        {
+          "annotation_id": 176,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 2108,
+            "category_id": 10,
+            "score": 0.9563228487968445,
+            "iou": 0.7703362936787622
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 974,
+      "sample_id": "MO_446",
+      "gt": [
+        {
+          "annotation_id": 177,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 2047,
+            "category_id": 2,
+            "score": 0.9638380408287048,
+            "iou": 0.7947864232198749
+          }
+        },
+        {
+          "annotation_id": 178,
+          "category_id": 6,
+          "match": {
+            "candidate_id": 1634,
+            "category_id": 6,
+            "score": 0.8840253353118896,
+            "iou": 0.6247486265023003
+          }
+        },
+        {
+          "annotation_id": 179,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 2116,
+            "category_id": 9,
+            "score": 0.9234837293624878,
+            "iou": 0.5891465061890315
+          }
+        },
+        {
+          "annotation_id": 180,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 1786,
+            "category_id": 10,
+            "score": 0.9378649592399597,
+            "iou": 0.9001503648674406
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 975,
+      "sample_id": "MO_447",
+      "gt": [
+        {
+          "annotation_id": 181,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 1567,
+            "category_id": 2,
+            "score": 0.9642297029495239,
+            "iou": 0.7955467465930983
+          }
+        },
+        {
+          "annotation_id": 182,
+          "category_id": 6,
+          "match": {
+            "candidate_id": 1233,
+            "category_id": 6,
+            "score": 0.9671899676322937,
+            "iou": 0.8826801106090775
+          }
+        },
+        {
+          "annotation_id": 183,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 1636,
+            "category_id": 9,
+            "score": 0.9382838606834412,
+            "iou": 0.7864893153067435
+          }
+        },
+        {
+          "annotation_id": 184,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 1307,
+            "category_id": 10,
+            "score": 0.9642314910888672,
+            "iou": 0.90459703995138
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 976,
+      "sample_id": "MO_448",
+      "gt": [
+        {
+          "annotation_id": 185,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 1727,
+            "category_id": 2,
+            "score": 0.9588214159011841,
+            "iou": 0.8103649933030386
+          }
+        },
+        {
+          "annotation_id": 186,
+          "category_id": 6,
+          "match": {
+            "candidate_id": 1236,
+            "category_id": 6,
+            "score": 0.7660105228424072,
+            "iou": 0.800124295711466
+          }
+        },
+        {
+          "annotation_id": 187,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 1797,
+            "category_id": 9,
+            "score": 0.9244905710220337,
+            "iou": 0.7273090706324444
+          }
+        },
+        {
+          "annotation_id": 188,
+          "category_id": 10,
+          "match": null
+        }
+      ]
+    },
+    {
+      "image_id": 977,
+      "sample_id": "MO_449",
+      "gt": [
+        {
+          "annotation_id": 189,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 2047,
+            "category_id": 2,
+            "score": 0.9687374830245972,
+            "iou": 0.902807496275854
+          }
+        },
+        {
+          "annotation_id": 190,
+          "category_id": 6,
+          "match": null
+        },
+        {
+          "annotation_id": 191,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 2036,
+            "category_id": 9,
+            "score": 0.946247398853302,
+            "iou": 0.6606502217276137
+          }
+        },
+        {
+          "annotation_id": 192,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 1628,
+            "category_id": 10,
+            "score": 0.9401542544364929,
+            "iou": 0.974008959625288
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 978,
+      "sample_id": "MO_450",
+      "gt": [
+        {
+          "annotation_id": 193,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 2207,
+            "category_id": 2,
+            "score": 0.959106981754303,
+            "iou": 0.8527416959351511
+          }
+        },
+        {
+          "annotation_id": 194,
+          "category_id": 6,
+          "match": {
+            "candidate_id": 1634,
+            "category_id": 6,
+            "score": 0.8441405296325684,
+            "iou": 0.7506597971258516
+          }
+        },
+        {
+          "annotation_id": 195,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 2195,
+            "category_id": 9,
+            "score": 0.9357454180717468,
+            "iou": 0.6128127819244122
+          }
+        },
+        {
+          "annotation_id": 196,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 6853,
+            "category_id": 10,
+            "score": 0.8591188788414001,
+            "iou": 0.7896005330860915
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 979,
+      "sample_id": "MO_453",
+      "gt": [
+        {
+          "annotation_id": 197,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 2446,
+            "category_id": 2,
+            "score": 0.9614371657371521,
+            "iou": 0.8511706632876131
+          }
+        },
+        {
+          "annotation_id": 198,
+          "category_id": 6,
+          "match": {
+            "candidate_id": 1794,
+            "category_id": 6,
+            "score": 0.8362934589385986,
+            "iou": 0.8826305269792478
+          }
+        },
+        {
+          "annotation_id": 199,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 2355,
+            "category_id": 9,
+            "score": 0.9279565215110779,
+            "iou": 0.5554261768107939
+          }
+        },
+        {
+          "annotation_id": 200,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 2027,
+            "category_id": 10,
+            "score": 0.934596598148346,
+            "iou": 0.8632531879512335
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 980,
+      "sample_id": "MO_454",
+      "gt": [
+        {
+          "annotation_id": 201,
+          "category_id": 3,
+          "match": null
+        },
+        {
+          "annotation_id": 202,
+          "category_id": 4,
+          "match": null
+        },
+        {
+          "annotation_id": 203,
+          "category_id": 8,
+          "match": null
+        }
+      ]
+    },
+    {
+      "image_id": 981,
+      "sample_id": "MO_455",
+      "gt": [
+        {
+          "annotation_id": 204,
+          "category_id": 3,
+          "match": {
+            "candidate_id": 1392,
+            "category_id": 3,
+            "score": 0.975576639175415,
+            "iou": 0.9124385396859455
+          }
+        },
+        {
+          "annotation_id": 205,
+          "category_id": 4,
+          "match": {
+            "candidate_id": 1079,
+            "category_id": 4,
+            "score": 0.9754676818847656,
+            "iou": 0.7803223628021154
+          }
+        },
+        {
+          "annotation_id": 206,
+          "category_id": 8,
+          "match": {
+            "candidate_id": 748,
+            "category_id": 8,
+            "score": 0.974829375743866,
+            "iou": 0.7971222578263516
+          }
+        },
+        {
+          "annotation_id": 207,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 435,
+            "category_id": 10,
+            "score": 0.6480755805969238,
+            "iou": 0.5585581853824894
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 982,
+      "sample_id": "MO_456",
+      "gt": [
+        {
+          "annotation_id": 208,
+          "category_id": 3,
+          "match": {
+            "candidate_id": 1790,
+            "category_id": 3,
+            "score": 0.9682407379150391,
+            "iou": 0.9020082840536993
+          }
+        },
+        {
+          "annotation_id": 209,
+          "category_id": 4,
+          "match": {
+            "candidate_id": 1397,
+            "category_id": 4,
+            "score": 0.9475426077842712,
+            "iou": 0.879540797197571
+          }
+        },
+        {
+          "annotation_id": 210,
+          "category_id": 8,
+          "match": {
+            "candidate_id": 1225,
+            "category_id": 8,
+            "score": 0.9510634541511536,
+            "iou": 0.9012571022353449
+          }
+        },
+        {
+          "annotation_id": 211,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 671,
+            "category_id": 10,
+            "score": 0.9511027336120605,
+            "iou": 0.708776414772378
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 983,
+      "sample_id": "MO_458",
+      "gt": [
+        {
+          "annotation_id": 212,
+          "category_id": 3,
+          "match": {
+            "candidate_id": 1873,
+            "category_id": 3,
+            "score": 0.9789972901344299,
+            "iou": 0.8826893015096499
+          }
+        },
+        {
+          "annotation_id": 213,
+          "category_id": 4,
+          "match": {
+            "candidate_id": 1479,
+            "category_id": 4,
+            "score": 0.9763166308403015,
+            "iou": 0.8670404239912857
+          }
+        },
+        {
+          "annotation_id": 214,
+          "category_id": 8,
+          "match": {
+            "candidate_id": 1229,
+            "category_id": 8,
+            "score": 0.9702517986297607,
+            "iou": 0.8718912515991469
+          }
+        },
+        {
+          "annotation_id": 215,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 836,
+            "category_id": 10,
+            "score": 0.9412842392921448,
+            "iou": 0.7497177850029839
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 984,
+      "sample_id": "MO_459",
+      "gt": [
+        {
+          "annotation_id": 216,
+          "category_id": 3,
+          "match": {
+            "candidate_id": 2028,
+            "category_id": 3,
+            "score": 0.9775488376617432,
+            "iou": 0.91169206410698
+          }
+        },
+        {
+          "annotation_id": 217,
+          "category_id": 4,
+          "match": {
+            "candidate_id": 1715,
+            "category_id": 4,
+            "score": 0.9681254029273987,
+            "iou": 0.7537856796835533
+          }
+        },
+        {
+          "annotation_id": 218,
+          "category_id": 8,
+          "match": {
+            "candidate_id": 1384,
+            "category_id": 8,
+            "score": 0.9410313367843628,
+            "iou": 0.7875561348479437
+          }
+        },
+        {
+          "annotation_id": 219,
+          "category_id": 10,
+          "match": null
+        }
+      ]
+    },
+    {
+      "image_id": 985,
+      "sample_id": "MO_460",
+      "gt": [
+        {
+          "annotation_id": 220,
+          "category_id": 3,
+          "match": {
+            "candidate_id": 2034,
+            "category_id": 3,
+            "score": 0.9732134938240051,
+            "iou": 0.894563405159539
+          }
+        },
+        {
+          "annotation_id": 221,
+          "category_id": 4,
+          "match": {
+            "candidate_id": 1722,
+            "category_id": 4,
+            "score": 0.965272068977356,
+            "iou": 0.7878991884735693
+          }
+        },
+        {
+          "annotation_id": 222,
+          "category_id": 8,
+          "match": {
+            "candidate_id": 1232,
+            "category_id": 8,
+            "score": 0.9722466468811035,
+            "iou": 0.8746566412362491
+          }
+        },
+        {
+          "annotation_id": 223,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 6660,
+            "category_id": 10,
+            "score": 0.9362967014312744,
+            "iou": 0.7981907786461458
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 1038,
+      "sample_id": "MO_521",
+      "gt": [
+        {
+          "annotation_id": 224,
+          "category_id": 3,
+          "match": {
+            "candidate_id": 1158,
+            "category_id": 3,
+            "score": 0.9776047468185425,
+            "iou": 0.9038448698149035
+          }
+        },
+        {
+          "annotation_id": 225,
+          "category_id": 4,
+          "match": {
+            "candidate_id": 1631,
+            "category_id": 4,
+            "score": 0.9549398422241211,
+            "iou": 0.9226632556199839
+          }
+        },
+        {
+          "annotation_id": 226,
+          "category_id": 8,
+          "match": {
+            "candidate_id": 1960,
+            "category_id": 8,
+            "score": 0.964991569519043,
+            "iou": 0.6784434145683339
+          }
+        },
+        {
+          "annotation_id": 227,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 6977,
+            "category_id": 10,
+            "score": 0.958270788192749,
+            "iou": 0.8581067201648019
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 1039,
+      "sample_id": "MO_522",
+      "gt": [
+        {
+          "annotation_id": 228,
+          "category_id": 3,
+          "match": {
+            "candidate_id": 1316,
+            "category_id": 3,
+            "score": 0.9732851982116699,
+            "iou": 0.90215261894628
+          }
+        },
+        {
+          "annotation_id": 229,
+          "category_id": 4,
+          "match": {
+            "candidate_id": 1707,
+            "category_id": 4,
+            "score": 0.9728589653968811,
+            "iou": 0.866148846662811
+          }
+        },
+        {
+          "annotation_id": 230,
+          "category_id": 8,
+          "match": {
+            "candidate_id": 1879,
+            "category_id": 8,
+            "score": 0.9516705274581909,
+            "iou": 0.6947394561021579
+          }
+        },
+        {
+          "annotation_id": 231,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 2432,
+            "category_id": 10,
+            "score": 0.9520276784896851,
+            "iou": 0.861439502375597
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 1040,
+      "sample_id": "MO_524",
+      "gt": [
+        {
+          "annotation_id": 232,
+          "category_id": 3,
+          "match": {
+            "candidate_id": 910,
+            "category_id": 3,
+            "score": 0.9719595909118652,
+            "iou": 0.9122774206940388
+          }
+        },
+        {
+          "annotation_id": 233,
+          "category_id": 4,
+          "match": {
+            "candidate_id": 1707,
+            "category_id": 4,
+            "score": 0.9417905211448669,
+            "iou": 0.7051029669295393
+          }
+        },
+        {
+          "annotation_id": 234,
+          "category_id": 8,
+          "match": null
+        },
+        {
+          "annotation_id": 235,
+          "category_id": 10,
+          "match": null
+        }
+      ]
+    },
+    {
+      "image_id": 1041,
+      "sample_id": "MO_525",
+      "gt": [
+        {
+          "annotation_id": 236,
+          "category_id": 3,
+          "match": {
+            "candidate_id": 1071,
+            "category_id": 3,
+            "score": 0.9686867594718933,
+            "iou": 0.8651118516604395
+          }
+        },
+        {
+          "annotation_id": 237,
+          "category_id": 4,
+          "match": {
+            "candidate_id": 1787,
+            "category_id": 4,
+            "score": 0.946419358253479,
+            "iou": 0.6736451220814728
+          }
+        },
+        {
+          "annotation_id": 238,
+          "category_id": 8,
+          "match": null
+        },
+        {
+          "annotation_id": 239,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 2194,
+            "category_id": 10,
+            "score": 0.954698383808136,
+            "iou": 0.9524952879458497
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 1042,
+      "sample_id": "MO_526",
+      "gt": [
+        {
+          "annotation_id": 240,
+          "category_id": 4,
+          "match": null
+        },
+        {
+          "annotation_id": 241,
+          "category_id": 8,
+          "match": null
+        },
+        {
+          "annotation_id": 242,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 7018,
+            "category_id": 10,
+            "score": 0.9628602266311646,
+            "iou": 0.7559153714451631
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 1043,
+      "sample_id": "MO_527",
+      "gt": [
+        {
+          "annotation_id": 243,
+          "category_id": 4,
+          "match": {
+            "candidate_id": 2033,
+            "category_id": 4,
+            "score": 0.9625377655029297,
+            "iou": 0.7601171258189927
+          }
+        },
+        {
+          "annotation_id": 244,
+          "category_id": 8,
+          "match": null
+        },
+        {
+          "annotation_id": 245,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 2598,
+            "category_id": 10,
+            "score": 0.9341791868209839,
+            "iou": 0.7815686340527307
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 1044,
+      "sample_id": "MO_528",
+      "gt": [
+        {
+          "annotation_id": 246,
+          "category_id": 3,
+          "match": {
+            "candidate_id": 1315,
+            "category_id": 3,
+            "score": 0.943289577960968,
+            "iou": 0.7110249260133904
+          }
+        },
+        {
+          "annotation_id": 247,
+          "category_id": 4,
+          "match": null
+        },
+        {
+          "annotation_id": 248,
+          "category_id": 8,
+          "match": null
+        },
+        {
+          "annotation_id": 249,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 2596,
+            "category_id": 10,
+            "score": 0.9654532670974731,
+            "iou": 0.9106546846662125
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 1045,
+      "sample_id": "MO_529",
+      "gt": [
+        {
+          "annotation_id": 250,
+          "category_id": 3,
+          "match": {
+            "candidate_id": 1395,
+            "category_id": 3,
+            "score": 0.9752007126808167,
+            "iou": 0.9051485456281239
+          }
+        },
+        {
+          "annotation_id": 251,
+          "category_id": 4,
+          "match": {
+            "candidate_id": 2029,
+            "category_id": 4,
+            "score": 0.9618683457374573,
+            "iou": 0.878656406936051
+          }
+        },
+        {
+          "annotation_id": 252,
+          "category_id": 8,
+          "match": {
+            "candidate_id": 1961,
+            "category_id": 8,
+            "score": 0.6401088237762451,
+            "iou": 0.5746185697410476
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 1046,
+      "sample_id": "MO_530",
+      "gt": [
+        {
+          "annotation_id": 253,
+          "category_id": 3,
+          "match": null
+        },
+        {
+          "annotation_id": 254,
+          "category_id": 4,
+          "match": {
+            "candidate_id": 2111,
+            "category_id": 4,
+            "score": 0.969418466091156,
+            "iou": 0.8130123065350698
+          }
+        },
+        {
+          "annotation_id": 255,
+          "category_id": 8,
+          "match": {
+            "candidate_id": 6940,
+            "category_id": 1,
+            "score": 0.8281810283660889,
+            "iou": 0.556033663499182
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 1047,
+      "sample_id": "MO_533",
+      "gt": [
+        {
+          "annotation_id": 256,
+          "category_id": 3,
+          "match": null
+        },
+        {
+          "annotation_id": 257,
+          "category_id": 4,
+          "match": {
+            "candidate_id": 2110,
+            "category_id": 4,
+            "score": 0.9594096541404724,
+            "iou": 0.6346320436904063
+          }
+        },
+        {
+          "annotation_id": 258,
+          "category_id": 8,
+          "match": null
+        },
+        {
+          "annotation_id": 259,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 2598,
+            "category_id": 10,
+            "score": 0.960211455821991,
+            "iou": 0.7959932560479415
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 1048,
+      "sample_id": "MO_534",
+      "gt": [
+        {
+          "annotation_id": 260,
+          "category_id": 3,
+          "match": {
+            "candidate_id": 1398,
+            "category_id": 3,
+            "score": 0.9360992312431335,
+            "iou": 0.7460918525425132
+          }
+        },
+        {
+          "annotation_id": 261,
+          "category_id": 4,
+          "match": {
+            "candidate_id": 2111,
+            "category_id": 4,
+            "score": 0.7508787512779236,
+            "iou": 0.7109114744630681
+          }
+        },
+        {
+          "annotation_id": 262,
+          "category_id": 8,
+          "match": null
+        },
+        {
+          "annotation_id": 263,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 2678,
+            "category_id": 10,
+            "score": 0.9655684232711792,
+            "iou": 0.5933796090065812
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 1049,
+      "sample_id": "MO_535",
+      "gt": [
+        {
+          "annotation_id": 264,
+          "category_id": 1,
+          "match": {
+            "candidate_id": 1481,
+            "category_id": 1,
+            "score": 0.8073787689208984,
+            "iou": 0.8229169069926613
+          }
+        },
+        {
+          "annotation_id": 265,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 922,
+            "category_id": 2,
+            "score": 0.9554457068443298,
+            "iou": 0.9450408665931077
+          }
+        },
+        {
+          "annotation_id": 266,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 1715,
+            "category_id": 9,
+            "score": 0.8592197895050049,
+            "iou": 0.651799323209422
+          }
+        },
+        {
+          "annotation_id": 267,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 2358,
+            "category_id": 10,
+            "score": 0.9594718217849731,
+            "iou": 0.9315400273546279
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 1050,
+      "sample_id": "MO_536",
+      "gt": [
+        {
+          "annotation_id": 268,
+          "category_id": 1,
+          "match": null
+        },
+        {
+          "annotation_id": 269,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 1242,
+            "category_id": 2,
+            "score": 0.9614677429199219,
+            "iou": 0.7464880266783225
+          }
+        },
+        {
+          "annotation_id": 270,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 2117,
+            "category_id": 9,
+            "score": 0.8907150626182556,
+            "iou": 0.7397752571067315
+          }
+        },
+        {
+          "annotation_id": 271,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 2597,
+            "category_id": 10,
+            "score": 0.9686377644538879,
+            "iou": 0.8994491322670709
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 1051,
+      "sample_id": "MO_537",
+      "gt": [
+        {
+          "annotation_id": 272,
+          "category_id": 1,
+          "match": {
+            "candidate_id": 2041,
+            "category_id": 1,
+            "score": 0.9432594776153564,
+            "iou": 0.6597587448735247
+          }
+        },
+        {
+          "annotation_id": 273,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 1403,
+            "category_id": 2,
+            "score": 0.9574575424194336,
+            "iou": 0.6927255084191198
+          }
+        },
+        {
+          "annotation_id": 274,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 2197,
+            "category_id": 9,
+            "score": 0.8074883222579956,
+            "iou": 0.8072334397854256
+          }
+        },
+        {
+          "annotation_id": 275,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 2838,
+            "category_id": 10,
+            "score": 0.9649180173873901,
+            "iou": 0.9243375373341445
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 1052,
+      "sample_id": "MO_538",
+      "gt": [
+        {
+          "annotation_id": 276,
+          "category_id": 1,
+          "match": {
+            "candidate_id": 1641,
+            "category_id": 1,
+            "score": 0.69203782081604,
+            "iou": 0.5786220874815128
+          }
+        },
+        {
+          "annotation_id": 277,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 840,
+            "category_id": 2,
+            "score": 0.9117196202278137,
+            "iou": 0.8393304534238988
+          }
+        },
+        {
+          "annotation_id": 278,
+          "category_id": 9,
+          "match": null
+        },
+        {
+          "annotation_id": 279,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 2757,
+            "category_id": 10,
+            "score": 0.9814341068267822,
+            "iou": 0.8770579648268357
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 1100,
+      "sample_id": "MO_602",
+      "gt": [
+        {
+          "annotation_id": 280,
+          "category_id": 1,
+          "match": {
+            "candidate_id": 1406,
+            "category_id": 1,
+            "score": 0.9373021721839905,
+            "iou": 0.6188866138155474
+          }
+        },
+        {
+          "annotation_id": 281,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 848,
+            "category_id": 2,
+            "score": 0.9414110779762268,
+            "iou": 0.8222140509944565
+          }
+        },
+        {
+          "annotation_id": 282,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 1642,
+            "category_id": 9,
+            "score": 0.7635347843170166,
+            "iou": 0.5449361624319863
+          }
+        },
+        {
+          "annotation_id": 283,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 6942,
+            "category_id": 10,
+            "score": 0.968435525894165,
+            "iou": 0.8261031622286626
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 1101,
+      "sample_id": "MO_604",
+      "gt": [
+        {
+          "annotation_id": 284,
+          "category_id": 1,
+          "match": {
+            "candidate_id": 2535,
+            "category_id": 1,
+            "score": 0.7331787347793579,
+            "iou": 0.6017656457123784
+          }
+        },
+        {
+          "annotation_id": 285,
+          "category_id": 2,
+          "match": null
+        },
+        {
+          "annotation_id": 286,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 2211,
+            "category_id": 9,
+            "score": 0.9402487277984619,
+            "iou": 0.6624497221669352
+          }
+        },
+        {
+          "annotation_id": 287,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 2525,
+            "category_id": 10,
+            "score": 0.9655641913414001,
+            "iou": 0.9459222459579879
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 1102,
+      "sample_id": "MO_605",
+      "gt": [
+        {
+          "annotation_id": 288,
+          "category_id": 1,
+          "match": null
+        },
+        {
+          "annotation_id": 289,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 2460,
+            "category_id": 2,
+            "score": 0.9583147168159485,
+            "iou": 0.8516508303892698
+          }
+        },
+        {
+          "annotation_id": 290,
+          "category_id": 9,
+          "match": null
+        },
+        {
+          "annotation_id": 291,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 2283,
+            "category_id": 10,
+            "score": 0.9671518802642822,
+            "iou": 0.9148911857228929
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 1103,
+      "sample_id": "MO_607",
+      "gt": [
+        {
+          "annotation_id": 292,
+          "category_id": 1,
+          "match": null
+        },
+        {
+          "annotation_id": 293,
+          "category_id": 2,
+          "match": null
+        },
+        {
+          "annotation_id": 294,
+          "category_id": 9,
+          "match": null
+        },
+        {
+          "annotation_id": 295,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 1873,
+            "category_id": 10,
+            "score": 0.9628133177757263,
+            "iou": 0.8515761000726416
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 1104,
+      "sample_id": "MO_608",
+      "gt": [
+        {
+          "annotation_id": 296,
+          "category_id": 1,
+          "match": null
+        },
+        {
+          "annotation_id": 297,
+          "category_id": 2,
+          "match": null
+        },
+        {
+          "annotation_id": 298,
+          "category_id": 9,
+          "match": null
+        },
+        {
+          "annotation_id": 299,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 2036,
+            "category_id": 10,
+            "score": 0.9556264877319336,
+            "iou": 0.885615567955272
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 1105,
+      "sample_id": "MO_609",
+      "gt": [
+        {
+          "annotation_id": 300,
+          "category_id": 1,
+          "match": null
+        },
+        {
+          "annotation_id": 301,
+          "category_id": 2,
+          "match": null
+        },
+        {
+          "annotation_id": 302,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 2518,
+            "category_id": 9,
+            "score": 0.5135307908058167,
+            "iou": 0.6407437520072563
+          }
+        },
+        {
+          "annotation_id": 303,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 2511,
+            "category_id": 10,
+            "score": 0.9635323286056519,
+            "iou": 0.7636228872447265
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 1106,
+      "sample_id": "MO_611",
+      "gt": [
+        {
+          "annotation_id": 304,
+          "category_id": 1,
+          "match": {
+            "candidate_id": 2204,
+            "category_id": 1,
+            "score": 0.7621400356292725,
+            "iou": 0.7705153964946346
+          }
+        },
+        {
+          "annotation_id": 305,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 2608,
+            "category_id": 2,
+            "score": 0.7778308987617493,
+            "iou": 0.5696412808195289
+          }
+        },
+        {
+          "annotation_id": 306,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 1722,
+            "category_id": 9,
+            "score": 0.8947807550430298,
+            "iou": 0.7636594426781476
+          }
+        },
+        {
+          "annotation_id": 307,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 1554,
+            "category_id": 10,
+            "score": 0.9475080370903015,
+            "iou": 0.5837935665246446
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 1107,
+      "sample_id": "MO_612",
+      "gt": [
+        {
+          "annotation_id": 308,
+          "category_id": 1,
+          "match": {
+            "candidate_id": 2201,
+            "category_id": 1,
+            "score": 0.6125119924545288,
+            "iou": 0.5091523586654954
+          }
+        },
+        {
+          "annotation_id": 309,
+          "category_id": 2,
+          "match": null
+        },
+        {
+          "annotation_id": 310,
+          "category_id": 9,
+          "match": {
+            "candidate_id": 6819,
+            "category_id": 9,
+            "score": 0.5040677189826965,
+            "iou": 0.5493521143295745
+          }
+        },
+        {
+          "annotation_id": 311,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 6815,
+            "category_id": 10,
+            "score": 0.9719632863998413,
+            "iou": 0.7943061451394734
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 1108,
+      "sample_id": "MO_613",
+      "gt": [
+        {
+          "annotation_id": 312,
+          "category_id": 1,
+          "match": {
+            "candidate_id": 2202,
+            "category_id": 1,
+            "score": 0.9259613752365112,
+            "iou": 0.7583563154103383
+          }
+        },
+        {
+          "annotation_id": 313,
+          "category_id": 2,
+          "match": {
+            "candidate_id": 2607,
+            "category_id": 2,
+            "score": 0.9352547526359558,
+            "iou": 0.7813595686379726
+          }
+        },
+        {
+          "annotation_id": 314,
+          "category_id": 9,
+          "match": null
+        },
+        {
+          "annotation_id": 315,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 6777,
+            "category_id": 10,
+            "score": 0.9323240518569946,
+            "iou": 0.5403289916127301
+          }
+        }
+      ]
+    },
+    {
+      "image_id": 1109,
+      "sample_id": "MO_614",
+      "gt": [
+        {
+          "annotation_id": 316,
+          "category_id": 1,
+          "match": {
+            "candidate_id": 2124,
+            "category_id": 1,
+            "score": 0.9304141402244568,
+            "iou": 0.7684378771443969
+          }
+        },
+        {
+          "annotation_id": 317,
+          "category_id": 2,
+          "match": null
+        },
+        {
+          "annotation_id": 318,
+          "category_id": 9,
+          "match": null
+        },
+        {
+          "annotation_id": 319,
+          "category_id": 10,
+          "match": {
+            "candidate_id": 1397,
+            "category_id": 10,
+            "score": 0.8962951302528381,
+            "iou": 0.5747092305375805
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -14,7 +14,7 @@
 
 冻结 1,863 张共同过线的训练图，覆盖 25 条录音。两份标签的图像及顺序相同，伪框坐标 1,863 条有差异，预测类别 55 条有差异。两臂沿用同一 RTX 5060、同一官方 COCO-S 起点、原生 YOLOX-S 损失、seed 0、batch 8、原生 640 输入、无增广和 50 轮共 11,650 次更新。末轮 actual raw 在同一完整 Val725 原框评分。[协议](protocol.md) · [冻结成员与数据指纹](evidence/inputs.json) · [Core86 标注](evidence/core86-labels.coco.json) · [Core210 标注](evidence/core210-labels.coco.json)
 
-首次启动因项目根目录少上溯一级，在导入时退出。修复入口后，北京时间 17:40 第一组开始训练，18:13 完成权重和预测验收。第二组 18:13 开始，18:46 两臂复算完成，队列退出码为 0。工作站 RTX 5090 D v2 已经通过现有中转连通，检查时显卡空闲。此时本机第一组已近末轮，正式对照留在同一张 5060 上完成。[失败启动记录](evidence/launch-attempt-01.log) · [训练入口](run.sh) · [复算入口](score.py)
+首次启动因项目根目录少上溯一级，在导入时退出。修复入口后，北京时间 17:40 第一组开始训练，18:13 完成权重和预测验收。第二组 18:13 开始，18:46 两臂复算完成，队列退出码为 0。工作站 RTX 5090 D v2 已经通过现有中转连通，检查时显卡空闲。此时本机第一组已近末轮，正式对照留在同一张 5060 上完成。[失败启动记录](../../../../../ARTIFACTS.md#workflow-local-artifacts) · [训练入口](run.sh) · [复算入口](score.py)
 
 已对回两组实际 loader 的 1,863 个框和类别、相同的初始状态指纹、50 份逐轮顺序、末轮 actual raw 身份与相同的 725 个验证 ID。成绩属于 seed 0 的同成员伪标签对照。[Core86 完成核验](evidence/core86/complete.json) · [Core210 完成核验](evidence/core210/complete.json) · [Core86 权重](../../../../../ARTIFACTS.md#workflow-local-artifacts) · [Core210 权重](../../../../../ARTIFACTS.md#workflow-local-artifacts)
 

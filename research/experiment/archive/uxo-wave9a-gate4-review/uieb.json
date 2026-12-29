@@ -1,0 +1,144 @@
+{
+  "test_content_read": false,
+  "OpenCV": "5.0.0",
+  "PyTorch": "2.7.1+cu128",
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "gate_sha256": "c0821df0afb0f87cd2c3f296f0d1849c2e430fbb8f8b8568662a628fd3b9f8f0",
+  "eval_sha256": "78da1bd39be66942b840c65ece10710187c3c7e73300fbda0be26d253f4d7d30",
+  "raw_resize_640x360": {
+    "original": {
+      "n": 890,
+      "g_mean": 0.99996,
+      "g_min": 0.96558,
+      "g_p05": 1.0,
+      "g_med": 1.0,
+      "exact_1_rate": 0.99888,
+      "lt_099_count": 1,
+      "lt_099_rate": 0.00112,
+      "lt_050_rate": 0.0,
+      "exact_0_rate": 0.0,
+      "sigma3_p20_med": 2.414,
+      "rho32_med": 1.024,
+      "unif3_med": 0.312,
+      "coh_mid_p80_med": 0.53
+    },
+    "half": {
+      "n": 890,
+      "g_mean": 0.99985,
+      "g_min": 0.86463,
+      "g_p05": 1.0,
+      "g_med": 1.0,
+      "exact_1_rate": 0.99888,
+      "lt_099_count": 1,
+      "lt_099_rate": 0.00112,
+      "lt_050_rate": 0.0,
+      "exact_0_rate": 0.0,
+      "sigma3_p20_med": 2.414,
+      "rho32_med": 1.024,
+      "unif3_med": 0.312,
+      "coh_mid_p80_med": 0.53
+    },
+    "original_exact1": 889,
+    "half_exact1": 889,
+    "changed_or_nonunit": [
+      {
+        "filename": "(215).png",
+        "before": 0.965575098991394,
+        "half": 0.8646298050880432,
+        "new_lt099": false,
+        "features": {
+          "sigma3_p20": 6.92973518371582,
+          "rho32": 1.0000944137573242,
+          "unif3": 0.6182435750961304,
+          "coh_mid_p80": 0.2661433815956116
+        }
+      }
+    ]
+  },
+  "raw_crop16_9_640x360": {
+    "original": {
+      "n": 890,
+      "g_mean": 0.99991,
+      "g_min": 0.91806,
+      "g_p05": 1.0,
+      "g_med": 1.0,
+      "exact_1_rate": 0.99551,
+      "lt_099_count": 1,
+      "lt_099_rate": 0.00112,
+      "lt_050_rate": 0.0,
+      "exact_0_rate": 0.0,
+      "sigma3_p20_med": 2.48,
+      "rho32_med": 1.033,
+      "unif3_med": 0.334,
+      "coh_mid_p80_med": 0.5
+    },
+    "half": {
+      "n": 890,
+      "g_mean": 0.99965,
+      "g_min": 0.71578,
+      "g_p05": 1.0,
+      "g_med": 1.0,
+      "exact_1_rate": 0.99551,
+      "lt_099_count": 2,
+      "lt_099_rate": 0.00225,
+      "lt_050_rate": 0.0,
+      "exact_0_rate": 0.0,
+      "sigma3_p20_med": 2.48,
+      "rho32_med": 1.033,
+      "unif3_med": 0.334,
+      "coh_mid_p80_med": 0.5
+    },
+    "original_exact1": 886,
+    "half_exact1": 886,
+    "changed_or_nonunit": [
+      {
+        "filename": "(138).png",
+        "before": 0.9180590510368347,
+        "half": 0.715779185295105,
+        "new_lt099": false,
+        "features": {
+          "sigma3_p20": 9.320181846618652,
+          "rho32": 0.8996472358703613,
+          "unif3": 0.7692450284957886,
+          "coh_mid_p80": 0.2588915228843689
+        }
+      },
+      {
+        "filename": "(213).png",
+        "before": 0.9994208216667175,
+        "half": 0.9970848560333252,
+        "new_lt099": false,
+        "features": {
+          "sigma3_p20": 6.210787296295166,
+          "rho32": 0.9984791874885559,
+          "unif3": 0.5903630256652832,
+          "coh_mid_p80": 0.27810969948768616
+        }
+      },
+      {
+        "filename": "(685).png",
+        "before": 0.9996505975723267,
+        "half": 0.9955254793167114,
+        "new_lt099": false,
+        "features": {
+          "sigma3_p20": 4.549872875213623,
+          "rho32": 0.9838035702705383,
+          "unif3": 0.4558938443660736,
+          "coh_mid_p80": 0.25212645530700684
+        }
+      },
+      {
+        "filename": "(695).png",
+        "before": 0.9985901117324829,
+        "half": 0.9814173579216003,
+        "new_lt099": true,
+        "features": {
+          "sigma3_p20": 5.693186283111572,
+          "rho32": 1.01810622215271,
+          "unif3": 0.48361408710479736,
+          "coh_mid_p80": 0.27024877071380615
+        }
+      }
+    ]
+  }
+}

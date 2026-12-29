@@ -1,0 +1,28 @@
+{
+  "status": "failed",
+  "pid": 1077237,
+  "time": 1797265700.8785236,
+  "freeze": "0780044b00f1c018f074630a765b64b40ecfd71b142de0ba15c374bb8192ef19",
+  "completed": {
+    "teacher": 0.3344359159856266
+  },
+  "pending": [
+    "M1-s11",
+    "M3-s11",
+    "M4-s11",
+    "teacher-M",
+    "M4-M-s11",
+    "teacher-L",
+    "M4-L-s11",
+    "A0-s23",
+    "M1-s23",
+    "M3-s23",
+    "M4-s23",
+    "A0-s37",
+    "M1-s37",
+    "M3-s37",
+    "M4-s37"
+  ],
+  "current": "A0-s11",
+  "error": "Traceback (most recent call last):\n  File \"/mnt/d/agent_workspace/水下/声呐目标检测_workflow/tools/baselines/rgbs50/run.py\", line 111, in queue\n    fit(cfg,DATA/('train'+suffix),DATA/('val'+suffix),folder,\n  File \"/mnt/d/agent_workspace/水下/声呐目标检测_workflow/tools/baselines/marine_debris_c2kd/train.py\", line 240, in fit\n    stats = epoch_pass(cfg, student, teacher, opt, train, epoch, steps, report if live else None)\n  File \"/mnt/d/agent_workspace/水下/声呐目标检测_workflow/tools/baselines/marine_debris_c2kd/train.py\", line 122, in epoch_pass\n    norm = torch.nn.utils.clip_grad_norm_(params, 35., error_if_nonfinite=True)\n  File \"/home/ty/mycode/VSFusionDistill/.venv-gpu/lib/python3.10/site-packages/torch/nn/utils/clip_grad.py\", line 38, in _no_grad_wrapper\n    return func(*args, **kwargs)\n  File \"/home/ty/mycode/VSFusionDistill/.venv-gpu/lib/python3.10/site-packages/torch/nn/utils/clip_grad.py\", line 219, in clip_grad_norm_\n    total_norm = _get_total_norm(grads, norm_type, error_if_nonfinite, foreach)\n  File \"/home/ty/mycode/VSFusionDistill/.venv-gpu/lib/python3.10/site-packages/torch/nn/utils/clip_grad.py\", line 38, in _no_grad_wrapper\n    return func(*args, **kwargs)\n  File \"/home/ty/mycode/VSFusionDistill/.venv-gpu/lib/python3.10/site-packages/torch/nn/utils/clip_grad.py\", line 105, in _get_total_norm\n    if error_if_nonfinite and torch.logical_or(total_norm.isnan(), total_norm.isinf()):\nRuntimeError: CUDA error: unknown error\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n\n"
+}

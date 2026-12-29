@@ -1,0 +1,736 @@
+{
+  "observed_at": 1797215432.7930758,
+  "public_aux_kd": {
+    "observed_at": 1797215398.8000069,
+    "connected": true,
+    "state": "running",
+    "queue_process_alive": true,
+    "current": {
+      "id": "aux_kd_a1_s8",
+      "name": "a1-seed8",
+      "arm": "A1",
+      "seed": 8,
+      "state": "training",
+      "epoch": 2,
+      "updates": 362,
+      "process_alive": true,
+      "validation": {},
+      "final": null
+    },
+    "completed": 1,
+    "total": 15,
+    "groups": [
+      {
+        "id": "aux_kd_a0_s8",
+        "name": "a0-seed8",
+        "arm": "A0",
+        "seed": 8,
+        "state": "completed",
+        "epoch": 50,
+        "updates": 9050,
+        "process_alive": false,
+        "validation": {
+          "phase": "completed",
+          "done": 1531,
+          "total": 1531,
+          "updated_at": 1797215297.369183
+        },
+        "final": {
+          "mAP": 0.273810700011262,
+          "AP50": 0.4659790027529567,
+          "AP75": 0.33261455098434584,
+          "APsmall": -1.0,
+          "APmedium": 0.08069968674365051,
+          "APlarge": 0.4940048111676998,
+          "AR1": 0.3087943782121557,
+          "AR10": 0.3185839777923312,
+          "AR100": 0.3185839777923312,
+          "ARsmall": -1.0,
+          "ARmedium": 0.12213229974160209,
+          "ARlarge": 0.5451118303780842
+        }
+      },
+      {
+        "id": "aux_kd_a1_s8",
+        "name": "a1-seed8",
+        "arm": "A1",
+        "seed": 8,
+        "state": "training",
+        "epoch": 2,
+        "updates": 362,
+        "process_alive": true,
+        "validation": {},
+        "final": null
+      },
+      {
+        "id": "aux_kd_a2_s8",
+        "name": "a2-seed8",
+        "arm": "A2",
+        "seed": 8,
+        "state": "queued",
+        "epoch": null,
+        "updates": null,
+        "process_alive": false,
+        "validation": {},
+        "final": null
+      },
+      {
+        "id": "aux_kd_a3_s8",
+        "name": "a3-seed8",
+        "arm": "A3",
+        "seed": 8,
+        "state": "queued",
+        "epoch": null,
+        "updates": null,
+        "process_alive": false,
+        "validation": {},
+        "final": null
+      },
+      {
+        "id": "aux_kd_a4_s8",
+        "name": "a4-seed8",
+        "arm": "A4",
+        "seed": 8,
+        "state": "queued",
+        "epoch": null,
+        "updates": null,
+        "process_alive": false,
+        "validation": {},
+        "final": null
+      },
+      {
+        "id": "aux_kd_a0_s9",
+        "name": "a0-seed9",
+        "arm": "A0",
+        "seed": 9,
+        "state": "queued",
+        "epoch": null,
+        "updates": null,
+        "process_alive": false,
+        "validation": {},
+        "final": null
+      },
+      {
+        "id": "aux_kd_a1_s9",
+        "name": "a1-seed9",
+        "arm": "A1",
+        "seed": 9,
+        "state": "queued",
+        "epoch": null,
+        "updates": null,
+        "process_alive": false,
+        "validation": {},
+        "final": null
+      },
+      {
+        "id": "aux_kd_a2_s9",
+        "name": "a2-seed9",
+        "arm": "A2",
+        "seed": 9,
+        "state": "queued",
+        "epoch": null,
+        "updates": null,
+        "process_alive": false,
+        "validation": {},
+        "final": null
+      },
+      {
+        "id": "aux_kd_a3_s9",
+        "name": "a3-seed9",
+        "arm": "A3",
+        "seed": 9,
+        "state": "queued",
+        "epoch": null,
+        "updates": null,
+        "process_alive": false,
+        "validation": {},
+        "final": null
+      },
+      {
+        "id": "aux_kd_a4_s9",
+        "name": "a4-seed9",
+        "arm": "A4",
+        "seed": 9,
+        "state": "queued",
+        "epoch": null,
+        "updates": null,
+        "process_alive": false,
+        "validation": {},
+        "final": null
+      },
+      {
+        "id": "aux_kd_a0_s10",
+        "name": "a0-seed10",
+        "arm": "A0",
+        "seed": 10,
+        "state": "queued",
+        "epoch": null,
+        "updates": null,
+        "process_alive": false,
+        "validation": {},
+        "final": null
+      },
+      {
+        "id": "aux_kd_a1_s10",
+        "name": "a1-seed10",
+        "arm": "A1",
+        "seed": 10,
+        "state": "queued",
+        "epoch": null,
+        "updates": null,
+        "process_alive": false,
+        "validation": {},
+        "final": null
+      },
+      {
+        "id": "aux_kd_a2_s10",
+        "name": "a2-seed10",
+        "arm": "A2",
+        "seed": 10,
+        "state": "queued",
+        "epoch": null,
+        "updates": null,
+        "process_alive": false,
+        "validation": {},
+        "final": null
+      },
+      {
+        "id": "aux_kd_a3_s10",
+        "name": "a3-seed10",
+        "arm": "A3",
+        "seed": 10,
+        "state": "queued",
+        "epoch": null,
+        "updates": null,
+        "process_alive": false,
+        "validation": {},
+        "final": null
+      },
+      {
+        "id": "aux_kd_a4_s10",
+        "name": "a4-seed10",
+        "arm": "A4",
+        "seed": 10,
+        "state": "queued",
+        "epoch": null,
+        "updates": null,
+        "process_alive": false,
+        "validation": {},
+        "final": null
+      }
+    ],
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 5060 Ti",
+      "used_mib": 8329.0,
+      "total_mib": 16311.0,
+      "util": 74.0
+    },
+    "primary": "A3−A1 · Val1531 mAP@[.5:.95]",
+    "recovery_records": 1,
+    "test_content_read": false
+  },
+  "a0_status": {
+    "arm": "A0",
+    "seed": 8,
+    "updates": 9050,
+    "train_pairs": 1445,
+    "val_pairs": 1531,
+    "teacher_sha256": "fb29b3916d13bae2e75cce416cd112769678170d81bd923ef705c590037d58e5",
+    "init_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+    "base_initial_tensor_sha256": "6279a69d41df41db805186d15fdc14f2cdbc6b45e43719f9cd45c42f937782fd",
+    "aux_initial_tensor_sha256": null,
+    "cache_sha256": "b4c9133af5b9cde9fe56159695d75013465a548eb69627d616ee23eef1c55399",
+    "code_sha256": "55fb850ec1e11122822378b4c388f0cc6219b768b7c529d445276d107ddcb1c6",
+    "deterministic": true,
+    "device": "NVIDIA GeForce RTX 5060 Ti",
+    "pairing_scope": "published unique-same-class-box proxy",
+    "permutation_quality_matched": false,
+    "test_content_read": false,
+    "validation_batch": 16,
+    "validation_workers": 0,
+    "validation_pin_memory": false,
+    "training_device": "NVIDIA GeForce RTX 5090 D v2",
+    "raw_sha256": "7928aac72b730aab960949e0156e9554cf7918f85449cd1b9b7dd773ca18d59f",
+    "epochs_completed": 50,
+    "final_pooled": {
+      "mAP": 0.273810700011262,
+      "AP50": 0.4659790027529567,
+      "AP75": 0.33261455098434584,
+      "APsmall": -1.0,
+      "APmedium": 0.08069968674365051,
+      "APlarge": 0.4940048111676998,
+      "AR1": 0.3087943782121557,
+      "AR10": 0.3185839777923312,
+      "AR100": 0.3185839777923312,
+      "ARsmall": -1.0,
+      "ARmedium": 0.12213229974160209,
+      "ARlarge": 0.5451118303780842
+    },
+    "final_fixed_op": {
+      "score_thr": 0.25,
+      "iou_thr": 0.5,
+      "overall": {
+        "frames": 1531,
+        "r50_hit": 721,
+        "wrong_top1": 226,
+        "wrong_top1_iou50": 166,
+        "miss": 621,
+        "unmatched_fp": 808,
+        "R50": 0.47093403004572176
+      },
+      "per_class": {
+        "100lbs_aircraft_bomb": {
+          "frames": 572,
+          "r50_hit": 301,
+          "wrong_top1": 162,
+          "wrong_top1_iou50": 102,
+          "miss": 132,
+          "unmatched_fp": 592,
+          "R50": 0.5262237762237763
+        },
+        "mortar_shell": {
+          "frames": 382,
+          "r50_hit": 177,
+          "wrong_top1": 64,
+          "wrong_top1_iou50": 64,
+          "miss": 157,
+          "unmatched_fp": 150,
+          "R50": 0.46335078534031415
+        },
+        "incindiary_grenade": {
+          "frames": 577,
+          "r50_hit": 243,
+          "wrong_top1": 0,
+          "wrong_top1_iou50": 0,
+          "miss": 332,
+          "unmatched_fp": 66,
+          "R50": 0.42114384748700173
+        }
+      }
+    },
+    "teacher_sha256_after": "fb29b3916d13bae2e75cce416cd112769678170d81bd923ef705c590037d58e5",
+    "aux_removal_exact": true,
+    "elapsed_seconds": 31.45526623725891,
+    "history": [
+      {
+        "epoch": 1,
+        "step": 181,
+        "loss_det": 9.667900082814759,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 97.47661256790161
+      },
+      {
+        "epoch": 2,
+        "step": 362,
+        "loss_det": 4.057067407428889,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 95.37144565582275
+      },
+      {
+        "epoch": 3,
+        "step": 543,
+        "loss_det": 3.186931214938506,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 92.78907060623169
+      },
+      {
+        "epoch": 4,
+        "step": 724,
+        "loss_det": 2.8574728122732256,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 42.37985610961914
+      },
+      {
+        "epoch": 5,
+        "step": 905,
+        "loss_det": 2.4934594077958585,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 18.930691719055176
+      },
+      {
+        "epoch": 6,
+        "step": 1086,
+        "loss_det": 2.2644534525950313,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 17.382604360580444
+      },
+      {
+        "epoch": 7,
+        "step": 1267,
+        "loss_det": 2.142254604160456,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 17.763596057891846
+      },
+      {
+        "epoch": 8,
+        "step": 1448,
+        "loss_det": 1.9547451457924605,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 17.33294129371643
+      },
+      {
+        "epoch": 9,
+        "step": 1629,
+        "loss_det": 1.8978866786587962,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 17.608211755752563
+      },
+      {
+        "epoch": 10,
+        "step": 1810,
+        "loss_det": 1.8223759304752667,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 19.62917709350586
+      },
+      {
+        "epoch": 11,
+        "step": 1991,
+        "loss_det": 1.7433953581593973,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 33.4531090259552
+      },
+      {
+        "epoch": 12,
+        "step": 2172,
+        "loss_det": 1.6831749196869235,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 28.614848375320435
+      },
+      {
+        "epoch": 13,
+        "step": 2353,
+        "loss_det": 1.6048177256768579,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 26.311355590820312
+      },
+      {
+        "epoch": 14,
+        "step": 2534,
+        "loss_det": 1.5789306664335134,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 55.125375509262085
+      },
+      {
+        "epoch": 15,
+        "step": 2715,
+        "loss_det": 1.5359975020529815,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 22.620402336120605
+      },
+      {
+        "epoch": 16,
+        "step": 2896,
+        "loss_det": 1.4756231406775628,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 23.30035138130188
+      },
+      {
+        "epoch": 17,
+        "step": 3077,
+        "loss_det": 1.4219219720824647,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 20.809253931045532
+      },
+      {
+        "epoch": 18,
+        "step": 3258,
+        "loss_det": 1.3807438114730035,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 23.26351022720337
+      },
+      {
+        "epoch": 19,
+        "step": 3439,
+        "loss_det": 1.3616370993424516,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 22.996559381484985
+      },
+      {
+        "epoch": 20,
+        "step": 3620,
+        "loss_det": 1.3035839134158351,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 21.878353595733643
+      },
+      {
+        "epoch": 21,
+        "step": 3801,
+        "loss_det": 1.2726060721755685,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 24.648721933364868
+      },
+      {
+        "epoch": 22,
+        "step": 3982,
+        "loss_det": 1.2171511538120923,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 21.18885636329651
+      },
+      {
+        "epoch": 23,
+        "step": 4163,
+        "loss_det": 1.1720156979165683,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 19.547456979751587
+      },
+      {
+        "epoch": 24,
+        "step": 4344,
+        "loss_det": 1.1499141945364726,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 21.61078190803528
+      },
+      {
+        "epoch": 25,
+        "step": 4525,
+        "loss_det": 1.1328675058665196,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 22.413902282714844
+      },
+      {
+        "epoch": 26,
+        "step": 4706,
+        "loss_det": 1.0977554416788218,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 21.739394426345825
+      },
+      {
+        "epoch": 27,
+        "step": 4887,
+        "loss_det": 1.0481030312032331,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 21.347248554229736
+      },
+      {
+        "epoch": 28,
+        "step": 5068,
+        "loss_det": 0.9962381700784462,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 23.335626363754272
+      },
+      {
+        "epoch": 29,
+        "step": 5249,
+        "loss_det": 0.965365153649894,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 23.87622618675232
+      },
+      {
+        "epoch": 30,
+        "step": 5430,
+        "loss_det": 0.9352136784495569,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 22.73654341697693
+      },
+      {
+        "epoch": 31,
+        "step": 5611,
+        "loss_det": 0.908166311722434,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 21.52798891067505
+      },
+      {
+        "epoch": 32,
+        "step": 5792,
+        "loss_det": 0.8677280446442451,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 23.364917993545532
+      },
+      {
+        "epoch": 33,
+        "step": 5973,
+        "loss_det": 0.8473532754742639,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 23.03026008605957
+      },
+      {
+        "epoch": 34,
+        "step": 6154,
+        "loss_det": 0.8083083906226395,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 22.98530912399292
+      },
+      {
+        "epoch": 35,
+        "step": 6335,
+        "loss_det": 0.7781689542433174,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 22.861530303955078
+      },
+      {
+        "epoch": 36,
+        "step": 6516,
+        "loss_det": 0.7360060832447769,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 21.84785294532776
+      },
+      {
+        "epoch": 37,
+        "step": 6697,
+        "loss_det": 0.7211605866969619,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 21.74844217300415
+      },
+      {
+        "epoch": 38,
+        "step": 6878,
+        "loss_det": 0.6765355094032393,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 21.97735047340393
+      },
+      {
+        "epoch": 39,
+        "step": 7059,
+        "loss_det": 0.6594441393133026,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 22.96558713912964
+      },
+      {
+        "epoch": 40,
+        "step": 7240,
+        "loss_det": 0.6473253598200024,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 23.764620304107666
+      },
+      {
+        "epoch": 41,
+        "step": 7421,
+        "loss_det": 0.6074537308835193,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 23.008772373199463
+      },
+      {
+        "epoch": 42,
+        "step": 7602,
+        "loss_det": 0.5909307865806706,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 22.767060041427612
+      },
+      {
+        "epoch": 43,
+        "step": 7783,
+        "loss_det": 0.5680387196290558,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 20.70378565788269
+      },
+      {
+        "epoch": 44,
+        "step": 7964,
+        "loss_det": 0.5652714381560436,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 19.778760194778442
+      },
+      {
+        "epoch": 45,
+        "step": 8145,
+        "loss_det": 0.5430067286965596,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 22.048619270324707
+      },
+      {
+        "epoch": 46,
+        "step": 8326,
+        "loss_det": 0.5291414468327938,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 22.059375047683716
+      },
+      {
+        "epoch": 47,
+        "step": 8507,
+        "loss_det": 0.5198585236270125,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 21.868021965026855
+      },
+      {
+        "epoch": 48,
+        "step": 8688,
+        "loss_det": 0.5090259229609979,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 23.913910150527954
+      },
+      {
+        "epoch": 49,
+        "step": 8869,
+        "loss_det": 0.5035392916992883,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 22.101886987686157
+      },
+      {
+        "epoch": 50,
+        "step": 9050,
+        "loss_det": 0.4967203374067064,
+        "loss_aux": 0.0,
+        "loss_kd": 0.0,
+        "seconds": 21.219821453094482
+      }
+    ]
+  },
+  "first_update": {
+    "step": 1,
+    "loss": 93.65576934814453,
+    "after_update_tensor_sha256": "acaf097ef673579949c23a808a98b3b4655c5827d211bf7b696b3e0818dc3691",
+    "initial_base_sha256": "6279a69d41df41db805186d15fdc14f2cdbc6b45e43719f9cd45c42f937782fd",
+    "timestamp": "2026-12-14 10:28:31",
+    "gpu": "NVIDIA GeForce RTX 5060 Ti"
+  },
+  "progress": {
+    "epoch": 2,
+    "step": 362,
+    "loss_det": 3.934520168199065,
+    "loss_aux": 0.36669159742350077,
+    "loss_kd": 0.0,
+    "seconds": 34.30359101295471,
+    "elapsed_seconds": 69.55327916145325
+  },
+  "no_process_simulation": "stopped, not running",
+  "test_content_read": false
+}

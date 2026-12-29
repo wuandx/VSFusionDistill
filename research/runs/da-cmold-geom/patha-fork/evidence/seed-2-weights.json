@@ -1,0 +1,48 @@
+{
+  "seed": 2,
+  "equal_before_kd_at_first_branch_update": {
+    "sample_ids": true,
+    "flip_flags": true,
+    "batch_sha256": true,
+    "epoch": true,
+    "update": true,
+    "pre_model_sha256": true,
+    "forward_sha256": true,
+    "det_loss_sha256": true
+  },
+  "test_content_read": false,
+  "parent_file_sha256": "c1e98b14d39c0a217b455f98da0bb34ca7bdc75717b8299e0163ac9e8817116d",
+  "teacher_cache_file_sha256": "193e2df77da0be828a1627de09b67af336f3ae23cea431a5d4fd56339b295527",
+  "equal_parent_and_cache": true,
+  "all_50_data_orders_equal": true,
+  "arms": [
+    {
+      "seed": 2,
+      "kd": "off",
+      "status_sha256": "19326208b7b3b1b8db00590e1d85576428fdb59467200de9b36befd6969577c7",
+      "weight_file_sha256": "c9e13002aa21cd579b2f8df541d6d8d04b22d68b3de9f6ac0cd4e705786832c8",
+      "model_state_sha256": "1d54e1f6c9da6a9f9c7d33693ffb45faab5c454213b2b04812077aebb16b017a",
+      "prediction_sha256": "f9c6fdb870b8c479f8f9e548100ab1dfa112dc9c2434757c9be90f8bbed36be6",
+      "parent_state": {
+        "model_sha256": "e74e46cc0b1a4e4db6c7c173cb9e5f794d1fd07cf40a6a4d61f9dea479545abf",
+        "optimizer_sha256": "72c1336183f0727579014ce0a87f8103ba52f345505a42d352e402d4ba1869c9",
+        "rng_sha256": "3e9feeef43d9d898a09ccc0bbd74a584ae49b77fb2decc1afcaa64a2a57356bc"
+      },
+      "teacher_cache_sha256": "1ca75218779ac56a4fd04c706492efe70c5afd7a3468ea3026ec3d2107b4205a"
+    },
+    {
+      "seed": 2,
+      "kd": "on",
+      "status_sha256": "ccecc1b2d7a6437fde7c5dbe3d5393391fcfb8bdf43f1f1db004331f9b86adb0",
+      "weight_file_sha256": "92bd6a340a7964647d42b4b56237d92f3bad2888ffb64a180e29255bd1591eed",
+      "model_state_sha256": "6618897122bd88c1adc7158c39ad639bb0f340b0e7bac6b0660591ff24e52692",
+      "prediction_sha256": "cdffa3de094eece5464925779168dd6b7f0e38e5cf5ff1cb52f591e503d0a3b9",
+      "parent_state": {
+        "model_sha256": "e74e46cc0b1a4e4db6c7c173cb9e5f794d1fd07cf40a6a4d61f9dea479545abf",
+        "optimizer_sha256": "72c1336183f0727579014ce0a87f8103ba52f345505a42d352e402d4ba1869c9",
+        "rng_sha256": "3e9feeef43d9d898a09ccc0bbd74a584ae49b77fb2decc1afcaa64a2a57356bc"
+      },
+      "teacher_cache_sha256": "1ca75218779ac56a4fd04c706492efe70c5afd7a3468ea3026ec3d2107b4205a"
+    }
+  ]
+}

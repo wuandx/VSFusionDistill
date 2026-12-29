@@ -1,0 +1,108 @@
+{
+  "deterministic": true,
+  "test_content_read": false,
+  "new_test_read": false,
+  "val1531_counts": {
+    "recordings": 19,
+    "adapt_frames": 610,
+    "eval_frames": 921,
+    "subgroups": {
+      "all": 921,
+      "seen": 242,
+      "unseen": 679,
+      "gray_fog": 302,
+      "floor_ellipse": 148
+    }
+  },
+  "checkpoints_verified": {
+    "sonaraug-seed0": {
+      "ckpt": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed0/raw_epoch_20.pth",
+      "status": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed0/status.json",
+      "sha256": "31f2e96de2568425d45d46a12064ce8e495622951322fded08de4fc9d7c7233b"
+    },
+    "sonaraug-seed1": {
+      "ckpt": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed1/raw_epoch_20.pth",
+      "status": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed1/status.json",
+      "sha256": "f366ecc9c770599017ee9a8d7da5406e4efcdca740b0056d6509c113cc626ab8"
+    },
+    "sonaraug-seed2": {
+      "ckpt": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed2/raw_epoch_20.pth",
+      "status": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed2/status.json",
+      "sha256": "9ddd2b61eef0e202258c4d256168ae1a90472f7f13c342803ac16ae79bccf826"
+    },
+    "b0-seed0": {
+      "ckpt": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/uxo-sonar-regime-fusion-lite/8seed-b8/b0-sonar-seed0/raw_epoch_20.pth",
+      "status": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/uxo-sonar-regime-fusion-lite/8seed-b8/b0-sonar-seed0/status.json",
+      "sha256": "f486d048b6be17a58864bba9ca8ac1a806ac27f3f796a80d1b8b7d5aaf019f1e"
+    },
+    "b0-seed1": {
+      "ckpt": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/uxo-sonar-regime-fusion-lite/8seed-b8/b0-sonar-seed1/raw_epoch_20.pth",
+      "status": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/uxo-sonar-regime-fusion-lite/8seed-b8/b0-sonar-seed1/status.json",
+      "sha256": "a574ebf728ffaaa657e3b9fa5aac06f77f52240ed343ab4d6e5f86fa28b9ca64"
+    },
+    "b0-seed2": {
+      "ckpt": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/uxo-sonar-regime-fusion-lite/8seed-b8/b0-sonar-seed2/raw_epoch_20.pth",
+      "status": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/uxo-sonar-regime-fusion-lite/8seed-b8/b0-sonar-seed2/status.json",
+      "sha256": "f80f83337b72accc2c3ca63dffc9dc914ac872854cb0005d6d8c9d89ddff7691"
+    }
+  },
+  "gt_guard_rejected_forbidden_keys": true,
+  "dinf_identity": {
+    "max_gate": 0.0,
+    "max_identity_diff": 0.0
+  },
+  "equivalence_pre_adapt": {
+    "cls_diff": 0.0,
+    "box_diff": 0.0,
+    "obj_diff": 0.0,
+    "pred_diff": 0.0
+  },
+  "equivalence_fg_conv2d": 0.0,
+  "equivalence_post_adapt": {
+    "cls_diff": 0.0,
+    "box_diff": 0.0,
+    "obj_diff": 0.0,
+    "pred_diff": 0.0
+  },
+  "frozen_diffs_pre": {
+    "sonar_backbone": 0.0,
+    "sonar_neck": 0.0,
+    "sonar_cls_convs": 0.0,
+    "sonar_reg_convs": 0.0,
+    "sonar_conv_reg": 0.0,
+    "sonar_conv_obj": 0.0,
+    "camera_branch": 0.0,
+    "dqe_v2": 0.0,
+    "cls_gate": 0.0,
+    "teacher_snapshot": 0.0
+  },
+  "frozen_diffs_post": {
+    "sonar_backbone": 0.0,
+    "sonar_neck": 0.0,
+    "sonar_cls_convs": 0.0,
+    "sonar_reg_convs": 0.0,
+    "sonar_conv_reg": 0.0,
+    "sonar_conv_obj": 0.0,
+    "camera_branch": 0.0,
+    "dqe_v2": 0.0,
+    "cls_gate": 0.0,
+    "teacher_snapshot": 0.0
+  },
+  "smoke_adapt_stat": {
+    "n_adapt": 4,
+    "n_updated": 4,
+    "n_skipped": 0,
+    "n_skipped_gate": 0,
+    "n_skipped_no_fg": 0,
+    "g_eff_mean": 0.556561604142189,
+    "g_eff_min": 0.5255783200263977,
+    "g_eff_max": 0.588188111782074,
+    "g_eff_std": 0.025887375502002697,
+    "mean_fg_cells": 9.25,
+    "mean_loss_cls_z": 0.0011528570612426847,
+    "mean_loss_anchor": 0.0007463212023139931,
+    "l2_drift": 0.04560923037386556,
+    "max_abs_drift": 0.0034323185682296753
+  },
+  "passed": true
+}

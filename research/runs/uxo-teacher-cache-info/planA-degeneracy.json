@@ -1,0 +1,48 @@
+{
+  "purpose": "量化方案 A 的教师软目标相对硬标签的剩余信息，判断 A3-A1 这一主比较是否被构造性置零",
+  "plan_parameters": {
+    "T": 2.0,
+    "lambda": 0.5,
+    "beta": 0.25
+  },
+  "teacher_soft_target_vs_hard_label": {
+    "tau_1": {
+      "tau": 1.0,
+      "cells": 13012,
+      "argmax_wrong_cells": 1,
+      "mean_non_true_mass": 0.00175097,
+      "max_non_true_mass": 0.54128932,
+      "mean_entropy_nats": 0.00604526,
+      "max_entropy_nats": 0.84611021,
+      "mean_loss_gap_vs_hard_label_bound_nats": 0.01750971
+    },
+    "tau_2_used_by_plan": {
+      "tau": 2.0,
+      "cells": 13012,
+      "argmax_wrong_cells": 1,
+      "mean_non_true_mass": 0.00690376,
+      "max_non_true_mass": 0.57532728,
+      "mean_entropy_nats": 0.02585724,
+      "max_entropy_nats": 1.01192738,
+      "mean_loss_gap_vs_hard_label_bound_nats": 0.06903757
+    },
+    "max_possible_entropy_3class_nats": 1.098612
+  },
+  "effective_label_supervision_on_aux_head": {
+    "A1_beta_times_CE": 0.25,
+    "A3_beta_plus_lambda_T2_times_KL": 2.236192,
+    "ratio_A3_over_A1": 8.9448,
+    "note": "KL(p_t||p_s) = -H(p_t) + CE(p_t,p_s)；当 p_t 的非真类质量趋于 0 时，T^2*KL 退化为 T^2*CE(y,p_s)。因此 A3 的辅助头额外获得约 lambda*T^2 = 2.0 倍的硬标签交叉熵，而 A1 只有 beta = 0.25 倍。"
+  },
+  "consequences": [
+    "教师软目标在 T=2.0 下的非真类质量均值仅 0.006904，即 A3 的蒸馏项与『再做一次硬标签交叉熵』在数值上几乎不可区分。",
+    "A3 相对 A1 的主要差别是辅助头标签监督强度放大 8.9 倍，属于计划第 04 节自己定义的『强度混杂』（判据：两类损失梯度范数比相差超过两倍）。",
+    "因此 A3-A1 无法区分『辅助位置无效』与『教师信号为空』这两种解释。"
+  ],
+  "inputs": {
+    "teacher_cache": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/uxo-sonar-regime-kd/teacher-cache/tcam-ranked-train1445.pt",
+    "train_list": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-sonar-regime-20261212/train.txt",
+    "gt_source": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-6-2-2/sonar_train_coco.json"
+  },
+  "note": "只读分析；未训练、未改动任何既有产物。"
+}

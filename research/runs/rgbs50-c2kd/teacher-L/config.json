@@ -1,0 +1,35 @@
+{
+  "config": {
+    "arm": "A0",
+    "classes": [
+      "ball_and_polyhedron",
+      "connected_polyhedron",
+      "fake_person",
+      "frustum",
+      "iron_ball",
+      "octahedron",
+      "uuv"
+    ],
+    "size": 640,
+    "epochs": 20,
+    "batch": 8,
+    "seed": 0,
+    "lr": 0.00125,
+    "synthetic": false,
+    "input_format": "bgr255",
+    "flip": true,
+    "bf16": true,
+    "workers": 4
+  },
+  "train": "5e0e50ef4c58ea2315b4933e50e01fb0c29641f30cb54d812ab4557a92a95eca",
+  "val": "19f678d0a4fc05d8eafd70f60319c61625f4079f1db860373f2757ffc93910a7",
+  "image_hashes": [
+    "d7858b8f190fa60cbad6c5c62ed9773c5eeb6900731d921002c24a74c47564f9",
+    "9589c8b32b016d7817633fc8eeb40894f7bf3e73c8ab8887cfb1088dc5bd4126"
+  ],
+  "device": "cuda:0",
+  "optical": null,
+  "initial": "d6177286fbce8e58ebeb22584dfd2b800e44cc8f032a86929807a7137aa53d27",
+  "role": "optical",
+  "eval_batch": 8
+}

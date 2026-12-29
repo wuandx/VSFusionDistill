@@ -1,0 +1,470 @@
+{
+  "measured_at": "2026-12-10T22:15:19+08:00",
+  "wsl_host": "AMHS",
+  "trainval": {
+    "sonar_train": {
+      "path": "/root/wzl/sonar-teacher-cmold-2655/data/sonar-train-coco.json",
+      "raw_sha256": "2a7e12961ae595077dd9887788eb2c3bcc36e3cca22ff78047b481a9e16a9840",
+      "missing_images": 0,
+      "images": 2655,
+      "annotations": 2655,
+      "image_fields": [
+        "annotation_lineage",
+        "height",
+        "id",
+        "recording",
+        "sample",
+        "scene",
+        "source_group",
+        "width"
+      ],
+      "ordered_images_sha256": "508aadf9175983ff07058d0f7eb868d6d970f10f832d845e808eefa1d218ec60",
+      "annotations_sha256": "2d779a431a2d43402fb3d5f3e1c3dea7b0c0a83b3ae1657de877b0d8740d9ded",
+      "categories_sha256": "c017a6acf0021ae285cf1b6d762c75017accf2a8b764a327924c3497e98cf947",
+      "semantic_sha256": "0ded700182de93a3295c4c8bc750d2430228f53397c5985423a5ad440e35f74f",
+      "workspace_path": "DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-6-2-2/sonar_train_coco.json",
+      "workspace_raw_sha256": "1daf0521d1b885fa1862a11fcea14068e75ec37d8b33df6cb6df577e3f35a8fa",
+      "matches_workspace_semantics": true
+    },
+    "sonar_val": {
+      "path": "/root/wzl/sonar-teacher-cmold-2655/data/sonar-val-coco.json",
+      "raw_sha256": "dc6bc34cd78022a463c62f06750899634e078d28cf8115c701eb42d1aff0ddf5",
+      "missing_images": 0,
+      "images": 885,
+      "annotations": 885,
+      "image_fields": [
+        "annotation_lineage",
+        "height",
+        "id",
+        "recording",
+        "sample",
+        "scene",
+        "source_group",
+        "width"
+      ],
+      "ordered_images_sha256": "8676432340d70ed17bdb2720185bf5b7572ee329a0a6e566cbf8abe7adb5731d",
+      "annotations_sha256": "88d7ee9f8723eb1fb6c4864db9b819771c44e0deca1ef26744993ede1b75d019",
+      "categories_sha256": "c017a6acf0021ae285cf1b6d762c75017accf2a8b764a327924c3497e98cf947",
+      "semantic_sha256": "09db6a757ddc545db8c402bcb578e541a9a0105ad8149de1e89ff30b1b288cfd",
+      "workspace_path": "DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-6-2-2/sonar_val_coco.json",
+      "workspace_raw_sha256": "b68d55f6fa29b491f981a2860c93904b2cb6c8b8d4c9348a71896060fe70034d",
+      "matches_workspace_semantics": true
+    },
+    "camera_train": {
+      "path": "/root/wzl/camera-teacher-train2655-val885/data/camera-train-coco.json",
+      "raw_sha256": "8748e1fab20b3d2e62cf7da9ecc1a4fc638eefb4022bc823b17db971e91fd85c",
+      "missing_images": 0,
+      "images": 2655,
+      "annotations": 2655,
+      "image_fields": [
+        "annotation_lineage",
+        "height",
+        "id",
+        "recording",
+        "sample",
+        "scene",
+        "source_group",
+        "width"
+      ],
+      "ordered_images_sha256": "036570ed5c4dc95a1f7db8320ea05846610b645b3e9b7b806f044af7c70d9ee8",
+      "annotations_sha256": "571baf2c8304a8042ebcb22a3b7cb43ed7d9415ef580bda93c27124e177cecad",
+      "categories_sha256": "c017a6acf0021ae285cf1b6d762c75017accf2a8b764a327924c3497e98cf947",
+      "semantic_sha256": "dce38f7fcf047d0b3f21179f80fa162db6cd2df314704f797fe9dc27ab91b1fb",
+      "workspace_path": "DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-6-2-2/camera_train_coco.json",
+      "workspace_raw_sha256": "0171df8820ac69f026fb6dfb88994e24b3e82b954ba7ee539be97118f59621ba",
+      "matches_workspace_semantics": true
+    },
+    "camera_val": {
+      "path": "/root/wzl/camera-teacher-train2655-val885/data/camera-val-coco.json",
+      "raw_sha256": "fc37a9046dc52a68df4c1325ca7abfd19f4e036f428c8f0b2606d925924fc3b7",
+      "missing_images": 0,
+      "images": 885,
+      "annotations": 885,
+      "image_fields": [
+        "annotation_lineage",
+        "height",
+        "id",
+        "recording",
+        "sample",
+        "scene",
+        "source_group",
+        "width"
+      ],
+      "ordered_images_sha256": "acd98f7710144bdacfdb7e9a4c114bee7ec9c12df4834a6d6011a6e79164d5b1",
+      "annotations_sha256": "9fa3fd655eacbd15c216cd3455e3f3874517a2fe73b730daac949659b60491e3",
+      "categories_sha256": "c017a6acf0021ae285cf1b6d762c75017accf2a8b764a327924c3497e98cf947",
+      "semantic_sha256": "e5942770b6166041091737dfacaa3fa0c6b219925dea3cb47442c26220910330",
+      "workspace_path": "DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-6-2-2/camera_val_coco.json",
+      "workspace_raw_sha256": "58b8bf9c8e5244342785645a16d471e406c532b46a60f4abb88eac45c6b6216c",
+      "matches_workspace_semantics": true
+    }
+  },
+  "historical_runs": {
+    "seed-0/g1-b0-iso": {
+      "log_path": "/root/wzl/da-cmold-geom/runs/logs/g1_b0_iso_s0.log",
+      "log_sha256": "e61ddf9591f0dc219e1676a945d9f127310a9eb40d3e708128f74799f5873f72",
+      "status_sha256": "6a5a7b9b721998606888d5ddbd980c739330285f7502ef59159b128fcbb40edd",
+      "head_init_sha256": null,
+      "start_log": "[G1:g1-b0-iso] Start on NVIDIA GeForce RTX 5090 D v2 | mode=iso640 polar=none pathA=False seed=0 epochs=50 params=8,938,456 (+polar 0)",
+      "epoch_1_to_10_det_mean": [
+        7.8003,
+        3.5397,
+        2.7994,
+        2.4178,
+        2.2779,
+        2.1119,
+        1.9811,
+        1.8821,
+        1.827,
+        1.7519
+      ],
+      "epoch_1_to_10_kd_zero": true,
+      "epoch_10_val_percent": {
+        "mAP": 53.47,
+        "AP50": 95.99,
+        "AP75": 53.34,
+        "AP80": 31.75,
+        "AP85": 10.94,
+        "AP90": 1.05,
+        "AP95": 0.01,
+        "AR1": 60.81,
+        "AR10": 61.04,
+        "AR100": 61.04
+      },
+      "batch_loss_logged": false
+    },
+    "seed-0/g1-b0-iso-polar2": {
+      "log_path": "/root/wzl/da-cmold-geom/runs/logs/g1_b0_iso_polar2_s0.log",
+      "log_sha256": "7fc837c989411920e8a02b8191825e75a6855993dde17582bab641cf8e751fe3",
+      "status_sha256": "589cbf98818a3bfadb3d2319ddcb80a844dba18804d9619ba772b8dd321a815e",
+      "head_init_sha256": null,
+      "start_log": "[G1:g1-b0-iso-polar2] Start on NVIDIA GeForce RTX 5090 D v2 | mode=iso640 polar=polar2 pathA=False seed=0 epochs=50 params=8,945,128 (+polar 6,672)",
+      "epoch_1_to_10_det_mean": [
+        7.6032,
+        3.6787,
+        2.9419,
+        2.5595,
+        2.2732,
+        2.14,
+        2.0179,
+        1.873,
+        1.8312,
+        1.7626
+      ],
+      "epoch_1_to_10_kd_zero": true,
+      "epoch_10_val_percent": {
+        "mAP": 52.53,
+        "AP50": 94.52,
+        "AP75": 55.76,
+        "AP80": 25.13,
+        "AP85": 8.18,
+        "AP90": 1.41,
+        "AP95": 0.01,
+        "AR1": 59.07,
+        "AR10": 59.29,
+        "AR100": 59.29
+      },
+      "batch_loss_logged": false
+    },
+    "seed-0/g1-b1-polar2-warm": {
+      "log_path": "/root/wzl/da-cmold-geom/runs/logs/g1_b1_polar2_warm_s0.log",
+      "log_sha256": "49d818d53b4fc465d9feb96da0324f2ce91b432f5a5fb2146def06b7e589148b",
+      "status_sha256": "e6b9a6e31543eaed54869cd369643b6a00b9c25dea73f90a59c7e89723be48cd",
+      "head_init_sha256": "b6b6ab4acbd201f5e80d016cacaa7e5e0805014abd0c2e8291f69917c08a7d40",
+      "start_log": "[G1:g1-b1-polar2-warm] Start on NVIDIA GeForce RTX 5090 D v2 | mode=iso640 polar=polar2 pathA=True seed=0 epochs=50 params=8,945,128 (+polar 6,672)",
+      "epoch_1_to_10_det_mean": [
+        7.7255,
+        3.7772,
+        3.0282,
+        2.5716,
+        2.3581,
+        2.1556,
+        2.0178,
+        1.9152,
+        1.8412,
+        1.742
+      ],
+      "epoch_1_to_10_kd_zero": true,
+      "epoch_10_val_percent": {
+        "mAP": 55.57,
+        "AP50": 96.58,
+        "AP75": 59.89,
+        "AP80": 41.67,
+        "AP85": 16.9,
+        "AP90": 4.62,
+        "AP95": 0.15,
+        "AR1": 62.47,
+        "AR10": 63.13,
+        "AR100": 63.13
+      },
+      "batch_loss_logged": false
+    },
+    "seed-1/g1-b0-iso": {
+      "log_path": "/root/wzl/da-cmold-geom/runs/logs/g1_b0_iso_s1.log",
+      "log_sha256": "eba42d0574655b5e9befaf5e72055175dbd629cb3bcf7008c88b9ac5a0d38323",
+      "status_sha256": "016cbad97345cebc7ab977e43dbd2940eb9709e9b07dec8e52f40eb77b6ae906",
+      "head_init_sha256": "fe95fc8ca4d11fb0f11c7953f19205e79cfc14b73b9cf21558dad99792151ec2",
+      "start_log": "[G1:g1-b0-iso] Start on NVIDIA GeForce RTX 5090 D v2 | mode=iso640 polar=none pathA=False seed=1 epochs=50 params=8,938,456 (+polar 0)",
+      "epoch_1_to_10_det_mean": [
+        7.408,
+        3.3198,
+        2.6896,
+        2.3308,
+        2.105,
+        1.99,
+        1.9,
+        1.8228,
+        1.759,
+        1.6862
+      ],
+      "epoch_1_to_10_kd_zero": true,
+      "epoch_10_val_percent": {
+        "mAP": 65.75,
+        "AP50": 96.82,
+        "AP75": 74.59,
+        "AP80": 64.61,
+        "AP85": 43.11,
+        "AP90": 7.93,
+        "AP95": 0.53,
+        "AR1": 69.96,
+        "AR10": 70.27,
+        "AR100": 70.27
+      },
+      "batch_loss_logged": false
+    },
+    "seed-1/g1-b0-iso-polar2": {
+      "log_path": "/root/wzl/da-cmold-geom/runs/logs/g1_b0_iso_polar2_s1.log",
+      "log_sha256": "26a23a216b94f7cfbff996771ae4a4c2cc69a46dee6aec1d9323c8021b3db0b7",
+      "status_sha256": "c1bda9a14609b81630ac2fb63b15aabb848ebf7e91d3ccb889a076ac335bb10e",
+      "head_init_sha256": "fe95fc8ca4d11fb0f11c7953f19205e79cfc14b73b9cf21558dad99792151ec2",
+      "start_log": "[G1:g1-b0-iso-polar2] Start on NVIDIA GeForce RTX 5090 D v2 | mode=iso640 polar=polar2 pathA=False seed=1 epochs=50 params=8,945,128 (+polar 6,672)",
+      "epoch_1_to_10_det_mean": [
+        7.6728,
+        3.6311,
+        2.8063,
+        2.5192,
+        2.2628,
+        2.1498,
+        2.009,
+        1.937,
+        1.792,
+        1.764
+      ],
+      "epoch_1_to_10_kd_zero": true,
+      "epoch_10_val_percent": {
+        "mAP": 61.55,
+        "AP50": 95.35,
+        "AP75": 76.79,
+        "AP80": 50.26,
+        "AP85": 24.81,
+        "AP90": 5.06,
+        "AP95": 0.09,
+        "AR1": 67.45,
+        "AR10": 67.59,
+        "AR100": 67.59
+      },
+      "batch_loss_logged": false
+    },
+    "seed-1/g1-b1-polar2-warm": {
+      "log_path": "/root/wzl/da-cmold-geom/runs/logs/g1_b1_polar2_warm_s1.log",
+      "log_sha256": "0b325c56d00e0325b269ed1811c66b8c9bfaebcbe3ff811bdf70d83a1c116134",
+      "status_sha256": "674f1eeb32df9f3c0fe2301e728b90ad73e3e10146871183fdaa53a1c35d5763",
+      "head_init_sha256": "fe95fc8ca4d11fb0f11c7953f19205e79cfc14b73b9cf21558dad99792151ec2",
+      "start_log": "[G1:g1-b1-polar2-warm] Start on NVIDIA GeForce RTX 5090 D v2 | mode=iso640 polar=polar2 pathA=True seed=1 epochs=50 params=8,945,128 (+polar 6,672)",
+      "epoch_1_to_10_det_mean": [
+        7.3362,
+        3.2869,
+        2.6787,
+        2.3305,
+        2.1806,
+        1.9912,
+        1.884,
+        1.8,
+        1.7056,
+        1.6525
+      ],
+      "epoch_1_to_10_kd_zero": true,
+      "epoch_10_val_percent": {
+        "mAP": 62.16,
+        "AP50": 97.25,
+        "AP75": 76.4,
+        "AP80": 57.78,
+        "AP85": 22.98,
+        "AP90": 3.91,
+        "AP95": 0.17,
+        "AR1": 68.14,
+        "AR10": 68.77,
+        "AR100": 68.77
+      },
+      "batch_loss_logged": false
+    },
+    "seed-2/g1-b0-iso": {
+      "log_path": "/root/wzl/da-cmold-geom/runs/logs/g1_b0_iso_s2.log",
+      "log_sha256": "a3160d19c7fe34fc9d04ff8196359f179ed2b7afbb84c2c4abc821c2fd343131",
+      "status_sha256": "ab2c5a35a410bb1788d6b96ea9a62156ce25817aa48c2a070b96fbe26462009a",
+      "head_init_sha256": "1c17e686b8eff7a4191ecea6822d217680000dde460d66cab8137834bb060fe0",
+      "start_log": "[G1:g1-b0-iso] Start on NVIDIA GeForce RTX 5090 D v2 | mode=iso640 polar=none pathA=False seed=2 epochs=50 params=8,938,456 (+polar 0)",
+      "epoch_1_to_10_det_mean": [
+        7.1864,
+        3.3004,
+        2.639,
+        2.3415,
+        2.1591,
+        2.0213,
+        1.8609,
+        1.8285,
+        1.7301,
+        1.6628
+      ],
+      "epoch_1_to_10_kd_zero": true,
+      "epoch_10_val_percent": {
+        "mAP": 56.36,
+        "AP50": 97.57,
+        "AP75": 62.57,
+        "AP80": 34.4,
+        "AP85": 8.44,
+        "AP90": 1.51,
+        "AP95": 0.01,
+        "AR1": 61.42,
+        "AR10": 62.34,
+        "AR100": 62.34
+      },
+      "batch_loss_logged": false
+    },
+    "seed-2/g1-b0-iso-polar2": {
+      "log_path": "/root/wzl/da-cmold-geom/runs/logs/g1_b0_iso_polar2_s2.log",
+      "log_sha256": "a5cf77f43b331bb88a0fe5841693f7e056677a7c10225f8192020cc942443110",
+      "status_sha256": "3e6e1267bb14babc5c26eeb05f76b6c5fc9f5ce19c0c86ee4241882cfc990afa",
+      "head_init_sha256": "1c17e686b8eff7a4191ecea6822d217680000dde460d66cab8137834bb060fe0",
+      "start_log": "[G1:g1-b0-iso-polar2] Start on NVIDIA GeForce RTX 5090 D v2 | mode=iso640 polar=polar2 pathA=False seed=2 epochs=50 params=8,945,128 (+polar 6,672)",
+      "epoch_1_to_10_det_mean": [
+        7.5614,
+        3.8974,
+        3.0012,
+        2.4871,
+        2.2575,
+        2.0911,
+        1.9916,
+        1.8791,
+        1.7919,
+        1.7
+      ],
+      "epoch_1_to_10_kd_zero": true,
+      "epoch_10_val_percent": {
+        "mAP": 60.84,
+        "AP50": 94.47,
+        "AP75": 73.12,
+        "AP80": 51.59,
+        "AP85": 29.86,
+        "AP90": 6.21,
+        "AP95": 0.15,
+        "AR1": 67.72,
+        "AR10": 67.84,
+        "AR100": 67.84
+      },
+      "batch_loss_logged": false
+    },
+    "seed-2/g1-b1-polar2-warm": {
+      "log_path": "/root/wzl/da-cmold-geom/runs/logs/g1_b1_polar2_warm_s2.log",
+      "log_sha256": "0124db6a4847ccd85fdf6f9899f604c6f40c119b28e500df103233f80118c52c",
+      "status_sha256": "54fc9b6bbed8c5d3520a7445fee208dfc71943f579b2fd00645da501c9423dc2",
+      "head_init_sha256": "1c17e686b8eff7a4191ecea6822d217680000dde460d66cab8137834bb060fe0",
+      "start_log": "[G1:g1-b1-polar2-warm] Start on NVIDIA GeForce RTX 5090 D v2 | mode=iso640 polar=polar2 pathA=True seed=2 epochs=50 params=8,945,128 (+polar 6,672)",
+      "epoch_1_to_10_det_mean": [
+        7.3416,
+        3.4379,
+        2.7838,
+        2.4198,
+        2.2177,
+        2.0569,
+        1.9582,
+        1.8607,
+        1.7996,
+        1.7111
+      ],
+      "epoch_1_to_10_kd_zero": true,
+      "epoch_10_val_percent": {
+        "mAP": 60.43,
+        "AP50": 94.81,
+        "AP75": 74.18,
+        "AP80": 53.01,
+        "AP85": 18.44,
+        "AP90": 1.91,
+        "AP95": 0.01,
+        "AR1": 65.88,
+        "AR10": 66.4,
+        "AR100": 66.4
+      },
+      "batch_loss_logged": false
+    }
+  },
+  "current_baseline_sources": {
+    "da_cmold_geom.py": {
+      "remote_path": "/root/wzl/da-cmold-geom/tools/baselines/da_cmold_geom.py",
+      "sha256": "e3cb6c895be9df090ba2f25e63d6e126505322fe966d3c4e037fb47f5707f8c2",
+      "matches_workspace_source": true
+    },
+    "da_cmold_phase2.py": {
+      "remote_path": "/root/wzl/da-cmold-geom/tools/baselines/da_cmold_phase2.py",
+      "sha256": "939c50fa2acc2c5266526eb5d191104f472a24c62a90cc558bb635788cb95a2e",
+      "matches_workspace_source": true
+    },
+    "da_cmold_phase25.py": {
+      "remote_path": "/root/wzl/da-cmold-geom/tools/baselines/da_cmold_phase25.py",
+      "sha256": "31ba678fd4475f40984a07c0d04d895fc53ed735ecc7b319f8d47680f7add6ba",
+      "matches_workspace_source": true
+    },
+    "da_cmold_models.py": {
+      "remote_path": "/root/wzl/da-cmold-geom/tools/baselines/da_cmold_models.py",
+      "sha256": "ee52d5b8c17bd198dc8be04fced11b72d093e1031aab1998de0cfa57fb695b9a",
+      "matches_workspace_source": true
+    },
+    "run_da_cmold_phase1.py": {
+      "remote_path": "/root/wzl/da-cmold-geom/tools/baselines/run_da_cmold_phase1.py",
+      "sha256": "bf108c9451335fbec140d47f8bb940f970781870bc7d4aef620fe4d64735130f",
+      "matches_workspace_source": true
+    }
+  },
+  "weights": {
+    "coco_s": {
+      "remote_path": "/root/wzl/sonar_s_baseline_4787/assets/checkpoints/yolox_s_coco.pth",
+      "sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760"
+    },
+    "bcam_m": {
+      "remote_path": "/root/wzl/camera-teacher-train2655-val885/train/raw_epoch_50.pth",
+      "sha256": "4754fc17f04537f3238a56f3132d1668261639e7617bc680eaedd04dbde88bdd"
+    }
+  },
+  "resources": {
+    "snapshot_gpu": "NVIDIA GeForce RTX 5090 D v2, 591.86, 37 %, 1525 MiB, 24455 MiB",
+    "compute_pids": [
+      "36870"
+    ],
+    "disk_free_bytes": 391622254592
+  },
+  "current_native_probe_environment": {
+    "python": "3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]",
+    "python_executable": "/usr/bin/python3",
+    "torch": "2.7.1+cu128",
+    "torch_cuda": "12.8",
+    "cudnn_version": 90701,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": false,
+    "deterministic_algorithms": false,
+    "cuda_matmul_allow_tf32": false,
+    "cudnn_allow_tf32": true,
+    "cublas_workspace_config": null,
+    "cv2": "5.0.0",
+    "mmcv": "2.1.0",
+    "mmengine": "0.10.7",
+    "mmdet": "3.3.0",
+    "PYTHONPATH": "/root/wzl/da-cmold-geom/tools/baselines:/root/wzl/workflow_baselines/source:/root/wzl/envs/site-packages"
+  },
+  "historical_backend_flags_recorded": false,
+  "identity_comparison": "Image fields except file_name, all annotations and categories in source order, hashed as sorted-key compact UTF-8 JSON. Image paths were also checked for existence on the 5090.",
+  "historical_early_loss_unit": "Detection loss reported per epoch as mean across mini-batches; no first-step loss or pre-update state hashes were logged.",
+  "test_content_read": false,
+  "read_only": true,
+  "planned_remote_root": "/root/wzl/da-cmold-geom-patha-fork",
+  "runtime_source": "/root/wzl/workflow_baselines/source"
+}

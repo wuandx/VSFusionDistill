@@ -1,0 +1,167 @@
+{
+  "seed": 2,
+  "arms": [
+    "b0",
+    "lite"
+  ],
+  "protocol": "Train2655/Val885 selection, frozen 6:2:2 Test885, d0 only, one inference per image",
+  "level": "d0",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "split": {
+    "test": {
+      "pairs": 885,
+      "recordings": 13,
+      "classes": {
+        "100lbs_aircraft_bomb": 343,
+        "mortar_shell": 297,
+        "incindiary_grenade": 245
+      },
+      "manifest_sha256": {
+        "camera_test_coco.json": "2da914e6f88b3626e2e354fc4fa9bbba698c83e9cb8b881e2aec16e1be720bec",
+        "sonar_test_coco.json": "52e3c4b49048ca515c3c3b3c49f5a9edd5524d198b264162ea7dcae9024cca97",
+        "test.txt": "402f3a748bee4f7dca40293b7bcfa2264e70b789f9e7433bfe5fc143fad64b5c"
+      },
+      "freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476"
+    },
+    "val": {
+      "pairs": 885,
+      "recordings": 11,
+      "classes": {
+        "100lbs_aircraft_bomb": 402,
+        "mortar_shell": 161,
+        "incindiary_grenade": 322
+      },
+      "manifest_sha256": {
+        "camera_val_coco.json": "58b8bf9c8e5244342785645a16d471e406c532b46a60f4abb88eac45c6b6216c",
+        "sonar_val_coco.json": "b68d55f6fa29b491f981a2860c93904b2cb6c8b8d4c9348a71896060fe70034d",
+        "val.txt": "17c70dcc17f5b2ae7e290763ca1b68628f01856f4757bfb9996b8cb109ffdbf7"
+      },
+      "freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476"
+    },
+    "disjoint": {
+      "test_samples": 885,
+      "test_recordings": 13
+    }
+  },
+  "weights": {
+    "b0_ckpt": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/da-cmold-phase25/seed-2/b0-sonar/raw_epoch_50.pth",
+    "b0_sha256": "2d3af8d96282aebfc3528430213a1b280f76f06fe422b316f3f363829de19b6b",
+    "bcam_deg_sha256": "8ed6f7c39d4678a02c8005bacd064a75e05f6f208edf3c18863553aa44373b30",
+    "lite_ckpt": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/da-cmold-phase27/seed-2/b0-gatecls/raw_epoch_20.pth",
+    "lite_sha256": "76ae3d4c15106d64e4a595d20dda51c3757de32138470e7ba055cd2fe87bc5ba",
+    "lite_learned_beta": 0.6029632091522217
+  },
+  "val885_replay": {
+    "b0_recorded": {
+      "mAP": 0.6436915194371553,
+      "AP50": 0.974702266645391,
+      "AP75": 0.7521659648385411,
+      "APsmall": -1.0,
+      "APmedium": 0.5081668071131753,
+      "APlarge": 0.6969589312552211,
+      "AR1": 0.7020018952854773,
+      "AR10": 0.704240186232399,
+      "AR100": 0.704240186232399,
+      "ARsmall": -1.0,
+      "ARmedium": 0.601868471101001,
+      "ARlarge": 0.7496202509524308
+    },
+    "b0_deltas": {
+      "mAP": 0.0,
+      "AP50": 0.0,
+      "AP75": 0.0,
+      "APsmall": 0.0,
+      "APmedium": 0.0,
+      "APlarge": 0.0,
+      "AR1": 0.0,
+      "AR10": 0.0,
+      "AR100": 0.0,
+      "ARsmall": 0.0,
+      "ARmedium": 0.0,
+      "ARlarge": 0.0
+    },
+    "lite_recorded": {
+      "mAP": 0.6430306137584362,
+      "AP50": 0.9753037254350257,
+      "AP75": 0.750529924754286,
+      "APsmall": -1.0,
+      "APmedium": 0.5115872444971402,
+      "APlarge": 0.6954981879048561,
+      "AR1": 0.7016913362792662,
+      "AR10": 0.7039296272261878,
+      "AR100": 0.7039296272261878,
+      "ARsmall": -1.0,
+      "ARmedium": 0.602175400634357,
+      "ARlarge": 0.7494442328953347
+    },
+    "lite_deltas": {
+      "mAP": 0.0,
+      "AP50": 0.0,
+      "AP75": 0.0,
+      "APsmall": 0.0,
+      "APmedium": 0.0,
+      "APlarge": 0.0,
+      "AR1": 0.0,
+      "AR10": 0.0,
+      "AR100": 0.0,
+      "ARsmall": 0.0,
+      "ARmedium": 0.0,
+      "ARlarge": 0.0
+    },
+    "lite_gate_delta": 0.0,
+    "tolerance": 0.001
+  },
+  "test885": {
+    "b0_pooled": {
+      "mAP": 0.5162975708508118,
+      "AP50": 0.8718587851465993,
+      "AP75": 0.5308043275939313,
+      "APsmall": 0.175,
+      "APmedium": 0.45932398009124675,
+      "APlarge": 0.6919384331610311,
+      "AR1": 0.6204505043960825,
+      "AR10": 0.6240419746542195,
+      "AR100": 0.6240419746542195,
+      "ARsmall": 0.7,
+      "ARmedium": 0.5662767038117689,
+      "ARlarge": 0.749749016415683
+    },
+    "lite_pooled": {
+      "mAP": 0.5333428483035633,
+      "AP50": 0.9079777388022106,
+      "AP75": 0.5422533292285321,
+      "APsmall": 0.175,
+      "APmedium": 0.47970776560368483,
+      "APlarge": 0.6914158901371367,
+      "AR1": 0.6216976372078413,
+      "AR10": 0.6252891074659782,
+      "AR100": 0.6252891074659782,
+      "ARsmall": 0.7,
+      "ARmedium": 0.5679060840280535,
+      "ARlarge": 0.7486975986975988
+    },
+    "lite_minus_b0": {
+      "mAP": 0.017045277452751417,
+      "AP50": 0.03611895365561124,
+      "AP75": 0.01144900163460083
+    },
+    "lite_gate": {
+      "mean": 0.9588871789517376,
+      "std": 0.043817559998855504,
+      "max": 0.9823012351989746,
+      "active_frames": 885,
+      "frames": 885
+    }
+  },
+  "file_sha256": {
+    "b0_predictions": "ec573faa9f19aac2481777264fe9e26526d25e8427c2628c93b6c055663279e9",
+    "b0_metrics": "17191f839097b5d16373b062bbfa98f3837f95d872991653faf83dd2240a8150",
+    "lite_predictions": "7374d192031d4bef81fab4c3e5aaffb90bd17c049c6cc8d7f72a942331a71e9f",
+    "lite_metrics": "5a9eb08f9a3f3542027ae072b7f4e2adf07bba0846630c81021cea8ad522bdd1"
+  },
+  "plan_sha256": "eecb18a28d6fa7463d2ac92f291634fe359689e66f110bb8a196cafe2bae0dbd",
+  "evaluator_sha256": "7dfcb3a17b1de8f6d2de5a56b20c998e8954e70e892eec014453c3c41ee0236b",
+  "test_content_read": true,
+  "viewed": "Test885 was scored once after training completed; the score is recorded and not used for selection",
+  "annotation_lineage": "Test885 and Train2655/Val885 share the original 6:2:2 annotations; not comparable with the 2,077 lineage"
+}

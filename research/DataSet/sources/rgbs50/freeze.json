@@ -1,0 +1,87 @@
+{
+  "original_plan": "407f13de7dacf43ebd79a368f5055a1a85761c18ca5ab1757dcff118e9d19440",
+  "classes": [
+    "ball_and_polyhedron",
+    "connected_polyhedron",
+    "fake_person",
+    "frustum",
+    "iron_ball",
+    "octahedron",
+    "uuv"
+  ],
+  "stats": {
+    "test": {
+      "sequences": 10,
+      "groups": 8,
+      "frames": 6969,
+      "sonar_frames": 6382,
+      "optical_frames": 3980,
+      "sonar_objects": 7054,
+      "paired_objects": 4090,
+      "paired_frames": 3699
+    },
+    "val": {
+      "sequences": 10,
+      "groups": 7,
+      "frames": 7137,
+      "sonar_frames": 6518,
+      "optical_frames": 4082,
+      "sonar_objects": 7770,
+      "paired_objects": 4131,
+      "paired_frames": 3820
+    },
+    "train": {
+      "sequences": 30,
+      "groups": 23,
+      "frames": 21205,
+      "sonar_frames": 19021,
+      "optical_frames": 12330,
+      "sonar_objects": 23325,
+      "paired_objects": 12302,
+      "paired_frames": 10866
+    }
+  },
+  "files": {
+    "test-all": {
+      "count": 6969,
+      "sha256": "fddc6da60f5952d1cd27125d5fb2e3f3681ba1d772b6c1730ebcddb69907750c"
+    },
+    "test": {
+      "count": 6382,
+      "sha256": "041f99844f83f14038007b28457a15c68ef68bae09657b948a3c2cc4815f0e30"
+    },
+    "val-all": {
+      "count": 7137,
+      "sha256": "99ca1354455c7f9d85cd43230eef5d6f1d342f485f17090f550e454000dc0ac8"
+    },
+    "val": {
+      "count": 6518,
+      "sha256": "d21abb5312eba710b4e17b36837844ab8d11c269d89fa61987f39924e69e5e1b"
+    },
+    "val-camera": {
+      "count": 4082,
+      "sha256": "19f678d0a4fc05d8eafd70f60319c61625f4079f1db860373f2757ffc93910a7"
+    },
+    "train-all": {
+      "count": 21205,
+      "sha256": "30ff78727538215d87e50bfbea28e8db2cc69d7c53677232c5b0e5ac8bf44ca6"
+    },
+    "train": {
+      "count": 19021,
+      "sha256": "1407633da89e0186b87cae72702f5e98ef32522b67802d2bba19bc3194402597"
+    },
+    "train-camera": {
+      "count": 12330,
+      "sha256": "5e0e50ef4c58ea2315b4933e50e01fb0c29641f30cb54d812ab4557a92a95eca"
+    }
+  },
+  "group_hash": "fedce85598bd1bd499f3c35028ad5328372aa1ce4ce0f52031288b90bc90101c",
+  "distinct_pairs": 35636,
+  "excluded_pairs": 325,
+  "cross_split_collisions": 0,
+  "exclusions": [
+    "octahedron6/1183",
+    "connected_polyhedron2/426"
+  ],
+  "patch": "connected_polyhedron5 black sonar"
+}

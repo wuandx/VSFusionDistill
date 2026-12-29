@@ -2,9 +2,9 @@
 
 ## 论文与工作目录
 
-本轮给独立 Agent 的输入为出版社 PDF 原件和 PHY 的 UXO 官方发布数据。Agent 从空白上下文启动，按路径白名单读取。独立工作目录与现有研究目录并列。Agent 与协调者共享底层文件权限，读取范围由任务约定和盘点记录约束。
+本轮给独立 Agent 的输入为出版社 PDF 原件和 PHY 的 UXO 官方发布数据。Agent 从空白上下文启动，按路径白名单读取。2026-12-06 首次接入时，独立工作目录与现有研究目录并列。2026-12-26 已迁入工作流，见[迁移记录](README.md)。Agent 与协调者共享底层文件权限，读取范围由任务约定和盘点记录约束。
 
-- 独立工作目录 `D:\agent_workspace\水下\cmold-independent-reproduction`
+- 当前[独立工作目录](../../ARTIFACTS.md#workflow-local-artifacts)为 `D:\agent_workspace\水下\声呐目标检测_workflow\复现\cmold-independent\reproduction`
 - 工作副本 `CMOLD.pdf`，只读，SHA-256 `F60D51937D9864C6AA6B2C35D610F7BEBA575F5C53B93F19ADD7B7099DB64D41`
 - 论文 DOI `10.1109/ACCESS.2026.3666096`，IEEE Access 出版页码 27339–27353。[论文出版记录](https://doi.org/10.1109/ACCESS.2026.3666096)
 
@@ -19,7 +19,7 @@
 | `D:\pby\data_export_calibration.7z` | `bb7641890899bf424e3eeb242509f261` | 匹配 |
 | `D:\pby\data_processed.7z` | `2b9ef16c763a6964c608ed99a9cd1edb` | 匹配 |
 
-`D:\pby\data_processed\` 的 `aris`、`gopro`、`gantry` 和 `matches.csv` 提供原始解包的只读入口，正式使用其中任何文件前按归档核对。独立 Agent 的档案目录盘点见独立工作目录的 `audit/evidence/phy-inventory.json`。训练和测评尚未启动。
+`D:\pby\data_processed\` 的 `aris`、`gopro`、`gantry` 和 `matches.csv` 提供原始解包的只读入口，正式使用其中任何文件前按归档核对。独立 Agent 的档案目录盘点见[原始数据清单](../../ARTIFACTS.md#workflow-local-artifacts)。训练和测评尚未启动。
 
 ## 5090 工作站
 

@@ -2,13 +2,13 @@
 
 - **日期**：2026-12-08
 - **状态**：规划草案（已立项框架，待用户确认后启动阶段 0；本次不启动训练）
-- **关联决策**：独立复现线程（`codex://threads/01a247a3-9d3e-7710-a76a-97c1c4fd2256`，目录 `../cmold-independent-reproduction/`）按**方案 B** 收口归档，停止剩余 19 批大模型三盲补标，保留已有证据与冻结资产，全部算力收回本主线。
+- **关联决策**：独立复现线程（`codex://threads/01a247a3-9d3e-7710-a76a-97c1c4fd2256`，[独立复现目录](../../ARTIFACTS.md#workflow-local-artifacts)）按**方案 B** 收口归档，停止剩余 19 批大模型三盲补标，保留已有证据与冻结资产，全部算力收回本主线。
 - **依据来源**：
   1. 2026-12-05 与导师（彭博）一对一会议录音转写与纪要（`D:\agent_workspace\水下\组会\2026_12_5\`）
   2. 2026-12-07 团队主线进展报告（`D:\agent_workspace\水下\组会\2026_12_7\水下声光主线进展报告-2026-12-07.docx`）
   3. 声光融合知识库综述（`D:\agent_workspace\水下\组会\2026_12_7\acoustic-optic-fusion.pdf`）
   4. 原研究仓库只读审计（`D:\agent_workspace\水下\声呐目标检测\code\VSFusionDistill\`：`two_stream_yolox.py`、`cross_attn.py`、`camera_degradation.py`、`doc/experiments.md`、`doc/f2-rethink-2026-11-01.md`、`doc/topic-f2-degradation-robust-fusion-detection-distillation-2026-10.md`）
-  5. 本工作区既有实验台账（[results.md](../results-2026-12-09.md)、[evaluation.md](../evaluation-2026-12-09.md)、[handoff.md](../../handoff-2026-12-09.md)）
+  5. 本工作区既有实验台账（[results.md](../results-2026-12-29.md)、[evaluation.md](../evaluation-2026-12-29.md)、[handoff.md](../../handoff-2026-12-29.md)）
 
 ---
 
@@ -216,7 +216,7 @@
 ### 阶段 3：Test885 终评、自家实拍浑水验证、Demo 交付与论文/专利成稿（预计 5–7 天：12-20 至 12-27）
 
 1. **Test885 一次性终评登记**：
-   - 将阶段 1/2 全部已完训的冻结模型在 `Test885`（7 档退化谱）上各推理记分一次，逐项核对 `Val885` 复跑一致后写入 [results.md](../results-2026-12-09.md)，形成论文最终主表。
+   - 将阶段 1/2 全部已完训的冻结模型在 `Test885`（7 档退化谱）上各推理记分一次，逐项核对 `Val885` 复跑一致后写入 [results.md](../results-2026-12-29.md)，形成论文最终主表。
 2. **自家水池实拍浑水（~30 NTU）验证 & 系统组 Demo 交付**：
    - 在自家采集的清水 + 30 NTU 实拍声光配对流上运行 `M-Full` 与 `B0`、`Bcam-deg`：
      - 导出典型对比视频/帧图（清水双模态准确检出 → 浑水下相机漏检、$g_{\text{cam}}$ 自动降权、声呐保底稳定框出目标）；

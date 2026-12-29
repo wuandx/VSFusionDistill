@@ -1,0 +1,1602 @@
+{
+  "protocol": "UXO Val1531, NMS output, score >= 0.25, IoU >= 0.50",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "means": {
+    "B0": {
+      "frames": 1531,
+      "r50_hit": 807.5,
+      "wrong_top1": 547.5,
+      "wrong_top1_iou50": 391.375,
+      "miss": 230.75,
+      "unmatched_fp": 1163.875,
+      "R50": 0.5274330502939255,
+      "no_overlap": 353.5,
+      "wrong_only": 370,
+      "hit": 807.5
+    },
+    "SonarAug": {
+      "frames": 1531,
+      "r50_hit": 1325.5,
+      "wrong_top1": 240.75,
+      "wrong_top1_iou50": 134.75,
+      "miss": 15.75,
+      "unmatched_fp": 841.375,
+      "R50": 0.8657740039190072,
+      "no_overlap": 105,
+      "wrong_only": 100.5,
+      "hit": 1325.5
+    },
+    "dinf": {
+      "frames": 1531,
+      "r50_hit": 1325.5,
+      "wrong_top1": 240.75,
+      "wrong_top1_iou50": 134.75,
+      "miss": 15.75,
+      "unmatched_fp": 841.375,
+      "R50": 0.8657740039190072,
+      "no_overlap": 105,
+      "wrong_only": 100.5,
+      "hit": 1325.5
+    },
+    "d0": {
+      "frames": 1531,
+      "r50_hit": 1375.125,
+      "wrong_top1": 57.625,
+      "wrong_top1_iou50": 47,
+      "miss": 28,
+      "unmatched_fp": 558.5,
+      "R50": 0.8981874591770085,
+      "no_overlap": 115.625,
+      "wrong_only": 40.25,
+      "hit": 1375.125
+    },
+    "ood_d5_veil": {
+      "frames": 1531,
+      "r50_hit": 1325.875,
+      "wrong_top1": 244.25,
+      "wrong_top1_iou50": 134.625,
+      "miss": 16,
+      "unmatched_fp": 839,
+      "R50": 0.86601894186806,
+      "no_overlap": 105.125,
+      "wrong_only": 100,
+      "hit": 1325.875
+    },
+    "ood_marine_snow": {
+      "frames": 1531,
+      "r50_hit": 1325.5,
+      "wrong_top1": 240.75,
+      "wrong_top1_iou50": 134.75,
+      "miss": 15.75,
+      "unmatched_fp": 841.25,
+      "R50": 0.8657740039190072,
+      "no_overlap": 105,
+      "wrong_only": 100.5,
+      "hit": 1325.5
+    },
+    "ood_mud_occlude": {
+      "frames": 1531,
+      "r50_hit": 1325.5,
+      "wrong_top1": 240.75,
+      "wrong_top1_iou50": 134.75,
+      "miss": 15.75,
+      "unmatched_fp": 841.375,
+      "R50": 0.8657740039190072,
+      "no_overlap": 105,
+      "wrong_only": 100.5,
+      "hit": 1325.5
+    }
+  },
+  "transitions": {
+    "SonarAug": {
+      "no_overlap_to_no_overlap": 69.375,
+      "no_overlap_to_wrong_only": 40.125,
+      "no_overlap_to_hit": 244,
+      "wrong_only_to_no_overlap": 12.625,
+      "wrong_only_to_wrong_only": 47.75,
+      "wrong_only_to_hit": 309.625,
+      "hit_to_no_overlap": 23,
+      "hit_to_wrong_only": 12.625,
+      "hit_to_hit": 771.875
+    },
+    "d0": {
+      "no_overlap_to_no_overlap": 93.875,
+      "no_overlap_to_wrong_only": 1,
+      "no_overlap_to_hit": 10.125,
+      "wrong_only_to_no_overlap": 16.75,
+      "wrong_only_to_wrong_only": 27.875,
+      "wrong_only_to_hit": 55.875,
+      "hit_to_no_overlap": 5,
+      "hit_to_wrong_only": 11.375,
+      "hit_to_hit": 1309.125
+    },
+    "ood_d5_veil": {
+      "no_overlap_to_no_overlap": 105,
+      "no_overlap_to_wrong_only": 0,
+      "no_overlap_to_hit": 0,
+      "wrong_only_to_no_overlap": 0.125,
+      "wrong_only_to_wrong_only": 99.5,
+      "wrong_only_to_hit": 0.875,
+      "hit_to_no_overlap": 0,
+      "hit_to_wrong_only": 0.5,
+      "hit_to_hit": 1325
+    },
+    "ood_marine_snow": {
+      "no_overlap_to_no_overlap": 105,
+      "no_overlap_to_wrong_only": 0,
+      "no_overlap_to_hit": 0,
+      "wrong_only_to_no_overlap": 0,
+      "wrong_only_to_wrong_only": 100.5,
+      "wrong_only_to_hit": 0,
+      "hit_to_no_overlap": 0,
+      "hit_to_wrong_only": 0,
+      "hit_to_hit": 1325.5
+    },
+    "ood_mud_occlude": {
+      "no_overlap_to_no_overlap": 105,
+      "no_overlap_to_wrong_only": 0,
+      "no_overlap_to_hit": 0,
+      "wrong_only_to_no_overlap": 0,
+      "wrong_only_to_wrong_only": 100.5,
+      "wrong_only_to_hit": 0,
+      "hit_to_no_overlap": 0,
+      "hit_to_wrong_only": 0,
+      "hit_to_hit": 1325.5
+    }
+  },
+  "delta": {
+    "augmentation": {
+      "frames": {
+        "mean": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "r50_hit": {
+        "mean": 518,
+        "ci95": [
+          445.5047478524622,
+          590.4952521475378
+        ],
+        "positive": 8,
+        "negative": 0
+      },
+      "wrong_top1": {
+        "mean": -306.75,
+        "ci95": [
+          -443.4962939780967,
+          -170.00370602190335
+        ],
+        "positive": 0,
+        "negative": 8
+      },
+      "wrong_top1_iou50": {
+        "mean": -256.625,
+        "ci95": [
+          -349.7717498948124,
+          -163.47825010518758
+        ],
+        "positive": 0,
+        "negative": 8
+      },
+      "miss": {
+        "mean": -215,
+        "ci95": [
+          -320.4845069616351,
+          -109.51549303836491
+        ],
+        "positive": 0,
+        "negative": 8
+      },
+      "unmatched_fp": {
+        "mean": -322.5,
+        "ci95": [
+          -613.458273629848,
+          -31.541726370151935
+        ],
+        "positive": 1,
+        "negative": 7
+      },
+      "R50": {
+        "mean": 0.33834095362508165,
+        "ci95": [
+          0.290989384619505,
+          0.3856925226306583
+        ],
+        "positive": 8,
+        "negative": 0
+      },
+      "no_overlap": {
+        "mean": -248.5,
+        "ci95": [
+          -354.1963234539818,
+          -142.8036765460182
+        ],
+        "positive": 0,
+        "negative": 8
+      },
+      "wrong_only": {
+        "mean": -269.5,
+        "ci95": [
+          -358.8453444513372,
+          -180.1546555486628
+        ],
+        "positive": 0,
+        "negative": 8
+      },
+      "hit": {
+        "mean": 518,
+        "ci95": [
+          445.5047478524622,
+          590.4952521475378
+        ],
+        "positive": 8,
+        "negative": 0
+      }
+    },
+    "fusion": {
+      "frames": {
+        "mean": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "r50_hit": {
+        "mean": 49.625,
+        "ci95": [
+          37.025607199662105,
+          62.224392800337895
+        ],
+        "positive": 8,
+        "negative": 0
+      },
+      "wrong_top1": {
+        "mean": -183.125,
+        "ci95": [
+          -221.5051313709668,
+          -144.7448686290332
+        ],
+        "positive": 0,
+        "negative": 8
+      },
+      "wrong_top1_iou50": {
+        "mean": -87.75,
+        "ci95": [
+          -115.69558146437917,
+          -59.804418535620826
+        ],
+        "positive": 0,
+        "negative": 8
+      },
+      "miss": {
+        "mean": 12.25,
+        "ci95": [
+          2.0230733423064162,
+          22.476926657693582
+        ],
+        "positive": 7,
+        "negative": 1
+      },
+      "unmatched_fp": {
+        "mean": -282.875,
+        "ci95": [
+          -319.47607258083485,
+          -246.27392741916515
+        ],
+        "positive": 0,
+        "negative": 8
+      },
+      "R50": {
+        "mean": 0.03241345525800132,
+        "ci95": [
+          0.02418393677313007,
+          0.040642973742872575
+        ],
+        "positive": 8,
+        "negative": 0
+      },
+      "no_overlap": {
+        "mean": 10.625,
+        "ci95": [
+          3.907970078164672,
+          17.342029921835326
+        ],
+        "positive": 7,
+        "negative": 1
+      },
+      "wrong_only": {
+        "mean": -60.25,
+        "ci95": [
+          -76.31099173250436,
+          -44.189008267495645
+        ],
+        "positive": 0,
+        "negative": 8
+      },
+      "hit": {
+        "mean": 49.625,
+        "ci95": [
+          37.025607199662105,
+          62.224392800337895
+        ],
+        "positive": 8,
+        "negative": 0
+      }
+    }
+  },
+  "per_seed": [
+    {
+      "seed": 0,
+      "metrics": {
+        "B0": {
+          "frames": 1531,
+          "r50_hit": 817,
+          "wrong_top1": 277,
+          "wrong_top1_iou50": 204,
+          "miss": 443,
+          "unmatched_fp": 731,
+          "R50": 0.5336381450032658,
+          "no_overlap": 521,
+          "wrong_only": 193,
+          "hit": 817
+        },
+        "SonarAug": {
+          "frames": 1531,
+          "r50_hit": 1322,
+          "wrong_top1": 224,
+          "wrong_top1_iou50": 123,
+          "miss": 13,
+          "unmatched_fp": 761,
+          "R50": 0.8634879163945134,
+          "no_overlap": 106,
+          "wrong_only": 103,
+          "hit": 1322
+        },
+        "dinf": {
+          "frames": 1531,
+          "r50_hit": 1322,
+          "wrong_top1": 224,
+          "wrong_top1_iou50": 123,
+          "miss": 13,
+          "unmatched_fp": 761,
+          "R50": 0.8634879163945134,
+          "no_overlap": 106,
+          "wrong_only": 103,
+          "hit": 1322
+        },
+        "d0": {
+          "frames": 1531,
+          "r50_hit": 1384,
+          "wrong_top1": 39,
+          "wrong_top1_iou50": 28,
+          "miss": 35,
+          "unmatched_fp": 463,
+          "R50": 0.9039843239712606,
+          "no_overlap": 120,
+          "wrong_only": 27,
+          "hit": 1384
+        },
+        "ood_d5_veil": {
+          "frames": 1531,
+          "r50_hit": 1323,
+          "wrong_top1": 225,
+          "wrong_top1_iou50": 123,
+          "miss": 13,
+          "unmatched_fp": 761,
+          "R50": 0.8641410842586544,
+          "no_overlap": 106,
+          "wrong_only": 102,
+          "hit": 1323
+        },
+        "ood_marine_snow": {
+          "frames": 1531,
+          "r50_hit": 1322,
+          "wrong_top1": 224,
+          "wrong_top1_iou50": 123,
+          "miss": 13,
+          "unmatched_fp": 761,
+          "R50": 0.8634879163945134,
+          "no_overlap": 106,
+          "wrong_only": 103,
+          "hit": 1322
+        },
+        "ood_mud_occlude": {
+          "frames": 1531,
+          "r50_hit": 1322,
+          "wrong_top1": 224,
+          "wrong_top1_iou50": 123,
+          "miss": 13,
+          "unmatched_fp": 761,
+          "R50": 0.8634879163945134,
+          "no_overlap": 106,
+          "wrong_only": 103,
+          "hit": 1322
+        }
+      },
+      "changes": {
+        "SonarAug": {
+          "no_overlap_to_no_overlap": 70,
+          "no_overlap_to_wrong_only": 49,
+          "no_overlap_to_hit": 402,
+          "wrong_only_to_no_overlap": 15,
+          "wrong_only_to_wrong_only": 49,
+          "wrong_only_to_hit": 129,
+          "hit_to_no_overlap": 21,
+          "hit_to_wrong_only": 5,
+          "hit_to_hit": 791
+        },
+        "d0": {
+          "no_overlap_to_no_overlap": 95,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 11,
+          "wrong_only_to_no_overlap": 23,
+          "wrong_only_to_wrong_only": 21,
+          "wrong_only_to_hit": 59,
+          "hit_to_no_overlap": 2,
+          "hit_to_wrong_only": 6,
+          "hit_to_hit": 1314
+        },
+        "ood_d5_veil": {
+          "no_overlap_to_no_overlap": 106,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 0,
+          "wrong_only_to_no_overlap": 0,
+          "wrong_only_to_wrong_only": 101,
+          "wrong_only_to_hit": 2,
+          "hit_to_no_overlap": 0,
+          "hit_to_wrong_only": 1,
+          "hit_to_hit": 1321
+        },
+        "ood_marine_snow": {
+          "no_overlap_to_no_overlap": 106,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 0,
+          "wrong_only_to_no_overlap": 0,
+          "wrong_only_to_wrong_only": 103,
+          "wrong_only_to_hit": 0,
+          "hit_to_no_overlap": 0,
+          "hit_to_wrong_only": 0,
+          "hit_to_hit": 1322
+        },
+        "ood_mud_occlude": {
+          "no_overlap_to_no_overlap": 106,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 0,
+          "wrong_only_to_no_overlap": 0,
+          "wrong_only_to_wrong_only": 103,
+          "wrong_only_to_hit": 0,
+          "hit_to_no_overlap": 0,
+          "hit_to_wrong_only": 0,
+          "hit_to_hit": 1322
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "metrics": {
+        "B0": {
+          "frames": 1531,
+          "r50_hit": 902,
+          "wrong_top1": 499,
+          "wrong_top1_iou50": 430,
+          "miss": 159,
+          "unmatched_fp": 1020,
+          "R50": 0.589157413455258,
+          "no_overlap": 223,
+          "wrong_only": 406,
+          "hit": 902
+        },
+        "SonarAug": {
+          "frames": 1531,
+          "r50_hit": 1317,
+          "wrong_top1": 270,
+          "wrong_top1_iou50": 119,
+          "miss": 19,
+          "unmatched_fp": 892,
+          "R50": 0.8602220770738079,
+          "no_overlap": 122,
+          "wrong_only": 92,
+          "hit": 1317
+        },
+        "dinf": {
+          "frames": 1531,
+          "r50_hit": 1317,
+          "wrong_top1": 270,
+          "wrong_top1_iou50": 119,
+          "miss": 19,
+          "unmatched_fp": 892,
+          "R50": 0.8602220770738079,
+          "no_overlap": 122,
+          "wrong_only": 92,
+          "hit": 1317
+        },
+        "d0": {
+          "frames": 1531,
+          "r50_hit": 1364,
+          "wrong_top1": 60,
+          "wrong_top1_iou50": 50,
+          "miss": 24,
+          "unmatched_fp": 644,
+          "R50": 0.8909209666884389,
+          "no_overlap": 121,
+          "wrong_only": 46,
+          "hit": 1364
+        },
+        "ood_d5_veil": {
+          "frames": 1531,
+          "r50_hit": 1319,
+          "wrong_top1": 280,
+          "wrong_top1_iou50": 119,
+          "miss": 19,
+          "unmatched_fp": 892,
+          "R50": 0.8615284128020901,
+          "no_overlap": 122,
+          "wrong_only": 90,
+          "hit": 1319
+        },
+        "ood_marine_snow": {
+          "frames": 1531,
+          "r50_hit": 1317,
+          "wrong_top1": 270,
+          "wrong_top1_iou50": 119,
+          "miss": 19,
+          "unmatched_fp": 892,
+          "R50": 0.8602220770738079,
+          "no_overlap": 122,
+          "wrong_only": 92,
+          "hit": 1317
+        },
+        "ood_mud_occlude": {
+          "frames": 1531,
+          "r50_hit": 1317,
+          "wrong_top1": 270,
+          "wrong_top1_iou50": 119,
+          "miss": 19,
+          "unmatched_fp": 892,
+          "R50": 0.8602220770738079,
+          "no_overlap": 122,
+          "wrong_only": 92,
+          "hit": 1317
+        }
+      },
+      "changes": {
+        "SonarAug": {
+          "no_overlap_to_no_overlap": 55,
+          "no_overlap_to_wrong_only": 40,
+          "no_overlap_to_hit": 128,
+          "wrong_only_to_no_overlap": 13,
+          "wrong_only_to_wrong_only": 20,
+          "wrong_only_to_hit": 373,
+          "hit_to_no_overlap": 54,
+          "hit_to_wrong_only": 32,
+          "hit_to_hit": 816
+        },
+        "d0": {
+          "no_overlap_to_no_overlap": 104,
+          "no_overlap_to_wrong_only": 2,
+          "no_overlap_to_hit": 16,
+          "wrong_only_to_no_overlap": 15,
+          "wrong_only_to_wrong_only": 25,
+          "wrong_only_to_hit": 52,
+          "hit_to_no_overlap": 2,
+          "hit_to_wrong_only": 19,
+          "hit_to_hit": 1296
+        },
+        "ood_d5_veil": {
+          "no_overlap_to_no_overlap": 122,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 0,
+          "wrong_only_to_no_overlap": 0,
+          "wrong_only_to_wrong_only": 90,
+          "wrong_only_to_hit": 2,
+          "hit_to_no_overlap": 0,
+          "hit_to_wrong_only": 0,
+          "hit_to_hit": 1317
+        },
+        "ood_marine_snow": {
+          "no_overlap_to_no_overlap": 122,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 0,
+          "wrong_only_to_no_overlap": 0,
+          "wrong_only_to_wrong_only": 92,
+          "wrong_only_to_hit": 0,
+          "hit_to_no_overlap": 0,
+          "hit_to_wrong_only": 0,
+          "hit_to_hit": 1317
+        },
+        "ood_mud_occlude": {
+          "no_overlap_to_no_overlap": 122,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 0,
+          "wrong_only_to_no_overlap": 0,
+          "wrong_only_to_wrong_only": 92,
+          "wrong_only_to_hit": 0,
+          "hit_to_no_overlap": 0,
+          "hit_to_wrong_only": 0,
+          "hit_to_hit": 1317
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "metrics": {
+        "B0": {
+          "frames": 1531,
+          "r50_hit": 927,
+          "wrong_top1": 545,
+          "wrong_top1_iou50": 442,
+          "miss": 89,
+          "unmatched_fp": 945,
+          "R50": 0.6054866100587851,
+          "no_overlap": 178,
+          "wrong_only": 426,
+          "hit": 927
+        },
+        "SonarAug": {
+          "frames": 1531,
+          "r50_hit": 1355,
+          "wrong_top1": 182,
+          "wrong_top1_iou50": 107,
+          "miss": 13,
+          "unmatched_fp": 792,
+          "R50": 0.8850424559111691,
+          "no_overlap": 104,
+          "wrong_only": 72,
+          "hit": 1355
+        },
+        "dinf": {
+          "frames": 1531,
+          "r50_hit": 1355,
+          "wrong_top1": 182,
+          "wrong_top1_iou50": 107,
+          "miss": 13,
+          "unmatched_fp": 792,
+          "R50": 0.8850424559111691,
+          "no_overlap": 104,
+          "wrong_only": 72,
+          "hit": 1355
+        },
+        "d0": {
+          "frames": 1531,
+          "r50_hit": 1395,
+          "wrong_top1": 52,
+          "wrong_top1_iou50": 51,
+          "miss": 15,
+          "unmatched_fp": 515,
+          "R50": 0.9111691704768126,
+          "no_overlap": 109,
+          "wrong_only": 27,
+          "hit": 1395
+        },
+        "ood_d5_veil": {
+          "frames": 1531,
+          "r50_hit": 1356,
+          "wrong_top1": 187,
+          "wrong_top1_iou50": 108,
+          "miss": 13,
+          "unmatched_fp": 788,
+          "R50": 0.8856956237753103,
+          "no_overlap": 104,
+          "wrong_only": 71,
+          "hit": 1356
+        },
+        "ood_marine_snow": {
+          "frames": 1531,
+          "r50_hit": 1355,
+          "wrong_top1": 182,
+          "wrong_top1_iou50": 107,
+          "miss": 13,
+          "unmatched_fp": 792,
+          "R50": 0.8850424559111691,
+          "no_overlap": 104,
+          "wrong_only": 72,
+          "hit": 1355
+        },
+        "ood_mud_occlude": {
+          "frames": 1531,
+          "r50_hit": 1355,
+          "wrong_top1": 182,
+          "wrong_top1_iou50": 107,
+          "miss": 13,
+          "unmatched_fp": 792,
+          "R50": 0.8850424559111691,
+          "no_overlap": 104,
+          "wrong_only": 72,
+          "hit": 1355
+        }
+      },
+      "changes": {
+        "SonarAug": {
+          "no_overlap_to_no_overlap": 64,
+          "no_overlap_to_wrong_only": 5,
+          "no_overlap_to_hit": 109,
+          "wrong_only_to_no_overlap": 14,
+          "wrong_only_to_wrong_only": 61,
+          "wrong_only_to_hit": 351,
+          "hit_to_no_overlap": 26,
+          "hit_to_wrong_only": 6,
+          "hit_to_hit": 895
+        },
+        "d0": {
+          "no_overlap_to_no_overlap": 102,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 2,
+          "wrong_only_to_no_overlap": 4,
+          "wrong_only_to_wrong_only": 20,
+          "wrong_only_to_hit": 48,
+          "hit_to_no_overlap": 3,
+          "hit_to_wrong_only": 7,
+          "hit_to_hit": 1345
+        },
+        "ood_d5_veil": {
+          "no_overlap_to_no_overlap": 104,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 0,
+          "wrong_only_to_no_overlap": 0,
+          "wrong_only_to_wrong_only": 71,
+          "wrong_only_to_hit": 1,
+          "hit_to_no_overlap": 0,
+          "hit_to_wrong_only": 0,
+          "hit_to_hit": 1355
+        },
+        "ood_marine_snow": {
+          "no_overlap_to_no_overlap": 104,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 0,
+          "wrong_only_to_no_overlap": 0,
+          "wrong_only_to_wrong_only": 72,
+          "wrong_only_to_hit": 0,
+          "hit_to_no_overlap": 0,
+          "hit_to_wrong_only": 0,
+          "hit_to_hit": 1355
+        },
+        "ood_mud_occlude": {
+          "no_overlap_to_no_overlap": 104,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 0,
+          "wrong_only_to_no_overlap": 0,
+          "wrong_only_to_wrong_only": 72,
+          "wrong_only_to_hit": 0,
+          "hit_to_no_overlap": 0,
+          "hit_to_wrong_only": 0,
+          "hit_to_hit": 1355
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "metrics": {
+        "B0": {
+          "frames": 1531,
+          "r50_hit": 793,
+          "wrong_top1": 526,
+          "wrong_top1_iou50": 314,
+          "miss": 314,
+          "unmatched_fp": 983,
+          "R50": 0.5179621162638798,
+          "no_overlap": 416,
+          "wrong_only": 322,
+          "hit": 793
+        },
+        "SonarAug": {
+          "frames": 1531,
+          "r50_hit": 1351,
+          "wrong_top1": 230,
+          "wrong_top1_iou50": 128,
+          "miss": 21,
+          "unmatched_fp": 806,
+          "R50": 0.8824297844546048,
+          "no_overlap": 89,
+          "wrong_only": 91,
+          "hit": 1351
+        },
+        "dinf": {
+          "frames": 1531,
+          "r50_hit": 1351,
+          "wrong_top1": 230,
+          "wrong_top1_iou50": 128,
+          "miss": 21,
+          "unmatched_fp": 806,
+          "R50": 0.8824297844546048,
+          "no_overlap": 89,
+          "wrong_only": 91,
+          "hit": 1351
+        },
+        "d0": {
+          "frames": 1531,
+          "r50_hit": 1399,
+          "wrong_top1": 52,
+          "wrong_top1_iou50": 47,
+          "miss": 16,
+          "unmatched_fp": 545,
+          "R50": 0.9137818419333769,
+          "no_overlap": 92,
+          "wrong_only": 40,
+          "hit": 1399
+        },
+        "ood_d5_veil": {
+          "frames": 1531,
+          "r50_hit": 1351,
+          "wrong_top1": 233,
+          "wrong_top1_iou50": 128,
+          "miss": 22,
+          "unmatched_fp": 803,
+          "R50": 0.8824297844546048,
+          "no_overlap": 90,
+          "wrong_only": 90,
+          "hit": 1351
+        },
+        "ood_marine_snow": {
+          "frames": 1531,
+          "r50_hit": 1351,
+          "wrong_top1": 230,
+          "wrong_top1_iou50": 128,
+          "miss": 21,
+          "unmatched_fp": 806,
+          "R50": 0.8824297844546048,
+          "no_overlap": 89,
+          "wrong_only": 91,
+          "hit": 1351
+        },
+        "ood_mud_occlude": {
+          "frames": 1531,
+          "r50_hit": 1351,
+          "wrong_top1": 230,
+          "wrong_top1_iou50": 128,
+          "miss": 21,
+          "unmatched_fp": 806,
+          "R50": 0.8824297844546048,
+          "no_overlap": 89,
+          "wrong_only": 91,
+          "hit": 1351
+        }
+      },
+      "changes": {
+        "SonarAug": {
+          "no_overlap_to_no_overlap": 61,
+          "no_overlap_to_wrong_only": 54,
+          "no_overlap_to_hit": 301,
+          "wrong_only_to_no_overlap": 9,
+          "wrong_only_to_wrong_only": 29,
+          "wrong_only_to_hit": 284,
+          "hit_to_no_overlap": 19,
+          "hit_to_wrong_only": 8,
+          "hit_to_hit": 766
+        },
+        "d0": {
+          "no_overlap_to_no_overlap": 79,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 10,
+          "wrong_only_to_no_overlap": 6,
+          "wrong_only_to_wrong_only": 21,
+          "wrong_only_to_hit": 64,
+          "hit_to_no_overlap": 7,
+          "hit_to_wrong_only": 19,
+          "hit_to_hit": 1325
+        },
+        "ood_d5_veil": {
+          "no_overlap_to_no_overlap": 89,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 0,
+          "wrong_only_to_no_overlap": 1,
+          "wrong_only_to_wrong_only": 90,
+          "wrong_only_to_hit": 0,
+          "hit_to_no_overlap": 0,
+          "hit_to_wrong_only": 0,
+          "hit_to_hit": 1351
+        },
+        "ood_marine_snow": {
+          "no_overlap_to_no_overlap": 89,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 0,
+          "wrong_only_to_no_overlap": 0,
+          "wrong_only_to_wrong_only": 91,
+          "wrong_only_to_hit": 0,
+          "hit_to_no_overlap": 0,
+          "hit_to_wrong_only": 0,
+          "hit_to_hit": 1351
+        },
+        "ood_mud_occlude": {
+          "no_overlap_to_no_overlap": 89,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 0,
+          "wrong_only_to_no_overlap": 0,
+          "wrong_only_to_wrong_only": 91,
+          "wrong_only_to_hit": 0,
+          "hit_to_no_overlap": 0,
+          "hit_to_wrong_only": 0,
+          "hit_to_hit": 1351
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "metrics": {
+        "B0": {
+          "frames": 1531,
+          "r50_hit": 846,
+          "wrong_top1": 468,
+          "wrong_top1_iou50": 322,
+          "miss": 320,
+          "unmatched_fp": 1252,
+          "R50": 0.5525800130633572,
+          "no_overlap": 411,
+          "wrong_only": 274,
+          "hit": 846
+        },
+        "SonarAug": {
+          "frames": 1531,
+          "r50_hit": 1291,
+          "wrong_top1": 345,
+          "wrong_top1_iou50": 157,
+          "miss": 13,
+          "unmatched_fp": 885,
+          "R50": 0.8432397126061397,
+          "no_overlap": 108,
+          "wrong_only": 132,
+          "hit": 1291
+        },
+        "dinf": {
+          "frames": 1531,
+          "r50_hit": 1291,
+          "wrong_top1": 345,
+          "wrong_top1_iou50": 157,
+          "miss": 13,
+          "unmatched_fp": 885,
+          "R50": 0.8432397126061397,
+          "no_overlap": 108,
+          "wrong_only": 132,
+          "hit": 1291
+        },
+        "d0": {
+          "frames": 1531,
+          "r50_hit": 1358,
+          "wrong_top1": 66,
+          "wrong_top1_iou50": 54,
+          "miss": 41,
+          "unmatched_fp": 628,
+          "R50": 0.8870019595035924,
+          "no_overlap": 125,
+          "wrong_only": 48,
+          "hit": 1358
+        },
+        "ood_d5_veil": {
+          "frames": 1531,
+          "r50_hit": 1291,
+          "wrong_top1": 346,
+          "wrong_top1_iou50": 154,
+          "miss": 13,
+          "unmatched_fp": 882,
+          "R50": 0.8432397126061397,
+          "no_overlap": 108,
+          "wrong_only": 132,
+          "hit": 1291
+        },
+        "ood_marine_snow": {
+          "frames": 1531,
+          "r50_hit": 1291,
+          "wrong_top1": 345,
+          "wrong_top1_iou50": 157,
+          "miss": 13,
+          "unmatched_fp": 885,
+          "R50": 0.8432397126061397,
+          "no_overlap": 108,
+          "wrong_only": 132,
+          "hit": 1291
+        },
+        "ood_mud_occlude": {
+          "frames": 1531,
+          "r50_hit": 1291,
+          "wrong_top1": 345,
+          "wrong_top1_iou50": 157,
+          "miss": 13,
+          "unmatched_fp": 885,
+          "R50": 0.8432397126061397,
+          "no_overlap": 108,
+          "wrong_only": 132,
+          "hit": 1291
+        }
+      },
+      "changes": {
+        "SonarAug": {
+          "no_overlap_to_no_overlap": 92,
+          "no_overlap_to_wrong_only": 50,
+          "no_overlap_to_hit": 269,
+          "wrong_only_to_no_overlap": 5,
+          "wrong_only_to_wrong_only": 78,
+          "wrong_only_to_hit": 191,
+          "hit_to_no_overlap": 11,
+          "hit_to_wrong_only": 4,
+          "hit_to_hit": 831
+        },
+        "d0": {
+          "no_overlap_to_no_overlap": 95,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 13,
+          "wrong_only_to_no_overlap": 26,
+          "wrong_only_to_wrong_only": 32,
+          "wrong_only_to_hit": 74,
+          "hit_to_no_overlap": 4,
+          "hit_to_wrong_only": 16,
+          "hit_to_hit": 1271
+        },
+        "ood_d5_veil": {
+          "no_overlap_to_no_overlap": 108,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 0,
+          "wrong_only_to_no_overlap": 0,
+          "wrong_only_to_wrong_only": 131,
+          "wrong_only_to_hit": 1,
+          "hit_to_no_overlap": 0,
+          "hit_to_wrong_only": 1,
+          "hit_to_hit": 1290
+        },
+        "ood_marine_snow": {
+          "no_overlap_to_no_overlap": 108,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 0,
+          "wrong_only_to_no_overlap": 0,
+          "wrong_only_to_wrong_only": 132,
+          "wrong_only_to_hit": 0,
+          "hit_to_no_overlap": 0,
+          "hit_to_wrong_only": 0,
+          "hit_to_hit": 1291
+        },
+        "ood_mud_occlude": {
+          "no_overlap_to_no_overlap": 108,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 0,
+          "wrong_only_to_no_overlap": 0,
+          "wrong_only_to_wrong_only": 132,
+          "wrong_only_to_hit": 0,
+          "hit_to_no_overlap": 0,
+          "hit_to_wrong_only": 0,
+          "hit_to_hit": 1291
+        }
+      }
+    },
+    {
+      "seed": 5,
+      "metrics": {
+        "B0": {
+          "frames": 1531,
+          "r50_hit": 715,
+          "wrong_top1": 703,
+          "wrong_top1_iou50": 475,
+          "miss": 154,
+          "unmatched_fp": 1819,
+          "R50": 0.46701502286087526,
+          "no_overlap": 388,
+          "wrong_only": 428,
+          "hit": 715
+        },
+        "SonarAug": {
+          "frames": 1531,
+          "r50_hit": 1355,
+          "wrong_top1": 188,
+          "wrong_top1_iou50": 128,
+          "miss": 17,
+          "unmatched_fp": 727,
+          "R50": 0.8850424559111691,
+          "no_overlap": 95,
+          "wrong_only": 81,
+          "hit": 1355
+        },
+        "dinf": {
+          "frames": 1531,
+          "r50_hit": 1355,
+          "wrong_top1": 188,
+          "wrong_top1_iou50": 128,
+          "miss": 17,
+          "unmatched_fp": 727,
+          "R50": 0.8850424559111691,
+          "no_overlap": 95,
+          "wrong_only": 81,
+          "hit": 1355
+        },
+        "d0": {
+          "frames": 1531,
+          "r50_hit": 1406,
+          "wrong_top1": 29,
+          "wrong_top1_iou50": 27,
+          "miss": 22,
+          "unmatched_fp": 485,
+          "R50": 0.9183540169823645,
+          "no_overlap": 104,
+          "wrong_only": 21,
+          "hit": 1406
+        },
+        "ood_d5_veil": {
+          "frames": 1531,
+          "r50_hit": 1354,
+          "wrong_top1": 189,
+          "wrong_top1_iou50": 128,
+          "miss": 17,
+          "unmatched_fp": 725,
+          "R50": 0.8843892880470281,
+          "no_overlap": 95,
+          "wrong_only": 82,
+          "hit": 1354
+        },
+        "ood_marine_snow": {
+          "frames": 1531,
+          "r50_hit": 1355,
+          "wrong_top1": 188,
+          "wrong_top1_iou50": 128,
+          "miss": 17,
+          "unmatched_fp": 727,
+          "R50": 0.8850424559111691,
+          "no_overlap": 95,
+          "wrong_only": 81,
+          "hit": 1355
+        },
+        "ood_mud_occlude": {
+          "frames": 1531,
+          "r50_hit": 1355,
+          "wrong_top1": 188,
+          "wrong_top1_iou50": 128,
+          "miss": 17,
+          "unmatched_fp": 727,
+          "R50": 0.8850424559111691,
+          "no_overlap": 95,
+          "wrong_only": 81,
+          "hit": 1355
+        }
+      },
+      "changes": {
+        "SonarAug": {
+          "no_overlap_to_no_overlap": 76,
+          "no_overlap_to_wrong_only": 24,
+          "no_overlap_to_hit": 288,
+          "wrong_only_to_no_overlap": 10,
+          "wrong_only_to_wrong_only": 45,
+          "wrong_only_to_hit": 373,
+          "hit_to_no_overlap": 9,
+          "hit_to_wrong_only": 12,
+          "hit_to_hit": 694
+        },
+        "d0": {
+          "no_overlap_to_no_overlap": 89,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 6,
+          "wrong_only_to_no_overlap": 10,
+          "wrong_only_to_wrong_only": 21,
+          "wrong_only_to_hit": 50,
+          "hit_to_no_overlap": 5,
+          "hit_to_wrong_only": 0,
+          "hit_to_hit": 1350
+        },
+        "ood_d5_veil": {
+          "no_overlap_to_no_overlap": 95,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 0,
+          "wrong_only_to_no_overlap": 0,
+          "wrong_only_to_wrong_only": 81,
+          "wrong_only_to_hit": 0,
+          "hit_to_no_overlap": 0,
+          "hit_to_wrong_only": 1,
+          "hit_to_hit": 1354
+        },
+        "ood_marine_snow": {
+          "no_overlap_to_no_overlap": 95,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 0,
+          "wrong_only_to_no_overlap": 0,
+          "wrong_only_to_wrong_only": 81,
+          "wrong_only_to_hit": 0,
+          "hit_to_no_overlap": 0,
+          "hit_to_wrong_only": 0,
+          "hit_to_hit": 1355
+        },
+        "ood_mud_occlude": {
+          "no_overlap_to_no_overlap": 95,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 0,
+          "wrong_only_to_no_overlap": 0,
+          "wrong_only_to_wrong_only": 81,
+          "wrong_only_to_hit": 0,
+          "hit_to_no_overlap": 0,
+          "hit_to_wrong_only": 0,
+          "hit_to_hit": 1355
+        }
+      }
+    },
+    {
+      "seed": 6,
+      "metrics": {
+        "B0": {
+          "frames": 1531,
+          "r50_hit": 819,
+          "wrong_top1": 700,
+          "wrong_top1_iou50": 518,
+          "miss": 92,
+          "unmatched_fp": 1465,
+          "R50": 0.534944480731548,
+          "no_overlap": 239,
+          "wrong_only": 473,
+          "hit": 819
+        },
+        "SonarAug": {
+          "frames": 1531,
+          "r50_hit": 1345,
+          "wrong_top1": 229,
+          "wrong_top1_iou50": 107,
+          "miss": 11,
+          "unmatched_fp": 976,
+          "R50": 0.8785107772697583,
+          "no_overlap": 103,
+          "wrong_only": 83,
+          "hit": 1345
+        },
+        "dinf": {
+          "frames": 1531,
+          "r50_hit": 1345,
+          "wrong_top1": 229,
+          "wrong_top1_iou50": 107,
+          "miss": 11,
+          "unmatched_fp": 976,
+          "R50": 0.8785107772697583,
+          "no_overlap": 103,
+          "wrong_only": 83,
+          "hit": 1345
+        },
+        "d0": {
+          "frames": 1531,
+          "r50_hit": 1365,
+          "wrong_top1": 83,
+          "wrong_top1_iou50": 62,
+          "miss": 26,
+          "unmatched_fp": 672,
+          "R50": 0.89157413455258,
+          "no_overlap": 118,
+          "wrong_only": 48,
+          "hit": 1365
+        },
+        "ood_d5_veil": {
+          "frames": 1531,
+          "r50_hit": 1346,
+          "wrong_top1": 230,
+          "wrong_top1_iou50": 105,
+          "miss": 11,
+          "unmatched_fp": 972,
+          "R50": 0.8791639451338994,
+          "no_overlap": 103,
+          "wrong_only": 82,
+          "hit": 1346
+        },
+        "ood_marine_snow": {
+          "frames": 1531,
+          "r50_hit": 1345,
+          "wrong_top1": 229,
+          "wrong_top1_iou50": 107,
+          "miss": 11,
+          "unmatched_fp": 975,
+          "R50": 0.8785107772697583,
+          "no_overlap": 103,
+          "wrong_only": 83,
+          "hit": 1345
+        },
+        "ood_mud_occlude": {
+          "frames": 1531,
+          "r50_hit": 1345,
+          "wrong_top1": 229,
+          "wrong_top1_iou50": 107,
+          "miss": 11,
+          "unmatched_fp": 976,
+          "R50": 0.8785107772697583,
+          "no_overlap": 103,
+          "wrong_only": 83,
+          "hit": 1345
+        }
+      },
+      "changes": {
+        "SonarAug": {
+          "no_overlap_to_no_overlap": 56,
+          "no_overlap_to_wrong_only": 15,
+          "no_overlap_to_hit": 168,
+          "wrong_only_to_no_overlap": 18,
+          "wrong_only_to_wrong_only": 53,
+          "wrong_only_to_hit": 402,
+          "hit_to_no_overlap": 29,
+          "hit_to_wrong_only": 15,
+          "hit_to_hit": 775
+        },
+        "d0": {
+          "no_overlap_to_no_overlap": 93,
+          "no_overlap_to_wrong_only": 1,
+          "no_overlap_to_hit": 9,
+          "wrong_only_to_no_overlap": 19,
+          "wrong_only_to_wrong_only": 29,
+          "wrong_only_to_hit": 35,
+          "hit_to_no_overlap": 6,
+          "hit_to_wrong_only": 18,
+          "hit_to_hit": 1321
+        },
+        "ood_d5_veil": {
+          "no_overlap_to_no_overlap": 103,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 0,
+          "wrong_only_to_no_overlap": 0,
+          "wrong_only_to_wrong_only": 82,
+          "wrong_only_to_hit": 1,
+          "hit_to_no_overlap": 0,
+          "hit_to_wrong_only": 0,
+          "hit_to_hit": 1345
+        },
+        "ood_marine_snow": {
+          "no_overlap_to_no_overlap": 103,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 0,
+          "wrong_only_to_no_overlap": 0,
+          "wrong_only_to_wrong_only": 83,
+          "wrong_only_to_hit": 0,
+          "hit_to_no_overlap": 0,
+          "hit_to_wrong_only": 0,
+          "hit_to_hit": 1345
+        },
+        "ood_mud_occlude": {
+          "no_overlap_to_no_overlap": 103,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 0,
+          "wrong_only_to_no_overlap": 0,
+          "wrong_only_to_wrong_only": 83,
+          "wrong_only_to_hit": 0,
+          "hit_to_no_overlap": 0,
+          "hit_to_wrong_only": 0,
+          "hit_to_hit": 1345
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "metrics": {
+        "B0": {
+          "frames": 1531,
+          "r50_hit": 641,
+          "wrong_top1": 662,
+          "wrong_top1_iou50": 426,
+          "miss": 275,
+          "unmatched_fp": 1096,
+          "R50": 0.418680600914435,
+          "no_overlap": 452,
+          "wrong_only": 438,
+          "hit": 641
+        },
+        "SonarAug": {
+          "frames": 1531,
+          "r50_hit": 1268,
+          "wrong_top1": 258,
+          "wrong_top1_iou50": 209,
+          "miss": 19,
+          "unmatched_fp": 892,
+          "R50": 0.8282168517308949,
+          "no_overlap": 113,
+          "wrong_only": 150,
+          "hit": 1268
+        },
+        "dinf": {
+          "frames": 1531,
+          "r50_hit": 1268,
+          "wrong_top1": 258,
+          "wrong_top1_iou50": 209,
+          "miss": 19,
+          "unmatched_fp": 892,
+          "R50": 0.8282168517308949,
+          "no_overlap": 113,
+          "wrong_only": 150,
+          "hit": 1268
+        },
+        "d0": {
+          "frames": 1531,
+          "r50_hit": 1330,
+          "wrong_top1": 80,
+          "wrong_top1_iou50": 57,
+          "miss": 45,
+          "unmatched_fp": 516,
+          "R50": 0.8687132593076421,
+          "no_overlap": 136,
+          "wrong_only": 65,
+          "hit": 1330
+        },
+        "ood_d5_veil": {
+          "frames": 1531,
+          "r50_hit": 1267,
+          "wrong_top1": 264,
+          "wrong_top1_iou50": 212,
+          "miss": 20,
+          "unmatched_fp": 889,
+          "R50": 0.8275636838667537,
+          "no_overlap": 113,
+          "wrong_only": 151,
+          "hit": 1267
+        },
+        "ood_marine_snow": {
+          "frames": 1531,
+          "r50_hit": 1268,
+          "wrong_top1": 258,
+          "wrong_top1_iou50": 209,
+          "miss": 19,
+          "unmatched_fp": 892,
+          "R50": 0.8282168517308949,
+          "no_overlap": 113,
+          "wrong_only": 150,
+          "hit": 1268
+        },
+        "ood_mud_occlude": {
+          "frames": 1531,
+          "r50_hit": 1268,
+          "wrong_top1": 258,
+          "wrong_top1_iou50": 209,
+          "miss": 19,
+          "unmatched_fp": 892,
+          "R50": 0.8282168517308949,
+          "no_overlap": 113,
+          "wrong_only": 150,
+          "hit": 1268
+        }
+      },
+      "changes": {
+        "SonarAug": {
+          "no_overlap_to_no_overlap": 81,
+          "no_overlap_to_wrong_only": 84,
+          "no_overlap_to_hit": 287,
+          "wrong_only_to_no_overlap": 17,
+          "wrong_only_to_wrong_only": 47,
+          "wrong_only_to_hit": 374,
+          "hit_to_no_overlap": 15,
+          "hit_to_wrong_only": 19,
+          "hit_to_hit": 607
+        },
+        "d0": {
+          "no_overlap_to_no_overlap": 94,
+          "no_overlap_to_wrong_only": 5,
+          "no_overlap_to_hit": 14,
+          "wrong_only_to_no_overlap": 31,
+          "wrong_only_to_wrong_only": 54,
+          "wrong_only_to_hit": 65,
+          "hit_to_no_overlap": 11,
+          "hit_to_wrong_only": 6,
+          "hit_to_hit": 1251
+        },
+        "ood_d5_veil": {
+          "no_overlap_to_no_overlap": 113,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 0,
+          "wrong_only_to_no_overlap": 0,
+          "wrong_only_to_wrong_only": 150,
+          "wrong_only_to_hit": 0,
+          "hit_to_no_overlap": 0,
+          "hit_to_wrong_only": 1,
+          "hit_to_hit": 1267
+        },
+        "ood_marine_snow": {
+          "no_overlap_to_no_overlap": 113,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 0,
+          "wrong_only_to_no_overlap": 0,
+          "wrong_only_to_wrong_only": 150,
+          "wrong_only_to_hit": 0,
+          "hit_to_no_overlap": 0,
+          "hit_to_wrong_only": 0,
+          "hit_to_hit": 1268
+        },
+        "ood_mud_occlude": {
+          "no_overlap_to_no_overlap": 113,
+          "no_overlap_to_wrong_only": 0,
+          "no_overlap_to_hit": 0,
+          "wrong_only_to_no_overlap": 0,
+          "wrong_only_to_wrong_only": 150,
+          "wrong_only_to_hit": 0,
+          "hit_to_no_overlap": 0,
+          "hit_to_wrong_only": 0,
+          "hit_to_hit": 1268
+        }
+      }
+    }
+  ],
+  "source_sha256": {
+    "runs/uxo-sonar-regime-kd-stage2/b0-sonar-seed0/status.json": "3be0cce90049d5a58c1147f3d312bcdf747b211a5ff5875e5092928d8d0e06a6",
+    "runs/uxo-sonar-regime-fusion-lite/wave2/b0-sonaraug/seed0/status.json": "23a4f56db33751aae7136c1a9686eae803ac4c7a2dae35496f51d2f5bcda76be",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed0/status.json": "2aa8e5f9915d8a2f9c63d1c9ba2d48d744eaac96a81d0c92e985ef50be597027",
+    "runs/uxo-sonar-regime-fusion-lite/8seed-b8/b0-sonar-seed0/status.json": "d196c667e0d9e78e6af923ae1ede82f496a988b7e5106c9d7e0e97f29808af2d",
+    "runs/uxo-sonar-regime-kd-stage2/b0-sonar-seed0/val1531_d0_predictions.json": "23dd8da35d0860246d739da8562c0dfe34ef66323709480d89c1a49520aed93c",
+    "runs/uxo-sonar-regime-fusion-lite/wave2/b0-sonaraug/seed0/val1531_d0_predictions.json": "a20a908275da7db7d400b732fdf661a8843217e0994277bcb6d99f9b2157fe6d",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed0/val1531_dinf_predictions.json": "a20a908275da7db7d400b732fdf661a8843217e0994277bcb6d99f9b2157fe6d",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed0/val1531_d0_predictions.json": "c59352c38033f33e41cd46087a3b7fc620d6b521d05b92200c7a10e9a79fe174",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed0/val1531_ood_d5_veil_predictions.json": "530c2083a97cf962e182d726db71de9b4d9b399996a7e6fa07370666b4ae5d28",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed0/val1531_ood_marine_snow_predictions.json": "df987b053ab5fe5d0b371013b67d2fe1a6b2572b2f3497751b3f8c8b8dd8ea70",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed0/val1531_ood_mud_occlude_predictions.json": "a20a908275da7db7d400b732fdf661a8843217e0994277bcb6d99f9b2157fe6d",
+    "runs/uxo-sonar-regime-kd-stage2/b0-sonar-seed1/status.json": "bd75a8cd153c4e43f37cdf46a9629d71742c3183b763efb9bd39fa67e0593e57",
+    "runs/uxo-sonar-regime-fusion-lite/wave2/b0-sonaraug/seed1/status.json": "bcad7dc24160c377e43253b7a48ba4dae0a93a6242af3ad74f41e8f38765102d",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed1/status.json": "4037c3cccf01bf798a45db80469b3c4ffe5e7dead3ff5c052f3f61bd5b11b8b2",
+    "runs/uxo-sonar-regime-fusion-lite/8seed-b8/b0-sonar-seed1/status.json": "df3eb906a22924183623d16c366521eae567a6548bd41addad62d78f9cdc016d",
+    "runs/uxo-sonar-regime-kd-stage2/b0-sonar-seed1/val1531_d0_predictions.json": "ca99d02be2cf3c0b3bf766c92a4d1c120d878a5b0a01eb9835b3176fc6d26073",
+    "runs/uxo-sonar-regime-fusion-lite/wave2/b0-sonaraug/seed1/val1531_d0_predictions.json": "d19ef9ef90bfc78c0bbdb4245480afc52df6c0929995cabe45cafd7ab0ab14d0",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed1/val1531_dinf_predictions.json": "d19ef9ef90bfc78c0bbdb4245480afc52df6c0929995cabe45cafd7ab0ab14d0",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed1/val1531_d0_predictions.json": "d0e3941e316af6c33d231204f17d4db0a61ca3bd9c2d4b3de950b9a04df244a4",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed1/val1531_ood_d5_veil_predictions.json": "04d9233dba81f9f93224ae70e166a0065bd42d39f0eeb04bb154cbf30e21b09c",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed1/val1531_ood_marine_snow_predictions.json": "589445ff198d16789c4e1d5cdebc3aa3e0114eaa3daeb3cc901b8c6040c380aa",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed1/val1531_ood_mud_occlude_predictions.json": "d19ef9ef90bfc78c0bbdb4245480afc52df6c0929995cabe45cafd7ab0ab14d0",
+    "runs/uxo-sonar-regime-kd-stage2/b0-sonar-seed2/status.json": "7ba724dc793d1a96c08b8d54d834a392956ca752f213c0a151463a7473a69d68",
+    "runs/uxo-sonar-regime-fusion-lite/wave2/b0-sonaraug/seed2/status.json": "311689f5f6c521b0a97cf72f46fc6fba67e153acd372628f1db7fa8cd378e6d8",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed2/status.json": "f560e137d721dc527281fff620f737d0d7f7f5b9a4281e68ef95751ba6d2ef4d",
+    "runs/uxo-sonar-regime-fusion-lite/8seed-b8/b0-sonar-seed2/status.json": "1abab16692265d945fa2803f4add17761f2b4a64ea8e9b226aae344f2526967a",
+    "runs/uxo-sonar-regime-kd-stage2/b0-sonar-seed2/val1531_d0_predictions.json": "3b9e23c4ec9277daa4e591cbef2e593d74d5ff750158f88ea824aff67055ee7f",
+    "runs/uxo-sonar-regime-fusion-lite/wave2/b0-sonaraug/seed2/val1531_d0_predictions.json": "416520c0dfa8b5eebc7f85d6f0420681513c65488fe5f09b14ed7200f00ba009",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed2/val1531_dinf_predictions.json": "416520c0dfa8b5eebc7f85d6f0420681513c65488fe5f09b14ed7200f00ba009",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed2/val1531_d0_predictions.json": "c24d212cf802a5e6b525936ed700ae0aea3c70d6bacc6d10af129227d725177b",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed2/val1531_ood_d5_veil_predictions.json": "7f2da62d3c5ca1459749a81e409b791a8d4b3184e98c0cea20851faff59f571d",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed2/val1531_ood_marine_snow_predictions.json": "a659b59a6333bb24cb50c425033ebe89fcd37052ccffe4df1f4d43abf1def54c",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed2/val1531_ood_mud_occlude_predictions.json": "416520c0dfa8b5eebc7f85d6f0420681513c65488fe5f09b14ed7200f00ba009",
+    "runs/uxo-sonar-regime-kd-stage2/b0-sonar-seed3/status.json": "8e59fc39427a16f535eb1b57ce5934227202cea95ed6c0021da35f429093a7be",
+    "runs/uxo-sonar-regime-fusion-lite/wave2/b0-sonaraug/seed3/status.json": "127c28bf03bb7f108c0695e4e85b149a13ba5848c356255d51828fd6ad2c4e0c",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed3/status.json": "451a6928c684bee63638b6a1f1b697d2e059098f7db17eca438e42b425efb54b",
+    "runs/uxo-sonar-regime-fusion-lite/8seed-b8/b0-sonar-seed3/status.json": "2927f93192cdd4ae360e71d888fc49bb7b51506ed3fe33d64ca7fc9e95750a7e",
+    "runs/uxo-sonar-regime-kd-stage2/b0-sonar-seed3/val1531_d0_predictions.json": "7ce4fdd5174c69bd2aa930fc49de20e4280f99141ad5144277eb17b9c45c47cf",
+    "runs/uxo-sonar-regime-fusion-lite/wave2/b0-sonaraug/seed3/val1531_d0_predictions.json": "16f8485369833c96bfa651055bc4810e7fc10b6bf2e0e698e7f524fd6fbfc641",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed3/val1531_dinf_predictions.json": "16f8485369833c96bfa651055bc4810e7fc10b6bf2e0e698e7f524fd6fbfc641",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed3/val1531_d0_predictions.json": "ecf3c23b85849cda0ac86c4b3cb09142c685563b80b6e856f5638802015a1532",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed3/val1531_ood_d5_veil_predictions.json": "71bedbefa11fbb22018d70e114fe519aa7a3957d5d724e1f4a880ec946c79b7b",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed3/val1531_ood_marine_snow_predictions.json": "6547f308cd559717bbd39e44f5940dbcc7f6080f534518fcdb2725f411c4d673",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed3/val1531_ood_mud_occlude_predictions.json": "16f8485369833c96bfa651055bc4810e7fc10b6bf2e0e698e7f524fd6fbfc641",
+    "runs/uxo-sonar-regime-kd-stage2/b0-sonar-seed4/status.json": "072c791553a634a215d7791eaec879e6535811632eda973518cfc36fc300f6a2",
+    "runs/uxo-sonar-regime-fusion-lite/wave2/b0-sonaraug/seed4/status.json": "00ebdd87b5470d39b6e0d85aa661d49285886d782dad617f31e2b6d0615c558f",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed4/status.json": "42520f83bc560a37c4e6605e42da8bfbe5d7938b2147e19854450bcec3d11c3d",
+    "runs/uxo-sonar-regime-fusion-lite/8seed-b8/b0-sonar-seed4/status.json": "fdb93ac90ec01e16f356ce83e247bffcbc3998f2677e61eb5e3e0e6edbfbe2dc",
+    "runs/uxo-sonar-regime-kd-stage2/b0-sonar-seed4/val1531_d0_predictions.json": "8e2a2dae126b570d615e0d5bfa9f54cf207c4a30ca71bc1a27ae7fa3f6ed113e",
+    "runs/uxo-sonar-regime-fusion-lite/wave2/b0-sonaraug/seed4/val1531_d0_predictions.json": "96823a0112c412a99079752b6be644fb990a0bd3cc1e838accce7944a7009d61",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed4/val1531_dinf_predictions.json": "96823a0112c412a99079752b6be644fb990a0bd3cc1e838accce7944a7009d61",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed4/val1531_d0_predictions.json": "141e372459a7acf20ae2046bf7b98e15a21e2a509305a71936af4e816895a2cb",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed4/val1531_ood_d5_veil_predictions.json": "7a19071d4fa4e1249546ddff6dfb023ae982d9a5a444c959567da2ac17539ad1",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed4/val1531_ood_marine_snow_predictions.json": "f70609acde355c6ff41ea945ec930e9d9a75011139f801b89ba4f37db0194fd7",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed4/val1531_ood_mud_occlude_predictions.json": "96823a0112c412a99079752b6be644fb990a0bd3cc1e838accce7944a7009d61",
+    "runs/uxo-sonar-regime-kd-stage2/b0-sonar-seed5/status.json": "18136423f733b1a81c5b82834e12a340318113f9efde289f137206440108486d",
+    "runs/uxo-sonar-regime-fusion-lite/wave2/b0-sonaraug/seed5/status.json": "e976d6d8aad1e4274b3ab77ae6adf8814c9875ebb742e406bb29d72f5cde2138",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed5/status.json": "f81f600fbb4de71277f79085ffde10556056b99fc2842d7b8193ab4de17dd0a2",
+    "runs/uxo-sonar-regime-fusion-lite/8seed-b8/b0-sonar-seed5/status.json": "69a8e66b434d46f917da6743e90b6b9379adc40bc86470c33404d576af8bafac",
+    "runs/uxo-sonar-regime-kd-stage2/b0-sonar-seed5/val1531_d0_predictions.json": "803fb40fa54d1287f7a2def806e40f4ab05348731c03aa8b8229e3ee8871dc96",
+    "runs/uxo-sonar-regime-fusion-lite/wave2/b0-sonaraug/seed5/val1531_d0_predictions.json": "7d6de163f234617a29aa532f179d30126b66d386fdb705dae144ff97a4747a48",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed5/val1531_dinf_predictions.json": "7d6de163f234617a29aa532f179d30126b66d386fdb705dae144ff97a4747a48",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed5/val1531_d0_predictions.json": "69f46672363debb719b7abcbe1fc343fbc9eb9daa3332f58a829c29f522d7439",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed5/val1531_ood_d5_veil_predictions.json": "8dfa3fab4f539c302026bead648b85076703c74a09b0d07910c1e0dd1f073563",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed5/val1531_ood_marine_snow_predictions.json": "9235f5a7553a48afd2ad8ded05596f538f651719dfaf1c1c7f12de3d915f134e",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed5/val1531_ood_mud_occlude_predictions.json": "7d6de163f234617a29aa532f179d30126b66d386fdb705dae144ff97a4747a48",
+    "runs/uxo-sonar-regime-kd-stage2/b0-sonar-seed6/status.json": "b1e3ad436e55da160d0287db673bb05531cc181d74d0bf2c125ad47d38c81fb5",
+    "runs/uxo-sonar-regime-fusion-lite/wave2/b0-sonaraug/seed6/status.json": "9767ef08ca42e96c3ca6a9a461f5d508c28f5767ad4c6e67f4b5cf06cdad1b11",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed6/status.json": "fe3d4328eb6828a33d9b9d6871b61577faa0be447be1801b21498715762ac304",
+    "runs/uxo-sonar-regime-fusion-lite/8seed-b8/b0-sonar-seed6/status.json": "3c18880869895899631daf2fd69a897e30de23934dde02e6161793cddf899c0d",
+    "runs/uxo-sonar-regime-kd-stage2/b0-sonar-seed6/val1531_d0_predictions.json": "c465d6f2177c3f54a24a6ea3a5d1de50f902637f3c788e6694b5ebe9acdaa13e",
+    "runs/uxo-sonar-regime-fusion-lite/wave2/b0-sonaraug/seed6/val1531_d0_predictions.json": "f46fc312f524ee7faa14e405e4390267444ae0344870d567ad4c99227003c068",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed6/val1531_dinf_predictions.json": "f46fc312f524ee7faa14e405e4390267444ae0344870d567ad4c99227003c068",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed6/val1531_d0_predictions.json": "f521d3c003536ec35c4ab533455e377b480ba8791ec85af86011b826421831d0",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed6/val1531_ood_d5_veil_predictions.json": "10dd4c0f5f190aab1017e55fd4796f851991d5abed999f74150e2be7bc617ff3",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed6/val1531_ood_marine_snow_predictions.json": "9afcf13d2aa530b9667149d04b87153c6a919c901796208b54b2b11240423493",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed6/val1531_ood_mud_occlude_predictions.json": "f46fc312f524ee7faa14e405e4390267444ae0344870d567ad4c99227003c068",
+    "runs/uxo-sonar-regime-kd-stage2/b0-sonar-seed7/status.json": "402e792374df9f0d448e7764f4d52873b1bbc9c5b2da9ebd86bf9df1d8c308f5",
+    "runs/uxo-sonar-regime-fusion-lite/wave2/b0-sonaraug/seed7/status.json": "c0f39ab2d2d1dc3273b2c6a9a028e0fc42cdb915043cb7b81afc8f16afadea83",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed7/status.json": "c27682838565938a3b8b74a431c505357043b509ad92e02a4a7f724cb28c7f72",
+    "runs/uxo-sonar-regime-fusion-lite/8seed-b8/b0-sonar-seed7/status.json": "2ad78bf6e7dbd1d0c731741c7a7392cca99cefe412acae6f2c300249c7be0884",
+    "runs/uxo-sonar-regime-kd-stage2/b0-sonar-seed7/val1531_d0_predictions.json": "a7bc66a481ed4dc5391954d532c5e0380ca9847dffc633ea017f96923f3879d8",
+    "runs/uxo-sonar-regime-fusion-lite/wave2/b0-sonaraug/seed7/val1531_d0_predictions.json": "9b7aba8b6dc7ba4a19c7b8ee815d8b0b5365ebdb01cde44de5542037a69f2bb6",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed7/val1531_dinf_predictions.json": "9b7aba8b6dc7ba4a19c7b8ee815d8b0b5365ebdb01cde44de5542037a69f2bb6",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed7/val1531_d0_predictions.json": "be807252d9c2b7fc4641ba189e116bab3908f2e95c81ea006537eabfdc265f21",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed7/val1531_ood_d5_veil_predictions.json": "553848fe3f3557a686c21f27b9ff4ec8ce48ae7337a55dba4c05eed17c38b8f0",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed7/val1531_ood_marine_snow_predictions.json": "7ba9d379ce8f353085fb3b3dfa1c9b63b5b6dbd149a22ec806200c7a100ee9b7",
+    "runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/b0-sonaraug-seed7/val1531_ood_mud_occlude_predictions.json": "9b7aba8b6dc7ba4a19c7b8ee815d8b0b5365ebdb01cde44de5542037a69f2bb6"
+  }
+}

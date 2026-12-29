@@ -1,0 +1,92 @@
+{
+  "purpose": "核实类别×声呐档在三个集合里的分布，判断训练集内部是否留有可用于元学习的序列变化",
+  "recordings_csv_columns": [
+    "recording",
+    "role",
+    "scene",
+    "original_aris_frames",
+    "original_parent_pairs",
+    "parent_pairs",
+    "parent_removed",
+    "selected_pairs",
+    "reason",
+    "sonar_regime",
+    "role_change"
+  ],
+  "structure": {
+    "val": {
+      "recordings": 19,
+      "class_x_regime": {
+        "|bright_large": 2,
+        "|clean_arc": 2,
+        "|clean_bright": 1,
+        "|fence_stripe": 1,
+        "|floor_ellipse": 3,
+        "|gray_fog": 6,
+        "|heavy_stripe": 2,
+        "|multipath_stripe": 2
+      },
+      "regime_counts": {
+        "bright_large": 2,
+        "clean_arc": 2,
+        "clean_bright": 1,
+        "fence_stripe": 1,
+        "floor_ellipse": 3,
+        "gray_fog": 6,
+        "heavy_stripe": 2,
+        "multipath_stripe": 2
+      },
+      "pairs_total": 0
+    },
+    "test": {
+      "recordings": 20,
+      "class_x_regime": {
+        "|bright_large": 1,
+        "|clean_arc": 3,
+        "|floor_flyby": 2,
+        "|gray_fog": 11,
+        "|heavy_stripe": 2,
+        "|multipath_stripe": 1
+      },
+      "regime_counts": {
+        "bright_large": 1,
+        "clean_arc": 3,
+        "floor_flyby": 2,
+        "gray_fog": 11,
+        "heavy_stripe": 2,
+        "multipath_stripe": 1
+      },
+      "pairs_total": 0
+    },
+    "train": {
+      "recordings": 19,
+      "class_x_regime": {
+        "|": 2,
+        "|bright_large": 4,
+        "|clean_arc": 8,
+        "|clean_bright": 5
+      },
+      "regime_counts": {
+        "": 2,
+        "bright_large": 4,
+        "clean_arc": 8,
+        "clean_bright": 5
+      },
+      "pairs_total": 0
+    }
+  },
+  "train_classes_with_multiple_regimes": {
+    "": [
+      "",
+      "bright_large",
+      "clean_arc",
+      "clean_bright"
+    ]
+  },
+  "train_note": "训练集每类只保留单一『清晰档』，因此训练集内部类别与声呐档 1:1 绑定。",
+  "inputs": {
+    "recordings_csv": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-sonar-regime-20261212/recordings.csv",
+    "split_dir": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-sonar-regime-20261212",
+    "source_dir": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-6-2-2"
+  }
+}

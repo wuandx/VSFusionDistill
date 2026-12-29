@@ -1,0 +1,31 @@
+{
+  "config": {
+    "arm": "A0",
+    "classes": [
+      "100lbs_aircraft_bomb",
+      "mortar_shell",
+      "incindiary_grenade"
+    ],
+    "size": 640,
+    "epochs": 50,
+    "batch": 8,
+    "seed": 0,
+    "lr": 0.00125,
+    "synthetic": false,
+    "input_format": "bgr255",
+    "flip": true,
+    "bf16": true,
+    "workers": 4
+  },
+  "train": "42a85dfcf46f092f66fb544a80f78ab7b8ad25ec1fa0bff64ae36be3eb190a32",
+  "val": "0c0ec5f95fe1bfa6ce88496bba9b3cd86c25ab40c895688eb1e04ec9f2eaa9dc",
+  "image_hashes": [
+    "12f2230f406271cc7bd51bc431057bfcfc3b2658ff5f5610a2e5430d64079ebe",
+    "71b8f21a7708e1fa3dc02fe6fa4a3863f738b601c823400ca546e0e382ae5ed2"
+  ],
+  "device": "cuda:0",
+  "optical": null,
+  "initial": "5abf31df9af63ae6ee9c27a997c6879e3b382397fcbb6118ca6038cd50e59f12",
+  "role": "optical",
+  "eval_batch": 4
+}

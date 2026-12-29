@@ -1,0 +1,22 @@
+{
+  "arm": "lite",
+  "seed": 1,
+  "epochs": 20,
+  "batch": 8,
+  "freeze_sha256": "7ff743d097e392084fdca5117b91afd44c9c4ac016142179fbbdfbbe7dce84ca",
+  "code_sha256": {
+    "run.py": "4643ed71b4d33a316494baac2ddd98da0383dc9f604830a94b64732086763726",
+    "dataset.py": "e66b5731633245463f6f8d40817e6c86822f8e6885088149588e41d2727b1f49"
+  },
+  "labels_sha256": {
+    "sonar-train.json": "dfa8b41ceea49100077ee7da68ec69863d9da02fc0052a8b15fb2d86dec4ae9f",
+    "sonar-val.json": "e34a6eaafbb7ed6e875e2385a24294e42921ab17a37d0db8661e1adadf4a70d9",
+    "camera-train.json": "c7cbaedd8cecfcfd83e49cfbfa7711e70f79e529476b1df8137bdca7e46109f6",
+    "camera-val.json": "95ae2778c2d8fb8af65ce8a01cd64d7f7ce338eea620f4dacf4f0faf9200312f"
+  },
+  "arch": "YOLOX-S",
+  "precision": "FP32",
+  "image_size": 640,
+  "frozen_sonar": "75beead23fb8cb5243b49a1ebb6239f68a512e561e43f4691d4e8e426c9c1224",
+  "frozen_camera": "5951c407bf60d71ebd064b6bd50d8a975f84c84f2bdb81ec1fd5683533b4bd69"
+}

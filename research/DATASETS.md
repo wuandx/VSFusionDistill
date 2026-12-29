@@ -1,6 +1,14 @@
 # Baseline 对应的数据集与划分
 
-## 近期冻结版本
+## 2026-12-29 新增冻结划分与外部验证集
+
+| 数据集 / 版本 | Train / Val / Test | 性质、角色与证据 |
+|---|---|---|
+| UXO 声呐外观分档 `recording-pairs-sonar-regime-20261212`（4,425 对，56 录音） | 1,445 / 1,531 / 1,449（17 / 19 / 20 录音） | 复用 6:2:2 图像与标注；Train 仅保留每类清晰声呐外观档，未见外观域占 Val 73.7%、Test 79.5%；`clean-13` 为隔离旧 Train2655 血缘的 13 条测试录音（885 对）。与 6:2:2 分数不可比。 [清单与协议](DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-sonar-regime-20261212/README.md) · [分档依据](experiment/archive/uxo-sonar-regime-split/README.md) |
+| `RGBS50` 7 类真实声光长时序视频流（`v2` 冻结元数据） | 19,021 / 6,518 / 6,382 声呐可见帧（30 / 10 / 10 序列） | 7 类目标；声光跨集合 SHA-256 重复为 0，`Val6518` 含 3,945 双可见帧与 2,573 纯声呐帧（光学 `Val4082`）；**`Test6382` 全程未读取、未评测**。仅发布冻结元数据与统计，原始帧留在本地。 [冻结指纹](DataSet/sources/rgbs50/freeze.json) · [分组表](DataSet/sources/rgbs50/groups.json) · [冻结协议](experiment/plans/rgbs50-c2kd/README.md) |
+| `UIEB` 真实开阔海域光学压力集（890 张） | 只读外部光学集（890 张，无检测框） | 公开真实水下场景（珊瑚礁、沉船、碎石底等），仅用于零训练核验 $g_{\text{spatial}}$ 正常防误伤与跨相机散射响应，不参与训练或选模；原始图片未入库。 [来源记录](DataSet/sources/uieb/SOURCE.md) · [逐图 SHA-256 清单](DataSet/sources/uieb/manifest.json) |
+
+## 近期冻结版本（2026-11-30）
 
 | 版本 | Train / Val / Test | 清单与证据 |
 |---|---:|---|

@@ -11,7 +11,7 @@
 
 末步 IoU≥0.50 的过线框全错类有 17 张。两条迫击炮录音各自复算，101416 的 AP50 为 97.89%→71.01%，101622 为 99.67%→93.07%。前次用 1,654 张伪标签从 COCO-S 训练时，明显类别混淆集中于 101622。这次合并续训有类别和高 IoU 定位两方面回退。[全部候选复算](candidate-diagnostic.json) · [固定终点结果](results.json)
 
-第 550 步原 checkpoint 中，全部 optimizer parameter groups 的学习率都是 `6.25e-5`。本次加载模型后新建 SGD，并在 10,350 步余弦日程从 `1.25e-3` 重新开始，初始学习率为扩标器末步的 20 倍。学习率跳升是待检验的解释。[续训首轮日志](evidence/completed/train.log#L555) · [余弦日程实现](../../../../../tools/baselines/scene_stratified_camera_runtime.py#L12)
+第 550 步原 checkpoint 中，全部 optimizer parameter groups 的学习率都是 `6.25e-5`。本次加载模型后新建 SGD，并在 10,350 步余弦日程从 `1.25e-3` 重新开始，初始学习率为扩标器末步的 20 倍。学习率跳升是待检验的解释。[续训首轮日志](../../../../../ARTIFACTS.md#workflow-local-artifacts) · [余弦日程实现](../../../../../tools/baselines/scene_stratified_camera_runtime.py#L12)
 
 ## 下一组单因素对照
 

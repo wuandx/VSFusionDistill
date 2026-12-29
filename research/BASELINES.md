@@ -1,5 +1,47 @@
 # 模型 baseline 结果
 
+## UXO 声呐外观域划分（`Train1445 / Val1531 / Test1449`，2026-12-29）
+
+录音级互斥划分 `recording-pairs-sonar-regime-20261212`（17/19/20 条录音，未见外观域占 `Val1531` 73.7%、`Test1449` 79.5%，`clean-13` 为隔离旧 `Train2655` 的 13 条测试录音 / 885 对）。下表主结果为原双因子 `DA-BLOG`（$g_{\text{vis}}\cdot g_{\text{conf}}$，52,898 可训参数，固定末轮 `actual raw`，单位 %）；注：`B0` 纯声呐训于 RTX 5060 Ti，`GenericAug / B0-SonarAug` 与全部 `DA-BLOG` 融合均训于 RTX 5090 D v2，不同划分成绩不可跨表相减。
+
+| 组别 / 模型 | 种子数 | `Val1531 dinf`（纯声呐）`AP50 / mAP` | `Val1531 d0` `AP50 / mAP` | `Test1449 d0`（一次盲测）`AP50 / mAP` | `clean-13 d0` `AP50 / mAP` | OOD 3 档门值范围 | 证据 |
+|---|---:|---|---|---|---|---|---|
+| `B0`（无增强）+ `DA-BLOG` | 8（0–7） | 46.22 / 28.37 | 63.67 / 36.09（`+17.45`, 8/8） | 39.01 / 19.21（vs `dinf 32.87` `+6.14`） | 42.73 / 22.05（vs `33.60` `+9.13`, 8/8） | `0.0000–0.0043` | [8 种子汇总](runs/uxo-sonar-regime-fusion-lite/8seed-b8/test1449_summary.json) |
+| `C1-zs`（Z-Score 离线 KD）+ `DA-BLOG` | 8（0–7） | 48.20 / 29.93 | 61.24 / 35.63（`+13.04`, 8/8） | 39.49 / 19.50（vs `dinf 35.06` `+4.44`） | 41.87 / 21.67（vs `34.40` `+7.47`, 7/8） | `0.0000–0.0043` | [8 种子汇总](runs/uxo-sonar-regime-fusion-lite/8seed-b8/test1449_summary.json) |
+| `GenericAug`（普通增强）+ `DA-BLOG` | 3（0–2） | 70.15 / 40.49 | 84.19 / 46.11（`+14.03`, 3/3） | 未测 | 未测 | `0.0000–0.0045` | [Wave 7 GenericAug](runs/uxo-sonar-regime-fusion-lite/wave7-generic-aug-lite/val1531_3seed_summary.json) |
+| `B0-SonarAug`（强基线）+ `DA-BLOG` | 8（0–7） | 76.22 / 44.41 | 86.17 / 47.26（`+9.95`, 8/8） | 70.71 / 33.89（vs `dinf 65.67` `+5.04`, 8/8） | 71.10 / 33.30（vs `64.89` `+6.21`, 8/8） | `0.0000–0.0056` | [Val 汇总](runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/val1531_8seed_summary.json) · [Test 汇总](runs/uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/test1449_8seed_summary.json) |
+
+### Wave 9 离线蒸馏 A–E 归因对照（`UXO Val1531`，`SonarAug`，8 种子，零 `Test1449` 接触）
+
+| 臂（8 种子 `0–7`） | `Val1531 mAP@[.5:.95]`（主指标） | `AP50` | `AP75` | 相对参照关键结论 | 证据 |
+|---|---:|---:|---:|---|---|
+| **A**（纯声呐 `B0-SonarAug`） | 44.41±2.27 | 76.22±3.52 | 48.74±2.90 | 强底座基线 | [归因报告](runs/uxo-sonar-regime-fusion-lite/wave9-kd-controls/wave9_ae_val1531_report.md) |
+| **B**（仅 `objectness` KD） | 44.56±1.58 | 75.48±3.25 | 49.15±2.14 | `B − A`: `mAP +0.15`, `AP50 −0.74` | [总汇总](runs/uxo-sonar-regime-fusion-lite/wave9-kd-controls/wave9_ae_val1531_summary.json) |
+| **C**（`obj` + 同类跨录音均值分类） | 43.82±1.27 | 78.77±1.86 | 46.15±1.99 | `C − B`: `AP50 +3.29 (7/8)`, `AP75 −3.00 (1/8)` | [独立复核](experiment/archive/uxo-kd-transfer-audit/wave9/README.md) |
+| **D**（`obj` + 真实配对分类 `C1-orig`） | 44.76±1.69 | 78.87±1.32 | 47.49±2.82 | 主比较 `D − E`: **`+0.49 [-1.42, +2.41]`**（`INCONCLUSIVE_WIDE_CI`） | [独立复核](experiment/archive/uxo-kd-transfer-audit/wave9/README.md) |
+| **E**（`obj` + 同类跨录音置换分类） | 44.27±2.13 | 77.85±2.60 | 47.31±2.29 | 跨录音置换同样呈 `AP50 ↑ / AP75 ↓` | [总汇总](runs/uxo-sonar-regime-fusion-lite/wave9-kd-controls/wave9_ae_val1531_summary.json) |
+| *`C1-zs`*（*扩展：Z-Score + `β=0.25`*） | *45.69±1.72* | *78.35±2.67* | *50.49±2.92* | `mAP +1.28 [-0.13, +2.68]`（7/8），同时改了标准化与 `β` | [Wave 2D 汇总](runs/uxo-sonar-regime-fusion-lite/wave2/wave2d_val1531_8seed_summary.json) |
+
+### Wave 9A 零参数局部空域安全门 $g_{\text{spatial}}$ 与 `0.5× Δ` 敏感性消融（仅验证集与外部光学集，零 `Test` 接触）
+
+冻结方案 A（`1.0× Δ`）与事后敏感性消融（`0.5× Δ`）均仅在验证集（16 UXO + 3 RGBS50 冻结模型）与外部光学集（`RGBS2K Train 1,576`、`UIEB 890`）核验，**不得与历史 `Test1449` 混标**。原 Gate 4 严格判定保留未满贯记录（静态 `≤0.2 pp` 且全种子正：`1.0× Δ` 3/12，`0.5× Δ` 8/12）。
+
+| 条件（`Val` pooled `AP50` %） | `UXO B0-SonarAug` 8s（`dinf 76.22`）`Raw → 1.0× → 0.5×` | `UXO B0` 8s（`dinf 46.22`）`Raw → 1.0× → 0.5×` | `RGBS50 Full` 3s（`dinf 21.46`）`Raw → 1.0× → 0.5×` | 证据 |
+|---|---|---|---|---|
+| 正常 / `hard_clahe_sharp` / 非海雪失焦 | 精确不变（`0.00 pp`，`0/1531` 触发） | 精确不变（`0.00 pp`，`0/1531` 触发） | 精确不变（`0.00 pp`，`0/3945`；`UIEB` 轻触 `1/890`） | [阶段 A 汇总](runs/uxo-sonar-regime-fusion-lite/wave9a-gspatial-phaseA/phaseA_summary.json) |
+| `snow_bokeh_d4` / `snow_bokeh_pure` | `65.97 → 75.20 → 76.28` / `64.41 → 75.24 → 76.20` | `36.90 → 44.92 → 46.18` / `35.48 → 44.29 → 46.20` | `20.50 → 21.37 → 21.47` / `20.36 → 21.30 → 21.45` | [半宽消融](runs/uxo-sonar-regime-fusion-lite/wave9a-gspatial-phaseA/ablation-delta-half/ablation_delta_half_summary.json) |
+| `snow_clump_d4`（未见不规则絮团） | `66.02 → 71.32 → 75.10`（`0.5×−1.0× +3.78`, 8/8） | `37.22 → 40.27 → 44.20`（`+3.93`, 8/8） | `20.32 → 20.51 → 21.35`（`+0.84`, 3/3） | [Gate 4 复核](experiment/archive/uxo-wave9a-gate4-review/README.md) |
+| 表达局限：`streak_d4` / `blur2p5` / `n50` | `65.74 → 65.97 → 66.03` / `72.30` / `68.71` | `37.17 → 37.26 → 37.36` / `42.13` / `41.48` | `20.41 → 20.34 → 20.29` / `21.48` / — | [半宽消融](runs/uxo-sonar-regime-fusion-lite/wave9a-gspatial-phaseA/ablation-delta-half/ablation_delta_half_summary.json) |
+
+### 外部 `RGBS50` 7 类长时序视频流与 `DA-CMOLD` 阶段 2.6/2.7 补齐（2026-12-10 至 2026-12-27）
+
+| 划分与任务 | 关键读数（pooled %） | 证据 |
+|---|---|---|
+| `RGBS50 Val6518`（7 类，`Test6382` 未读）：离线 C²KD & `A0-SonarAug` | `A0-s11 10.55 mAP / 22.88 AP50`；`M1/M3/M4-S/M4-M` `10.56 / 10.29 / 10.02 / 9.64 mAP`；`A0-SonarAug-s11` `10.26 mAP / 21.66 AP50`（Wave 7C，无增益） | [RGBS50 C²KD](runs/rgbs50-c2kd/README.md) · [Wave 7C](runs/rgbs50-c2kd/A0-SonarAug-s11/summary.json) |
+| `RGBS50 Val6518`（3 种子 `s11/23/37`）：静态 `DA-BLOG`（B1）与在线 TTA-KD（B2） | B1 静态 `dual d0−dinf +2.38±0.34 pp AP50`（3/3 正，6 档单调，`b1_gate_passed: false`）；B2 后 60% 条件在线 TTA `DQE` Ep `+5.86` / Con4 `+6.07 pp`（3/3，净光学 `+5.85 pp`） | [B1 汇总](runs/uxo-sonar-regime-fusion-lite/rgbs50-lite/val6518_3seed_summary.json) · [B2 汇总](runs/uxo-sonar-regime-fusion-lite/rgbs50-wave6b-tta/wave6b_summary.json) |
+| 6:2:2 `Train2655 / Val885` 阶段 2.6/2.7 完整 3 种子 + `Test885` 一次记分 | `B0` `Val885 64.02±0.44% mAP`；`DA-CMOLD-Lite` `d0 64.21±0.42%`（录音簇 Bootstrap `Δ=+0.16 [-0.14,+0.38]` 跨零）；`Test885 d0` 一次记分 `B0 49.84% → Lite 51.74%`（`+1.90 pp`, 3/3 正，但逐录音均值仅 `+0.03 pp`） | [阶段 2.6](runs/da-cmold-phase26/README.md) · [阶段 2.7](runs/da-cmold-phase27/README.md) · [Test885 记分](runs/da-cmold-phase27/test885_summary.json) |
+| `Train2091 / Val725` 声呐标注预算（Core210 / 315 / 420，3 种子） | 纯声呐 vs 光学 KD `AP50`：210 张 `86.28 / 88.62%`、315 张 `87.94 / 88.30%`、420 张 `91.70 / 93.22%`；两臂达到 90% 最低档均为 420 张 | [预算主报告](runs/sonar-core-label-budget/README.md) · [机制拆分](runs/sonar-core-label-budget/mechanisms/README.md) |
+
 ## DA-CMOLD 变浊度声光融合与特权蒸馏（Train2655 / Val885，2026-12-09）
 
 6:2:2 录音级划分（`Train2655 / Val885`），本机单卡 `RTX 5060 Ti`、FP32、固定末轮 `actual raw`；**全程未读取、未评价 `Test885`**。单 seed 与双 seed 读数分列如下（单位：%）：

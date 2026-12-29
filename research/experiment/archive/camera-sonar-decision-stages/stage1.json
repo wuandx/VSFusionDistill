@@ -1,0 +1,99 @@
+{
+  "phase": 1,
+  "samples": 725,
+  "recordings": {
+    "2023-09-20_171105": 81,
+    "2023-09-21_101416": 81,
+    "2023-09-21_101622": 80,
+    "2023-09-21_120653": 81,
+    "2023-09-21_120912": 81,
+    "2023-09-21_121124": 80,
+    "2023-09-21_121327": 80,
+    "2023-09-21_155609": 81,
+    "2023-09-21_160146": 80
+  },
+  "summary_columns": [
+    "both",
+    "camera_only",
+    "sonar_only",
+    "neither",
+    "camera_fp",
+    "sonar_fp"
+  ],
+  "levels": {
+    "d0": [
+      703,
+      22,
+      0,
+      0,
+      74,
+      130
+    ],
+    "d3": [
+      703,
+      22,
+      0,
+      0,
+      72,
+      130
+    ],
+    "d4": [
+      703,
+      22,
+      0,
+      0,
+      57,
+      130
+    ],
+    "ood_d5_veil": [
+      172,
+      7,
+      531,
+      15,
+      486,
+      130
+    ],
+    "dinf": [
+      0,
+      0,
+      703,
+      22,
+      0,
+      130
+    ]
+  },
+  "rows": 3625,
+  "archive_check_passed": true,
+  "input_sha256": {
+    "experiment/archive/cmold-single-loss/factorial/val725-coco.json": "9c9e0dad6d1dc3ed1a776cee98e46560d98f223d5ba1f5f4a33f1ab7e694b1b7",
+    "DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-6-2-2/camera_val_coco.json": "58b8bf9c8e5244342785645a16d471e406c532b46a60f4abb88eac45c6b6216c",
+    "DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-6-2-2/sonar_val_coco.json": "b68d55f6fa29b491f981a2860c93904b2cb6c8b8d4c9348a71896060fe70034d",
+    "runs/da-cmold-phase1/bcam-deg/status.json": "fa7c81e8eeb6ed3dae6ebb23d399b8aa261ef8a1a68a4e24518c4309a8e3f407",
+    "runs/da-cmold-phase1/b0-sonar/status.json": "426fd235eb4fb88c27536180fbffc76a84fbd3f12f7b469444841ad37cd51472",
+    "runs/da-cmold-phase27/seed-0/b0-gatecls/status.json": "85bb185daff0d5dea883f4b26939bc63b3dcfb8cde80b160375e29080f5afeeb",
+    "runs/da-cmold-phase0/phase0_summary.json": "c9999087fb00615b6a1cc0ff8b23c7437c6edfc9443f71a408e217e860dd2217",
+    "runs/da-cmold-phase27/val885_iqm_10levels.json": "ab969418ce1834cd04c07591fe6209506b4a7984cfc4e8229f591e8dbb7461f1",
+    "runs/da-cmold-phase1/b0-sonar/val885_d0_predictions.json": "0d473255feca37d59712a30f9b38175c008af9d0f2c31923fd4cc59333267158",
+    "runs/da-cmold-phase1/bcam-deg/val885_d0_predictions.json": "d32ce74f68296ded84644e1a881d12e080c696c37bd57a149d623ec5354282e8",
+    "runs/da-cmold-phase27/seed-0/b0-gatecls/val885_d0_predictions.json": "bc4908eea882a6102bdf42505788f04e5c49c98b54bd7a7adfac797f9e895803",
+    "runs/da-cmold-phase1/bcam-deg/val885_d3_predictions.json": "e3b73f8f09246f5ac53de8bc041ebf1c233dc3c6f526ffdc4ab8a9647f52e448",
+    "runs/da-cmold-phase27/seed-0/b0-gatecls/val885_d3_predictions.json": "bf1e73f3268d22507f7639232e10822e51af9bdef96cdc09aa4d136fefe4b78a",
+    "runs/da-cmold-phase1/bcam-deg/val885_d4_predictions.json": "6def68e6aee921c6bf657d7eb73ae306a79599f041f4679b33645f78a3147483",
+    "runs/da-cmold-phase27/seed-0/b0-gatecls/val885_d4_predictions.json": "5e3bb6ea5c654d807a37dabb03d5593e6141e925548f0708f8dad8b399bb0560",
+    "runs/da-cmold-phase2/seed-0/stress-test/bcam_deg_ood_d5_veil_predictions.json": "eed7db6cb2f7199152a50321b9688cd5e296fd3a3092808b6ab932a9c5dcf008",
+    "runs/da-cmold-phase27/seed-0/stress-test/b0-gatecls/val885_ood_d5_veil_predictions.json": "f610f530a1ada23eacab1c4b894dbb29673661b11a058b62ec32c0bd05a214db",
+    "runs/da-cmold-phase1/bcam-deg/val885_dinf_predictions.json": "925516d5549dc7d4d9ef4ec0549b52e53c8ffe41055d2b0e8588dc0be136a236",
+    "runs/da-cmold-phase27/seed-0/b0-gatecls/val885_dinf_predictions.json": "0d473255feca37d59712a30f9b38175c008af9d0f2c31923fd4cc59333267158"
+  },
+  "frame_cache_sha256": "e23a6e4b5a711f1a894dd480fb945360d2a990c2cf385e581111e7e6851f3f90",
+  "quality_p05_train2655": {
+    "avg_grad": 10.260004515520214,
+    "rms_contrast": 19.596961870551013
+  },
+  "seed": 0,
+  "model_weight_sha256_from_status": {
+    "camera": "8ed6f7c39d4678a02c8005bacd064a75e05f6f208edf3c18863553aa44373b30",
+    "sonar": "2c4fb40c04a288ea713488500fc54ad0c3a238ffed67ab1da5026505adb65cef",
+    "lite": "2c8a030d84a0724b9a84ec2a142a596a18fe470f91153d907da4935fb4e1530d"
+  }
+}

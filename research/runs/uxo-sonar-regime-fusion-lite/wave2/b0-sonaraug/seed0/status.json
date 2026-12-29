@@ -1,0 +1,210 @@
+{
+  "modality": "sonar",
+  "arch": "s",
+  "total_steps": 9050,
+  "updates": 9050,
+  "steps_per_epoch": 181,
+  "epochs_completed": 50,
+  "batch_size": 8,
+  "seed": 0,
+  "use_flip": true,
+  "use_deg_aug": false,
+  "deterministic": true,
+  "train_pairs": 1445,
+  "val_pairs": 1531,
+  "split_dir": "/root/wzl/uxo-sonar-regime-fusion-lite/DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-sonar-regime-20261212",
+  "init_ckpt": "/root/wzl/uxo-sonar-regime-fusion-lite/runs/recording-repartition-5890/assets/yolox_s_coco.pth",
+  "init_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+  "init_info": {
+    "backbone_tensors": 210,
+    "neck_tensors": 162
+  },
+  "raw_ckpt": "/root/wzl/uxo-sonar-regime-fusion-lite/runs/uxo-sonar-regime-fusion-lite/wave2/b0-sonaraug/seed0/raw_epoch_9050steps.pth",
+  "raw_sha256": "ecd399458f4d358fa351ed688a35a09f5262396f4af61f5031c6bb3b39b64ab6",
+  "elapsed_seconds": 2371.4820640087128,
+  "gpu": "NVIDIA GeForce RTX 5090 D v2",
+  "val_history": {
+    "1810": {
+      "d0": {
+        "mAP": 0.44836821404626087,
+        "AP50": 0.8033395780079797,
+        "AP75": 0.4829450376483075,
+        "APsmall": -1.0,
+        "APmedium": 0.32836164916592137,
+        "APlarge": 0.6056982400581964,
+        "AR1": 0.5232127735975041,
+        "AR10": 0.5266503918256983,
+        "AR100": 0.5266503918256983,
+        "ARsmall": -1.0,
+        "ARmedium": 0.42400378983634796,
+        "ARlarge": 0.6583041248397286
+      }
+    },
+    "3620": {
+      "d0": {
+        "mAP": 0.43610631463922317,
+        "AP50": 0.7516284652550713,
+        "AP75": 0.487252192541073,
+        "APsmall": -1.0,
+        "APmedium": 0.30050407887152936,
+        "APlarge": 0.6139920276675362,
+        "AR1": 0.5116746917217849,
+        "AR10": 0.5166253257300106,
+        "AR100": 0.5166253257300106,
+        "ARsmall": -1.0,
+        "ARmedium": 0.40434039621016366,
+        "ARlarge": 0.6781829439909935
+      }
+    },
+    "5430": {
+      "d0": {
+        "mAP": 0.4544938644573946,
+        "AP50": 0.7608873166471651,
+        "AP75": 0.5073699707043072,
+        "APsmall": -1.0,
+        "APmedium": 0.31204037496234643,
+        "APlarge": 0.6319949635711587,
+        "AR1": 0.5335685613698807,
+        "AR10": 0.5358409835375909,
+        "AR100": 0.5358409835375909,
+        "ARsmall": -1.0,
+        "ARmedium": 0.4233977605512489,
+        "ARlarge": 0.6942369202864558
+      }
+    },
+    "7240": {
+      "d0": {
+        "mAP": 0.4619453276639088,
+        "AP50": 0.76024352762222,
+        "AP75": 0.5170461185548216,
+        "APsmall": -1.0,
+        "APmedium": 0.3265110360896174,
+        "APlarge": 0.6316297726109211,
+        "AR1": 0.5479044573103935,
+        "AR10": 0.5493018382889262,
+        "AR100": 0.5493018382889262,
+        "ARsmall": -1.0,
+        "ARmedium": 0.42918966408268727,
+        "ARlarge": 0.7092245676580042
+      }
+    },
+    "9050": {
+      "d0": {
+        "mAP": 0.4738735880571965,
+        "AP50": 0.7781268179468341,
+        "AP75": 0.5250777111688805,
+        "APsmall": -1.0,
+        "APmedium": 0.3426176663307087,
+        "APlarge": 0.6405614044987662,
+        "AR1": 0.5576709233734196,
+        "AR10": 0.5595637948997989,
+        "AR100": 0.5595637948997989,
+        "ARsmall": -1.0,
+        "ARmedium": 0.4392751076658054,
+        "ARlarge": 0.7165127748068925
+      }
+    }
+  },
+  "final_pooled": {
+    "mAP": 0.4738735880571965,
+    "AP50": 0.7781268179468341,
+    "AP75": 0.5250777111688805,
+    "APsmall": -1.0,
+    "APmedium": 0.3426176663307087,
+    "APlarge": 0.6405614044987662,
+    "AR1": 0.5576709233734196,
+    "AR10": 0.5595637948997989,
+    "AR100": 0.5595637948997989,
+    "ARsmall": -1.0,
+    "ARmedium": 0.4392751076658054,
+    "ARlarge": 0.7165127748068925
+  },
+  "final_per_class": {
+    "100lbs_aircraft_bomb": {
+      "mAP": 0.538469680702171,
+      "AP50": 0.8733417538432707,
+      "AP75": 0.6104369667547999,
+      "APsmall": -1.0,
+      "APmedium": 0.3680745626628076,
+      "APlarge": 0.596540219497209,
+      "AR1": 0.611013986013986,
+      "AR10": 0.6148601398601399,
+      "AR100": 0.6148601398601399,
+      "ARsmall": -1.0,
+      "ARmedium": 0.47333333333333333,
+      "ARlarge": 0.6642352941176471
+    },
+    "mortar_shell": {
+      "mAP": 0.3246596978550996,
+      "AP50": 0.553691522970628,
+      "AP75": 0.309319003412117,
+      "APsmall": -1.0,
+      "APmedium": 0.15356523741646647,
+      "APlarge": 0.6621571367552125,
+      "AR1": 0.418324607329843,
+      "AR10": 0.4201570680628273,
+      "AR100": 0.4201570680628273,
+      "ARsmall": -1.0,
+      "ARmedium": 0.2432,
+      "ARlarge": 0.7553030303030303
+    },
+    "incindiary_grenade": {
+      "mAP": 0.5584913856143189,
+      "AP50": 0.9073471770266038,
+      "AP75": 0.6554771633397246,
+      "APsmall": -1.0,
+      "APmedium": 0.5062131989128521,
+      "APlarge": 0.6629868572438771,
+      "AR1": 0.6436741767764298,
+      "AR10": 0.6436741767764298,
+      "AR100": 0.6436741767764298,
+      "ARsmall": -1.0,
+      "ARmedium": 0.6012919896640827,
+      "ARlarge": 0.73
+    }
+  },
+  "final_fixed_op": {
+    "score_thr": 0.25,
+    "iou_thr": 0.5,
+    "overall": {
+      "frames": 1531,
+      "r50_hit": 1322,
+      "wrong_top1": 224,
+      "wrong_top1_iou50": 123,
+      "miss": 13,
+      "unmatched_fp": 761,
+      "R50": 0.8634879163945134
+    },
+    "per_class": {
+      "100lbs_aircraft_bomb": {
+        "frames": 572,
+        "r50_hit": 516,
+        "wrong_top1": 96,
+        "wrong_top1_iou50": 11,
+        "miss": 1,
+        "unmatched_fp": 366,
+        "R50": 0.9020979020979021
+      },
+      "mortar_shell": {
+        "frames": 382,
+        "r50_hit": 264,
+        "wrong_top1": 76,
+        "wrong_top1_iou50": 64,
+        "miss": 12,
+        "unmatched_fp": 217,
+        "R50": 0.6910994764397905
+      },
+      "incindiary_grenade": {
+        "frames": 577,
+        "r50_hit": 542,
+        "wrong_top1": 52,
+        "wrong_top1_iou50": 48,
+        "miss": 0,
+        "unmatched_fp": 178,
+        "R50": 0.9393414211438474
+      }
+    }
+  },
+  "new_test_read": false,
+  "source_test_read": false
+}

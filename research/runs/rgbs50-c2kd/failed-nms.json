@@ -1,0 +1,23 @@
+{
+  "status": "failed",
+  "pid": 1067130,
+  "time": 1797261284.4822452,
+  "freeze": "0780044b00f1c018f074630a765b64b40ecfd71b142de0ba15c374bb8192ef19",
+  "completed": {},
+  "pending": [
+    "A0-s11",
+    "M1-s11",
+    "M3-s11",
+    "M4-s11",
+    "A0-s23",
+    "M1-s23",
+    "M3-s23",
+    "M4-s23",
+    "A0-s37",
+    "M1-s37",
+    "M3-s37",
+    "M4-s37"
+  ],
+  "current": "teacher",
+  "error": "Traceback (most recent call last):\n  File \"/mnt/d/agent_workspace/水下/声呐目标检测_workflow/tools/baselines/rgbs50/run.py\", line 92, in queue\n    fit(cfg,DATA/('train'+suffix),DATA/('val'+suffix),folder,\n  File \"/mnt/d/agent_workspace/水下/声呐目标检测_workflow/tools/baselines/marine_debris_c2kd/train.py\", line 285, in fit\n    main = evaluate(fresh, val, folder, eval_batch, reference=reference,\n  File \"/mnt/d/agent_workspace/水下/声呐目标检测_workflow/tools/baselines/marine_debris_c2kd/evaluation.py\", line 134, in evaluate\n    gt, predictions = infer(model, val, batch_size, threshold, progress)\n  File \"/home/ty/mycode/VSFusionDistill/.venv-gpu/lib/python3.10/site-packages/torch/utils/_contextlib.py\", line 116, in decorate_context\n    return func(*args, **kwargs)\n  File \"/mnt/d/agent_workspace/水下/声呐目标检测_workflow/tools/baselines/marine_debris_c2kd/evaluation.py\", line 73, in infer\n    outputs = model.predict(images, score_thr=threshold)\n  File \"/home/ty/mycode/VSFusionDistill/.venv-gpu/lib/python3.10/site-packages/torch/utils/_contextlib.py\", line 116, in decorate_context\n    return func(*args, **kwargs)\n  File \"/mnt/d/agent_workspace/水下/声呐目标检测_workflow/tools/baselines/marine_debris_c2kd/model.py\", line 81, in predict\n    results = self.head.predict_by_feat(*self(images), batch_img_metas=metas,\n  File \"/home/ty/mycode/VSFusionDistill/.venv-gpu/lib/python3.10/site-packages/mmdet/models/dense_heads/yolox_head.py\", line 317, in predict_by_feat\n    self._bbox_post_process(\n  File \"/home/ty/mycode/VSFusionDistill/.venv-gpu/lib/python3.10/site-packages/mmdet/models/dense_heads/yolox_head.py\", line 392, in _bbox_post_process\n    det_bboxes, keep_idxs = batched_nms(results.bboxes, results.scores,\n  File \"/home/ty/mycode/VSFusionDistill/.venv-gpu/lib/python3.10/site-packages/mmcv/ops/nms.py\", line 303, in batched_nms\n    dets, keep = nms_op(boxes_for_nms, scores, **nms_cfg_)\n  File \"/home/ty/mycode/VSFusionDistill/.venv-gpu/lib/python3.10/site-packages/mmengine/utils/misc.py\", line 395, in new_func\n    output = old_func(*args, **kwargs)\n  File \"/home/ty/mycode/VSFusionDistill/.venv-gpu/lib/python3.10/site-packages/mmcv/ops/nms.py\", line 127, in nms\n    inds = NMSop.apply(boxes, scores, iou_threshold, offset, score_threshold,\n  File \"/home/ty/mycode/VSFusionDistill/.venv-gpu/lib/python3.10/site-packages/torch/autograd/function.py\", line 575, in apply\n    return super().apply(*args, **kwargs)  # type: ignore[misc]\n  File \"/home/ty/mycode/VSFusionDistill/.venv-gpu/lib/python3.10/site-packages/mmcv/ops/nms.py\", line 27, in forward\n    inds = ext_module.nms(\nRuntimeError: nms_impl: implementation for device cuda:0 not found.\n\n"
+}

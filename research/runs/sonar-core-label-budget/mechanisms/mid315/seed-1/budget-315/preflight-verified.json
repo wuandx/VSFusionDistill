@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "seed": 1,
+  "budget": 315,
+  "initial_sha256": "a802cd46bd3d5b44c53505d3e871699f09aea824cc6e9ac5a72c838180d082dc",
+  "first_visited": [
+    "2023-09-21_124440_0266",
+    "2023-09-20_180506_0597",
+    "2023-09-21_103927_0642",
+    "2023-09-21_122855_0271",
+    "2023-09-21_123841_0511",
+    "2023-09-21_122855_0096",
+    "2023-09-21_103140_0175",
+    "2023-09-21_161916_0205"
+  ],
+  "first_mask": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "hard_losses_a": {
+    "uncoupled_sonar/loss_cls": 0.36372271180152893,
+    "uncoupled_sonar/loss_bbox": 1.0564326047897339,
+    "uncoupled_sonar/loss_obj": 0.5012010931968689
+  },
+  "hard_losses_c": {
+    "uncoupled_sonar/loss_cls": 0.36372271180152893,
+    "uncoupled_sonar/loss_bbox": 1.0564326047897339,
+    "uncoupled_sonar/loss_obj": 0.5012010931968689
+  },
+  "kd_gradient": {
+    "obj": 0.12901802361011505,
+    "cls": 0.7299128174781799
+  }
+}

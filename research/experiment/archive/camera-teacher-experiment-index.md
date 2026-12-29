@@ -1,6 +1,18 @@
 # UXO 相机教师和双端小实验索引
 
-按实验留档，包括改善、退化和只做诊断的试验。各链接记录原始结果、固定数据、步骤、权重身份及逐类或逐录音证据。跨划分分数留在各自的验证口径中。 [实验总表](../results-2026-12-09.md) · [评测协议](../evaluation-2026-12-09.md)
+2026-12-29 [Wave 9 蒸馏完训复核](uxo-kd-transfer-audit/wave9/README.md)。新增 B、C、E 各 8 种子，复核 48 份权重与 Val1531 预测。真实配对较同类跨录音置换的 mAP 差 +0.49 点 [−1.42, +2.41]，没有确立优势或等效。附分 IoU、框名次和训练期低重合率更正。
+
+2026-12-28 [Wave 9A Gate 4 与 UIEB 过渡宽度复核](uxo-wave9a-gate4-review/README.md)。19 个原模型结果对齐。固定阈值与减半宽度不保证过渡区图像的降权幅度或触发数不变。
+
+2026-12-28 [SonarAug 蒸馏 A–E 的复用与干预核查](uxo-kd-transfer-audit/controls/README.md) · [补实验方案](../plans/uxo-sonaraug-kd-controls.md)。核验 24 个既有末轮及增强组教师缓存，生成 C、E 训练目标。仅做离线核对，未训练新学生。
+
+按实验留档，包括改善、退化和只做诊断的试验。各链接记录原始结果、固定数据、步骤、权重身份及逐类或逐录音证据。跨划分分数留在各自的验证口径中。 [实验总表](../results-2026-12-29.md) · [评测协议](../evaluation-2026-12-29.md)
+
+2026-12-28 [离线蒸馏为什么有时有效](uxo-kd-transfer-audit/README.md)。汇合 Train2077、2091、2655 和 1445 的独立对照。未增广组核对 1,445 帧教师分布，增强组 24 个模型核对逐类 AP、等召回误报和 19 次逐录音剔除。明确区分局部增益、跨录音变化与相机独立贡献。
+
+2026-12-27 [频域与 Laplacian 联合门控](uxo-wave8a-frequency-audit/joint-gate/README.md)。合成雪全拦截，平滑降权影响 RGBS50 d0 的 157 帧，全部来自 uuv9。仅用完全抑制区时单独 Laplacian 达到相同结果。
+
+2026-12-27 [Wave 8A 复核与零训练频域硬门](uxo-wave8a-frequency-audit/README.md)。合成雪全拦截，但 RGBS50 Val6518 未加退化时三种子 AP50 均下降，平均 −1.53 pp。含频谱、逐分支敏感性和 pooled COCOeval。
 
 2026-11-26 固定相机教师，启动少标注声呐 2×2 和本机 KD 分支短试。1,800 对两项 KD 由 2,250 步 −2.56 点转为 4,500 步 +1.84 点，燃烧弹仍受损。本机完成分支消融，追加训练框内学生选点。 [实验入口与复算](../../runs/recording-repartition-5890/sonar-label-budget/README.md)
 
@@ -24,7 +36,7 @@
 | 燃烧弹两轮重标、固定预测换参考框 | 保留用户第一轮 24 张重标、双轮记录与同 8 张 Val 的参考框控制。固定预测更换参考框时 AP95 从 87.13% 到 0%，为小样本敏感性。 [用户第一轮](../../ARTIFACTS.md#workflow-local-artifacts) · [固定预测复算](grenade-val-reference-control/README.md) |
 | 120912 的 683 张补测、逐边盲审、训练近邻 | 两版旧教师的 AP75 为 98.97% / 94.05%，AP95 都为零。逐边诊断另存；683/683 在 125924 有表观近邻，表观匹配仍不足以判定 AP95。 [补测](../../ARTIFACTS.md#workflow-local-artifacts) · [24 张逐边](../../ARTIFACTS.md#workflow-local-artifacts) · [近邻](../../ARTIFACTS.md#workflow-local-artifacts) |
 | 42 张训练框候选与 125924 关键帧传播 | 暖色批量框规则有端缘漏包；125924 传播试点只通过该录音的小范围条件，候选另存。 [训练框候选](../../ARTIFACTS.md#workflow-local-artifacts) · [传播试点](../../ARTIFACTS.md#workflow-local-artifacts) |
-| 录音、场景和完整 GoPro 母片划分 | 保留按条件的 2,200/400/400、场景优先、GoPro 分组、旧炸弹 Val/Test 对调及新录音时间块。每次按实际冻结版本查模型成绩或待运行状态。 [条件候选](condition-aware-split-plan.md) · [场景分层](../../ARTIFACTS.md#workflow-local-artifacts) · [旧炸弹对调](../../ARTIFACTS.md#workflow-local-artifacts) · [新划分](../../ARTIFACTS.md#workflow-local-artifacts) |
+| 录音、场景和完整 GoPro 母片划分 | 保留按条件的 2,200/400/400、场景优先、GoPro 分组、旧炸弹 Val/Test 对调及新录音时间块。每次按实际冻结版本查模型成绩或待运行状态。 [条件候选](condition-aware-split-plan.md) · [场景分层](../../ARTIFACTS.md#workflow-local-artifacts) · [旧炸弹对调](../../ARTIFACTS.md#workflow-local-artifacts) · [新划分](../../DataSet/paired_scene_coverage_compact/recording-repartition/README.md) |
 | CMOLD/CMHD 的声呐学生和 KD 历史控制 | 旧 Test608 的纯声呐、清晰 KD、模糊 KD，及新划分同卡早训、50 轮续训和等步半量。模型结果与论文复现限制、声呐配准及标注对照分开登记。 [纯声呐](../../ARTIFACTS.md#workflow-local-artifacts) · [清晰](../../runs/kd-clear/README.md) · [模糊](../../runs/kd-camera-blur/README.md) · [新划分](../../runs/recording-repartition-5890/README.md) |
 
 ## 训练数据排列与声呐关联对照

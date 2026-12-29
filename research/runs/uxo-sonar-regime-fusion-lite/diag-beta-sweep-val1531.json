@@ -1,0 +1,28 @@
+{
+  "split": "Val1531",
+  "condition": "d0",
+  "test_content_read": false,
+  "provenance": "Zero-training beta diagnostic sweep on 9 pilot checkpoints (B0, C1-orig, C1-zs x seed 0..2) on RTX 5090; beta=0.0 matches oracle-cls-val1531.json base AP50.",
+  "betas": [0.0, 2.0, 6.0, 8.0, 10.0],
+  "three_seed_mean_ap50_pct": {
+    "b0-sonar": [51.64, 59.80, 70.75, 71.45, 71.19],
+    "c1-orig": [37.41, 47.00, 53.49, 55.43, 56.27],
+    "c1-zs": [49.30, 56.23, 63.10, 64.42, 64.96]
+  },
+  "oracle_cls_reference_ap50_pct": {
+    "b0-sonar": 74.68,
+    "c1-orig": 58.51,
+    "c1-zs": 69.63
+  },
+  "per_seed_key_points_ap50_pct": {
+    "b0-sonar-seed0": {"beta0": 49.84, "beta2": 54.74, "peak": 60.46, "peak_beta": 6.0},
+    "b0-sonar-seed1": {"beta0": 53.01, "beta2": 60.82, "peak": 75.79, "peak_beta": 8.0},
+    "b0-sonar-seed2": {"beta0": 52.06, "beta2": 63.85, "peak": 78.49, "peak_beta": 10.0},
+    "c1-orig-seed0": {"beta0": 33.94, "beta2": 39.93, "peak": 55.50, "peak_beta": 15.0},
+    "c1-orig-seed1": {"beta0": 35.08, "beta2": 50.56, "peak": 54.59, "peak_beta": 6.0},
+    "c1-orig-seed2": {"beta0": 43.21, "beta2": 50.52, "peak": 60.16, "peak_beta": 8.0},
+    "c1-zs-seed0": {"beta0": 38.06, "beta2": 42.31, "peak": 48.52, "peak_beta": 15.0},
+    "c1-zs-seed1": {"beta0": 50.01, "beta2": 58.92, "peak": 70.71, "peak_beta": 10.0},
+    "c1-zs-seed2": {"beta0": 59.82, "beta2": 67.46, "peak": 76.39, "peak_beta": 8.0}
+  }
+}

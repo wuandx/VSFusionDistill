@@ -1,0 +1,6247 @@
+[
+  {
+    "epoch": 1,
+    "updates": 181,
+    "last_lr": 0.0005005530973451328,
+    "det_s": 24.905105306298694,
+    "det_v": 0.0,
+    "sonar_objects": 1445,
+    "paired": 0,
+    "passed": 0,
+    "ramp": 0.0,
+    "kd": 0.0,
+    "weighted_kd": 0.0,
+    "total": 24.905105306298694,
+    "grad_norm": 141.51584844431167,
+    "seconds_per_step": 0.1412324694034165
+  },
+  {
+    "epoch": 2,
+    "updates": 362,
+    "last_lr": 0.0010011061946902655,
+    "det_s": 5.002589412815663,
+    "det_v": 0.0,
+    "sonar_objects": 1445,
+    "paired": 0,
+    "passed": 0,
+    "ramp": 0.0,
+    "kd": 0.0,
+    "weighted_kd": 0.0,
+    "total": 5.002589412815663,
+    "grad_norm": 52.358881407679775,
+    "seconds_per_step": 0.1321760865249311
+  },
+  {
+    "epoch": 3,
+    "updates": 543,
+    "last_lr": 0.0012496718130838406,
+    "det_s": 3.74146397864621,
+    "det_v": 0.0,
+    "sonar_objects": 1445,
+    "paired": 0,
+    "passed": 0,
+    "ramp": 0.0,
+    "kd": 0.0,
+    "weighted_kd": 0.0,
+    "total": 3.74146397864621,
+    "grad_norm": 30.875629857100176,
+    "seconds_per_step": 0.13230340657447007
+  },
+  {
+    "epoch": 4,
+    "updates": 724,
+    "last_lr": 0.0012470700595444628,
+    "det_s": 2.9560432947801623,
+    "det_v": 0.0,
+    "sonar_objects": 1445,
+    "paired": 0,
+    "passed": 0,
+    "ramp": 0.0,
+    "kd": 0.0,
+    "weighted_kd": 0.0,
+    "total": 2.9560432947801623,
+    "grad_norm": 25.16354003400434,
+    "seconds_per_step": 0.13329706880687195
+  },
+  {
+    "epoch": 5,
+    "updates": 905,
+    "last_lr": 0.0012418851005707718,
+    "det_s": 2.518358438054501,
+    "det_v": 0.0,
+    "sonar_objects": 1445,
+    "paired": 0,
+    "passed": 0,
+    "ramp": 0.0,
+    "kd": 0.0,
+    "weighted_kd": 0.0,
+    "total": 2.518358438054501,
+    "grad_norm": 23.701433376712693,
+    "seconds_per_step": 0.13269558901678596
+  },
+  {
+    "epoch": 6,
+    "updates": 1086,
+    "last_lr": 0.001234139606033199,
+    "det_s": 2.198612836184423,
+    "det_v": 0.782446141071741,
+    "sonar_objects": 1445,
+    "paired": 1437,
+    "passed": 1437,
+    "ramp": 0.049723756906077325,
+    "kd": 0.3066539169181118,
+    "weighted_kd": 0.003763610292687171,
+    "total": 2.9848225880722974,
+    "grad_norm": 28.867138024851762,
+    "seconds_per_step": 0.254784843911422,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 84,
+        "paired": 84,
+        "passed": 84
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 83,
+        "paired": 83,
+        "passed": 83
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 84,
+        "paired": 84,
+        "passed": 84
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 84,
+        "paired": 84,
+        "passed": 84
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 84,
+        "paired": 84,
+        "passed": 84
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 83,
+        "paired": 83,
+        "passed": 83
+      }
+    ]
+  },
+  {
+    "epoch": 7,
+    "updates": 1267,
+    "last_lr": 0.0012238674410709816,
+    "det_s": 2.0315834856823662,
+    "det_v": 0.6729358785389536,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1444,
+    "ramp": 0.1497237569060773,
+    "kd": 0.21104242480797333,
+    "weighted_kd": 0.007663511424790626,
+    "total": 2.7121828827410113,
+    "grad_norm": 27.077321700628293,
+    "seconds_per_step": 0.2466643519557431,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 84
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 8,
+    "updates": 1448,
+    "last_lr": 0.0012111135180257438,
+    "det_s": 1.8775480636575603,
+    "det_v": 0.6306056921982633,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 0.24972375690607732,
+    "kd": 0.12030274748225897,
+    "weighted_kd": 0.0074115204368015095,
+    "total": 2.515565280756239,
+    "grad_norm": 26.51634107768865,
+    "seconds_per_step": 0.252782131613101,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 9,
+    "updates": 1629,
+    "last_lr": 0.0011959336000740854,
+    "det_s": 1.827244102625557,
+    "det_v": 0.6043577406617159,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 0.34972375690607727,
+    "kd": 0.08113639822836903,
+    "weighted_kd": 0.007053890105152607,
+    "total": 2.438655738672499,
+    "grad_norm": 26.916986960732476,
+    "seconds_per_step": 0.24847309080657462,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 10,
+    "updates": 1810,
+    "last_lr": 0.0011783940574177484,
+    "det_s": 1.723733560815042,
+    "det_v": 0.577630316848913,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 0.4497237569060773,
+    "kd": 0.05777450638838647,
+    "weighted_kd": 0.006458271797231807,
+    "total": 2.307822149761474,
+    "grad_norm": 26.09507413200252,
+    "seconds_per_step": 0.24751763848603306,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 11,
+    "updates": 1991,
+    "last_lr": 0.0011585715770973525,
+    "det_s": 1.6414400859432325,
+    "det_v": 0.5664438977425929,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 0.5497237569060772,
+    "kd": 0.046668453651444355,
+    "weighted_kd": 0.0064211752910568855,
+    "total": 2.214305151891972,
+    "grad_norm": 26.282988089882867,
+    "seconds_per_step": 0.25271346604416806,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 12,
+    "updates": 2172,
+    "last_lr": 0.0011365528276984645,
+    "det_s": 1.5461297509419984,
+    "det_v": 0.549819057323656,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 0.6497237569060772,
+    "kd": 0.040483637157189584,
+    "weighted_kd": 0.006582879968702952,
+    "total": 2.1025316925997233,
+    "grad_norm": 26.034326764101483,
+    "seconds_per_step": 0.25228095055237487,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 13,
+    "updates": 2353,
+    "last_lr": 0.001112434080415986,
+    "det_s": 1.557072002584763,
+    "det_v": 0.5393173495379601,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 0.7497237569060773,
+    "kd": 0.03255060858232129,
+    "weighted_kd": 0.006076854042887356,
+    "total": 2.102466201255335,
+    "grad_norm": 25.806444979504327,
+    "seconds_per_step": 0.25279096482856744,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 14,
+    "updates": 2534,
+    "last_lr": 0.001086320788133654,
+    "det_s": 1.4623931442176439,
+    "det_v": 0.5373639582929032,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 0.8497237569060774,
+    "kd": 0.03145425364591222,
+    "weighted_kd": 0.006687002651529473,
+    "total": 2.0064440939307873,
+    "grad_norm": 25.968073386513726,
+    "seconds_per_step": 0.2538799033812196,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 15,
+    "updates": 2715,
+    "last_lr": 0.0010583271243590228,
+    "det_s": 1.4412893616692137,
+    "det_v": 0.5278665748584336,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 0.9497237569060772,
+    "kd": 0.027464554416149527,
+    "weighted_kd": 0.006511939234529652,
+    "total": 1.9756678645782049,
+    "grad_norm": 26.01160172731178,
+    "seconds_per_step": 0.2501595158120926,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 16,
+    "updates": 2896,
+    "last_lr": 0.0010285754840298074,
+    "det_s": 1.3623465279847877,
+    "det_v": 0.5116784420296632,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.022028039775541804,
+    "weighted_kd": 0.005507009943885451,
+    "total": 1.8795319782436224,
+    "grad_norm": 25.88519052115593,
+    "seconds_per_step": 0.2548169907235839,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 17,
+    "updates": 3077,
+    "last_lr": 0.0009971959483741873,
+    "det_s": 1.3298818393306837,
+    "det_v": 0.5078964445801729,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.020332547542716257,
+    "weighted_kd": 0.005083136885679064,
+    "total": 1.842861420541837,
+    "grad_norm": 25.740253195578223,
+    "seconds_per_step": 0.25520075032601997,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 18,
+    "updates": 3258,
+    "last_lr": 0.0009643257161648208,
+    "det_s": 1.2972545880639093,
+    "det_v": 0.4992729927624128,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.020352077554623232,
+    "weighted_kd": 0.005088019388655808,
+    "total": 1.8016156010864848,
+    "grad_norm": 25.934575950243197,
+    "seconds_per_step": 0.25625587230932884,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 19,
+    "updates": 3439,
+    "last_lr": 0.0009301085038532716,
+    "det_s": 1.2427329131252858,
+    "det_v": 0.489594772705057,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.016483530247820673,
+    "weighted_kd": 0.004120882561955168,
+    "total": 1.7364485665579528,
+    "grad_norm": 24.963604468667047,
+    "seconds_per_step": 0.2537128322153836,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 20,
+    "updates": 3620,
+    "last_lr": 0.0008946939172075948,
+    "det_s": 1.2108670838630002,
+    "det_v": 0.48256694751879126,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.017287144519759146,
+    "weighted_kd": 0.0043217861299397866,
+    "total": 1.6977558149158625,
+    "grad_norm": 25.559625003877926,
+    "seconds_per_step": 0.25217561898347846,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 21,
+    "updates": 3801,
+    "last_lr": 0.0008582367972004333,
+    "det_s": 1.1625516964585743,
+    "det_v": 0.4762058216893212,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.015215175580078972,
+    "weighted_kd": 0.003803793895019743,
+    "total": 1.6425613158315584,
+    "grad_norm": 25.74215784652457,
+    "seconds_per_step": 0.2536785119227314,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 22,
+    "updates": 3982,
+    "last_lr": 0.0008208965430075605,
+    "det_s": 1.143403849219749,
+    "det_v": 0.46876631314912554,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.014724419112651717,
+    "weighted_kd": 0.003681104778162929,
+    "total": 1.6158512672666687,
+    "grad_norm": 25.85234405981243,
+    "seconds_per_step": 0.2539974864310513,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 23,
+    "updates": 4163,
+    "last_lr": 0.0007828364150768771,
+    "det_s": 1.065563676436303,
+    "det_v": 0.4649140721197286,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.0143385065271833,
+    "weighted_kd": 0.003584626631795825,
+    "total": 1.5340623727160922,
+    "grad_norm": 25.36892538966395,
+    "seconds_per_step": 0.25292655568504296,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 24,
+    "updates": 4344,
+    "last_lr": 0.0007442228213150081,
+    "det_s": 1.0569834537927616,
+    "det_v": 0.45710709913330183,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.014105756828839279,
+    "weighted_kd": 0.0035264392072098198,
+    "total": 1.517616993814542,
+    "grad_norm": 25.56299343425266,
+    "seconds_per_step": 0.24791951703315457,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 25,
+    "updates": 4525,
+    "last_lr": 0.0007052245895124676,
+    "det_s": 1.0076488141196867,
+    "det_v": 0.45138940396229865,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.012749164097669704,
+    "weighted_kd": 0.003187291024417426,
+    "total": 1.4622255122464005,
+    "grad_norm": 25.420157416749397,
+    "seconds_per_step": 0.24674332892240503,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 26,
+    "updates": 4706,
+    "last_lr": 0.0006660122291885133,
+    "det_s": 0.9473014513431992,
+    "det_v": 0.4465909605197485,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.013287962658732142,
+    "weighted_kd": 0.0033219906646830355,
+    "total": 1.397214398858297,
+    "grad_norm": 25.44130901737108,
+    "seconds_per_step": 0.25409181782324897,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 27,
+    "updates": 4887,
+    "last_lr": 0.000626757186083087,
+    "det_s": 0.9459491009870287,
+    "det_v": 0.442574562041799,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.01303386651185336,
+    "weighted_kd": 0.00325846662796334,
+    "total": 1.391782124398163,
+    "grad_norm": 25.37425956936831,
+    "seconds_per_step": 0.24977205273468892,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 28,
+    "updates": 5068,
+    "last_lr": 0.000587631092555375,
+    "det_s": 0.8867500938104661,
+    "det_v": 0.43645176859521073,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.011895488008589212,
+    "weighted_kd": 0.002973872002147303,
+    "total": 1.3261757381054577,
+    "grad_norm": 25.357263048709427,
+    "seconds_per_step": 0.24837724790613822,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 29,
+    "updates": 5249,
+    "last_lr": 0.0005488050171664244,
+    "det_s": 0.8238994034614352,
+    "det_v": 0.42421065970679017,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.011289390364857339,
+    "weighted_kd": 0.0028223475912143347,
+    "total": 1.2509324102770558,
+    "grad_norm": 24.37468483961748,
+    "seconds_per_step": 0.25009540976243844,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 30,
+    "updates": 5430,
+    "last_lr": 0.0005104487167268202,
+    "det_s": 0.8005830971575574,
+    "det_v": 0.428940144691678,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.011373497231848002,
+    "weighted_kd": 0.0028433743079620006,
+    "total": 1.2323666195184486,
+    "grad_norm": 24.934713542790703,
+    "seconds_per_step": 0.2543306128895013,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 31,
+    "updates": 5611,
+    "last_lr": 0.00047272989407964503,
+    "det_s": 0.7553980254995231,
+    "det_v": 0.42074043003235073,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.011485160806972677,
+    "weighted_kd": 0.0028712902017431693,
+    "total": 1.1790097444755596,
+    "grad_norm": 24.944967828402863,
+    "seconds_per_step": 0.24772730619885872,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 32,
+    "updates": 5792,
+    "last_lr": 0.0004358134648638719,
+    "det_s": 0.7412474015470367,
+    "det_v": 0.42104060083463046,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.011432367333247023,
+    "weighted_kd": 0.0028580918333117556,
+    "total": 1.1651460989404119,
+    "grad_norm": 25.25983785133994,
+    "seconds_per_step": 0.24977408584531458,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 33,
+    "updates": 5973,
+    "last_lr": 0.0003998608364640758,
+    "det_s": 0.694272358773163,
+    "det_v": 0.41269263740402556,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.010307749365430675,
+    "weighted_kd": 0.0025769373413576688,
+    "total": 1.109541928241266,
+    "grad_norm": 24.03172085166636,
+    "seconds_per_step": 0.2486193679448073,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 34,
+    "updates": 6154,
+    "last_lr": 0.0003650292022990652,
+    "det_s": 0.6695606499416393,
+    "det_v": 0.4128531741997155,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.009875912291321965,
+    "weighted_kd": 0.0024689780728304913,
+    "total": 1.0848828020675407,
+    "grad_norm": 25.123008854481398,
+    "seconds_per_step": 0.2529697938177745,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 35,
+    "updates": 6335,
+    "last_lr": 0.00033147085453496985,
+    "det_s": 0.6456715655590289,
+    "det_v": 0.4102873940494179,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.009814644581316687,
+    "weighted_kd": 0.0024536611453291717,
+    "total": 1.0584126210344431,
+    "grad_norm": 25.004651232977597,
+    "seconds_per_step": 0.25421064455790227,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 36,
+    "updates": 6516,
+    "last_lr": 0.00029933251822776964,
+    "det_s": 0.6061614587162081,
+    "det_v": 0.3997091048330233,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.009317938285977554,
+    "weighted_kd": 0.0023294845714943884,
+    "total": 1.0082000434727958,
+    "grad_norm": 24.365043524220503,
+    "seconds_per_step": 0.24685638109402144,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 37,
+    "updates": 6697,
+    "last_lr": 0.0002687547098065488,
+    "det_s": 0.578937197423113,
+    "det_v": 0.4027330930555723,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.009720639603531492,
+    "weighted_kd": 0.002430159900882873,
+    "total": 0.9841004537614011,
+    "grad_norm": 25.11159302516537,
+    "seconds_per_step": 0.24732832727086787,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 38,
+    "updates": 6878,
+    "last_lr": 0.0002398711227023396,
+    "det_s": 0.5495039438674463,
+    "det_v": 0.39961427079709194,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.008627625619632434,
+    "weighted_kd": 0.0021569064049081084,
+    "total": 0.9512751220998185,
+    "grad_norm": 24.156165939668266,
+    "seconds_per_step": 0.24856798275141045,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 39,
+    "updates": 7059,
+    "last_lr": 0.00021280804280873126,
+    "det_s": 0.5233094876642386,
+    "det_v": 0.394460607628796,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.010097222850344128,
+    "weighted_kd": 0.002524305712586032,
+    "total": 0.9202944010660793,
+    "grad_norm": 24.141450607974225,
+    "seconds_per_step": 0.24818051822074477,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 40,
+    "updates": 7240,
+    "last_lr": 0.00018768379632999016,
+    "det_s": 0.4991377476829192,
+    "det_v": 0.393802754622138,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.008624354006918095,
+    "weighted_kd": 0.002156088501729524,
+    "total": 0.8950965937988534,
+    "grad_norm": 23.835300150497183,
+    "seconds_per_step": 0.2515217196630463,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 41,
+    "updates": 7421,
+    "last_lr": 0.00016460823243082977,
+    "det_s": 0.4795457388156027,
+    "det_v": 0.3916794027906755,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.00898879736878019,
+    "weighted_kd": 0.0022471993421950475,
+    "total": 0.8734723401991702,
+    "grad_norm": 23.97247782860013,
+    "seconds_per_step": 0.25396311041437225,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 42,
+    "updates": 7602,
+    "last_lr": 0.0001436822429498076,
+    "det_s": 0.462707059324117,
+    "det_v": 0.39364675271906246,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.00942336151489566,
+    "weighted_kd": 0.002355840378723915,
+    "total": 0.858709651462281,
+    "grad_norm": 24.315074467527275,
+    "seconds_per_step": 0.24653701099453915,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 43,
+    "updates": 7783,
+    "last_lr": 0.00012499732127627732,
+    "det_s": 0.4375075047516691,
+    "det_v": 0.389566404220149,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.00891536296710619,
+    "weighted_kd": 0.0022288407417765475,
+    "total": 0.8293027520509056,
+    "grad_norm": 23.3785805992,
+    "seconds_per_step": 0.25217145092808513,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 44,
+    "updates": 7964,
+    "last_lr": 0.00010863516231958901,
+    "det_s": 0.41668032150900824,
+    "det_v": 0.3841703817330671,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.008361707024729055,
+    "weighted_kd": 0.0020904267561822638,
+    "total": 0.8029411283645841,
+    "grad_norm": 23.33790491430799,
+    "seconds_per_step": 0.2520273127236136,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 45,
+    "updates": 8145,
+    "last_lr": 9.466730531956906e-05,
+    "det_s": 0.4084112808849272,
+    "det_v": 0.3893737835778716,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.007999795715412053,
+    "weighted_kd": 0.0019999489288530133,
+    "total": 0.7997850122043441,
+    "grad_norm": 23.17678867782677,
+    "seconds_per_step": 0.24760849511048896,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 46,
+    "updates": 8326,
+    "last_lr": 8.315482105999545e-05,
+    "det_s": 0.3983608709843778,
+    "det_v": 0.38486849907682746,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.00782212128770121,
+    "weighted_kd": 0.0019555303219253024,
+    "total": 0.7851849023808432,
+    "grad_norm": 23.36654941811746,
+    "seconds_per_step": 0.24850164339761893,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 47,
+    "updates": 8507,
+    "last_lr": 7.41480448526461e-05,
+    "det_s": 0.3854890618864344,
+    "det_v": 0.38353028152529045,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.008481751592284408,
+    "weighted_kd": 0.002120437898071102,
+    "total": 0.7711397849064505,
+    "grad_norm": 23.101924084826727,
+    "seconds_per_step": 0.2539370500441455,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 48,
+    "updates": 8688,
+    "last_lr": 6.768635645937675e-05,
+    "det_s": 0.3763502561255713,
+    "det_v": 0.38290230172444445,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.009207356856873475,
+    "weighted_kd": 0.0023018392142183687,
+    "total": 0.7615543949669896,
+    "grad_norm": 23.190074414838087,
+    "seconds_per_step": 0.2541180860665395,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 49,
+    "updates": 8869,
+    "last_lr": 6.379800791446184e-05,
+    "det_s": 0.375135065277637,
+    "det_v": 0.3829084812606896,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.008283822874420256,
+    "weighted_kd": 0.002070955718605064,
+    "total": 0.760114502182323,
+    "grad_norm": 23.04626404778075,
+    "seconds_per_step": 0.2512873859834235,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  },
+  {
+    "epoch": 50,
+    "updates": 9050,
+    "last_lr": 6.25e-05,
+    "det_s": 0.3626942606591388,
+    "det_v": 0.3823660272096402,
+    "sonar_objects": 1445,
+    "paired": 1445,
+    "passed": 1445,
+    "ramp": 1.0,
+    "kd": 0.008136167401931562,
+    "weighted_kd": 0.0020340418504828906,
+    "total": 0.7470943290555017,
+    "grad_norm": 22.78116666677907,
+    "seconds_per_step": 0.2543046969614244,
+    "coverage": [
+      {
+        "recording": "2023-09-20_175000",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_175703",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180126",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180506",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_180722",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_181139",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-20_182317",
+        "category": "100lbs_aircraft_bomb",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_102909",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_103140",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_104749",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_105017",
+        "category": "mortar_shell",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122608",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_122855",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_123841",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124039",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      },
+      {
+        "recording": "2023-09-21_124241",
+        "category": "incindiary_grenade",
+        "sonar": 85,
+        "paired": 85,
+        "passed": 85
+      }
+    ]
+  }
+]

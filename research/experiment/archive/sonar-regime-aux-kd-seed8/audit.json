@@ -1,0 +1,446 @@
+{
+  "val_recordings": 19,
+  "val_manifest_sha": "d3a1a3978e28520b91970aeedd001413aff9e11700042c876f4eb9100b8c5a0b",
+  "train_manifest_sha": "81848c58a128aeadbef16965983ef4141736d47a7edb14c3c3b6da5e58dd4e18",
+  "arms": {
+    "A0": {
+      "raw_sha": "7928aac72b730aab960949e0156e9554cf7918f85449cd1b9b7dd773ca18d59f",
+      "predictions_sha": "385d041b24ecfd50f4b81c95031cfa2027285d61a03dc594dc08afa456f92e89",
+      "device": "NVIDIA GeForce RTX 5090 D v2",
+      "pooled": {
+        "mAP": 0.273810700011262,
+        "AP50": 0.4659790027529567,
+        "AP75": 0.33261455098434584,
+        "APsmall": -1,
+        "APmedium": 0.08069968674365051,
+        "APlarge": 0.4940048111676998,
+        "AR1": 0.3087943782121557,
+        "AR10": 0.3185839777923312,
+        "AR100": 0.3185839777923312,
+        "ARsmall": -1,
+        "ARmedium": 0.12213229974160209,
+        "ARlarge": 0.5451118303780842
+      },
+      "fixed": {
+        "frames": 1531,
+        "r50_hit": 721,
+        "wrong_top1": 226,
+        "wrong_top1_iou50": 166,
+        "miss": 621,
+        "unmatched_fp": 808,
+        "R50": 0.47093403004572176
+      },
+      "top1": {
+        "correct_overlap": 624,
+        "wrong_overlap": 166,
+        "wrong_low": 60,
+        "correct_low": 60,
+        "empty": 621
+      },
+      "last": {
+        "epoch": 50,
+        "step": 9050,
+        "loss_det": 0.4967203374067064,
+        "loss_aux": 0,
+        "loss_kd": 0,
+        "seconds": 21.219821453094482
+      }
+    },
+    "A1": {
+      "raw_sha": "13cbccc7b228228efcff21d2f081a5be717047b26392dc63b541b207f9f90c59",
+      "predictions_sha": "9fd6f043c907007c215d057fa769ec2330ec7a2c800c2db450455dd2412ae325",
+      "device": "NVIDIA GeForce RTX 5060 Ti",
+      "pooled": {
+        "mAP": 0.26975772258723807,
+        "AP50": 0.4403329940861042,
+        "AP75": 0.3046961591538607,
+        "APsmall": -1,
+        "APmedium": 0.1624622709256951,
+        "APlarge": 0.44951184192094745,
+        "AR1": 0.3771136813679484,
+        "AR10": 0.3870764859465668,
+        "AR100": 0.3870764859465668,
+        "ARsmall": -1,
+        "ARmedium": 0.25532919896640827,
+        "ARlarge": 0.6079213809925884
+      },
+      "fixed": {
+        "frames": 1531,
+        "r50_hit": 860,
+        "wrong_top1": 509,
+        "wrong_top1_iou50": 346,
+        "miss": 201,
+        "unmatched_fp": 1050,
+        "R50": 0.5617243631613325
+      },
+      "top1": {
+        "correct_overlap": 794,
+        "wrong_low": 163,
+        "wrong_overlap": 346,
+        "correct_low": 27,
+        "empty": 201
+      },
+      "last": {
+        "epoch": 50,
+        "step": 9050,
+        "loss_det": 0.4448449771377922,
+        "loss_aux": 0.00191298916483123,
+        "loss_kd": 0,
+        "seconds": 33.13171911239624
+      }
+    },
+    "A2": {
+      "raw_sha": "c72a80eac07e26a2bb46d327da9b119e8b0025be513bf10ab0d1b21ab2dbe914",
+      "predictions_sha": "117bacb4bdd5c2124747d827c2f4447e40293890e48c37478f7b52c93bff298e",
+      "device": "NVIDIA GeForce RTX 5060 Ti",
+      "pooled": {
+        "mAP": 0.1928458390264788,
+        "AP50": 0.30227639196052486,
+        "AP75": 0.22543533577398225,
+        "APsmall": -1,
+        "APmedium": 0.07461563446668801,
+        "APlarge": 0.316886547319223,
+        "AR1": 0.29788975727663836,
+        "AR10": 0.3144798637351289,
+        "AR100": 0.3144798637351289,
+        "ARsmall": -1,
+        "ARmedium": 0.13310628768303187,
+        "ARlarge": 0.5479390499421458
+      },
+      "fixed": {
+        "frames": 1531,
+        "r50_hit": 614,
+        "wrong_top1": 726,
+        "wrong_top1_iou50": 408,
+        "miss": 124,
+        "unmatched_fp": 1634,
+        "R50": 0.40104506858262573
+      },
+      "top1": {
+        "correct_overlap": 561,
+        "wrong_low": 318,
+        "wrong_overlap": 408,
+        "empty": 124,
+        "correct_low": 120
+      },
+      "last": {
+        "epoch": 50,
+        "step": 9050,
+        "loss_det": 0.46858142143455,
+        "loss_aux": 0.001710167488157852,
+        "loss_kd": 0.004669003872308901,
+        "seconds": 34.126447677612305
+      }
+    },
+    "A3": {
+      "raw_sha": "0fd6eea25c3abf5538fbc113468b31b4e5b359117d5f014e5b57336fc2b5c1ac",
+      "predictions_sha": "5b32ddd74da8f6308080623e8ce523fbaf46dc706f94819a66047a06fd48b31d",
+      "device": "NVIDIA GeForce RTX 5060 Ti",
+      "pooled": {
+        "mAP": 0.2476838365293889,
+        "AP50": 0.4094003195139443,
+        "AP75": 0.2809517740835841,
+        "APsmall": -1,
+        "APmedium": 0.14866205027883148,
+        "APlarge": 0.3887834957412474,
+        "AR1": 0.3012796252477035,
+        "AR10": 0.3126093949544365,
+        "AR100": 0.3126093949544365,
+        "ARsmall": -1,
+        "ARmedium": 0.20453264427217918,
+        "ARlarge": 0.4872918973011852
+      },
+      "fixed": {
+        "frames": 1531,
+        "r50_hit": 702,
+        "wrong_top1": 575,
+        "wrong_top1_iou50": 443,
+        "miss": 224,
+        "unmatched_fp": 1132,
+        "R50": 0.45852384062704116
+      },
+      "top1": {
+        "correct_overlap": 659,
+        "wrong_low": 132,
+        "wrong_overlap": 443,
+        "correct_low": 73,
+        "empty": 224
+      },
+      "last": {
+        "epoch": 50,
+        "step": 9050,
+        "loss_det": 0.4714921278189559,
+        "loss_aux": 0.04288271102457415,
+        "loss_kd": 0.008683153909234876,
+        "seconds": 33.163280963897705
+      }
+    },
+    "A4": {
+      "raw_sha": "c02367a66d66f7d9b0eceb87569f81c95de3a4c886be761068610fd406cab355",
+      "predictions_sha": "d05b89c5e82430d0a8987e89f5c26d0f5e7428760a552ab57dadac441dd8d41b",
+      "device": "NVIDIA GeForce RTX 5060 Ti",
+      "pooled": {
+        "mAP": 0.22112734222164937,
+        "AP50": 0.338977044889071,
+        "AP75": 0.2621381803191512,
+        "APsmall": -1,
+        "APmedium": 0.07658406411463073,
+        "APlarge": 0.38872154247987356,
+        "AR1": 0.24563977116764146,
+        "AR10": 0.25285672524323427,
+        "AR100": 0.25285672524323427,
+        "ARsmall": -1,
+        "ARmedium": 0.08572334194659775,
+        "ARlarge": 0.4598014197704601
+      },
+      "fixed": {
+        "frames": 1531,
+        "r50_hit": 526,
+        "wrong_top1": 698,
+        "wrong_top1_iou50": 540,
+        "miss": 235,
+        "unmatched_fp": 1123,
+        "R50": 0.3435662965382103
+      },
+      "top1": {
+        "correct_overlap": 511,
+        "wrong_overlap": 540,
+        "empty": 235,
+        "correct_low": 87,
+        "wrong_low": 158
+      },
+      "last": {
+        "epoch": 50,
+        "step": 9050,
+        "loss_det": 0.5063505635406431,
+        "loss_aux": 0.04263755514476839,
+        "loss_kd": 0.01027100354700622,
+        "seconds": 32.656856298446655
+      }
+    }
+  },
+  "A3-A1": {
+    "mAP_pp": -2.2073886057849155,
+    "shared_precision_pp": 1.670824659033172,
+    "one_positive_only_pp": -3.878213264818088,
+    "top1_net": -135,
+    "gained": 56,
+    "lost": 191,
+    "rec_up_tie_down": [
+      6,
+      7,
+      6
+    ],
+    "sorted_rec_delta": [
+      -78,
+      -45,
+      -31,
+      -11,
+      -8,
+      -3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      4,
+      5,
+      10,
+      20
+    ]
+  },
+  "A2-A1": {
+    "mAP_pp": -7.691188356075924,
+    "shared_precision_pp": -3.3323084013979636,
+    "one_positive_only_pp": -4.358879954677961,
+    "top1_net": -233,
+    "gained": 44,
+    "lost": 277,
+    "rec_up_tie_down": [
+      3,
+      8,
+      8
+    ],
+    "sorted_rec_delta": [
+      -71,
+      -51,
+      -47,
+      -40,
+      -35,
+      -17,
+      -4,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      10,
+      22
+    ]
+  },
+  "A3-A4": {
+    "mAP_pp": 2.6556494307739538,
+    "shared_precision_pp": -1.8173483346453607,
+    "one_positive_only_pp": 4.472997765419315,
+    "top1_net": 148,
+    "gained": 173,
+    "lost": 25,
+    "rec_up_tie_down": [
+      7,
+      9,
+      3
+    ],
+    "sorted_rec_delta": [
+      -18,
+      -3,
+      -2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      4,
+      4,
+      6,
+      17,
+      60,
+      76
+    ]
+  },
+  "A1-A0": {
+    "mAP_pp": -0.40529774240238897,
+    "shared_precision_pp": -3.3603458236845136,
+    "one_positive_only_pp": 2.9550480812821243,
+    "top1_net": 170,
+    "gained": 226,
+    "lost": 56,
+    "rec_up_tie_down": [
+      8,
+      6,
+      5
+    ],
+    "sorted_rec_delta": [
+      -23,
+      -16,
+      -4,
+      -1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      3,
+      10,
+      11,
+      35,
+      40,
+      51,
+      64
+    ]
+  },
+  "A3-A2": {
+    "mAP_pp": 5.483799750291008,
+    "shared_precision_pp": 4.442231372382679,
+    "one_positive_only_pp": 1.0415683779083291,
+    "top1_net": 98,
+    "gained": 172,
+    "lost": 74,
+    "rec_up_tie_down": [
+      7,
+      7,
+      5
+    ],
+    "sorted_rec_delta": [
+      -38,
+      -18,
+      -7,
+      -3,
+      -2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      4,
+      4,
+      6,
+      18,
+      57,
+      76
+    ]
+  },
+  "A3-A0": {
+    "mAP_pp": -2.612686348187305,
+    "shared_precision_pp": -1.649850015885655,
+    "one_positive_only_pp": -0.9628363323016494,
+    "top1_net": 35,
+    "gained": 162,
+    "lost": 127,
+    "rec_up_tie_down": [
+      7,
+      8,
+      4
+    ],
+    "sorted_rec_delta": [
+      -79,
+      -26,
+      -12,
+      -5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      4,
+      6,
+      11,
+      16,
+      50,
+      69
+    ]
+  },
+  "required_sum_9_10_pp": 5.2073886057849155,
+  "A1_hit_to_A3_loss": {
+    "correct_low": 17,
+    "empty": 20,
+    "wrong_overlap": 140,
+    "wrong_low": 14
+  },
+  "A3_hit_from_A1_loss": {
+    "wrong_overlap": 42,
+    "correct_low": 4,
+    "empty": 10
+  },
+  "train_soft_targets": {
+    "train_accuracy": 1,
+    "mean_max_T2": 0.7760257101206791,
+    "mean_TV_to_class_mean": 0.023541494460716895,
+    "mean_TV_to_permuted": 0.028396404481488932,
+    "within_class_SSE_fraction": 0.0038898533837171943
+  },
+  "scope": "seed 8 only, post hoc aggregate audit, Train1445 and Val1531; COCOeval metrics verified at atol=1e-10; no Test access"
+}

@@ -16,4 +16,4 @@
 
 从全部 1,993 张有效候选中固定种子随机抽取 15 张，AI 依据匿名原声呐图和预测框目视复核，14 张通过，QA-05 因框底明显截断连续主体排除。随机样本中恰好没有上述 85 张。先前人工口径由 agent 实施；本轮也属于 AI 目视抽检。检查重点为主体覆盖，单张声呐图不足以独立确认每个预测类别。此次未开展微调或 A/C 训练。
 
-[合并训练集 COCO](train-core-and-pseudo.coco.json) · [纯伪标签 COCO](pseudo-only.coco.json) · [85 张去向及版本差集](comparison.json) · [逐帧账本](quality-ledger.json) · [抽查图 1](../../../../../ARTIFACTS.md#workflow-local-artifacts) · [抽查图 2](../../../../../ARTIFACTS.md#workflow-local-artifacts) · [抽查图 3](../../../../../ARTIFACTS.md#workflow-local-artifacts) · [逐图判断](visual-decisions.json) · [协议](protocol.md)
+[合并训练集 COCO](train-core-and-pseudo.coco.json) · [纯伪标签 COCO](pseudo-only.coco.json) · [85 张去向及版本差集](comparison.json) · [逐帧账本](quality-ledger.json) · [抽查图 1](review-1.png) · [抽查图 2](review-2.png) · [抽查图 3](review-3.png) · [逐图判断](visual-decisions.json) · [协议](protocol.md)

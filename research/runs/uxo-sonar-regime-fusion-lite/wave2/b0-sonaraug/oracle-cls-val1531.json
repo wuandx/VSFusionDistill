@@ -1,0 +1,400 @@
+{
+  "seeds": {
+    "seed0": {
+      "base": {
+        "mAP": 0.4738735880571965,
+        "AP50": 0.7781268179468341,
+        "AP75": 0.5250777111688805,
+        "APsmall": -1.0,
+        "APmedium": 0.3426176663307087,
+        "APlarge": 0.6405614044987662,
+        "AR1": 0.5576709233734196,
+        "AR10": 0.5595637948997989,
+        "AR100": 0.5595637948997989,
+        "ARsmall": -1.0,
+        "ARmedium": 0.4392751076658054,
+        "ARlarge": 0.7165127748068925
+      },
+      "oracle": {
+        "mAP": 0.5094523921431812,
+        "AP50": 0.8486947937098979,
+        "AP75": 0.5535103228512686,
+        "APsmall": -1.0,
+        "APmedium": 0.39116734560500016,
+        "APlarge": 0.6507336737744505,
+        "AR1": 0.5926798220758677,
+        "AR10": 0.6136456399921968,
+        "AR100": 0.6136456399921968,
+        "ARsmall": -1.0,
+        "ARmedium": 0.5086618432385874,
+        "ARlarge": 0.7281206179441473
+      },
+      "frames_with_relabel": 381,
+      "per_regime": {
+        "bright_large": {
+          "frames": 161,
+          "base_AP50": 99.96332966629994,
+          "oracle_AP50": 99.96325281272553,
+          "tp_r50": 161,
+          "wrong_cls_iou50": 2,
+          "no_box_miss": 0,
+          "loc_miss": -2
+        },
+        "clean_arc": {
+          "frames": 161,
+          "base_AP50": 100.0,
+          "oracle_AP50": 100.0,
+          "tp_r50": 161,
+          "wrong_cls_iou50": 0,
+          "no_box_miss": 0,
+          "loc_miss": 0
+        },
+        "clean_bright": {
+          "frames": 80,
+          "base_AP50": 97.88366336633662,
+          "oracle_AP50": 97.88366336633662,
+          "tp_r50": 79,
+          "wrong_cls_iou50": 0,
+          "no_box_miss": 0,
+          "loc_miss": 1
+        },
+        "fence_stripe": {
+          "frames": 51,
+          "base_AP50": 24.26385683379314,
+          "oracle_AP50": 69.95880896316181,
+          "tp_r50": 17,
+          "wrong_cls_iou50": 27,
+          "no_box_miss": 0,
+          "loc_miss": 7
+        },
+        "floor_ellipse": {
+          "frames": 246,
+          "base_AP50": 67.36301559985294,
+          "oracle_AP50": 74.64511901049904,
+          "tp_r50": 190,
+          "wrong_cls_iou50": 11,
+          "no_box_miss": 1,
+          "loc_miss": 45
+        },
+        "gray_fog": {
+          "frames": 502,
+          "base_AP50": 61.13966287037602,
+          "oracle_AP50": 75.9229199246823,
+          "tp_r50": 384,
+          "wrong_cls_iou50": 83,
+          "no_box_miss": 12,
+          "loc_miss": 35
+        },
+        "heavy_stripe": {
+          "frames": 165,
+          "base_AP50": 100.0,
+          "oracle_AP50": 100.0,
+          "tp_r50": 165,
+          "wrong_cls_iou50": 0,
+          "no_box_miss": 0,
+          "loc_miss": 0
+        },
+        "multipath_stripe": {
+          "frames": 165,
+          "base_AP50": 100.0,
+          "oracle_AP50": 100.0,
+          "tp_r50": 165,
+          "wrong_cls_iou50": 0,
+          "no_box_miss": 0,
+          "loc_miss": 0
+        }
+      }
+    },
+    "seed1": {
+      "base": {
+        "mAP": 0.41876588019224026,
+        "AP50": 0.7118612817988692,
+        "AP75": 0.4671430248282188,
+        "APsmall": -1.0,
+        "APmedium": 0.2777093861573139,
+        "APlarge": 0.5616533651536729,
+        "AR1": 0.5341737025364199,
+        "AR10": 0.5371719695399224,
+        "AR100": 0.5371719695399224,
+        "ARsmall": -1.0,
+        "ARmedium": 0.4119121447028424,
+        "ARlarge": 0.6881944835350409
+      },
+      "oracle": {
+        "mAP": 0.45045627691320206,
+        "AP50": 0.7821356062105573,
+        "AP75": 0.4922336932761731,
+        "APsmall": -1.0,
+        "APmedium": 0.33033522597189197,
+        "APlarge": 0.5692464448379522,
+        "AR1": 0.5648075941135818,
+        "AR10": 0.581242076390978,
+        "AR100": 0.581242076390978,
+        "ARsmall": -1.0,
+        "ARmedium": 0.4688975021533161,
+        "ARlarge": 0.6976062482409231
+      },
+      "frames_with_relabel": 453,
+      "per_regime": {
+        "bright_large": {
+          "frames": 161,
+          "base_AP50": 99.2843203264568,
+          "oracle_AP50": 98.37012957111921,
+          "tp_r50": 159,
+          "wrong_cls_iou50": 1,
+          "no_box_miss": 1,
+          "loc_miss": 1
+        },
+        "clean_arc": {
+          "frames": 161,
+          "base_AP50": 100.0,
+          "oracle_AP50": 100.0,
+          "tp_r50": 161,
+          "wrong_cls_iou50": 0,
+          "no_box_miss": 0,
+          "loc_miss": 0
+        },
+        "clean_bright": {
+          "frames": 80,
+          "base_AP50": 97.92079207920791,
+          "oracle_AP50": 97.92079207920791,
+          "tp_r50": 79,
+          "wrong_cls_iou50": 0,
+          "no_box_miss": 0,
+          "loc_miss": 1
+        },
+        "fence_stripe": {
+          "frames": 51,
+          "base_AP50": 6.982243215832619,
+          "oracle_AP50": 36.45031169783645,
+          "tp_r50": 10,
+          "wrong_cls_iou50": 21,
+          "no_box_miss": 0,
+          "loc_miss": 20
+        },
+        "floor_ellipse": {
+          "frames": 246,
+          "base_AP50": 72.48609314706579,
+          "oracle_AP50": 69.67849001868306,
+          "tp_r50": 209,
+          "wrong_cls_iou50": 4,
+          "no_box_miss": 10,
+          "loc_miss": 33
+        },
+        "gray_fog": {
+          "frames": 502,
+          "base_AP50": 51.51515931703552,
+          "oracle_AP50": 76.18204358767186,
+          "tp_r50": 371,
+          "wrong_cls_iou50": 93,
+          "no_box_miss": 8,
+          "loc_miss": 38
+        },
+        "heavy_stripe": {
+          "frames": 165,
+          "base_AP50": 100.0,
+          "oracle_AP50": 99.75408663277075,
+          "tp_r50": 165,
+          "wrong_cls_iou50": 0,
+          "no_box_miss": 0,
+          "loc_miss": 0
+        },
+        "multipath_stripe": {
+          "frames": 165,
+          "base_AP50": 97.56593472936143,
+          "oracle_AP50": 97.56593472936143,
+          "tp_r50": 163,
+          "wrong_cls_iou50": 0,
+          "no_box_miss": 0,
+          "loc_miss": 2
+        }
+      }
+    },
+    "seed2": {
+      "base": {
+        "mAP": 0.45458067806609737,
+        "AP50": 0.7885987221688948,
+        "AP75": 0.5024533430518621,
+        "APsmall": -1.0,
+        "APmedium": 0.3292678455950249,
+        "APlarge": 0.5991710870227808,
+        "AR1": 0.5466757359529596,
+        "AR10": 0.54897592267723,
+        "AR100": 0.54897592267723,
+        "ARsmall": -1.0,
+        "ARmedium": 0.42263118001722655,
+        "ARlarge": 0.6911283735184663
+      },
+      "oracle": {
+        "mAP": 0.48970411972856986,
+        "AP50": 0.8538895127001804,
+        "AP75": 0.5373065150276221,
+        "APsmall": -1.0,
+        "APmedium": 0.38108489368168963,
+        "APlarge": 0.6055091383974719,
+        "AR1": 0.5705554469092629,
+        "AR10": 0.5891972799099842,
+        "AR100": 0.5891972799099842,
+        "ARsmall": -1.0,
+        "ARmedium": 0.4761643410852713,
+        "ARlarge": 0.6983200112580917
+      },
+      "frames_with_relabel": 390,
+      "per_regime": {
+        "bright_large": {
+          "frames": 161,
+          "base_AP50": 100.0,
+          "oracle_AP50": 100.0,
+          "tp_r50": 161,
+          "wrong_cls_iou50": 0,
+          "no_box_miss": 0,
+          "loc_miss": 0
+        },
+        "clean_arc": {
+          "frames": 161,
+          "base_AP50": 100.0,
+          "oracle_AP50": 100.0,
+          "tp_r50": 161,
+          "wrong_cls_iou50": 0,
+          "no_box_miss": 0,
+          "loc_miss": 0
+        },
+        "clean_bright": {
+          "frames": 80,
+          "base_AP50": 97.3391089108911,
+          "oracle_AP50": 97.3391089108911,
+          "tp_r50": 79,
+          "wrong_cls_iou50": 0,
+          "no_box_miss": 0,
+          "loc_miss": 1
+        },
+        "fence_stripe": {
+          "frames": 51,
+          "base_AP50": 38.89395391152019,
+          "oracle_AP50": 77.24807931253707,
+          "tp_r50": 25,
+          "wrong_cls_iou50": 18,
+          "no_box_miss": 0,
+          "loc_miss": 8
+        },
+        "floor_ellipse": {
+          "frames": 246,
+          "base_AP50": 77.02779624377072,
+          "oracle_AP50": 76.54242332580161,
+          "tp_r50": 208,
+          "wrong_cls_iou50": 7,
+          "no_box_miss": 3,
+          "loc_miss": 31
+        },
+        "gray_fog": {
+          "frames": 502,
+          "base_AP50": 61.90475700208913,
+          "oracle_AP50": 80.03014212810801,
+          "tp_r50": 393,
+          "wrong_cls_iou50": 82,
+          "no_box_miss": 10,
+          "loc_miss": 27
+        },
+        "heavy_stripe": {
+          "frames": 165,
+          "base_AP50": 100.0,
+          "oracle_AP50": 100.0,
+          "tp_r50": 165,
+          "wrong_cls_iou50": 0,
+          "no_box_miss": 0,
+          "loc_miss": 0
+        },
+        "multipath_stripe": {
+          "frames": 165,
+          "base_AP50": 97.47717628905748,
+          "oracle_AP50": 97.47717628905748,
+          "tp_r50": 163,
+          "wrong_cls_iou50": 0,
+          "no_box_miss": 0,
+          "loc_miss": 2
+        }
+      }
+    }
+  },
+  "summary": {
+    "base_AP50_mean": 75.95289406381994,
+    "oracle_AP50_mean": 82.82399708735451,
+    "headroom_AP50_mean": 6.871103023534573,
+    "base_mAP_mean": 44.9073382105178,
+    "oracle_mAP_mean": 48.32042629283177,
+    "per_regime_mean": {
+      "bright_large": {
+        "frames": 161,
+        "base_AP50": 99.74921666425224,
+        "oracle_AP50": 99.44446079461491,
+        "headroom": -0.3047558696373329,
+        "tp_mean": 160.33333333333334,
+        "wrong_cls_iou50_mean": 1,
+        "loc_miss_mean": -0.3333333333333333
+      },
+      "clean_arc": {
+        "frames": 161,
+        "base_AP50": 100.0,
+        "oracle_AP50": 100.0,
+        "headroom": 0.0,
+        "tp_mean": 161,
+        "wrong_cls_iou50_mean": 0,
+        "loc_miss_mean": 0
+      },
+      "clean_bright": {
+        "frames": 80,
+        "base_AP50": 97.7145214521452,
+        "oracle_AP50": 97.7145214521452,
+        "headroom": 0.0,
+        "tp_mean": 79,
+        "wrong_cls_iou50_mean": 0,
+        "loc_miss_mean": 1
+      },
+      "fence_stripe": {
+        "frames": 51,
+        "base_AP50": 23.38001798704865,
+        "oracle_AP50": 61.21906665784511,
+        "headroom": 37.83904867079646,
+        "tp_mean": 17.333333333333332,
+        "wrong_cls_iou50_mean": 22,
+        "loc_miss_mean": 11.666666666666666
+      },
+      "floor_ellipse": {
+        "frames": 246,
+        "base_AP50": 72.29230166356315,
+        "oracle_AP50": 73.62201078499457,
+        "headroom": 1.3297091214314207,
+        "tp_mean": 202.33333333333334,
+        "wrong_cls_iou50_mean": 7.333333333333333,
+        "loc_miss_mean": 36.333333333333336
+      },
+      "gray_fog": {
+        "frames": 502,
+        "base_AP50": 58.18652639650022,
+        "oracle_AP50": 77.37836854682072,
+        "headroom": 19.191842150320504,
+        "tp_mean": 382.6666666666667,
+        "wrong_cls_iou50_mean": 86,
+        "loc_miss_mean": 33.333333333333336
+      },
+      "heavy_stripe": {
+        "frames": 165,
+        "base_AP50": 100.0,
+        "oracle_AP50": 99.91802887759025,
+        "headroom": -0.08197112240975457,
+        "tp_mean": 165,
+        "wrong_cls_iou50_mean": 0,
+        "loc_miss_mean": 0
+      },
+      "multipath_stripe": {
+        "frames": 165,
+        "base_AP50": 98.3477036728063,
+        "oracle_AP50": 98.3477036728063,
+        "headroom": 0.0,
+        "tp_mean": 163.66666666666666,
+        "wrong_cls_iou50_mean": 0,
+        "loc_miss_mean": 1.3333333333333333
+      }
+    }
+  }
+}

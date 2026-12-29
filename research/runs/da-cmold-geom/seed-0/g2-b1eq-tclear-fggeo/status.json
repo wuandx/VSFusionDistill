@@ -1,0 +1,112 @@
+{
+  "stage": "G2",
+  "arm": "g2-b1eq-tclear-fggeo",
+  "mode": "tclear",
+  "seed": 0,
+  "gpu": "NVIDIA GeForce RTX 5090 D v2",
+  "sonar_ckpt": "/root/wzl/da-cmold-geom/runs/da-cmold-phase2/seed-0/b1-eq/raw_epoch_50.pth",
+  "sonar_input_mode": "iso640",
+  "sonar_polar_mode": "none",
+  "use_convex_cls": false,
+  "params_trainable": 27686,
+  "params_geo_plus_film": 27686,
+  "epochs": 20,
+  "elapsed_sec": 1322.3,
+  "latency": {
+    "ms_per_frame": 36.569,
+    "fps": 27.35
+  },
+  "val885_standard": {
+    "levels": {
+      "d0": {
+        "mAP": 66.58,
+        "AP50": 97.67,
+        "AP75": 79.36,
+        "AP80": 65.12,
+        "AP85": 42.43,
+        "AP90": 8.63,
+        "AP95": 0.63,
+        "AR1": 71.52,
+        "AR10": 71.71,
+        "AR100": 71.71,
+        "g_eff_mean": 1.0,
+        "g_eff_std": 0.0,
+        "g_vis_mean": 1.0,
+        "by_sonar_h": {
+          "441": {
+            "mAP": 66.51,
+            "AP75": 78.55,
+            "abs_dw_beams": 5.73
+          },
+          "603": {
+            "mAP": 51.93,
+            "AP75": 52.03,
+            "abs_dw_beams": 5.56
+          },
+          "780": {
+            "mAP": 75.93,
+            "AP75": 97.71,
+            "abs_dw_beams": 2.43
+          }
+        },
+        "overall_top1_errors": {
+          "cls_errors_top1": 11,
+          "iou_mean": 0.832,
+          "frac_iou_ge_75": 0.835,
+          "frac_iou_ge_85": 0.5537,
+          "frac_iou_ge_90": 0.252,
+          "abs_dw_beams": 4.8,
+          "abs_dh_px": 11.88,
+          "ratio_w_median": 0.9783,
+          "ratio_h_median": 0.9607
+        }
+      },
+      "dinf": {
+        "mAP": 66.13,
+        "AP50": 97.66,
+        "AP75": 78.87,
+        "AP80": 63.1,
+        "AP85": 41.07,
+        "AP90": 8.48,
+        "AP95": 0.7,
+        "AR1": 71.25,
+        "AR10": 71.44,
+        "AR100": 71.44,
+        "g_eff_mean": 0.0,
+        "g_eff_std": 0.0,
+        "g_vis_mean": 0.0,
+        "by_sonar_h": {
+          "441": {
+            "mAP": 65.84,
+            "AP75": 77.87,
+            "abs_dw_beams": 5.91
+          },
+          "603": {
+            "mAP": 51.83,
+            "AP75": 51.69,
+            "abs_dw_beams": 5.78
+          },
+          "780": {
+            "mAP": 75.87,
+            "AP75": 97.42,
+            "abs_dw_beams": 2.45
+          }
+        },
+        "overall_top1_errors": {
+          "cls_errors_top1": 11,
+          "iou_mean": 0.8308,
+          "frac_iou_ge_75": 0.8316,
+          "frac_iou_ge_85": 0.5492,
+          "frac_iou_ge_90": 0.2475,
+          "abs_dw_beams": 4.94,
+          "abs_dh_px": 11.89,
+          "ratio_w_median": 0.9751,
+          "ratio_h_median": 0.9607
+        }
+      }
+    },
+    "summary": {}
+  },
+  "val885_ood_stress": null,
+  "test885_accessed": false
+}

@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-13",
+  "runner": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/tools/baselines/run_uxo_sonar_regime_kd.py",
+  "subcommands": [
+    {
+      "args": [
+        "preflight"
+      ],
+      "seconds": 51.8,
+      "reused": true
+    },
+    {
+      "args": [
+        "kd-activity-probe"
+      ],
+      "seconds": 145.0,
+      "reused": true
+    }
+  ],
+  "gates": {
+    "1": {
+      "passed": true,
+      "disjoint": {
+        "train_val_sample_overlap": 0,
+        "train_recordings": 17,
+        "val_recordings": 19,
+        "test_recordings": 20,
+        "train_val_recording_overlap": [],
+        "train_test_recording_overlap": [],
+        "val_test_recording_overlap": [],
+        "recordings_csv_matches_lists": true
+      },
+      "split_dir": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-sonar-regime-20261212",
+      "split_file_sha256": {
+        "train.txt": "81848c58a128aeadbef16965983ef4141736d47a7edb14c3c3b6da5e58dd4e18",
+        "val.txt": "d3a1a3978e28520b91970aeedd001413aff9e11700042c876f4eb9100b8c5a0b",
+        "recordings.csv": "c6d34c56c54de3567cf730c0cdd52b17587cae29917a9f414a89731912123f5d"
+      },
+      "note": "Sample-level overlap is checked for train/val only: the new split's test list is never read. Test-side disjointness is recording-level, from recordings.csv, exactly as in the stage-1 preflight."
+    },
+    "4": {
+      "passed": true,
+      "tcam_ckpt": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/uxo-sonar-regime-shift/tcam/raw_epoch_9050steps.pth",
+      "sha256": "fb29b3916d13bae2e75cce416cd112769678170d81bd923ef705c590037d58e5",
+      "stage0_recorded_sha256": "fb29b3916d13bae2e75cce416cd112769678170d81bd923ef705c590037d58e5",
+      "stage1_arms_recorded": {
+        "fb29b3916d13bae2e75cce416cd112769678170d81bd923ef705c590037d58e5": [
+          "_control-kdscale0-seed1-full",
+          "c1-orig-seed0",
+          "c1-orig-seed1",
+          "c1-orig-seed2",
+          "c1-zs-seed0",
+          "c1-zs-seed1",
+          "c1-zs-seed2"
+        ]
+      },
+      "stage0_updates": 9050,
+      "stage0_arch": "m",
+      "per_arm_start_end_hash_implemented": true,
+      "note": "The teacher model is never instantiated in the training loop; only the frozen response cache is loaded. train_arm_kd now hashes the teacher checkpoint before and after each arm and aborts if they differ."
+    },
+    "5": {
+      "passed": true,
+      "cache_path": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/uxo-sonar-regime-kd/teacher-cache/tcam-ranked-train1445.pt",
+      "sha256": "039a29c2a0501581eaeb9e6e52dd3d34d65f726b1d54086d121eff926e92811a",
+      "stage1_arms_recorded": {
+        "039a29c2a0501581eaeb9e6e52dd3d34d65f726b1d54086d121eff926e92811a": [
+          "_control-kdscale0-seed1-full",
+          "c1-orig-seed0",
+          "c1-orig-seed1",
+          "c1-orig-seed2",
+          "c1-zs-seed0",
+          "c1-zs-seed1",
+          "c1-zs-seed2"
+        ]
+      },
+      "samples": 1445,
+      "train_pairs": 1445,
+      "missing_sample_ids": [],
+      "unexpected_sample_ids": [],
+      "samples_with_zero_candidates": 0
+    },
+    "6": {
+      "passed": true,
+      "criterion": "first KD-active step <= 20 and KD-only gradient norm non-zero",
+      "forms": {
+        "orig": {
+          "first_step_with_active_kd": 9,
+          "final_kd_only_grad_norm": 16.092797629217298,
+          "final_pairs_mean": 9.0,
+          "final_active_frac": 1.0
+        },
+        "zs": {
+          "first_step_with_active_kd": 6,
+          "final_kd_only_grad_norm": 2.0503079845117154,
+          "final_pairs_mean": 9.0,
+          "final_active_frac": 1.0
+        }
+      },
+      "note": "The step-0 smoke is structurally zero: YOLOXHead initialises the objectness bias to bias_init_with_prob(0.01) = -4.595, so no student cell clears the 0.10 threshold before the first update."
+    },
+    "7": {
+      "passed": true,
+      "student_init_ckpt": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/recording-repartition-5890/assets/yolox_s_coco.pth",
+      "sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+      "stage1_arms_recorded_init": {
+        "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760": [
+          "_control-kdscale0-seed1-full",
+          "b0-sonar-seed1",
+          "b0-sonar-seed2",
+          "c1-orig-seed0",
+          "c1-orig-seed1",
+          "c1-orig-seed2",
+          "c1-zs-seed0",
+          "c1-zs-seed1",
+          "c1-zs-seed2"
+        ]
+      },
+      "train_arm_kd_init_coco_calls": [
+        "R0.COCO_S_CKPT"
+      ],
+      "train_b0_arch": "s",
+      "stage0_selects_coco_s_for_arch_s": true,
+      "forbidden_622_dirs_referenced": [],
+      "stage2_arm_dirs_already_present": [],
+      "note": "Arm output directories are fresh, so the resume branch reads nothing. train_arm_kd resumes only from its own out_dir/last_full.pth, never from a B0 final checkpoint."
+    }
+  },
+  "preflight_passed": true,
+  "selection_equivalence": {
+    "batches": [
+      {
+        "name": "first8",
+        "batch": 8,
+        "recordings": 1,
+        "counts_equal": true,
+        "counts_min": 9,
+        "counts_max": 9,
+        "objectness_max_abs_diff": 0.0,
+        "class_max_abs_diff": 0.0,
+        "objectness_bitwise_equal": true,
+        "class_bitwise_equal": true
+      },
+      {
+        "name": "strided64",
+        "batch": 64,
+        "recordings": 17,
+        "counts_equal": true,
+        "counts_min": 9,
+        "counts_max": 9,
+        "objectness_max_abs_diff": 0.0,
+        "class_max_abs_diff": 0.0,
+        "objectness_bitwise_equal": true,
+        "class_bitwise_equal": true
+      }
+    ]
+  },
+  "kd_smoke_step0": {
+    "orig": {
+      "loss_det": 98.93885803222656,
+      "loss_obj": 0.0,
+      "loss_cls": 0.0,
+      "all_finite": true,
+      "student_cands_mean": 0.0,
+      "teacher_cands_mean": 9.0,
+      "mean_pairs": 0.0,
+      "active_frac": 0.0,
+      "kd_only_grad_norm": 0.0
+    },
+    "zs": {
+      "loss_det": 98.93885803222656,
+      "loss_obj": 0.0,
+      "loss_cls": 0.0,
+      "all_finite": true,
+      "student_cands_mean": 0.0,
+      "teacher_cands_mean": 9.0,
+      "mean_pairs": 0.0,
+      "active_frac": 0.0,
+      "kd_only_grad_norm": 0.0
+    }
+  },
+  "all_passed": true,
+  "not_run_here": [
+    "2",
+    "3"
+  ],
+  "not_run_here_note": "Gates 2 and 3 ran on 2026-12-13; see determinism-gate.json."
+}

@@ -1,0 +1,67 @@
+{
+ "built_from": "DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-6-2-2",
+ "source_sha256": {
+  "train.txt": "f37de5e4f0b80b4a79b405be2ccb160e4e6a9fed1560b779df3ebf77c9a90280",
+  "val.txt": "17c70dcc17f5b2ae7e290763ca1b68628f01856f4757bfb9996b8cb109ffdbf7",
+  "test.txt": "402f3a748bee4f7dca40293b7bcfa2264e70b789f9e7433bfe5fc143fad64b5c",
+  "recordings.csv": "de1febdc9084ef2e6cf7c831084a9d66cf3c131b68213fe6a71456b847d52790",
+  "pairs.jsonl": "ff592e2fb19ea839ab554793d953123808e06c1df8add1bf2f6622d4181ffd4a",
+  "freeze.json": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476"
+ },
+ "criterion": "train keeps only the clear-target sonar regime of each class; every other train recording moves to val or test",
+ "keep_train_regime": {
+  "100lbs_aircraft_bomb": "clean_arc",
+  "mortar_shell": "bright_large",
+  "incindiary_grenade": "clean_bright"
+ },
+ "moved_to_val": [
+  "2023-09-20_175905",
+  "2023-09-21_160551",
+  "2023-09-21_103407",
+  "2023-09-21_103728",
+  "2023-09-21_105856",
+  "2023-09-21_122337",
+  "2023-09-21_123500",
+  "2023-09-21_121539"
+ ],
+ "moved_to_test": [
+  "2023-09-21_161916",
+  "2023-09-21_103927",
+  "2023-09-21_105230",
+  "2023-09-21_110049",
+  "2023-09-21_124440",
+  "2023-09-21_124735",
+  "2023-09-21_124915"
+ ],
+ "counts": {
+  "train": {
+   "pairs": 1445,
+   "recordings": 17,
+   "by_class": {
+    "100lbs_aircraft_bomb": 680,
+    "mortar_shell": 340,
+    "incindiary_grenade": 425
+   }
+  },
+  "val": {
+   "pairs": 1531,
+   "recordings": 19,
+   "by_class": {
+    "100lbs_aircraft_bomb": 572,
+    "mortar_shell": 382,
+    "incindiary_grenade": 577
+   }
+  },
+  "test": {
+   "pairs": 1449,
+   "recordings": 20,
+   "by_class": {
+    "mortar_shell": 521,
+    "incindiary_grenade": 500,
+    "100lbs_aircraft_bomb": 428
+   }
+  }
+ },
+ "images": "shared with the source release; no image is copied or modified",
+ "coco": "not regenerated; derive from the source COCO files by filtering on these sample lists"
+}

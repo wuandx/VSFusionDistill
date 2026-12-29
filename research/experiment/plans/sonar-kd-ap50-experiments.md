@@ -1,11 +1,11 @@
 # 声呐 AP50、定位与蒸馏收益的后续实验
 
-2026-12-01，设计稿。要区分三个问题。声呐样本变难时蒸馏是否更有效，声呐标注变少时蒸馏是否更有效，以及学生剩余误差主要在检出、类别、排序还是框坐标。Train4787 的低 AP50 对照、少标注 Top-1 和 `110049` 留出各回答了其中一部分。 [历史核对](../../handoff-2026-12-09.md#2026-12-01--声呐-ap50-与蒸馏增益的历史核对)
+2026-12-01，设计稿。要区分三个问题。声呐样本变难时蒸馏是否更有效，声呐标注变少时蒸馏是否更有效，以及学生剩余误差主要在检出、类别、排序还是框坐标。Train4787 的低 AP50 对照、少标注 Top-1 和 `110049` 留出各回答了其中一部分。 [历史核对](../../handoff-2026-12-29.md#2026-12-01--声呐-ap50-与蒸馏增益的历史核对)
 
 ## 共同口径
 
 - A 是纯声呐 YOLOX-S，B 是声呐 M 到 S 的同模态 KD，C 是相机 M 到声呐 S 的 CMOLD，F 是融合教师到声呐 S 的响应 KD。各比较沿用同 seed 的训练镜像、COCO-S 初始化、硬检测损失、设备、输入尺寸、优化器、学习率、训练步数和 actual raw 节点。推理只输入原声呐图，score 0.01、NMS 0.65、maxDets 100。不同方法的损失保持已有定义。 [配方](sonar-2655-combinations.md) · [代码与损失核对](../../复现/sonar-paper-alignment/README.md)
-- 新开发评分从现有 Val885 中按 `original_research_held_out=false` 取 9 条录音、725 对。新训练在相应 Train 过滤后有 28 条录音、2,315 对。以上是根据录音元数据核计，执行前冻结双端 ID、原框、源组、母片和样本指纹。历史权重按原训练成员注明。开发期间沿用已有 Test 指标作为背景。 [录音元数据](../../DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-6-2-2/recordings.json) · [冻结评价口径](../evaluation-2026-12-09.md)
+- 新开发评分从现有 Val885 中按 `original_research_held_out=false` 取 9 条录音、725 对。新训练在相应 Train 过滤后有 28 条录音、2,315 对。以上是根据录音元数据核计，执行前冻结双端 ID、原框、源组、母片和样本指纹。历史权重按原训练成员注明。开发期间沿用已有 Test 指标作为背景。 [录音元数据](../../DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-6-2-2/recordings.json) · [冻结评价口径](../evaluation-2026-12-29.md)
 - 固定汇报 pooled AP50、AP75、AP90、mAP、逐类和逐录音成绩。每个 GT 另记录任意类和同类最佳候选的 IoU、已有合格候选却未排首位的比例、首框错类和无合格框。只有保留解码候选的组才追加 NMS 前读数。把评分总体、组内对比、逐录音敏感性和每个 seed 的方向一起保留。 [COCO 评估](https://cocodataset.org/dataset/detection-eval.htm) · [TIDE 误差分析](https://arxiv.org/abs/2008.08115)
 - 重点比较各条件内同 seed 的 KD−A，再比较这些差值。两个 seed 同方向、均值至少 2 个百分点是主指标进入复验的拟议门槛。录音留一若可改变方向，则记录依赖哪些录音。连续帧作为同录音的重复观测。身份、采样、损失或权重预检失败时停在对应组，保留证据。配套实验使用自己的主指标与停止条件。
 

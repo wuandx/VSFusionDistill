@@ -1,0 +1,30 @@
+{
+  "b0_s0_sha256": "2c4fb40c04a288ea713488500fc54ad0c3a238ffed67ab1da5026505adb65cef",
+  "bcam_deg_sha256": "8ed6f7c39d4678a02c8005bacd064a75e05f6f208edf3c18863553aa44373b30",
+  "trainable_params": 52898,
+  "zero_poison_gate": {
+    "dinf_max_diff": 0.0,
+    "camera_valid_false_max_diff": 0.0
+  },
+  "dqe_v2_noise_gate": {
+    "noise_max_obj": 0.0033038510009646416,
+    "noise_gate_eff": 0.0,
+    "noise_diff": 0.0
+  },
+  "zero_box_obj_perturbation_gate": {
+    "active_cls_diff": 0.4183487892150879,
+    "active_bbox_diff": 0.0,
+    "active_obj_diff": 0.0,
+    "init_beta": 0.8499025106430054
+  },
+  "grad_norms": {
+    "dqe_v2": 0.2515221849242939,
+    "bayesian_logodds_gate": 0.00048271031237785906
+  },
+  "frozen_immutability": {
+    "b0_sonar_max_delta": 0.0,
+    "bcam_deg_max_delta": 0.0
+  },
+  "test_content_read": false,
+  "passed": true
+}

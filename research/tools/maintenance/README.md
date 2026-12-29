@@ -1,5 +1,8 @@
 # 项目维护
 
+- [verify_uxo_aux_local.py](verify_uxo_aux_local.py) · 本机迁移输入指纹、9050步末态与optimizer审计，仅Train/Val。
+- [launch_uxo_aux_local.py](launch_uxo_aux_local.py) · WSL内脱离终端启动本机锁定队列；失败先审查日志，不自动重试。
+
 路径查询组合两轮迁移；发布准备不会自动执行。一次性整理脚本保存在experiment/archive中。
 
 [返回工具入口](../README.md)

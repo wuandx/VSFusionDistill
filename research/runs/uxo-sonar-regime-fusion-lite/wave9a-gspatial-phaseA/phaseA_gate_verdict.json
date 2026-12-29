@@ -1,0 +1,192 @@
+{
+  "test_content_read": false,
+  "gate1_speed_and_accuracy": {
+    "passed": true,
+    "ms_per_frame_b1": 1.2455,
+    "max_err_g_spatial": 0.000235,
+    "trainable_params": 0
+  },
+  "gate2_zero_normal_harm": {
+    "passed": true,
+    "uxo_max_loss_pp": 0.0,
+    "rgbs50_max_loss_pp": 0.0,
+    "uxo_min_exact1_rate": 1.0,
+    "rgbs50_min_exact1_rate": 1.0
+  },
+  "gate3_external_real_low_fp": {
+    "passed": true,
+    "rgbs2k_d0_lt099_rate": 0.0,
+    "rgbs2k_hard_clahe_lt099_rate": 0.0,
+    "uieb_raw_lt099_rate": 0.00112,
+    "uieb_raw_exact0_rate": 0.0
+  },
+  "gate4_scattering_rescue": {
+    "strict_preregistered_passed": false,
+    "details": {
+      "UXO_B0_SonarAug_8seed_snow_bokeh_d4": {
+        "dv_pp": 9.225,
+        "n_pos": 8,
+        "v2_minus_dinf_pp": -1.023,
+        "within_0p2pp_dinf": false,
+        "tta_raw_to_v2": [
+          849.8,
+          12.4
+        ]
+      },
+      "UXO_B0_SonarAug_8seed_snow_bokeh_d2": {
+        "dv_pp": 3.992,
+        "n_pos": 7,
+        "v2_minus_dinf_pp": -0.275,
+        "within_0p2pp_dinf": false,
+        "tta_raw_to_v2": [
+          1451.5,
+          34.2
+        ]
+      },
+      "UXO_B0_SonarAug_8seed_snow_bokeh_pure": {
+        "dv_pp": 10.832,
+        "n_pos": 8,
+        "v2_minus_dinf_pp": -0.984,
+        "within_0p2pp_dinf": false,
+        "tta_raw_to_v2": [
+          982.5,
+          5.8
+        ]
+      },
+      "UXO_B0_SonarAug_8seed_snow_clump_d4": {
+        "dv_pp": 5.301,
+        "n_pos": 8,
+        "v2_minus_dinf_pp": -4.898,
+        "within_0p2pp_dinf": false,
+        "tta_raw_to_v2": [
+          930.9,
+          504.9
+        ]
+      },
+      "UXO_B0_SonarAug_8seed_snow_bokeh_n300": {
+        "dv_pp": 10.332,
+        "n_pos": 8,
+        "v2_minus_dinf_pp": -0.035,
+        "within_0p2pp_dinf": true,
+        "tta_raw_to_v2": [
+          739.8,
+          1.0
+        ]
+      },
+      "UXO_B0_SonarAug_8seed_snow_bokeh_n500": {
+        "dv_pp": 9.472,
+        "n_pos": 8,
+        "v2_minus_dinf_pp": -0.047,
+        "within_0p2pp_dinf": true,
+        "tta_raw_to_v2": [
+          611.0,
+          0.0
+        ]
+      },
+      "UXO_B0_8seed_snow_bokeh_d4": {
+        "dv_pp": 8.023,
+        "n_pos": 8,
+        "v2_minus_dinf_pp": -1.294,
+        "within_0p2pp_dinf": false,
+        "tta_raw_to_v2": [
+          863.1,
+          14.2
+        ]
+      },
+      "UXO_B0_8seed_snow_bokeh_d2": {
+        "dv_pp": 0.861,
+        "n_pos": 4,
+        "v2_minus_dinf_pp": 0.316,
+        "within_0p2pp_dinf": false,
+        "tta_raw_to_v2": [
+          1452.5,
+          39.8
+        ]
+      },
+      "UXO_B0_8seed_snow_bokeh_pure": {
+        "dv_pp": 8.81,
+        "n_pos": 8,
+        "v2_minus_dinf_pp": -1.929,
+        "within_0p2pp_dinf": false,
+        "tta_raw_to_v2": [
+          985.5,
+          5.6
+        ]
+      },
+      "UXO_B0_8seed_snow_clump_d4": {
+        "dv_pp": 3.046,
+        "n_pos": 8,
+        "v2_minus_dinf_pp": -5.953,
+        "within_0p2pp_dinf": false,
+        "tta_raw_to_v2": [
+          935.9,
+          528.6
+        ]
+      },
+      "UXO_B0_8seed_snow_bokeh_n300": {
+        "dv_pp": 9.402,
+        "n_pos": 8,
+        "v2_minus_dinf_pp": -0.18,
+        "within_0p2pp_dinf": true,
+        "tta_raw_to_v2": [
+          750.4,
+          1.4
+        ]
+      },
+      "UXO_B0_8seed_snow_bokeh_n500": {
+        "dv_pp": 9.074,
+        "n_pos": 8,
+        "v2_minus_dinf_pp": -0.022,
+        "within_0p2pp_dinf": true,
+        "tta_raw_to_v2": [
+          625.1,
+          0.0
+        ]
+      },
+      "RGBS50_full_snow_bokeh_d4": {
+        "dv_pp": 0.861,
+        "n_pos": 3,
+        "v2_minus_dinf_pp": -0.09,
+        "within_0p2pp_dinf": true,
+        "tta_raw_to_v2": [
+          2635.0,
+          7.3
+        ]
+      },
+      "RGBS50_full_snow_bokeh_d2": {
+        "dv_pp": 1.17,
+        "n_pos": 3,
+        "v2_minus_dinf_pp": -0.169,
+        "within_0p2pp_dinf": true,
+        "tta_raw_to_v2": [
+          2339.3,
+          10.0
+        ]
+      },
+      "RGBS50_full_snow_bokeh_pure": {
+        "dv_pp": 0.94,
+        "n_pos": 3,
+        "v2_minus_dinf_pp": -0.158,
+        "within_0p2pp_dinf": true,
+        "tta_raw_to_v2": [
+          3155.0,
+          1.0
+        ]
+      },
+      "RGBS50_full_snow_clump_d4": {
+        "dv_pp": 0.189,
+        "n_pos": 3,
+        "v2_minus_dinf_pp": -0.949,
+        "within_0p2pp_dinf": false,
+        "tta_raw_to_v2": [
+          3332.3,
+          394.3
+        ]
+      }
+    }
+  },
+  "gate5_zero_test_compliance": {
+    "passed": true
+  },
+  "overall_preregistered_status": "PARTIAL_PASS_AWAITING_USER_DECISION_BEFORE_PHASE_B"
+}

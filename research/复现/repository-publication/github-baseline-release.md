@@ -1,5 +1,11 @@
 # 历史baseline结果与数据版本发布
 
+## 2026-12-09 当前代码、实验记录与 DA-CMOLD 工作稿
+
+从独立干净 worktree 以快进方式更新 GitHub `main`（`d47f596..ed8e191`），全部改动严格限制在 `research/`（2,369 个文件变更）。本次纳入 DA-CMOLD 阶段 0–2.5 代码、运行摘要、前置自检、双 seed 汇总（`seed 0` 与 `seed 1`）及阶段 2.6 预登记 `selftest.json`、论文内部工作稿 `da_cmold_manuscript.md`、阶段手册 `da_cmold_paper_notes.md` 与 `figures/` 七幅图表及制图脚本，同时发布 2,077 口径五 seed CMOLD 对照与 Test885 只记分记录、实例对齐／质量感知蒸馏（D/E/W-iou）、Core86/Core210/Core420 伪标签质检、RGBS2K 外部候选定位复验及最新看板源码。模型权重（`.pth` / `.pt`）、原始图像视频、内网/Tailscale 端点以及当前后台运行中的 `da-cmold-phase26` 临时训练目录留在本地环境。 [GitHub 研究入口](https://github.com/wuandx/VSFusionDistill/tree/main/research) · [提交 ed8e191](https://github.com/wuandx/VSFusionDistill/commit/ed8e191da21b58bbb7006f7786d0d1791be4c6d4)
+
+静态核验通过 5,777 条产物 SHA-256 哈希、3,622 份 JSON、29,579 行 JSONL、4,155 条本地链接、340 份新增或更新 Python 文件 AST 语法及 34 项看板单元测试。GitHub API 确认 `main` 指向 `ed8e191da21b58bbb7006f7786d0d1791be4c6d4`，并在线比对根目录两份原 `README`、`research/README.md`、`research/BASELINES.md`、`research/paper/da_cmold_manuscript.md`、`research/experiment/results-2026-12-09.md` 与 `research/runs/da-cmold-phase25/README.md` 远端字节逐位一致。原仓库根 README 与模型代码保持原样；发布过程未启动训练或 GPU 推理，也未干扰后台进行中的 `b1-warm` 训练。 [导出脚本](../../experiment/archive/publish-workflow-2026-12-09.py)
+
 ## 2026-11-30 当前代码与实验记录
 
 从独立发布检出以快进方式更新 GitHub `main`，改动集中在 `research/`。Train2655 / Val885 / Test885、Train4787 多候选、Train1800 配对相机及 `110049` 开发留出各保留自己的协议。发布训练、评价、诊断和看板脚本，以及冻结划分、COCO 元数据、配置、存档预测、结果与失败记录。原图、视频、权重、工作站连接配置和运行缓存留在原环境。发布文件中已知端点已替换为占位符，部分本地链接改指产物说明。 [GitHub 研究入口](https://github.com/wuandx/VSFusionDistill/tree/main/research) · [提交 d47f596](https://github.com/wuandx/VSFusionDistill/commit/d47f59649362973835059fd2c669919ac6b56915)

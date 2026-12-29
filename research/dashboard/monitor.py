@@ -4,6 +4,7 @@ import ast
 import base64
 import json
 import math
+import os
 from pathlib import Path
 import re
 import statistics
@@ -52,9 +53,101 @@ BUDGET_HISTORY={
 }
 CORE_PAIRED_RUNS={'sonar_a_core210':'core210','sonar_a_core420':'core420',
                   'sonar_core420_merged':'core420-merged-finetune'}
-REMOTE_CURRENT={**CORE_PAIRED_RUNS,**SONAR_2655_RUNS,**FLAT_RUNS,'recording_teacher':NEW_TEACHER,'recording_b':NEW_B,
+FUSION_CAMERA='uxo-sonar-regime-fusion-lite/runs/uxo-sonar-regime-fusion-lite/bcam-deg-regime'
+FUSION_SWEEP=FUSION_CAMERA.rsplit('/',1)[0]+'/camera-sweep'
+FUSION_PILOT={f'regime_fusion_{arm}_s{seed}':(label,seed)
+              for seed in range(3) for arm,label in (('b0','B0'),('orig','C1-orig'),('zs','C1-zs'))}
+FUSION_8SEED={f'regime_fusion_b8_{arm}_s{seed}':(label,seed)
+              for seed in range(8) for arm,label in (('b0','B0'),('orig','C1-orig'),('zs','C1-zs'))}
+WAVE_ACTIVE={
+    **{
+        f'wave9_b_obj_s{seed}': ('wave9-lane-b', 'Wave 9 · B 仅 objectness 蒸馏', f'b-obj-only-seed{seed}', seed)
+        for seed in range(8)
+    },
+    **{
+        f'wave9_c_mean_s{seed}': ('wave9-lane-c', 'Wave 9 · C 同类均值分类蒸馏', f'c-cls-mean-seed{seed}', seed)
+        for seed in range(8)
+    },
+    **{
+        f'wave9_e_shuf_s{seed}': ('wave9-lane-e', 'Wave 9 · E 同类打乱分类蒸馏', f'e-cls-shuf-seed{seed}', seed)
+        for seed in range(8)
+    },
+    **{
+        f'wave7_generic_aug_lite_s{seed}': (f'wave7-generic-aug-lite-s{seed}', 'Wave 7 · GenericAug + DA-BLOG', f'generic-aug-seed{seed}', seed)
+        for seed in range(3)
+    },
+    **{
+        f'wave8_b0_sfdqe_nogconf_s{seed}': ('wave8-lane1', 'Wave 8A · B0 + SF-DQE (w/o g_conf)', f'w8-b0-sfdqe-nogconf-seed{seed}', seed)
+        for seed in range(3)
+    },
+    **{
+        f'wave8_sonaraug_sfdqe_s{seed}': ('wave8-lane2', 'Wave 8A · B0-SonarAug + SF-DQE', f'w8-sonaraug-sfdqe-seed{seed}', seed)
+        for seed in range(3)
+    },
+    **{
+        f'wave8_b0_sfdqe_s{seed}': ('wave8-lane3', 'Wave 8A · B0 + SF-DQE', f'w8-b0-sfdqe-seed{seed}', seed)
+        for seed in range(3)
+    },
+    **{
+        f'wave2_sonaraug_lite_s{seed}': (f'wave2-sonaraug-lite-s{seed}', 'Wave 2 · B0-SonarAug + DA-CMOLD-Lite', f'b0-sonaraug-seed{seed}', seed)
+        for seed in range(8)
+    },
+    **{
+        f'wave_{lane}_{seed}': (lane, label, f'{prefix}-seed{seed}', seed)
+        for lane, label, prefix in (
+            ('w1-7', 'Wave 1 · C1-orig-w1', 'w1-7-c1-orig-w1'),
+            ('b0-sonaraug', 'Wave 2 · B0-SonarAug', 'b0-sonaraug'),
+            ('c1-zs-sonaraug', 'Wave 2 · C1-zs-SonarAug', 'c1-zs-sonaraug'),
+        )
+        for seed in range(3)
+    },
+    'wave_b0-sonaraug_3': ('b0-sonaraug-lane34', 'Wave 2C · B0-SonarAug', 'b0-sonaraug-seed3', 3),
+    'wave_b0-sonaraug_4': ('b0-sonaraug-lane34', 'Wave 2C · B0-SonarAug', 'b0-sonaraug-seed4', 4),
+    'wave_b0-sonaraug_5': ('b0-sonaraug-lane56', 'Wave 2C · B0-SonarAug', 'b0-sonaraug-seed5', 5),
+    'wave_b0-sonaraug_6': ('b0-sonaraug-lane56', 'Wave 2C · B0-SonarAug', 'b0-sonaraug-seed6', 6),
+    'wave_b0-sonaraug_7': ('b0-sonaraug-lane7', 'Wave 2C · B0-SonarAug', 'b0-sonaraug-seed7', 7),
+    **{
+        f'wave2d_c1_zs_sonaraug_s{seed}': ('wave2d-zs', 'Wave 2D · C1-zs-SonarAug', f'c1-zs-sonaraug-seed{seed}', seed)
+        for seed in range(3, 8)
+    },
+    **{
+        f'wave2d_c1_orig_sonaraug_s{seed}': ('wave2d-orig', 'Wave 2D · C1-orig-SonarAug', f'c1-orig-sonaraug-seed{seed}', seed)
+        for seed in range(8)
+    },
+    **{
+        f'wave5_self_kd_s{seed}': ('wave5-self-kd', 'Wave 5 · W5-SelfKD-Spatial', f'self-kd-seed{seed}', seed)
+        for seed in range(3)
+    },
+    **{
+        f'wave5_dablog_kd_s{seed}': ('wave5-dablog-kd', 'Wave 5 · W5-DABLOG-Spatial', f'dablog-kd-seed{seed}', seed)
+        for seed in range(3)
+    },
+    **{
+        f'wave7_only_fog_s{seed}': ('wave7-lane1', 'Wave 7A · SonarAug-OnlyFog', f'only-fog-seed{seed}', seed)
+        for seed in range(3)
+    },
+    **{
+        f'wave7_only_stripe_s{seed}': ('wave7-lane2', 'Wave 7A · SonarAug-OnlyStripe', f'only-stripe-seed{seed}', seed)
+        for seed in range(3)
+    },
+    **{
+        f'wave7_generic_aug_s{seed}': ('wave7-lane3', 'Wave 7A · GenericAug', f'generic-aug-seed{seed}', seed)
+        for seed in range(3)
+    },
+    'wave7_only_gs_s0': ('wave7-lane1', 'Wave 7A · SonarAug-GammaSpeckle', 'only-gamma-speckle-seed0', 0),
+    'wave7_only_gs_s1': ('wave7-lane2', 'Wave 7A · SonarAug-GammaSpeckle', 'only-gamma-speckle-seed1', 1),
+    'wave7_only_gs_s2': ('wave7-lane3', 'Wave 7A · SonarAug-GammaSpeckle', 'only-gamma-speckle-seed2', 2),
+    'wave7_622_b0_s0': ('wave7-lane1', 'Wave 7B · 6:2:2 B0 (Val885)', 'b0-622-seed0', 0),
+    'wave7_622_b0_s1': ('wave7-lane1', 'Wave 7B · 6:2:2 B0 (Val885)', 'b0-622-seed1', 1),
+    'wave7_622_b0_s2': ('wave7-lane2', 'Wave 7B · 6:2:2 B0 (Val885)', 'b0-622-seed2', 2),
+    'wave7_622_sonaraug_s0': ('wave7-lane2', 'Wave 7B · 6:2:2 B0-SonarAug (Val885)', 'b0-622-sonaraug-seed0', 0),
+    'wave7_622_sonaraug_s1': ('wave7-lane3', 'Wave 7B · 6:2:2 B0-SonarAug (Val885)', 'b0-622-sonaraug-seed1', 1),
+    'wave7_622_sonaraug_s2': ('wave7-lane3', 'Wave 7B · 6:2:2 B0-SonarAug (Val885)', 'b0-622-sonaraug-seed2', 2),
+}
+REMOTE_CURRENT={'regime_fusion_camera':FUSION_CAMERA,'regime_fusion_sweep':FUSION_SWEEP,**CORE_PAIRED_RUNS,**SONAR_2655_RUNS,**FLAT_RUNS,'recording_teacher':NEW_TEACHER,'recording_b':NEW_B,
                 'camera_teacher':REMOTE_RUN,'sonar_student':SONAR_RUN,'camera_l':CAMERA_L_RUN,'kd_blur':KD_BLUR}
-CURRENT_ORDER=(*CORE_PAIRED_RUNS,'sonar_core420',*SONAR_2655_RUNS,*CMOLD_RUNS,*FLAT_RUNS,'recording_a','recording_b','recording_teacher',
+AUX_KD_IDS=tuple(f'aux_kd_a{arm}_s{seed}' for seed in (8,9,10) for arm in range(5))
+CURRENT_ORDER=('regime_fusion_camera','regime_fusion_sweep',*AUX_KD_IDS,*CORE_PAIRED_RUNS,'sonar_core420',*SONAR_2655_RUNS,*CMOLD_RUNS,*FLAT_RUNS,'recording_a','recording_b','recording_teacher',
                'kd_clear','kd_blur','camera_teacher','sonar_student','camera_s','camera_l')
 REMOTE_HISTORY=(
     ('cmhd50_camera_grenade_recordings_4661','remote-cmhd50_camera_grenade_recordings_4661.json','相机 M · 燃烧弹录音扩充 · 4,661 train'),
@@ -70,6 +163,8 @@ LOCAL_RUN='compact_sonar_s_student'
 CAMERA_HOST='workstation.example.invalid · WSL'
 
 def remote_run_path(name):
+    if name in (FUSION_CAMERA,FUSION_SWEEP):
+        return f'/root/wzl/{name}'
     if name in CORE_PAIRED_RUNS.values():
         return f'/root/wzl/sonar-core420-paired-a/board/{name}'
     if name in SONAR_2655_RUNS.values():
@@ -84,7 +179,9 @@ def remote_run_path(name):
         return f'/root/wzl/compact_camera_m_teacher/runs/{name}'
     return f'/root/wzl/{name}/runs/{name}'
 
-TITLES={'sonar_core420_merged':'Core420 · 2,074 张合并续训',
+TITLES={'regime_fusion_camera':'声呐分档融合 · 退化增强相机 Bcam-deg-regime',
+        'regime_fusion_sweep':'声呐分档融合 · 双相机 Val1531 十档验证',
+        'sonar_core420_merged':'Core420 · 2,074 张合并续训',
         'sonar_a_core210':'纯声呐 A · Core210 框','sonar_a_core420':'纯声呐 A · Core420 框',
         'sonar_core420':'Core420 · 纯声呐 YOLOX-S','sonar_student':'第 1 组 · 纯声呐 YOLOX-S 基线','camera_teacher':'相机教师 · 燃烧弹双端配对扩充 · 4,787 train',
         'sonar_2655_t':'Train2655 T · 纯声呐教师',
@@ -103,6 +200,10 @@ TITLES={'sonar_core420_merged':'Core420 · 2,074 张合并续训',
         'recording_b':'新划分 B · 清晰相机 Top-1 KD · 5090',
         'recording_teacher':'新划分 · camera-M 教师 · 5090'}
 LOCAL_HOSTS={'sonar_core420':'RTX 5060 · Linux','recording_a':'本地 5060 Ti · WSL','recording_b':'5090 · WSL','recording_teacher':'5090 · WSL'}
+for _seed in (8,9,10):
+    for _arm,_label in enumerate(('纯声呐','标签辅助头','主分支蒸馏','辅助头蒸馏','同类错配蒸馏')):
+        TITLES[f'aux_kd_a{_arm}_s{_seed}']=f'声呐分档 A{_arm} · {_label} · seed {_seed}'
+        LOCAL_HOSTS[f'aux_kd_a{_arm}_s{_seed}']='本机 WSL · RTX 5060 Ti（A0/s8训练末态来自5090）'
 
 def read_json(path,default=None):
     try:return json.loads(Path(path).read_text(encoding='utf-8'))
@@ -370,6 +471,9 @@ def build_view(raw,identity,now=None):
         augmentation=meta.get('augmentation',freeze.get('augmentation',(cfg.get('known_deviations') or {}).get('augmentation'))),
         development_history=freeze.get('old_val_test_development_history'),fresh_coco=meta.get('fresh_coco',freeze.get('fresh_coco')))
     return dict(**identity,state=state,declared_status=declared,observed_at=raw.get('captured_at'),snapshot_age=age,
+        **({'fusion_pilot':raw['fusion_pilot']} if 'fusion_pilot' in raw else {}),
+        **({'fusion_8seed':raw['fusion_8seed']} if 'fusion_8seed' in raw else {}),
+        **({'wave_runs':raw['wave_runs']} if 'wave_runs' in raw else {}),
         experiment_name=meta.get('name') or cfg.get('experiment_name') or identity['id'],timing=raw.get('timing',{}),
         log_age=effective_age,progress=dict(epoch=epoch,in_epoch=in_epoch,steps_per_epoch=steps,epochs=max_epochs,
             current=current,total=total,percent=pct,eta_seconds=eta,seconds_per_iter=speed),
@@ -387,6 +491,8 @@ class Monitor:
         self.remote_lock=threading.Lock()
         self.cache=self.root/'dashboard/cache';self.cache.mkdir(exist_ok=True)
         self.combinations=read_json(self.cache/'sonar-2655-combinations.json',{}) if remote else {}
+        self.aux_kd=read_json(self.cache/'aux-kd.json',{}) if remote else {}
+        if self.aux_kd:self.apply_aux_snapshot(self.aux_kd,connected=False)
         for key,name in (REMOTE_CURRENT.items() if remote else ()):
             saved=read_json(self.cache/f"remote-{name.replace('/','__')}.json")
             if isinstance(saved,dict) and saved.get('run_path')==remote_run_path(name):
@@ -398,6 +504,59 @@ class Monitor:
             for key,name in REMOTE_CURRENT.items():
                 threading.Thread(target=self.remote_loop,args=(key,name),daemon=True).start()
             threading.Thread(target=self.combinations_loop,daemon=True).start()
+            threading.Thread(target=self.aux_kd_loop,daemon=True).start()
+
+    def apply_aux_snapshot(self,snapshot,connected=True):
+        views={}
+        for ident,entry in snapshot.get('views',{}).items():
+            if ident not in AUX_KD_IDS:continue
+            raw=entry['raw']
+            view=build_view(raw,dict(id=ident,title=TITLES[ident],host=LOCAL_HOSTS[ident],scope='current',connected=connected))
+            cfg=view['configuration']
+            cfg.update(input_summary='640×640 等比缩放，右下pad 114；BGR 0–255',
+                train_recordings=17,val_recordings=19,fresh_coco=True,
+                initialization_sha256='4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760',
+                optimizer={'type':'SGD','lr':.00125,'momentum':.9,'weight_decay':.0005},
+                clip_grad={'max_norm':35},augmentation='声呐水平镜像；不做相机退化',
+                validation_cadence='仅第50轮末态，Val1531；训练期间不选最佳轮次',
+                annotation_note='发布双端唯一同类框配对代理；未独立认证shared instance ID',
+                test_cfg={'score_thr':.01,'nms':{'iou_threshold':.65},'max_per_img':100})
+            view['process_alive']=entry.get('process_alive')
+            view['pids']=entry.get('pids',[])
+            views[ident]=view
+        with self.lock:
+            self.items.update(views)
+            self.aux_kd={k:v for k,v in snapshot.items() if k!='views'}
+            self.aux_kd['connected']=connected
+
+    def aux_kd_loop(self):
+        import zlib
+        probe=Path(__file__).with_name('aux_kd_probe.py')
+        payload=base64.b64encode(zlib.compress(probe.read_bytes())).decode('ascii')
+        command=('wsl -d Ubuntu-22.04 -u root -e timeout --signal=KILL 18 python3 -B -c '
+                 f'"import base64,zlib;exec(zlib.decompress(base64.b64decode(\'{payload}\')))"')
+        ssh=['wsl.exe','-d','Ubuntu-22.04','-u','ty','--','python3','-B',
+             '/mnt/d/agent_workspace/水下/声呐目标检测_workflow/dashboard/aux_kd_probe.py',
+             '/mnt/d/agent_workspace/水下/声呐目标检测_workflow']
+        while not self.stop.is_set():
+            try:
+                result=subprocess.run(ssh,capture_output=True,timeout=25,check=True)
+                snapshot=json.loads(result.stdout)
+                snapshot['observed_at']=time.time()
+                for entry in snapshot['views'].values():entry['raw']['captured_at']=snapshot['observed_at']
+                tmp=self.cache/'aux-kd.tmp'
+                tmp.write_text(json.dumps(clean(snapshot),ensure_ascii=False),encoding='utf-8')
+                tmp.replace(self.cache/'aux-kd.json')
+                self.apply_aux_snapshot(snapshot)
+            except Exception as exc:
+                with self.lock:
+                    self.aux_kd={**self.aux_kd,'connected':False,'error':str(exc)[:240]}
+                    for ident in AUX_KD_IDS:
+                        if ident in self.items:
+                            v=self.items[ident];v['connected']=False;v['error']='本机WSL实时采集失败，显示上次快照'
+                            if v['state'] not in ('completed','failed','stopped'):v['state']='offline'
+                            v['progress']['eta_seconds']=None
+            self.stop.wait(30)
 
     def combinations_loop(self):
         probe=Path(__file__).with_name('combination_probe.py')
@@ -466,15 +625,77 @@ class Monitor:
                        'recording-paper-scale/camera-coverage-controlled/b-coverage',
                        SONAR_RUN if self.remote_enabled else LOCAL_RUN}
         if self.remote_enabled:current_local.add(f'{CAMERA_SCALE}/l')
-        for status in sorted((self.root/'runs').glob('**/train/status.json')):
+        runs_root=self.root/'runs'
+        skip_dirs={'vis_data','predictions','eval','logs','inputs','cache','images','__pycache__','.git','data','assets'}
+        train_statuses=[]
+        if runs_root.is_dir():
+            for dirpath,dirnames,filenames in os.walk(runs_root):
+                dirnames[:]=[d for d in sorted(dirnames) if d not in skip_dirs]
+                if 'train' in dirnames:
+                    candidate=Path(dirpath)/'train'/'status.json'
+                    if candidate.is_file():
+                        train_statuses.append(candidate)
+                        dirnames.remove('train')
+        for status in sorted(train_statuses):
             base=status.parent.parent
-            relative=base.relative_to(self.root/'runs').as_posix()
+            relative=base.relative_to(runs_root).as_posix()
             if relative in current_local or base.name in CAMERA_HISTORY:continue
             # Keep attempts separate. A stopped run and its successful rerun are different records.
             raw=collect_files(base)
             identity=dict(id='history:'+relative,title=relative,host='本地记录',scope='history',connected=True)
             view=build_view(raw,identity)
             views.append(view)
+        regime_patterns=('uxo-sonar-regime-shift/*','uxo-sonar-regime-kd/*','uxo-sonar-regime-kd-stage2/*',
+                         'uxo-sonar-regime-aux-kd/*','uxo-sonar-regime-fusion-lite/pilot/*',
+                         'uxo-sonar-regime-fusion-lite/8seed-b8/*',
+                         'uxo-sonar-regime-fusion-lite/wave1/*/*',
+                         'uxo-sonar-regime-fusion-lite/wave2/*/*',
+                         'uxo-sonar-regime-fusion-lite/wave2-sonaraug-lite/*',
+                         'uxo-sonar-regime-fusion-lite/wave2b-sonaraug-lite/*',
+                         'uxo-sonar-regime-fusion-lite/wave4/*',
+                         'uxo-sonar-regime-fusion-lite/wave5-spatial-kd/*/*',
+                         'uxo-sonar-regime-fusion-lite/wave7-sonaraug-audit/*/*',
+                         'uxo-sonar-regime-fusion-lite/wave7-generic-aug-lite/*',
+                         'uxo-sonar-regime-fusion-lite/wave8-sf-dqe-pilot/*/*',
+                         'uxo-sonar-regime-fusion-lite/wave9-kd-controls/*/*',
+                         'uxo-sonar-regime-fusion-lite/rgbs50-lite/*')
+        for pattern in regime_patterns:
+            for status_file in sorted(runs_root.glob(f'{pattern}/status.json')):
+                base=status_file.parent
+                relative=base.relative_to(runs_root).as_posix()
+                raw_status=read_json(status_file,{}) or {}
+                if not isinstance(raw_status,dict) or not raw_status:continue
+                is_622_w7 = 'wave7-sonaraug-audit/b0-622' in relative
+                is_w7a = 'wave7-sonaraug-audit/' in relative and not is_622_w7
+                is_w9 = 'wave9-kd-controls/' in relative
+                total=raw_status.get('total_steps') or (16600 if is_622_w7 else 9050 if (is_w7a or is_w9) else 3620 if 'fusion-lite' in relative else 9050)
+                updates=raw_status.get('updates')
+                epochs=raw_status.get('epochs') or raw_status.get('epochs_completed') or (50 if (is_622_w7 or is_w7a or is_w9) else 20 if 'fusion-lite' in relative else 50)
+                done=bool(updates and total and updates==total and re.fullmatch(r'[0-9a-f]{64}',raw_status.get('raw_sha256') or ''))
+                mtime=status_file.stat().st_mtime
+                elapsed=raw_status.get('elapsed_seconds')
+                started=mtime-elapsed if isinstance(elapsed,(int,float)) and elapsed>0 else mtime
+                results=[]
+                if isinstance(raw_status.get('final_pooled'),dict):
+                    results.append(dict(epoch=epochs,kind='actual_raw',split='val',final=True,
+                                        metrics={'pooled':raw_status['final_pooled']},path=str(status_file),updated_at=mtime))
+                elif isinstance(raw_status.get('val_history'),dict):
+                    vh=raw_status['val_history']
+                    last_ep=str(epochs) if str(epochs) in vh else (str(total) if str(total) in vh else None)
+                    if last_ep:
+                        entry=vh[last_ep]
+                        pooled=entry.get('levels',{}).get('d0') if isinstance(entry.get('levels'),dict) else entry.get('d0')
+                        if isinstance(pooled,dict):
+                            results.append(dict(epoch=epochs,kind='actual_raw',split='val',final=True,
+                                                metrics={'pooled':pooled},path=str(status_file),updated_at=mtime))
+                synth_status={**raw_status,'status':'completed' if done else (raw_status.get('status') or 'stopped'),
+                              'epochs':epochs,'completed_epochs':epochs if done else raw_status.get('epochs_completed'),
+                              'total_updates':total,'counts':{'train':raw_status.get('train_pairs',1445),'val':raw_status.get('val_pairs',1531)}}
+                raw=dict(status=synth_status,freeze={},launch={},config_text='',rows=[],record_count=0,last=None,
+                         results=results,logs=[],log_age=None,timing=dict(started_at=started,ended_at=mtime if done else None,last_log_at=mtime),
+                         run_path=str(base),log_path='',captured_at=mtime,final_checkpoint_present=done,raw_export_present=done,ema_export_present=False)
+                host=raw_status.get('gpu') or raw_status.get('training_device') or raw_status.get('device') or '5090 / 本地'
+                views.append(build_view(raw,dict(id='history:'+relative,title=relative,host=host,scope='history',connected=True)))
         for name,title in CAMERA_HISTORY.items():
             base=self.root/'runs/recording-paper-scale'/name
             flat=name!='camera-first-paired-temporal'
@@ -526,6 +747,9 @@ class Monitor:
         cache=self.cache/f"remote-{name.replace('/','__')}.json"
         probe=f'/root/wzl/{REPARTITION}/dashboard/remote_probe.py'
         command=f'wsl -d Ubuntu-22.04 -u root -e timeout --signal=KILL 18 python3 {probe} {path}'
+        if key in ('regime_fusion_camera','regime_fusion_sweep'):
+            mode=' sweep' if key=='regime_fusion_sweep' else ''
+            command=f'wsl -d Ubuntu-22.04 -u root -e timeout --signal=KILL 18 python3 /root/wzl/uxo-sonar-regime-fusion-lite/camera_probe.py {remote_run_path(FUSION_CAMERA)}{mode}'
         if key in ('sonar_2655_a', 'sonar_2655_b'):
             import base64
             group = key[-1]
@@ -603,16 +827,29 @@ print(json.dumps(raw))
 
     def overview(self):
         with self.lock:
-            items=dict(self.items);history=list(self.history);errors=dict(self.remote_errors);combos=self.combinations
+            items=dict(self.items);history=list(self.history);errors=dict(self.remote_errors);combos=self.combinations;aux=copy.deepcopy(self.aux_kd)
         def compact(v):
             v=self.detail(v['id']) or v
             compacted={k:v.get(k) for k in ['id','title','experiment_name','timing','history_number','host','scope','state','connected','declared_status','observed_at','log_age','progress','latest_val','configuration','gpu','error','camera_teacher_baseline','sonar_baseline']}
             compacted['legacy_result_count']=len(v.get('legacy_results',[]))
             return compacted
-        current=[]
+        from c2kd_runs import load as load_c2kd
+        c2kd_views, c2kd_comparison = load_c2kd(self.root)
+        from c2kd_runs import load_rgb, load_wave7c_rgb
+        rgb_views, rgb_comparison = load_rgb(self.root)
+        wave7c_view = load_wave7c_rgb(self.root)
+        local_front = ([wave7c_view] if wave7c_view else []) + rgb_views + c2kd_views
+        current=[{k:v for k,v in row.items() if k not in ('series','results','last')}
+                 for row in local_front]
+        if self.remote_enabled and (self.root/'experiment/plans/uxo-sonar-regime-fusion-lite.md').is_file():
+            current.extend(compact(self.detail(key)) for key in WAVE_ACTIVE)
+            current.extend(compact(self.detail(key)) for key in FUSION_8SEED)
+            current.extend(compact(self.detail(key)) for key in FUSION_PILOT)
         for key in CURRENT_ORDER:
             if key in items:
                 current.append(compact(items[key]))
+            elif key in AUX_KD_IDS:
+                continue
             elif key in CMOLD_RUNS and not (self.root/'runs'/CMOLD_RUNS[key]).is_dir():
                 continue
             elif key=='sonar_core420' and not (self.root/'runs/sonar-core420/train/status.json').is_file():
@@ -639,11 +876,130 @@ print(json.dumps(raw))
             repartition_results=repartition_results(self.root),
             sonar_2655_test=sonar_2655_test_results(self.root, items),
             sonar_2655_combinations=combos,
+            aux_kd=aux,rgb_comparison=rgb_comparison,c2kd_comparison=c2kd_comparison,
             resume_val=pooled_val(RESUME_RUNS),half_val=pooled_val(HALF_RUNS),
             cmold_val=pooled_val(CMOLD_RUNS),recent_comparisons=recent_comparisons(self.root),
             cmold_2077_progress=research_progress,research_comparisons=research_comparisons))
 
     def detail(self,key):
+        if self.remote_enabled and key in WAVE_ACTIVE:
+            lane, label, name, seed = WAVE_ACTIVE[key]
+            with self.lock:
+                camera = self.items.get('regime_fusion_camera', {})
+                w_info = (camera.get('wave_runs') or {}).get(lane, {})
+            current = w_info.get('current') == name
+            recent = time.time() - (camera.get('observed_at') or 0) < 75
+            running = w_info.get('running') and recent
+            if name in w_info.get('finished', []):
+                state = 'completed'
+            elif running:
+                state = 'training' if current else 'queued'
+            elif current:
+                state = 'stopped' if recent else 'offline'
+            else:
+                state = 'queued'
+            is_lite = lane.startswith('wave2-sonaraug-lite') or lane.startswith('wave8-') or lane.startswith('wave7-generic-aug-lite')
+            is_622 = key.startswith('wave7_622_')
+            ep_total = 20 if is_lite else 50
+            spe = 332 if is_622 else 181
+            counts = {'train': 2655, 'val': 885} if is_622 else {'train': 1445, 'val': 1531}
+            view = build_view({
+                'status': {'status': state, 'seed': seed, 'epochs': ep_total, 'batch': 8,
+                           'steps_per_epoch': spe, 'total_updates': ep_total * spe, 'counts': counts},
+                'captured_at': camera.get('observed_at') or time.time(),
+                'last': w_info.get('last') if current else None,
+                'rows': w_info.get('rows', []) if current else [],
+                'results': w_info.get('results', []) if current else [],
+                'gpu': w_info.get('gpu') if current else None,
+                'logs': w_info.get('logs', []) if current else [],
+                'log_path': w_info.get('log_path') if current else None,
+            }, dict(id=key, title=f'{label} · seed {seed}', host=CAMERA_HOST, scope='current', connected=bool(recent and w_info)))
+            view['configuration']['model'] = (
+                'DA-BLOG + SF-DQE (52,994 params)' if lane.startswith('wave8-')
+                else 'DA-BLOG (GenericAug, 52,898 params)' if lane.startswith('wave7-generic-aug-lite')
+                else 'DA-CMOLD-Lite (B0-SonarAug)' if is_lite
+                else 'YOLOX-S'
+            )
+            if key.startswith('wave8_'):
+                view['configuration']['distillation'] = False
+                view['configuration']['augmentation'] = 'TRAIN_P25_LEVELS (含 8% 通用 noise_fail，零 OOD)'
+                view['configuration']['validation_cadence'] = '末轮 10 档 Val1531（含 g_eff & g_vis 统计，batch 16，workers=0）'
+            elif lane.startswith('wave7-generic-aug-lite'):
+                view['configuration']['distillation'] = False
+                view['configuration']['augmentation'] = 'TRAIN_P25_LEVELS (含 8% 通用 noise_fail，零 OOD)'
+                view['configuration']['validation_cadence'] = '末轮 10 档 Val1531（含三档 OOD 零掉点，batch 16，workers=0）'
+            elif key.startswith('wave9_'):
+                view['configuration']['distillation'] = True
+                view['configuration']['augmentation'] = 'SonarAug (p=0.5) + 水平翻转'
+                view['configuration']['validation_cadence'] = '每 10 epoch 验证 Val1531（batch 16，workers=0，pin_memory=False）'
+            elif key.startswith('wave5_'):
+                view['configuration']['distillation'] = True
+                view['configuration']['augmentation'] = 'SonarAug (p=0.5) + 共享水平翻转'
+                view['configuration']['validation_cadence'] = '每 10 epoch 验证 Val1531（batch 16，workers=0，pin_memory=False）'
+            elif key.startswith('wave7_'):
+                view['configuration']['distillation'] = False
+                view['configuration']['validation_cadence'] = (
+                    '每 10 epoch 验证 Val885（batch 16，workers=0，pin_memory=False）'
+                    if is_622 else
+                    '每 10 epoch 验证 Val1531（batch 16，workers=0，pin_memory=False）'
+                )
+            if is_lite and w_info.get('validation') and current:
+                val = w_info['validation']
+                view['configuration']['validation_cadence'] = f"末轮十档验证进度 {val['done']}/{val['total']}"
+            if state == 'queued':
+                view['error'] = '5090 队列中，等待同路前一组完成。'
+            return view
+        if self.remote_enabled and (key in FUSION_PILOT or key in FUSION_8SEED):
+            is_b8 = key in FUSION_8SEED
+            label,seed=(FUSION_8SEED if is_b8 else FUSION_PILOT)[key]
+            arm={'B0':'b0-sonar','C1-orig':'c1-orig','C1-zs':'c1-zs'}[label]
+            name=f'{arm}-seed{seed}'
+            with self.lock:
+                camera=self.items.get('regime_fusion_camera',{})
+                pilot=camera.get('fusion_8seed' if is_b8 else 'fusion_pilot',{})
+            pilot=pilot.get('lanes',{}).get(str(seed)) or pilot
+            current=pilot.get('current')==name
+            recent=time.time()-(camera.get('observed_at') or 0)<75
+            running=pilot.get('running') and recent
+            if name in pilot.get('finished',[]):
+                state='completed'
+            elif running:
+                state='training' if current else 'queued'
+            elif current:
+                state='stopped' if recent else 'offline'
+            else:
+                state='blocked'
+            tag='8种子 β=8 校准' if is_b8 else '探路'
+            view=build_view({'status':{'status':state,'seed':seed,'epochs':20,'batch':8,
+                                       'steps_per_epoch':181,'counts':{'train':1445,'val':1531}},
+                             'captured_at':camera.get('observed_at') or time.time(),
+                             'last':pilot.get('last') if current else None,
+                             'gpu':pilot.get('gpu') if current else None,
+                             'logs':pilot.get('logs',[]) if current else [],
+                             'log_path':pilot.get('log_path','fusion-pilot.log') if current else None},
+                            dict(id=key,title=f'声呐分档融合({tag}) · {label} + Lite · seed {seed}',
+                                 host=CAMERA_HOST,scope='current',connected=bool(recent and pilot)))
+            view['configuration']['model']='YOLOX-S + Lite'
+            if state=='blocked':
+                view['error']='等待融合队列启动或恢复。'
+            elif state=='queued':
+                view['error']='5090 并行队列中，等待同路前一组完成。' if is_b8 else '5090 串行队列中，等待前一组完成。'
+            validation=pilot.get('validation')
+            if current and running and validation:
+                view['progress'].update(phase='validating',val_levels=validation['done'],
+                                        val_total=validation['total'],eta_seconds=None)
+            return view
+        if key == 'wave7_rgbs50_a0_sonaraug_s11':
+            from c2kd_runs import load_wave7c_rgb
+            return load_wave7c_rgb(self.root)
+        if key.startswith('rgbs50_'):
+            from c2kd_runs import load_rgb
+            runs,_ = load_rgb(self.root)
+            return next((run for run in runs if run['id']==key),None)
+        if key.startswith('uxo_c2kd_'):
+            from c2kd_runs import load as load_c2kd
+            runs,_ = load_c2kd(self.root)
+            return next((run for run in runs if run['id']==key),None)
         with self.lock:view=copy.deepcopy(self.items.get(key))
         if view is None:return None
         # Freshness is computed at response time even if a collector becomes stuck.

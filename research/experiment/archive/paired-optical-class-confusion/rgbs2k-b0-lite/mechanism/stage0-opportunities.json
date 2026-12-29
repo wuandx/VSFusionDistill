@@ -1,0 +1,1941 @@
+{
+  "freeze_sha256": "7ff743d097e392084fdca5117b91afd44c9c4ac016142179fbbdfbbe7dce84ca",
+  "protocol_sha256": "5b7934cce26ae96edf6b7b1676122bd10eec0ff4024b09a1551be4281b1bc6d3",
+  "program_sha256": "2ce7a1f40396351974bd9e7be3ac0336b70173805b508315e4a845bcf9815b8a",
+  "inputs": {
+    "camera": {
+      "report_sha256": "762fcbef5edd39d5a38f8f4e67fee8a1f028a2a9b787a57cec58bde1bf8f897b",
+      "complete_sha256": "c8626cbb68032ec7c596ea01868ee53401c858156af502c2df63929a8cd3be09",
+      "raw_sha256": "5951c407bf60d71ebd064b6bd50d8a975f84c84f2bdb81ec1fd5683533b4bd69",
+      "gt_sha256": "95ae2778c2d8fb8af65ce8a01cd64d7f7ce338eea620f4dacf4f0faf9200312f",
+      "image_cache_sha256": "f5ef360e0d809fc11cb0980cf1d5de22262a808f0d94bf1d71c4646bef049ca6",
+      "evaluator_sha256": "3af4074add8a12f8761b573b66d2942e336e0d40c6797da808ab4a2309075131",
+      "script_sha256": "7c0938b47400784dcd8d7b18f64287da1b246107c69971002c4c39280704f8c8"
+    },
+    "seed-0/b0": {
+      "report_sha256": "c964d8873f4bf6a56ee69cb040008ce8316a1fad05c6f75b03cd60c2c0856081",
+      "complete_sha256": "e8ee1344d344bd5475aab1e5a0e9f0148ce8f0584bec5ec1cc4ee1983f13959b",
+      "raw_sha256": "5fb71ea657bfacd730975dba05fb3314a534026caf809e4237545f703021f503",
+      "gt_sha256": "e34a6eaafbb7ed6e875e2385a24294e42921ab17a37d0db8661e1adadf4a70d9",
+      "image_cache_sha256": "f5ef360e0d809fc11cb0980cf1d5de22262a808f0d94bf1d71c4646bef049ca6",
+      "evaluator_sha256": "3af4074add8a12f8761b573b66d2942e336e0d40c6797da808ab4a2309075131",
+      "script_sha256": "7c0938b47400784dcd8d7b18f64287da1b246107c69971002c4c39280704f8c8"
+    },
+    "seed-1/b0": {
+      "report_sha256": "9f9b3ac91c7cd81f3abb9e8bbd12275680bf37bd70d08115eace672fa15afe3f",
+      "complete_sha256": "1366f676383dcbf7c242cb0ae161f378e60c175bac6c795afc14217301a006e8",
+      "raw_sha256": "75beead23fb8cb5243b49a1ebb6239f68a512e561e43f4691d4e8e426c9c1224",
+      "gt_sha256": "e34a6eaafbb7ed6e875e2385a24294e42921ab17a37d0db8661e1adadf4a70d9",
+      "image_cache_sha256": "f5ef360e0d809fc11cb0980cf1d5de22262a808f0d94bf1d71c4646bef049ca6",
+      "evaluator_sha256": "3af4074add8a12f8761b573b66d2942e336e0d40c6797da808ab4a2309075131",
+      "script_sha256": "7c0938b47400784dcd8d7b18f64287da1b246107c69971002c4c39280704f8c8"
+    },
+    "seed-2/b0": {
+      "report_sha256": "d95d23bb6ca205f1677ce45f4d9e6a13cce3b0296159bd2418b7b88ec83c76d1",
+      "complete_sha256": "113006ba26c23e11acf3e0b4597b334fad0b13edded1a9ae6a254ed705be1ed3",
+      "raw_sha256": "079290e375d2630025d416257d2d898bbeba056aead5f8dac09a63e9a0a57462",
+      "gt_sha256": "e34a6eaafbb7ed6e875e2385a24294e42921ab17a37d0db8661e1adadf4a70d9",
+      "image_cache_sha256": "f5ef360e0d809fc11cb0980cf1d5de22262a808f0d94bf1d71c4646bef049ca6",
+      "evaluator_sha256": "3af4074add8a12f8761b573b66d2942e336e0d40c6797da808ab4a2309075131",
+      "script_sha256": "7c0938b47400784dcd8d7b18f64287da1b246107c69971002c4c39280704f8c8"
+    }
+  },
+  "classes": {
+    "1": "Bucket",
+    "2": "Cable",
+    "3": "Chain",
+    "4": "Cube",
+    "5": "Cylinder",
+    "6": "Mannequin",
+    "7": "Paddle",
+    "8": "PipeFitting",
+    "9": "Sphere",
+    "10": "Tire"
+  },
+  "flagged_samples": [
+    "MO_535",
+    "MO_536",
+    "MO_537",
+    "MO_538",
+    "MO_602"
+  ],
+  "native_camera": {
+    "missed": 43,
+    "correct": 253,
+    "wrong": 12
+  },
+  "seeds": {
+    "0": {
+      "native": {
+        "missed": 82,
+        "correct": 233,
+        "wrong": 4
+      },
+      "groups": {
+        "all": {
+          "frames": 92,
+          "sonar_gt": 319,
+          "matrix": {
+            "correct": {
+              "correct": 195,
+              "wrong": 5,
+              "missed": 24,
+              "gt_absent": 4,
+              "ambiguous": 5
+            },
+            "wrong": {
+              "correct": 2,
+              "wrong": 1,
+              "missed": 1,
+              "gt_absent": 0,
+              "ambiguous": 0
+            },
+            "missed": {
+              "correct": 45,
+              "wrong": 5,
+              "missed": 15,
+              "gt_absent": 17,
+              "ambiguous": 0
+            }
+          },
+          "both_uniquely_localized": 203,
+          "both_correct": 195,
+          "sonar_wrong_camera_correct": 2,
+          "sonar_correct_camera_wrong": 5,
+          "both_wrong": 1
+        },
+        "complex": {
+          "frames": 90,
+          "sonar_gt": 314,
+          "matrix": {
+            "correct": {
+              "correct": 194,
+              "wrong": 5,
+              "missed": 24,
+              "gt_absent": 3,
+              "ambiguous": 5
+            },
+            "wrong": {
+              "correct": 2,
+              "wrong": 1,
+              "missed": 1,
+              "gt_absent": 0,
+              "ambiguous": 0
+            },
+            "missed": {
+              "correct": 44,
+              "wrong": 5,
+              "missed": 15,
+              "gt_absent": 15,
+              "ambiguous": 0
+            }
+          },
+          "both_uniquely_localized": 202,
+          "both_correct": 194,
+          "sonar_wrong_camera_correct": 2,
+          "sonar_correct_camera_wrong": 5,
+          "both_wrong": 1
+        },
+        "without_flagged": {
+          "frames": 87,
+          "sonar_gt": 299,
+          "matrix": {
+            "correct": {
+              "correct": 183,
+              "wrong": 5,
+              "missed": 23,
+              "gt_absent": 4,
+              "ambiguous": 0
+            },
+            "wrong": {
+              "correct": 2,
+              "wrong": 1,
+              "missed": 1,
+              "gt_absent": 0,
+              "ambiguous": 0
+            },
+            "missed": {
+              "correct": 43,
+              "wrong": 5,
+              "missed": 15,
+              "gt_absent": 17,
+              "ambiguous": 0
+            }
+          },
+          "both_uniquely_localized": 191,
+          "both_correct": 183,
+          "sonar_wrong_camera_correct": 2,
+          "sonar_correct_camera_wrong": 5,
+          "both_wrong": 1
+        },
+        "complex_without_flagged": {
+          "frames": 85,
+          "sonar_gt": 294,
+          "matrix": {
+            "correct": {
+              "correct": 182,
+              "wrong": 5,
+              "missed": 23,
+              "gt_absent": 3,
+              "ambiguous": 0
+            },
+            "wrong": {
+              "correct": 2,
+              "wrong": 1,
+              "missed": 1,
+              "gt_absent": 0,
+              "ambiguous": 0
+            },
+            "missed": {
+              "correct": 42,
+              "wrong": 5,
+              "missed": 15,
+              "gt_absent": 15,
+              "ambiguous": 0
+            }
+          },
+          "both_uniquely_localized": 190,
+          "both_correct": 182,
+          "sonar_wrong_camera_correct": 2,
+          "sonar_correct_camera_wrong": 5,
+          "both_wrong": 1
+        }
+      },
+      "wrong_regions": [
+        {
+          "sample": "MO_165",
+          "sonar_annotation_id": 16,
+          "true_category_id": 7,
+          "sonar_status": "wrong",
+          "camera_proxy": "missed",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 1485,
+            "category_id": 3,
+            "score": 0.8638972640037537,
+            "iou": 0.8127783090240759
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 16,
+              "category_id": 7,
+              "match": null
+            }
+          ],
+          "camera_mistaken_class_regions": [],
+          "sonar_gt_contains_mistaken_class": false,
+          "camera_gt_contains_true_class": true,
+          "camera_gt_contains_mistaken_class": false,
+          "both_classes_in_camera_gt": false
+        },
+        {
+          "sample": "MO_212",
+          "sonar_annotation_id": 71,
+          "true_category_id": 4,
+          "sonar_status": "wrong",
+          "camera_proxy": "correct",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 2193,
+            "category_id": 1,
+            "score": 0.9564673900604248,
+            "iou": 0.5161249780413454
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 65,
+              "category_id": 4,
+              "match": {
+                "candidate_id": 2421,
+                "category_id": 4,
+                "score": 0.9586105942726135,
+                "iou": 0.9027911264003022
+              }
+            }
+          ],
+          "camera_mistaken_class_regions": [],
+          "sonar_gt_contains_mistaken_class": false,
+          "camera_gt_contains_true_class": true,
+          "camera_gt_contains_mistaken_class": false,
+          "both_classes_in_camera_gt": false
+        },
+        {
+          "sample": "MO_220",
+          "sonar_annotation_id": 85,
+          "true_category_id": 4,
+          "sonar_status": "wrong",
+          "camera_proxy": "correct",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 2832,
+            "category_id": 1,
+            "score": 0.8259698152542114,
+            "iou": 0.6086084122372813
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 79,
+              "category_id": 4,
+              "match": {
+                "candidate_id": 2733,
+                "category_id": 4,
+                "score": 0.9510285258293152,
+                "iou": 0.9491773331459658
+              }
+            }
+          ],
+          "camera_mistaken_class_regions": [],
+          "sonar_gt_contains_mistaken_class": false,
+          "camera_gt_contains_true_class": true,
+          "camera_gt_contains_mistaken_class": false,
+          "both_classes_in_camera_gt": false
+        },
+        {
+          "sample": "MO_530",
+          "sonar_annotation_id": 255,
+          "true_category_id": 8,
+          "sonar_status": "wrong",
+          "camera_proxy": "wrong",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 6940,
+            "category_id": 1,
+            "score": 0.8281810283660889,
+            "iou": 0.556033663499182
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 242,
+              "category_id": 8,
+              "match": {
+                "candidate_id": 3488,
+                "category_id": 1,
+                "score": 0.8234879970550537,
+                "iou": 0.7297641604404215
+              }
+            }
+          ],
+          "camera_mistaken_class_regions": [],
+          "sonar_gt_contains_mistaken_class": false,
+          "camera_gt_contains_true_class": true,
+          "camera_gt_contains_mistaken_class": false,
+          "both_classes_in_camera_gt": false
+        }
+      ],
+      "risk_regions": [
+        {
+          "sample": "MO_172",
+          "sonar_annotation_id": 31,
+          "true_category_id": 3,
+          "sonar_status": "correct",
+          "camera_proxy": "wrong",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 1478,
+            "category_id": 3,
+            "score": 0.9670900702476501,
+            "iou": 0.9514875434239963
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 28,
+              "category_id": 3,
+              "match": {
+                "candidate_id": 1559,
+                "category_id": 2,
+                "score": 0.36474356055259705,
+                "iou": 0.6519433595374692
+              }
+            }
+          ]
+        },
+        {
+          "sample": "MO_173",
+          "sonar_annotation_id": 34,
+          "true_category_id": 3,
+          "sonar_status": "correct",
+          "camera_proxy": "wrong",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 2850,
+            "category_id": 3,
+            "score": 0.9524000883102417,
+            "iou": 0.8626272873153719
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 31,
+              "category_id": 3,
+              "match": {
+                "candidate_id": 2478,
+                "category_id": 10,
+                "score": 0.4648996591567993,
+                "iou": 0.8210357781588615
+              }
+            }
+          ]
+        },
+        {
+          "sample": "MO_206",
+          "sonar_annotation_id": 60,
+          "true_category_id": 3,
+          "sonar_status": "correct",
+          "camera_proxy": "wrong",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 2124,
+            "category_id": 3,
+            "score": 0.9719489216804504,
+            "iou": 0.9386339768581752
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 54,
+              "category_id": 3,
+              "match": {
+                "candidate_id": 2532,
+                "category_id": 7,
+                "score": 0.3249068558216095,
+                "iou": 0.6340445353312828
+              }
+            }
+          ]
+        },
+        {
+          "sample": "MO_387",
+          "sonar_annotation_id": 111,
+          "true_category_id": 6,
+          "sonar_status": "correct",
+          "camera_proxy": "wrong",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 2368,
+            "category_id": 6,
+            "score": 0.9820095896720886,
+            "iou": 0.7341833798078448
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 105,
+              "category_id": 6,
+              "match": {
+                "candidate_id": 2951,
+                "category_id": 3,
+                "score": 0.8077000379562378,
+                "iou": 0.596366098235154
+              }
+            }
+          ]
+        },
+        {
+          "sample": "MO_529",
+          "sonar_annotation_id": 252,
+          "true_category_id": 8,
+          "sonar_status": "correct",
+          "camera_proxy": "wrong",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 1961,
+            "category_id": 8,
+            "score": 0.6401088237762451,
+            "iou": 0.5746185697410476
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 238,
+              "category_id": 8,
+              "match": {
+                "candidate_id": 3005,
+                "category_id": 1,
+                "score": 0.40349891781806946,
+                "iou": 0.7303042767123772
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "1": {
+      "native": {
+        "missed": 74,
+        "correct": 240,
+        "wrong": 5
+      },
+      "groups": {
+        "all": {
+          "frames": 92,
+          "sonar_gt": 319,
+          "matrix": {
+            "correct": {
+              "correct": 196,
+              "wrong": 7,
+              "missed": 25,
+              "gt_absent": 7,
+              "ambiguous": 5
+            },
+            "wrong": {
+              "correct": 3,
+              "wrong": 0,
+              "missed": 2,
+              "gt_absent": 0,
+              "ambiguous": 0
+            },
+            "missed": {
+              "correct": 43,
+              "wrong": 4,
+              "missed": 13,
+              "gt_absent": 14,
+              "ambiguous": 0
+            }
+          },
+          "both_uniquely_localized": 206,
+          "both_correct": 196,
+          "sonar_wrong_camera_correct": 3,
+          "sonar_correct_camera_wrong": 7,
+          "both_wrong": 0
+        },
+        "complex": {
+          "frames": 90,
+          "sonar_gt": 314,
+          "matrix": {
+            "correct": {
+              "correct": 195,
+              "wrong": 7,
+              "missed": 25,
+              "gt_absent": 6,
+              "ambiguous": 5
+            },
+            "wrong": {
+              "correct": 3,
+              "wrong": 0,
+              "missed": 2,
+              "gt_absent": 0,
+              "ambiguous": 0
+            },
+            "missed": {
+              "correct": 42,
+              "wrong": 4,
+              "missed": 13,
+              "gt_absent": 12,
+              "ambiguous": 0
+            }
+          },
+          "both_uniquely_localized": 205,
+          "both_correct": 195,
+          "sonar_wrong_camera_correct": 3,
+          "sonar_correct_camera_wrong": 7,
+          "both_wrong": 0
+        },
+        "without_flagged": {
+          "frames": 87,
+          "sonar_gt": 299,
+          "matrix": {
+            "correct": {
+              "correct": 182,
+              "wrong": 7,
+              "missed": 24,
+              "gt_absent": 7,
+              "ambiguous": 0
+            },
+            "wrong": {
+              "correct": 3,
+              "wrong": 0,
+              "missed": 2,
+              "gt_absent": 0,
+              "ambiguous": 0
+            },
+            "missed": {
+              "correct": 43,
+              "wrong": 4,
+              "missed": 13,
+              "gt_absent": 14,
+              "ambiguous": 0
+            }
+          },
+          "both_uniquely_localized": 192,
+          "both_correct": 182,
+          "sonar_wrong_camera_correct": 3,
+          "sonar_correct_camera_wrong": 7,
+          "both_wrong": 0
+        },
+        "complex_without_flagged": {
+          "frames": 85,
+          "sonar_gt": 294,
+          "matrix": {
+            "correct": {
+              "correct": 181,
+              "wrong": 7,
+              "missed": 24,
+              "gt_absent": 6,
+              "ambiguous": 0
+            },
+            "wrong": {
+              "correct": 3,
+              "wrong": 0,
+              "missed": 2,
+              "gt_absent": 0,
+              "ambiguous": 0
+            },
+            "missed": {
+              "correct": 42,
+              "wrong": 4,
+              "missed": 13,
+              "gt_absent": 12,
+              "ambiguous": 0
+            }
+          },
+          "both_uniquely_localized": 191,
+          "both_correct": 181,
+          "sonar_wrong_camera_correct": 3,
+          "sonar_correct_camera_wrong": 7,
+          "both_wrong": 0
+        }
+      },
+      "wrong_regions": [
+        {
+          "sample": "MO_165",
+          "sonar_annotation_id": 16,
+          "true_category_id": 7,
+          "sonar_status": "wrong",
+          "camera_proxy": "missed",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 1564,
+            "category_id": 2,
+            "score": 0.8618137240409851,
+            "iou": 0.8655340898060834
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 16,
+              "category_id": 7,
+              "match": null
+            }
+          ],
+          "camera_mistaken_class_regions": [
+            {
+              "annotation_id": 14,
+              "category_id": 2,
+              "match": {
+                "candidate_id": 1951,
+                "category_id": 2,
+                "score": 0.9237971901893616,
+                "iou": 0.6204807140678181
+              }
+            }
+          ],
+          "sonar_gt_contains_mistaken_class": true,
+          "camera_gt_contains_true_class": true,
+          "camera_gt_contains_mistaken_class": true,
+          "both_classes_in_camera_gt": true
+        },
+        {
+          "sample": "MO_449",
+          "sonar_annotation_id": 190,
+          "true_category_id": 6,
+          "sonar_status": "wrong",
+          "camera_proxy": "correct",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 1315,
+            "category_id": 2,
+            "score": 0.7632094025611877,
+            "iou": 0.8497417044961463
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 176,
+              "category_id": 6,
+              "match": {
+                "candidate_id": 2594,
+                "category_id": 6,
+                "score": 0.8797827363014221,
+                "iou": 0.5482222094139196
+              }
+            }
+          ],
+          "camera_mistaken_class_regions": [
+            {
+              "annotation_id": 175,
+              "category_id": 2,
+              "match": {
+                "candidate_id": 2855,
+                "category_id": 2,
+                "score": 0.9427378177642822,
+                "iou": 0.8742796303179726
+              }
+            }
+          ],
+          "sonar_gt_contains_mistaken_class": true,
+          "camera_gt_contains_true_class": true,
+          "camera_gt_contains_mistaken_class": true,
+          "both_classes_in_camera_gt": true
+        },
+        {
+          "sample": "MO_450",
+          "sonar_annotation_id": 194,
+          "true_category_id": 6,
+          "sonar_status": "wrong",
+          "camera_proxy": "correct",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 1636,
+            "category_id": 2,
+            "score": 0.8108986616134644,
+            "iou": 0.515962136068048
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 180,
+              "category_id": 6,
+              "match": {
+                "candidate_id": 2111,
+                "category_id": 6,
+                "score": 0.9224054217338562,
+                "iou": 0.7123668228752023
+              }
+            }
+          ],
+          "camera_mistaken_class_regions": [
+            {
+              "annotation_id": 179,
+              "category_id": 2,
+              "match": {
+                "candidate_id": 2455,
+                "category_id": 2,
+                "score": 0.9447281360626221,
+                "iou": 0.9112308651545251
+              }
+            }
+          ],
+          "sonar_gt_contains_mistaken_class": true,
+          "camera_gt_contains_true_class": true,
+          "camera_gt_contains_mistaken_class": true,
+          "both_classes_in_camera_gt": true
+        },
+        {
+          "sample": "MO_453",
+          "sonar_annotation_id": 198,
+          "true_category_id": 6,
+          "sonar_status": "wrong",
+          "camera_proxy": "correct",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 1794,
+            "category_id": 2,
+            "score": 0.4724345803260803,
+            "iou": 0.6199088952858656
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 184,
+              "category_id": 6,
+              "match": {
+                "candidate_id": 2188,
+                "category_id": 6,
+                "score": 0.9368787407875061,
+                "iou": 0.7658458348860566
+              }
+            }
+          ],
+          "camera_mistaken_class_regions": [
+            {
+              "annotation_id": 183,
+              "category_id": 2,
+              "match": {
+                "candidate_id": 2615,
+                "category_id": 2,
+                "score": 0.9306638836860657,
+                "iou": 0.869025399991705
+              }
+            }
+          ],
+          "sonar_gt_contains_mistaken_class": true,
+          "camera_gt_contains_true_class": true,
+          "camera_gt_contains_mistaken_class": true,
+          "both_classes_in_camera_gt": true
+        },
+        {
+          "sample": "MO_526",
+          "sonar_annotation_id": 241,
+          "true_category_id": 8,
+          "sonar_status": "wrong",
+          "camera_proxy": "missed",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 6859,
+            "category_id": 4,
+            "score": 0.35772567987442017,
+            "iou": 0.611698908623362
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 227,
+              "category_id": 8,
+              "match": null
+            }
+          ],
+          "camera_mistaken_class_regions": [
+            {
+              "annotation_id": 226,
+              "category_id": 4,
+              "match": {
+                "candidate_id": 2095,
+                "category_id": 4,
+                "score": 0.9708054661750793,
+                "iou": 0.9115578472121706
+              }
+            }
+          ],
+          "sonar_gt_contains_mistaken_class": true,
+          "camera_gt_contains_true_class": true,
+          "camera_gt_contains_mistaken_class": true,
+          "both_classes_in_camera_gt": true
+        }
+      ],
+      "risk_regions": [
+        {
+          "sample": "MO_172",
+          "sonar_annotation_id": 31,
+          "true_category_id": 3,
+          "sonar_status": "correct",
+          "camera_proxy": "wrong",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 1317,
+            "category_id": 3,
+            "score": 0.8960044384002686,
+            "iou": 0.9344698998229405
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 28,
+              "category_id": 3,
+              "match": {
+                "candidate_id": 1559,
+                "category_id": 2,
+                "score": 0.36474356055259705,
+                "iou": 0.6519433595374692
+              }
+            }
+          ]
+        },
+        {
+          "sample": "MO_173",
+          "sonar_annotation_id": 34,
+          "true_category_id": 3,
+          "sonar_status": "correct",
+          "camera_proxy": "wrong",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 2849,
+            "category_id": 3,
+            "score": 0.9489446878433228,
+            "iou": 0.8624970808809355
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 31,
+              "category_id": 3,
+              "match": {
+                "candidate_id": 2478,
+                "category_id": 10,
+                "score": 0.4648996591567993,
+                "iou": 0.8210357781588615
+              }
+            }
+          ]
+        },
+        {
+          "sample": "MO_206",
+          "sonar_annotation_id": 60,
+          "true_category_id": 3,
+          "sonar_status": "correct",
+          "camera_proxy": "wrong",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 2203,
+            "category_id": 3,
+            "score": 0.9873610734939575,
+            "iou": 0.8846035661380036
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 54,
+              "category_id": 3,
+              "match": {
+                "candidate_id": 2532,
+                "category_id": 7,
+                "score": 0.3249068558216095,
+                "iou": 0.6340445353312828
+              }
+            }
+          ]
+        },
+        {
+          "sample": "MO_387",
+          "sonar_annotation_id": 111,
+          "true_category_id": 6,
+          "sonar_status": "correct",
+          "camera_proxy": "wrong",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 2289,
+            "category_id": 6,
+            "score": 0.9665376543998718,
+            "iou": 0.8253235418259738
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 105,
+              "category_id": 6,
+              "match": {
+                "candidate_id": 2951,
+                "category_id": 3,
+                "score": 0.8077000379562378,
+                "iou": 0.596366098235154
+              }
+            }
+          ]
+        },
+        {
+          "sample": "MO_454",
+          "sonar_annotation_id": 201,
+          "true_category_id": 3,
+          "sonar_status": "correct",
+          "camera_proxy": "wrong",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 996,
+            "category_id": 3,
+            "score": 0.9383604526519775,
+            "iou": 0.8000672788282119
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 187,
+              "category_id": 3,
+              "match": {
+                "candidate_id": 2840,
+                "category_id": 8,
+                "score": 0.4999787509441376,
+                "iou": 0.7489218596231181
+              }
+            }
+          ]
+        },
+        {
+          "sample": "MO_529",
+          "sonar_annotation_id": 252,
+          "true_category_id": 8,
+          "sonar_status": "correct",
+          "camera_proxy": "wrong",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 1801,
+            "category_id": 8,
+            "score": 0.8596330285072327,
+            "iou": 0.6248716024793851
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 238,
+              "category_id": 8,
+              "match": {
+                "candidate_id": 3005,
+                "category_id": 1,
+                "score": 0.40349891781806946,
+                "iou": 0.7303042767123772
+              }
+            }
+          ]
+        },
+        {
+          "sample": "MO_530",
+          "sonar_annotation_id": 255,
+          "true_category_id": 8,
+          "sonar_status": "correct",
+          "camera_proxy": "wrong",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 2041,
+            "category_id": 8,
+            "score": 0.8703466653823853,
+            "iou": 0.7747807890084137
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 242,
+              "category_id": 8,
+              "match": {
+                "candidate_id": 3488,
+                "category_id": 1,
+                "score": 0.8234879970550537,
+                "iou": 0.7297641604404215
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "2": {
+      "native": {
+        "missed": 86,
+        "correct": 225,
+        "wrong": 8
+      },
+      "groups": {
+        "all": {
+          "frames": 92,
+          "sonar_gt": 319,
+          "matrix": {
+            "correct": {
+              "correct": 189,
+              "wrong": 5,
+              "missed": 22,
+              "gt_absent": 4,
+              "ambiguous": 5
+            },
+            "wrong": {
+              "correct": 5,
+              "wrong": 0,
+              "missed": 3,
+              "gt_absent": 0,
+              "ambiguous": 0
+            },
+            "missed": {
+              "correct": 48,
+              "wrong": 6,
+              "missed": 15,
+              "gt_absent": 17,
+              "ambiguous": 0
+            }
+          },
+          "both_uniquely_localized": 199,
+          "both_correct": 189,
+          "sonar_wrong_camera_correct": 5,
+          "sonar_correct_camera_wrong": 5,
+          "both_wrong": 0
+        },
+        "complex": {
+          "frames": 90,
+          "sonar_gt": 314,
+          "matrix": {
+            "correct": {
+              "correct": 188,
+              "wrong": 5,
+              "missed": 22,
+              "gt_absent": 2,
+              "ambiguous": 5
+            },
+            "wrong": {
+              "correct": 5,
+              "wrong": 0,
+              "missed": 3,
+              "gt_absent": 0,
+              "ambiguous": 0
+            },
+            "missed": {
+              "correct": 47,
+              "wrong": 6,
+              "missed": 15,
+              "gt_absent": 16,
+              "ambiguous": 0
+            }
+          },
+          "both_uniquely_localized": 198,
+          "both_correct": 188,
+          "sonar_wrong_camera_correct": 5,
+          "sonar_correct_camera_wrong": 5,
+          "both_wrong": 0
+        },
+        "without_flagged": {
+          "frames": 87,
+          "sonar_gt": 299,
+          "matrix": {
+            "correct": {
+              "correct": 178,
+              "wrong": 5,
+              "missed": 21,
+              "gt_absent": 4,
+              "ambiguous": 0
+            },
+            "wrong": {
+              "correct": 5,
+              "wrong": 0,
+              "missed": 3,
+              "gt_absent": 0,
+              "ambiguous": 0
+            },
+            "missed": {
+              "correct": 45,
+              "wrong": 6,
+              "missed": 15,
+              "gt_absent": 17,
+              "ambiguous": 0
+            }
+          },
+          "both_uniquely_localized": 188,
+          "both_correct": 178,
+          "sonar_wrong_camera_correct": 5,
+          "sonar_correct_camera_wrong": 5,
+          "both_wrong": 0
+        },
+        "complex_without_flagged": {
+          "frames": 85,
+          "sonar_gt": 294,
+          "matrix": {
+            "correct": {
+              "correct": 177,
+              "wrong": 5,
+              "missed": 21,
+              "gt_absent": 2,
+              "ambiguous": 0
+            },
+            "wrong": {
+              "correct": 5,
+              "wrong": 0,
+              "missed": 3,
+              "gt_absent": 0,
+              "ambiguous": 0
+            },
+            "missed": {
+              "correct": 44,
+              "wrong": 6,
+              "missed": 15,
+              "gt_absent": 16,
+              "ambiguous": 0
+            }
+          },
+          "both_uniquely_localized": 187,
+          "both_correct": 177,
+          "sonar_wrong_camera_correct": 5,
+          "sonar_correct_camera_wrong": 5,
+          "both_wrong": 0
+        }
+      },
+      "wrong_regions": [
+        {
+          "sample": "MO_164",
+          "sonar_annotation_id": 13,
+          "true_category_id": 7,
+          "sonar_status": "wrong",
+          "camera_proxy": "missed",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 6782,
+            "category_id": 2,
+            "score": 0.8738827705383301,
+            "iou": 0.6439382038330146
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 13,
+              "category_id": 7,
+              "match": null
+            }
+          ],
+          "camera_mistaken_class_regions": [
+            {
+              "annotation_id": 11,
+              "category_id": 2,
+              "match": {
+                "candidate_id": 2111,
+                "category_id": 2,
+                "score": 0.9383129477500916,
+                "iou": 0.7237720498037884
+              }
+            }
+          ],
+          "sonar_gt_contains_mistaken_class": true,
+          "camera_gt_contains_true_class": true,
+          "camera_gt_contains_mistaken_class": true,
+          "both_classes_in_camera_gt": true
+        },
+        {
+          "sample": "MO_165",
+          "sonar_annotation_id": 16,
+          "true_category_id": 7,
+          "sonar_status": "wrong",
+          "camera_proxy": "missed",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 6782,
+            "category_id": 2,
+            "score": 0.8164860010147095,
+            "iou": 0.740565018603152
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 16,
+              "category_id": 7,
+              "match": null
+            }
+          ],
+          "camera_mistaken_class_regions": [
+            {
+              "annotation_id": 14,
+              "category_id": 2,
+              "match": {
+                "candidate_id": 1951,
+                "category_id": 2,
+                "score": 0.9237971901893616,
+                "iou": 0.6204807140678181
+              }
+            }
+          ],
+          "sonar_gt_contains_mistaken_class": true,
+          "camera_gt_contains_true_class": true,
+          "camera_gt_contains_mistaken_class": true,
+          "both_classes_in_camera_gt": true
+        },
+        {
+          "sample": "MO_166",
+          "sonar_annotation_id": 19,
+          "true_category_id": 7,
+          "sonar_status": "wrong",
+          "camera_proxy": "missed",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 6863,
+            "category_id": 2,
+            "score": 0.7092103362083435,
+            "iou": 0.8543383736806256
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 19,
+              "category_id": 7,
+              "match": null
+            }
+          ],
+          "camera_mistaken_class_regions": [
+            {
+              "annotation_id": 17,
+              "category_id": 2,
+              "match": {
+                "candidate_id": 1633,
+                "category_id": 2,
+                "score": 0.9027757048606873,
+                "iou": 0.7334578425815862
+              }
+            }
+          ],
+          "sonar_gt_contains_mistaken_class": true,
+          "camera_gt_contains_true_class": true,
+          "camera_gt_contains_mistaken_class": true,
+          "both_classes_in_camera_gt": true
+        },
+        {
+          "sample": "MO_167",
+          "sonar_annotation_id": 22,
+          "true_category_id": 7,
+          "sonar_status": "wrong",
+          "camera_proxy": "correct",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 6900,
+            "category_id": 2,
+            "score": 0.9089332222938538,
+            "iou": 0.806322002886494
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 21,
+              "category_id": 7,
+              "match": {
+                "candidate_id": 6903,
+                "category_id": 7,
+                "score": 0.3169216513633728,
+                "iou": 0.5921748758560711
+              }
+            }
+          ],
+          "camera_mistaken_class_regions": [
+            {
+              "annotation_id": 20,
+              "category_id": 2,
+              "match": {
+                "candidate_id": 2256,
+                "category_id": 2,
+                "score": 0.9298122525215149,
+                "iou": 0.88768086931231
+              }
+            }
+          ],
+          "sonar_gt_contains_mistaken_class": true,
+          "camera_gt_contains_true_class": true,
+          "camera_gt_contains_mistaken_class": true,
+          "both_classes_in_camera_gt": true
+        },
+        {
+          "sample": "MO_168",
+          "sonar_annotation_id": 26,
+          "true_category_id": 7,
+          "sonar_status": "wrong",
+          "camera_proxy": "correct",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 2280,
+            "category_id": 2,
+            "score": 0.8484342694282532,
+            "iou": 0.9440496732704348
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 24,
+              "category_id": 7,
+              "match": {
+                "candidate_id": 6820,
+                "category_id": 7,
+                "score": 0.4512251913547516,
+                "iou": 0.6323117891734973
+              }
+            }
+          ],
+          "camera_mistaken_class_regions": [
+            {
+              "annotation_id": 23,
+              "category_id": 2,
+              "match": {
+                "candidate_id": 2252,
+                "category_id": 2,
+                "score": 0.9577589631080627,
+                "iou": 0.9193828423210997
+              }
+            }
+          ],
+          "sonar_gt_contains_mistaken_class": true,
+          "camera_gt_contains_true_class": true,
+          "camera_gt_contains_mistaken_class": true,
+          "both_classes_in_camera_gt": true
+        },
+        {
+          "sample": "MO_220",
+          "sonar_annotation_id": 85,
+          "true_category_id": 4,
+          "sonar_status": "wrong",
+          "camera_proxy": "correct",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 2832,
+            "category_id": 1,
+            "score": 0.7463443875312805,
+            "iou": 0.5341465151199435
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 79,
+              "category_id": 4,
+              "match": {
+                "candidate_id": 2733,
+                "category_id": 4,
+                "score": 0.9510285258293152,
+                "iou": 0.9491773331459658
+              }
+            }
+          ],
+          "camera_mistaken_class_regions": [],
+          "sonar_gt_contains_mistaken_class": false,
+          "camera_gt_contains_true_class": true,
+          "camera_gt_contains_mistaken_class": false,
+          "both_classes_in_camera_gt": false
+        },
+        {
+          "sample": "MO_533",
+          "sonar_annotation_id": 256,
+          "true_category_id": 3,
+          "sonar_status": "wrong",
+          "camera_proxy": "correct",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 1397,
+            "category_id": 8,
+            "score": 0.4060148596763611,
+            "iou": 0.8101628311143166
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 243,
+              "category_id": 3,
+              "match": {
+                "candidate_id": 2197,
+                "category_id": 3,
+                "score": 0.9247751832008362,
+                "iou": 0.7906380234807102
+              }
+            }
+          ],
+          "camera_mistaken_class_regions": [
+            {
+              "annotation_id": 245,
+              "category_id": 8,
+              "match": {
+                "candidate_id": 2288,
+                "category_id": 1,
+                "score": 0.9254725575447083,
+                "iou": 0.7684983109582857
+              }
+            }
+          ],
+          "sonar_gt_contains_mistaken_class": true,
+          "camera_gt_contains_true_class": true,
+          "camera_gt_contains_mistaken_class": true,
+          "both_classes_in_camera_gt": true
+        },
+        {
+          "sample": "MO_534",
+          "sonar_annotation_id": 260,
+          "true_category_id": 3,
+          "sonar_status": "wrong",
+          "camera_proxy": "correct",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 1396,
+            "category_id": 8,
+            "score": 0.37200114130973816,
+            "iou": 0.6403914815282246
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 247,
+              "category_id": 3,
+              "match": {
+                "candidate_id": 2438,
+                "category_id": 3,
+                "score": 0.9312725067138672,
+                "iou": 0.8356170410451146
+              }
+            }
+          ],
+          "camera_mistaken_class_regions": [
+            {
+              "annotation_id": 249,
+              "category_id": 8,
+              "match": {
+                "candidate_id": 2448,
+                "category_id": 1,
+                "score": 0.6631653308868408,
+                "iou": 0.7623089910927604
+              }
+            }
+          ],
+          "sonar_gt_contains_mistaken_class": true,
+          "camera_gt_contains_true_class": true,
+          "camera_gt_contains_mistaken_class": true,
+          "both_classes_in_camera_gt": true
+        }
+      ],
+      "risk_regions": [
+        {
+          "sample": "MO_172",
+          "sonar_annotation_id": 31,
+          "true_category_id": 3,
+          "sonar_status": "correct",
+          "camera_proxy": "wrong",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 1398,
+            "category_id": 3,
+            "score": 0.9696942567825317,
+            "iou": 0.909640349156958
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 28,
+              "category_id": 3,
+              "match": {
+                "candidate_id": 1559,
+                "category_id": 2,
+                "score": 0.36474356055259705,
+                "iou": 0.6519433595374692
+              }
+            }
+          ]
+        },
+        {
+          "sample": "MO_173",
+          "sonar_annotation_id": 34,
+          "true_category_id": 3,
+          "sonar_status": "correct",
+          "camera_proxy": "wrong",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 2852,
+            "category_id": 3,
+            "score": 0.9532787203788757,
+            "iou": 0.8406886862762202
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 31,
+              "category_id": 3,
+              "match": {
+                "candidate_id": 2478,
+                "category_id": 10,
+                "score": 0.4648996591567993,
+                "iou": 0.8210357781588615
+              }
+            }
+          ]
+        },
+        {
+          "sample": "MO_206",
+          "sonar_annotation_id": 60,
+          "true_category_id": 3,
+          "sonar_status": "correct",
+          "camera_proxy": "wrong",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 2204,
+            "category_id": 3,
+            "score": 0.9734440445899963,
+            "iou": 0.9085454751517678
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 54,
+              "category_id": 3,
+              "match": {
+                "candidate_id": 2532,
+                "category_id": 7,
+                "score": 0.3249068558216095,
+                "iou": 0.6340445353312828
+              }
+            }
+          ]
+        },
+        {
+          "sample": "MO_387",
+          "sonar_annotation_id": 111,
+          "true_category_id": 6,
+          "sonar_status": "correct",
+          "camera_proxy": "wrong",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 2368,
+            "category_id": 6,
+            "score": 0.9732787609100342,
+            "iou": 0.7975086238036985
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 105,
+              "category_id": 6,
+              "match": {
+                "candidate_id": 2951,
+                "category_id": 3,
+                "score": 0.8077000379562378,
+                "iou": 0.596366098235154
+              }
+            }
+          ]
+        },
+        {
+          "sample": "MO_530",
+          "sonar_annotation_id": 255,
+          "true_category_id": 8,
+          "sonar_status": "correct",
+          "camera_proxy": "wrong",
+          "flagged_frame": false,
+          "complex_frame": true,
+          "sonar_match": {
+            "candidate_id": 2121,
+            "category_id": 8,
+            "score": 0.33813774585723877,
+            "iou": 0.6901745226906337
+          },
+          "camera_true_class_regions": [
+            {
+              "annotation_id": 242,
+              "category_id": 8,
+              "match": {
+                "candidate_id": 3488,
+                "category_id": 1,
+                "score": 0.8234879970550537,
+                "iou": 0.7297641604404215
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "cross_seed": {
+    "unique_sonar_wrong_regions": [
+      {
+        "sample": "MO_164",
+        "sonar_annotation_id": 13,
+        "true_category_id": 7,
+        "seeds_with_wrong_class": [
+          2
+        ],
+        "camera_proxy": "missed",
+        "predicted_classes_by_seed": {
+          "2": 2
+        }
+      },
+      {
+        "sample": "MO_165",
+        "sonar_annotation_id": 16,
+        "true_category_id": 7,
+        "seeds_with_wrong_class": [
+          0,
+          1,
+          2
+        ],
+        "camera_proxy": "missed",
+        "predicted_classes_by_seed": {
+          "0": 3,
+          "1": 2,
+          "2": 2
+        }
+      },
+      {
+        "sample": "MO_166",
+        "sonar_annotation_id": 19,
+        "true_category_id": 7,
+        "seeds_with_wrong_class": [
+          2
+        ],
+        "camera_proxy": "missed",
+        "predicted_classes_by_seed": {
+          "2": 2
+        }
+      },
+      {
+        "sample": "MO_167",
+        "sonar_annotation_id": 22,
+        "true_category_id": 7,
+        "seeds_with_wrong_class": [
+          2
+        ],
+        "camera_proxy": "correct",
+        "predicted_classes_by_seed": {
+          "2": 2
+        }
+      },
+      {
+        "sample": "MO_168",
+        "sonar_annotation_id": 26,
+        "true_category_id": 7,
+        "seeds_with_wrong_class": [
+          2
+        ],
+        "camera_proxy": "correct",
+        "predicted_classes_by_seed": {
+          "2": 2
+        }
+      },
+      {
+        "sample": "MO_212",
+        "sonar_annotation_id": 71,
+        "true_category_id": 4,
+        "seeds_with_wrong_class": [
+          0
+        ],
+        "camera_proxy": "correct",
+        "predicted_classes_by_seed": {
+          "0": 1
+        }
+      },
+      {
+        "sample": "MO_220",
+        "sonar_annotation_id": 85,
+        "true_category_id": 4,
+        "seeds_with_wrong_class": [
+          0,
+          2
+        ],
+        "camera_proxy": "correct",
+        "predicted_classes_by_seed": {
+          "0": 1,
+          "2": 1
+        }
+      },
+      {
+        "sample": "MO_449",
+        "sonar_annotation_id": 190,
+        "true_category_id": 6,
+        "seeds_with_wrong_class": [
+          1
+        ],
+        "camera_proxy": "correct",
+        "predicted_classes_by_seed": {
+          "1": 2
+        }
+      },
+      {
+        "sample": "MO_450",
+        "sonar_annotation_id": 194,
+        "true_category_id": 6,
+        "seeds_with_wrong_class": [
+          1
+        ],
+        "camera_proxy": "correct",
+        "predicted_classes_by_seed": {
+          "1": 2
+        }
+      },
+      {
+        "sample": "MO_453",
+        "sonar_annotation_id": 198,
+        "true_category_id": 6,
+        "seeds_with_wrong_class": [
+          1
+        ],
+        "camera_proxy": "correct",
+        "predicted_classes_by_seed": {
+          "1": 2
+        }
+      },
+      {
+        "sample": "MO_526",
+        "sonar_annotation_id": 241,
+        "true_category_id": 8,
+        "seeds_with_wrong_class": [
+          1
+        ],
+        "camera_proxy": "missed",
+        "predicted_classes_by_seed": {
+          "1": 4
+        }
+      },
+      {
+        "sample": "MO_530",
+        "sonar_annotation_id": 255,
+        "true_category_id": 8,
+        "seeds_with_wrong_class": [
+          0
+        ],
+        "camera_proxy": "wrong",
+        "predicted_classes_by_seed": {
+          "0": 1
+        }
+      },
+      {
+        "sample": "MO_533",
+        "sonar_annotation_id": 256,
+        "true_category_id": 3,
+        "seeds_with_wrong_class": [
+          2
+        ],
+        "camera_proxy": "correct",
+        "predicted_classes_by_seed": {
+          "2": 8
+        }
+      },
+      {
+        "sample": "MO_534",
+        "sonar_annotation_id": 260,
+        "true_category_id": 3,
+        "seeds_with_wrong_class": [
+          2
+        ],
+        "camera_proxy": "correct",
+        "predicted_classes_by_seed": {
+          "2": 8
+        }
+      }
+    ],
+    "wrong_distinct_regions": 14,
+    "wrong_region_events": 17,
+    "wrong_region_events_by_camera_proxy": {
+      "missed": 6,
+      "correct": 10,
+      "wrong": 1
+    },
+    "unique_wrong_regions_by_camera_proxy": {
+      "missed": 4,
+      "correct": 9,
+      "wrong": 1
+    },
+    "wrong_distinct_frames": 14,
+    "quadrants_deduplicated": {
+      "both_correct": {
+        "seed_region_events": 580,
+        "unique_sonar_regions": 211,
+        "unique_frames": 86
+      },
+      "sonar_wrong_camera_correct": {
+        "seed_region_events": 10,
+        "unique_sonar_regions": 9,
+        "unique_frames": 9,
+        "sonar_annotation_ids": [
+          22,
+          26,
+          71,
+          85,
+          190,
+          194,
+          198,
+          256,
+          260
+        ]
+      },
+      "sonar_correct_camera_wrong": {
+        "seed_region_events": 17,
+        "unique_sonar_regions": 7,
+        "unique_frames": 7,
+        "sonar_annotation_ids": [
+          31,
+          34,
+          60,
+          111,
+          201,
+          252,
+          255
+        ]
+      },
+      "both_wrong": {
+        "seed_region_events": 1,
+        "unique_sonar_regions": 1,
+        "unique_frames": 1
+      }
+    },
+    "adjacent_distinct_wrong_regions_with_same_confusion": [
+      {
+        "first": "MO_164",
+        "second": "MO_165",
+        "gt": 7,
+        "wrong": [
+          2
+        ],
+        "sonar_annotation_ids": [
+          13,
+          16
+        ]
+      },
+      {
+        "first": "MO_164",
+        "second": "MO_166",
+        "gt": 7,
+        "wrong": [
+          2
+        ],
+        "sonar_annotation_ids": [
+          13,
+          19
+        ]
+      },
+      {
+        "first": "MO_165",
+        "second": "MO_166",
+        "gt": 7,
+        "wrong": [
+          2
+        ],
+        "sonar_annotation_ids": [
+          16,
+          19
+        ]
+      },
+      {
+        "first": "MO_165",
+        "second": "MO_167",
+        "gt": 7,
+        "wrong": [
+          2
+        ],
+        "sonar_annotation_ids": [
+          16,
+          22
+        ]
+      },
+      {
+        "first": "MO_166",
+        "second": "MO_167",
+        "gt": 7,
+        "wrong": [
+          2
+        ],
+        "sonar_annotation_ids": [
+          19,
+          22
+        ]
+      },
+      {
+        "first": "MO_166",
+        "second": "MO_168",
+        "gt": 7,
+        "wrong": [
+          2
+        ],
+        "sonar_annotation_ids": [
+          19,
+          26
+        ]
+      },
+      {
+        "first": "MO_167",
+        "second": "MO_168",
+        "gt": 7,
+        "wrong": [
+          2
+        ],
+        "sonar_annotation_ids": [
+          22,
+          26
+        ]
+      },
+      {
+        "first": "MO_449",
+        "second": "MO_450",
+        "gt": 6,
+        "wrong": [
+          2
+        ],
+        "sonar_annotation_ids": [
+          190,
+          194
+        ]
+      },
+      {
+        "first": "MO_533",
+        "second": "MO_534",
+        "gt": 3,
+        "wrong": [
+          8
+        ],
+        "sonar_annotation_ids": [
+          256,
+          260
+        ]
+      }
+    ]
+  },
+  "unit": "Same sample and native GT class, once per sonar region. No cross-sensor physical identity."
+}

@@ -1,5 +1,12 @@
 # 复现输入与运行边界
 
+## 2026-12-29 代码与产物更新
+
+- **UXO 声呐外观分档、`DA-BLOG` 8 种子与消融代码**：`tools/maintenance/build_sonar_regime_split.py`（声呐分档清单生成）、`tools/baselines/da_cmold_models.py`（`DQE-v2`、`BayesianLogOddsGate`、9 维 `SF-DQE` 及退化算子）、`tools/baselines/da_cmold_spatial_gate.py`（零参数纯 PyTorch GPU 局部空域安全门 $g_{\text{spatial}}$，冻结 `1.0× Δ`）、`tools/baselines/run_uxo_sonar_regime_fusion_lite.py`、`run_uxo_wave2_sonaraug.py`、`run_uxo_wave7_sonaraug_audit.py`、`run_uxo_wave7_generic_aug_lite.py`、`run_uxo_wave8_sf_dqe_pilot.py`、`run_uxo_wave9_kd_controls.py`、`run_rgbs50_wave3_lite.py`、`run_rgbs50_wave7c_sonaraug.py`，以及 `tools/analysis/` 下对应全套复算、消融、归因与制图脚本（含 Wave 6A/6B/6C 在线 TTA、Wave 8B 空频 4 阶归因、Wave 9A 阶段 A 与 `0.5× Δ` 半宽消融、Wave 9 48 份模型探针与汇总）。
+- **实验运行摘要、归因审计与论文工作稿**：12 月 9 日晚以来的 14 个运行目录（`runs/da-cmold-phase26`、`da-cmold-phase27`、`da-cmold-geom`、`sonar-core-label-budget`、`uxo-sonar-regime-*`、`rgbs50-c2kd`、`uxo-sonar-regime-fusion-lite`）与 12 个专题归档目录（`experiment/archive/uxo-*`、`paired-optical-class-confusion` 等）、论文初稿 `paper/da_cmold_sonar_regime_manuscript.md`、讲稿与 `paper/figures/sonar_regime/` 主图、三主线改稿蓝图 [manuscript-revision-blueprint-20261228.md](experiment/plans/manuscript-revision-blueprint-20261228.md)，以及 [results-2026-12-29.md](experiment/results-2026-12-29.md) / [evaluation-2026-12-29.md](experiment/evaluation-2026-12-29.md) / [handoff-2026-12-29.md](handoff-2026-12-29.md)。
+- **监控看板更新**：新增 `dashboard/fusion_camera_probe.py`、`c2kd_runs.py`、`aux_kd_probe.py`、`publish_regime_register.py` 与 `test_aux_kd_probe.py`（40 项单元测试全部通过）；公网隧道配置、PID、缓存与内网/公网 IP 均已剥离或脱敏。
+- **不随仓库发布项**：全部模型权重（`.pth` / `.pt` / `.npz` 缓存）、原始图像与视频（UXO / RGBS50 / RGBS2K / UIEB 原图）、`复现/cmold-independent/reproduction/` 大型独立副本、编译 PDF/DOCX 与训练临时日志均留在本地环境；各组权重 SHA-256 均留存于对应 `status.json` 与汇总 JSON 中。
+
 ## 2026-12-09 代码与产物更新
 
 - **DA-CMOLD 阶段 0–2.6 代码与图表**：`tools/analysis/run_da_cmold_phase0.py`（零训练教师饱和核查与 7 档物理浊度规则基线）、`tools/baselines/da_cmold_models.py`（退化谱算子、`DQE` / `DQE-v2`、`Global-FiLM` / `BoundedGlobalFiLM` / `TADF` 模块）、`tools/baselines/run_da_cmold_phase1.py`、`tools/baselines/da_cmold_phase2.py`、`tools/baselines/da_cmold_phase25.py`、`tools/baselines/da_cmold_phase26.py`，以及论文制图脚本 `paper/figures/make_da_cmold_report_figs.py` 与 `tools/analysis/make_paper_figures.py`。对应运行摘要、逐档评测 JSON 与前置自检位于 `runs/da-cmold-phase0` 至 `runs/da-cmold-phase25`（及 `runs/da-cmold-phase26/selftest.json`）。

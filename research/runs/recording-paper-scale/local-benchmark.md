@@ -6,8 +6,8 @@
 
 | 本机尝试 | 预检结果 |
 |---|---|
-| [首次预检](local-benchmark-e6d8d5cd54/preflight.log) | CUDA 前向期间 WSL 实例断开，状态写入中断。随后 dmesg 记录强制 poweroff 与 ext4 重挂载。 |
+| [首次预检](../../ARTIFACTS.md#workflow-local-artifacts) | CUDA 前向期间 WSL 实例断开，状态写入中断。随后 dmesg 记录强制 poweroff 与 ext4 重挂载。 |
 | [持续连接重试](local-benchmark-c2d7f53106/preflight-status.json) | 首次前向申请 38 MiB 时 CUDA OOM。PyTorch 已分配 6.91 GiB，另保留 266 MiB。 |
-| [CUDA 异步分配器重试](local-benchmark-34bbfd5fef/preflight.log) | 前向达到 meshgrid 后 WSL 断开，重新连接时系统 uptime 少于一分钟。 |
+| [CUDA 异步分配器重试](../../ARTIFACTS.md#workflow-local-artifacts) | 前向达到 meshgrid 后 WSL 断开，重新连接时系统 uptime 少于一分钟。 |
 
 历史 RTX 5060 Ti 同为相机 M、batch 8、fixed640 的启动日志中，`cmhd50_camera_grenade_sweep_fill` 的 662 步间隔为 223 秒，约 0.337 秒/步。更早 `scene_camera_m_baseline/after_pilot` 的 61,741 步间隔为 29,380 秒，含期间监测平均约 0.476 秒/步，末段约 0.33 秒/步。历史速度无法替代当前预检。此次未启动本机正式候选训练。 [近期本机日志](../../ARTIFACTS.md#workflow-local-artifacts) · [较早完整本机日志](../../ARTIFACTS.md#workflow-local-artifacts)

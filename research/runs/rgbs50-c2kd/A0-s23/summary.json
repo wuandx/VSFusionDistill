@@ -1,0 +1,63 @@
+{
+  "role": "sonar",
+  "config": {
+    "arm": "A0",
+    "classes": [
+      "ball_and_polyhedron",
+      "connected_polyhedron",
+      "fake_person",
+      "frustum",
+      "iron_ball",
+      "octahedron",
+      "uuv"
+    ],
+    "size": 640,
+    "epochs": 20,
+    "batch": 8,
+    "seed": 23,
+    "lr": 0.00125,
+    "synthetic": false,
+    "input_format": "bgr255",
+    "flip": true,
+    "bf16": true,
+    "workers": 4
+  },
+  "synthetic": false,
+  "updates": 47560,
+  "initial": "0c9cf3cf980e28e11a00765abcf7fe7489e7458165a177b5df81d330b7fa93a5",
+  "teacher_start": null,
+  "teacher_end": null,
+  "state_sha256": "cd7f37d0667f46ad94ef6b3684c5b39d7b5feacb98637a02f70afd443632ce41",
+  "export_sha256": "000721f117b47c3a5e3a7833fe0dcf496dee4454d0ae378daeb783257e138d58",
+  "reloaded": true,
+  "evaluation": "evaluation",
+  "primary": {
+    "mAP": 0.09465566959356979,
+    "AP50": 0.20381376313519023,
+    "AP75": 0.07739993289320843,
+    "APsmall": 0.10053704299905837,
+    "APmedium": 0.17729229317153766,
+    "APlarge": 0.0,
+    "AR1": 0.16182967155918745,
+    "AR10": 0.1625319387031507,
+    "AR100": 0.1625319387031507,
+    "ARsmall": 0.14735642757557119,
+    "ARmedium": 0.35999580604842696,
+    "ARlarge": 0.0,
+    "per_class_mAP": {
+      "ball_and_polyhedron": 0.00020627062706270625,
+      "connected_polyhedron": 0.06762178372331946,
+      "fake_person": 0.27423703724403664,
+      "frustum": 9.687299665218319e-05,
+      "iron_ball": 0.0,
+      "octahedron": 0.0510245556398237,
+      "uuv": 0.2694031669240938
+    },
+    "frames": 6518,
+    "targets": 7770,
+    "predictions": 8522,
+    "score_thr": 0.01,
+    "nms_iou": 0.65,
+    "max_dets": 100
+  }
+}

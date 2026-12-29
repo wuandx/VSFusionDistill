@@ -1,0 +1,671 @@
+{
+  "selection": "six named complete non-test recordings; ordered by acquisition date and time before scoring",
+  "score_status": "unknown truth and physical synchronization; no detection endpoint scored",
+  "same_day_segments_are_not_independent_campaign_replicates": true,
+  "confirmed_empty_seconds": null,
+  "scorable_complete_recordings": 0,
+  "source_code_sha256": "31118054bde32d6b77783238dec4808805c8912ac9c260845074e6a44998f3d1",
+  "duplicate_wsl_sensor_raw2_sha256": "63f022c3273a1b2cd3cc677cccbcf9f4c28e42d87dc34fa29302e08abcfc4e9c",
+  "recordings": [
+    {
+      "recording_id": "sensor_raw",
+      "candidate_date": "2026-11-23",
+      "file": "D:\\水下\\水下数据集\\bag2\\sensor_raw\\sensor_raw_0.db3",
+      "bag_sha256": "ee03b6461212bb08bdffcb0e78ebc85f5046071c538a7a7856ee60bcc6596115",
+      "metadata_sha256": "76cdd3d78fbdbde99a4197b109a9afb472c8587246734a06bae5a14663ff857c",
+      "container": "sqlite3",
+      "start_local": "2026-11-23T15:49:36.250+08:00",
+      "end_local": "2026-11-23T15:50:31.793+08:00",
+      "all_topic_span_s": 55.543190668,
+      "messages_by_topic": {
+        "/sensors/raw/sonar": 1111,
+        "/sensors/raw/imu": 5555,
+        "/sensors/raw/camera": 1113,
+        "/sensors/depth": 490
+      },
+      "frame_ids": {
+        "/sensors/raw/camera": [
+          "camera_link"
+        ],
+        "/sensors/raw/sonar": [
+          "sonar_link"
+        ]
+      },
+      "embedded_schema": null,
+      "clocks_ns": {
+        "camera_log": {
+          "min": 1795420176277983072,
+          "max": 1795420231759605716,
+          "monotone": true
+        },
+        "camera_header": {
+          "min": 1795415568339646268,
+          "max": 1795415623823736951,
+          "monotone": true
+        },
+        "camera_received": {
+          "min": 1795420176277085953,
+          "max": 1795420231759325027,
+          "monotone": true
+        },
+        "camera_wire_source": {
+          "min": 1795415568339646268,
+          "max": 1795415623823736951,
+          "monotone": true
+        },
+        "sonar_log": {
+          "min": 1795420176289016981,
+          "max": 1795420231793334630,
+          "monotone": true
+        },
+        "sonar_header": {
+          "min": 1795420176288830134,
+          "max": 1795420231793193191,
+          "monotone": true
+        }
+      },
+      "cam_header_equals_received_all": false,
+      "cam_header_equals_wire_source_all": true,
+      "camera_received_minus_wire_source_ms": {
+        "p50": 4607938.224,
+        "p95": 4607948.349,
+        "max": 4607958.417
+      },
+      "sonar_log_minus_header_ms": {
+        "p50": 0.156,
+        "p95": 0.23,
+        "max": 1.106
+      },
+      "camera_received_vs_sonar_assembled": {
+        "absolute_delta_ms": {
+          "p50": 10.933,
+          "p95": 24.045,
+          "max": 55.452
+        },
+        "camera_rows_within_25ms": 1083,
+        "distinct_sonar_rows_selected": 1063,
+        "overlap_s": 55.47
+      },
+      "camera_ros_header_vs_sonar_assembled": {
+        "absolute_delta_ms": {
+          "p50": 4580202.91,
+          "p95": 4605174.014,
+          "max": 4607949.184
+        },
+        "camera_rows_within_25ms": 0,
+        "distinct_sonar_rows_selected": 1,
+        "overlap_s": 0.0
+      },
+      "camera_log_vs_sonar_log": {
+        "absolute_delta_ms": {
+          "p50": 10.896,
+          "p95": 24.079,
+          "max": 55.218
+        },
+        "camera_rows_within_25ms": 1080,
+        "distinct_sonar_rows_selected": 1064,
+        "overlap_s": 55.471
+      },
+      "physical_capture_sync_error_ms": null,
+      "cross_camera_sonar_clock_calibration": null,
+      "freeze_baseline_recording_split_proven": null,
+      "camera_native_gt": null,
+      "sonar_native_gt": null,
+      "view_instance_crosswalk": null,
+      "complete_frozen_detector_predictions": null,
+      "confirmed_empty_seconds": null,
+      "scored": false
+    },
+    {
+      "recording_id": "sensor_raw1",
+      "candidate_date": "2026-11-23",
+      "file": "D:\\水下\\水下数据集\\bag2\\sensor_raw1\\sensor_raw1_0.db3",
+      "bag_sha256": "fc82a4123164a1109c880447a877bb47627a2aa0531b94c93e0b374b25c4e099",
+      "metadata_sha256": "2624ffe649866e8deabe970ab6643f9c21c5ab88a1f8f664d0defef5aafe3379",
+      "container": "sqlite3",
+      "start_local": "2026-11-23T15:50:34.526+08:00",
+      "end_local": "2026-11-23T15:53:12.250+08:00",
+      "all_topic_span_s": 157.724096811,
+      "messages_by_topic": {
+        "/sensors/depth": 1400,
+        "/sensors/raw/camera": 3160,
+        "/sensors/raw/imu": 15769,
+        "/sensors/raw/sonar": 3155
+      },
+      "frame_ids": {
+        "/sensors/raw/camera": [
+          "camera_link"
+        ],
+        "/sensors/raw/sonar": [
+          "sonar_link"
+        ]
+      },
+      "embedded_schema": null,
+      "clocks_ns": {
+        "camera_log": {
+          "min": 1795420234572748143,
+          "max": 1795420392222433091,
+          "monotone": true
+        },
+        "camera_header": {
+          "min": 1795415626616172988,
+          "max": 1795415784283432753,
+          "monotone": true
+        },
+        "camera_received": {
+          "min": 1795420234571754099,
+          "max": 1795420392222026360,
+          "monotone": true
+        },
+        "camera_wire_source": {
+          "min": 1795415626616172988,
+          "max": 1795415784283432753,
+          "monotone": true
+        },
+        "sonar_log": {
+          "min": 1795420234551964471,
+          "max": 1795420392236287149,
+          "monotone": true
+        },
+        "sonar_header": {
+          "min": 1795420234551772649,
+          "max": 1795420392236131556,
+          "monotone": true
+        }
+      },
+      "cam_header_equals_received_all": false,
+      "cam_header_equals_wire_source_all": true,
+      "camera_received_minus_wire_source_ms": {
+        "p50": 4607938.477,
+        "p95": 4607948.022,
+        "max": 4607961.465
+      },
+      "sonar_log_minus_header_ms": {
+        "p50": 0.146,
+        "p95": 0.224,
+        "max": 0.773
+      },
+      "camera_received_vs_sonar_assembled": {
+        "absolute_delta_ms": {
+          "p50": 9.138,
+          "p95": 23.22,
+          "max": 34.363
+        },
+        "camera_rows_within_25ms": 3105,
+        "distinct_sonar_rows_selected": 3041,
+        "overlap_s": 157.65
+      },
+      "camera_ros_header_vs_sonar_assembled": {
+        "absolute_delta_ms": {
+          "p50": 4529075.777,
+          "p95": 4600054.047,
+          "max": 4607935.6
+        },
+        "camera_rows_within_25ms": 0,
+        "distinct_sonar_rows_selected": 1,
+        "overlap_s": 0.0
+      },
+      "camera_log_vs_sonar_log": {
+        "absolute_delta_ms": {
+          "p50": 9.103,
+          "p95": 23.267,
+          "max": 34.4
+        },
+        "camera_rows_within_25ms": 3105,
+        "distinct_sonar_rows_selected": 3044,
+        "overlap_s": 157.65
+      },
+      "physical_capture_sync_error_ms": null,
+      "cross_camera_sonar_clock_calibration": null,
+      "freeze_baseline_recording_split_proven": null,
+      "camera_native_gt": null,
+      "sonar_native_gt": null,
+      "view_instance_crosswalk": null,
+      "complete_frozen_detector_predictions": null,
+      "confirmed_empty_seconds": null,
+      "scored": false
+    },
+    {
+      "recording_id": "sensor_raw2",
+      "candidate_date": "2026-11-23",
+      "file": "D:\\水下\\水下数据集\\bag2\\sensor_raw2\\sensor_raw2_0.db3",
+      "bag_sha256": "63f022c3273a1b2cd3cc677cccbcf9f4c28e42d87dc34fa29302e08abcfc4e9c",
+      "metadata_sha256": "7b300e9988bb64ec1d5cad37b99bdd2d82ffbd9b63b491df4ae3a6989a228e9c",
+      "container": "sqlite3",
+      "start_local": "2026-11-23T15:53:16.092+08:00",
+      "end_local": "2026-11-23T15:54:24.675+08:00",
+      "all_topic_span_s": 68.583345771,
+      "messages_by_topic": {
+        "/sensors/raw/imu": 6852,
+        "/sensors/raw/camera": 1373,
+        "/sensors/depth": 615,
+        "/sensors/raw/sonar": 1372
+      },
+      "frame_ids": {
+        "/sensors/raw/camera": [
+          "camera_link"
+        ],
+        "/sensors/raw/sonar": [
+          "sonar_link"
+        ]
+      },
+      "embedded_schema": null,
+      "clocks_ns": {
+        "camera_log": {
+          "min": 1795420396164987767,
+          "max": 1795420464675757975,
+          "monotone": true
+        },
+        "camera_header": {
+          "min": 1795415788227229761,
+          "max": 1795415856731401374,
+          "monotone": true
+        },
+        "camera_received": {
+          "min": 1795420396164061137,
+          "max": 1795420464675275035,
+          "monotone": true
+        },
+        "camera_wire_source": {
+          "min": 1795415788227229761,
+          "max": 1795415856731401374,
+          "monotone": true
+        },
+        "sonar_log": {
+          "min": 1795420396092412204,
+          "max": 1795420464636876073,
+          "monotone": true
+        },
+        "sonar_header": {
+          "min": 1795420396092126459,
+          "max": 1795420464636713971,
+          "monotone": true
+        }
+      },
+      "cam_header_equals_received_all": false,
+      "cam_header_equals_wire_source_all": true,
+      "camera_received_minus_wire_source_ms": {
+        "p50": 4607940.25,
+        "p95": 4607948.484,
+        "max": 4607959.046
+      },
+      "sonar_log_minus_header_ms": {
+        "p50": 0.163,
+        "p95": 0.246,
+        "max": 2.37
+      },
+      "camera_received_vs_sonar_assembled": {
+        "absolute_delta_ms": {
+          "p50": 10.659,
+          "p95": 23.854,
+          "max": 38.561
+        },
+        "camera_rows_within_25ms": 1345,
+        "distinct_sonar_rows_selected": 1325,
+        "overlap_s": 68.473
+      },
+      "camera_ros_header_vs_sonar_assembled": {
+        "absolute_delta_ms": {
+          "p50": 4573588.943,
+          "p95": 4604441.93,
+          "max": 4607864.897
+        },
+        "camera_rows_within_25ms": 0,
+        "distinct_sonar_rows_selected": 1,
+        "overlap_s": 0.0
+      },
+      "camera_log_vs_sonar_log": {
+        "absolute_delta_ms": {
+          "p50": 10.543,
+          "p95": 23.913,
+          "max": 38.882
+        },
+        "camera_rows_within_25ms": 1344,
+        "distinct_sonar_rows_selected": 1325,
+        "overlap_s": 68.472
+      },
+      "physical_capture_sync_error_ms": null,
+      "cross_camera_sonar_clock_calibration": null,
+      "freeze_baseline_recording_split_proven": null,
+      "camera_native_gt": null,
+      "sonar_native_gt": null,
+      "view_instance_crosswalk": null,
+      "complete_frozen_detector_predictions": null,
+      "confirmed_empty_seconds": null,
+      "scored": false
+    },
+    {
+      "recording_id": "rosbag2_2026_12_09-14_51_39",
+      "candidate_date": "2026-12-09",
+      "file": "/home/ty/workspace/data/ros_bags/rosbag2_2026_12_09-14_51_39/rosbag2_2026_12_09-14_51_39_0.mcap",
+      "bag_sha256": "f7cebc69a4ee7b56dfcc44da4a827a90d748bb7ae014a5a8338f1079a4965806",
+      "metadata_sha256": "98c28a525c672c912c3075646149da1dda9c5574dac993c3685576aea013f72f",
+      "container": "mcap",
+      "start_local": "2026-12-09T14:51:40.094+08:00",
+      "end_local": "2026-12-09T14:53:36.135+08:00",
+      "all_topic_span_s": 116.0400898,
+      "messages_by_topic": {
+        "/sensors/raw/sonar": 2306,
+        "/sensors/raw/imu": 11599,
+        "/sensors/raw/camera": 2245
+      },
+      "frame_ids": {
+        "/sensors/raw/camera": [
+          "camera_link"
+        ],
+        "/sensors/raw/sonar": [
+          "sonar_link"
+        ]
+      },
+      "embedded_schema": {
+        "sensor_bridge/msg/RawCamera": "# Header uses receiver system time and the source frame_id from protocol_header.\nstd_msgs/Header header\n# Receiver system clock when the complete ZMQ message arrived (not ROS sim time).\nbuiltin_interfaces/Time received_stamp\n# Exact second and third ZMQ parts; JPEG is never decoded/re-encoded here.\nuint8[64] protocol_header\nuint8[<=67108864] data",
+        "sensor_bridge/msg/RawSonar": "# Host system time when the complete compressed frame was assembled, not exposure time.\n# Device timing fields and frame serial number are retained in protocol_header.\nstd_msgs/Header header\n# Exact 256-byte SDK packageInfo of the first packet accepted for this frame.\n# This is the device wire representation (little-endian on the supported x86_64 host).\nuint8[256] protocol_header\n# Exact assembled JPG/PNG image bytes; excludes UDP padding and collision-avoidance data.\nuint8[<=16777216] data"
+      },
+      "clocks_ns": {
+        "camera_log": {
+          "min": 1796799100104364863,
+          "max": 1796799216092050250,
+          "monotone": true
+        },
+        "camera_header": {
+          "min": 1796799100103645775,
+          "max": 1796799216091798499,
+          "monotone": true
+        },
+        "camera_received": {
+          "min": 1796799100103645775,
+          "max": 1796799216091798499,
+          "monotone": true
+        },
+        "camera_wire_source": {
+          "min": 1796790235433827073,
+          "max": 1796790351423106201,
+          "monotone": true
+        },
+        "sonar_log": {
+          "min": 1796799100097350456,
+          "max": 1796799216094548835,
+          "monotone": true
+        },
+        "sonar_header": {
+          "min": 1796799100097145079,
+          "max": 1796799216094357828,
+          "monotone": true
+        }
+      },
+      "cam_header_equals_received_all": true,
+      "cam_header_equals_wire_source_all": false,
+      "camera_received_minus_wire_source_ms": {
+        "p50": 8864672.98,
+        "p95": 8864684.642,
+        "max": 8864716.817
+      },
+      "sonar_log_minus_header_ms": {
+        "p50": 0.172,
+        "p95": 0.315,
+        "max": 0.617
+      },
+      "camera_received_vs_sonar_assembled": {
+        "absolute_delta_ms": {
+          "p50": 9.355,
+          "p95": 23.212,
+          "max": 111.779
+        },
+        "camera_rows_within_25ms": 2193,
+        "distinct_sonar_rows_selected": 2149,
+        "overlap_s": 115.988
+      },
+      "camera_ros_header_vs_sonar_assembled": {
+        "absolute_delta_ms": {
+          "p50": 9.355,
+          "p95": 23.212,
+          "max": 111.779
+        },
+        "camera_rows_within_25ms": 2193,
+        "distinct_sonar_rows_selected": 2149,
+        "overlap_s": 115.988
+      },
+      "camera_log_vs_sonar_log": {
+        "absolute_delta_ms": {
+          "p50": 9.393,
+          "p95": 23.293,
+          "max": 111.919
+        },
+        "camera_rows_within_25ms": 2193,
+        "distinct_sonar_rows_selected": 2151,
+        "overlap_s": 115.988
+      },
+      "physical_capture_sync_error_ms": null,
+      "cross_camera_sonar_clock_calibration": null,
+      "freeze_baseline_recording_split_proven": null,
+      "camera_native_gt": null,
+      "sonar_native_gt": null,
+      "view_instance_crosswalk": null,
+      "complete_frozen_detector_predictions": null,
+      "confirmed_empty_seconds": null,
+      "scored": false
+    },
+    {
+      "recording_id": "rosbag2_2026_12_09-14_54_14",
+      "candidate_date": "2026-12-09",
+      "file": "/home/ty/workspace/data/ros_bags/rosbag2_2026_12_09-14_54_14/rosbag2_2026_12_09-14_54_14_0.mcap",
+      "bag_sha256": "b42f5416e2e5b3365ee403642fbbf5610802695e25259139f4001bacfa579c2d",
+      "metadata_sha256": "4f96b195d3eec8f4524050f303658b19bffa4ab8ad3deac3052438fdd18afd67",
+      "container": "mcap",
+      "start_local": "2026-12-09T14:54:14.748+08:00",
+      "end_local": "2026-12-09T14:57:22.903+08:00",
+      "all_topic_span_s": 188.154947278,
+      "messages_by_topic": {
+        "/sensors/raw/sonar": 3719,
+        "/sensors/raw/camera": 3738,
+        "/sensors/raw/imu": 18807
+      },
+      "frame_ids": {
+        "/sensors/raw/camera": [
+          "camera_link"
+        ],
+        "/sensors/raw/sonar": [
+          "sonar_link"
+        ]
+      },
+      "embedded_schema": {
+        "sensor_bridge/msg/RawCamera": "# Header uses receiver system time and the source frame_id from protocol_header.\nstd_msgs/Header header\n# Receiver system clock when the complete ZMQ message arrived (not ROS sim time).\nbuiltin_interfaces/Time received_stamp\n# Exact second and third ZMQ parts; JPEG is never decoded/re-encoded here.\nuint8[64] protocol_header\nuint8[<=67108864] data",
+        "sensor_bridge/msg/RawSonar": "# Host system time when the complete compressed frame was assembled, not exposure time.\n# Device timing fields and frame serial number are retained in protocol_header.\nstd_msgs/Header header\n# Exact 256-byte SDK packageInfo of the first packet accepted for this frame.\n# This is the device wire representation (little-endian on the supported x86_64 host).\nuint8[256] protocol_header\n# Exact assembled JPG/PNG image bytes; excludes UDP padding and collision-avoidance data.\nuint8[<=16777216] data"
+      },
+      "clocks_ns": {
+        "camera_log": {
+          "min": 1796799254769801544,
+          "max": 1796799442889238435,
+          "monotone": true
+        },
+        "camera_header": {
+          "min": 1796799254769514022,
+          "max": 1796799442889050188,
+          "monotone": true
+        },
+        "camera_received": {
+          "min": 1796799254769514022,
+          "max": 1796799442889050188,
+          "monotone": true
+        },
+        "camera_wire_source": {
+          "min": 1796790390092881915,
+          "max": 1796790578232405313,
+          "monotone": true
+        },
+        "sonar_log": {
+          "min": 1796799254755249005,
+          "max": 1796799442893830474,
+          "monotone": true
+        },
+        "sonar_header": {
+          "min": 1796799254755203266,
+          "max": 1796799442893784688,
+          "monotone": true
+        }
+      },
+      "cam_header_equals_received_all": true,
+      "cam_header_equals_wire_source_all": false,
+      "camera_received_minus_wire_source_ms": {
+        "p50": 8864674.727,
+        "p95": 8864689.527,
+        "max": 8864710.745
+      },
+      "sonar_log_minus_header_ms": {
+        "p50": 0.177,
+        "p95": 0.319,
+        "max": 0.842
+      },
+      "camera_received_vs_sonar_assembled": {
+        "absolute_delta_ms": {
+          "p50": 10.442,
+          "p95": 24.359,
+          "max": 117.688
+        },
+        "camera_rows_within_25ms": 3595,
+        "distinct_sonar_rows_selected": 3496,
+        "overlap_s": 188.12
+      },
+      "camera_ros_header_vs_sonar_assembled": {
+        "absolute_delta_ms": {
+          "p50": 10.442,
+          "p95": 24.359,
+          "max": 117.688
+        },
+        "camera_rows_within_25ms": 3595,
+        "distinct_sonar_rows_selected": 3496,
+        "overlap_s": 188.12
+      },
+      "camera_log_vs_sonar_log": {
+        "absolute_delta_ms": {
+          "p50": 10.506,
+          "p95": 24.303,
+          "max": 117.838
+        },
+        "camera_rows_within_25ms": 3596,
+        "distinct_sonar_rows_selected": 3496,
+        "overlap_s": 188.119
+      },
+      "physical_capture_sync_error_ms": null,
+      "cross_camera_sonar_clock_calibration": null,
+      "freeze_baseline_recording_split_proven": null,
+      "camera_native_gt": null,
+      "sonar_native_gt": null,
+      "view_instance_crosswalk": null,
+      "complete_frozen_detector_predictions": null,
+      "confirmed_empty_seconds": null,
+      "scored": false
+    },
+    {
+      "recording_id": "rosbag2_2026_12_09-14_58_20",
+      "candidate_date": "2026-12-09",
+      "file": "/home/ty/workspace/data/ros_bags/rosbag2_2026_12_09-14_58_20/rosbag2_2026_12_09-14_58_20_0.mcap",
+      "bag_sha256": "813dfbe1c621c1cdd6dfcf05c1aaea344c23bcb39e77e9e5292a21d6db2485d9",
+      "metadata_sha256": "e076a9cbcb256ac28520b41ef9d3ec7c3c75c3d4437a1c1c59f8750a83149d20",
+      "container": "mcap",
+      "start_local": "2026-12-09T14:58:21.031+08:00",
+      "end_local": "2026-12-09T15:01:21.875+08:00",
+      "all_topic_span_s": 180.844565035,
+      "messages_by_topic": {
+        "/sensors/raw/imu": 18076,
+        "/sensors/raw/camera": 3538,
+        "/sensors/raw/sonar": 3577
+      },
+      "frame_ids": {
+        "/sensors/raw/camera": [
+          "camera_link"
+        ],
+        "/sensors/raw/sonar": [
+          "sonar_link"
+        ]
+      },
+      "embedded_schema": {
+        "sensor_bridge/msg/RawSonar": "# Host system time when the complete compressed frame was assembled, not exposure time.\n# Device timing fields and frame serial number are retained in protocol_header.\nstd_msgs/Header header\n# Exact 256-byte SDK packageInfo of the first packet accepted for this frame.\n# This is the device wire representation (little-endian on the supported x86_64 host).\nuint8[256] protocol_header\n# Exact assembled JPG/PNG image bytes; excludes UDP padding and collision-avoidance data.\nuint8[<=16777216] data",
+        "sensor_bridge/msg/RawCamera": "# Header uses receiver system time and the source frame_id from protocol_header.\nstd_msgs/Header header\n# Receiver system clock when the complete ZMQ message arrived (not ROS sim time).\nbuiltin_interfaces/Time received_stamp\n# Exact second and third ZMQ parts; JPEG is never decoded/re-encoded here.\nuint8[64] protocol_header\nuint8[<=67108864] data"
+      },
+      "clocks_ns": {
+        "camera_log": {
+          "min": 1796799501063381571,
+          "max": 1796799681830473712,
+          "monotone": true
+        },
+        "camera_header": {
+          "min": 1796799501062834393,
+          "max": 1796799681830321672,
+          "monotone": true
+        },
+        "camera_received": {
+          "min": 1796799501062834393,
+          "max": 1796799681830321672,
+          "monotone": true
+        },
+        "camera_wire_source": {
+          "min": 1796790636361098496,
+          "max": 1796790817159392210,
+          "monotone": true
+        },
+        "sonar_log": {
+          "min": 1796799501059062402,
+          "max": 1796799681847010827,
+          "monotone": true
+        },
+        "sonar_header": {
+          "min": 1796799501058879455,
+          "max": 1796799681846931610,
+          "monotone": true
+        }
+      },
+      "cam_header_equals_received_all": true,
+      "cam_header_equals_wire_source_all": false,
+      "camera_received_minus_wire_source_ms": {
+        "p50": 8864677.493,
+        "p95": 8864689.241,
+        "max": 8864742.449
+      },
+      "sonar_log_minus_header_ms": {
+        "p50": 0.178,
+        "p95": 0.34,
+        "max": 0.71
+      },
+      "camera_received_vs_sonar_assembled": {
+        "absolute_delta_ms": {
+          "p50": 10.346,
+          "p95": 24.421,
+          "max": 107.147
+        },
+        "camera_rows_within_25ms": 3398,
+        "distinct_sonar_rows_selected": 3271,
+        "overlap_s": 180.767
+      },
+      "camera_ros_header_vs_sonar_assembled": {
+        "absolute_delta_ms": {
+          "p50": 10.346,
+          "p95": 24.421,
+          "max": 107.147
+        },
+        "camera_rows_within_25ms": 3398,
+        "distinct_sonar_rows_selected": 3271,
+        "overlap_s": 180.767
+      },
+      "camera_log_vs_sonar_log": {
+        "absolute_delta_ms": {
+          "p50": 10.312,
+          "p95": 24.423,
+          "max": 107.089
+        },
+        "camera_rows_within_25ms": 3400,
+        "distinct_sonar_rows_selected": 3272,
+        "overlap_s": 180.767
+      },
+      "physical_capture_sync_error_ms": null,
+      "cross_camera_sonar_clock_calibration": null,
+      "freeze_baseline_recording_split_proven": null,
+      "camera_native_gt": null,
+      "sonar_native_gt": null,
+      "view_instance_crosswalk": null,
+      "complete_frozen_detector_predictions": null,
+      "confirmed_empty_seconds": null,
+      "scored": false
+    }
+  ]
+}

@@ -76,4 +76,4 @@ D−C 在两组的原框 AP95 各降 8.27 / 20.77 个百分点，在内缩框 AP
 
 现有证据优先指向随录音和模型变化的框回归偏差，几像素的训练或评测标注口径差能直接改变高 IoU 指标。只增加同类帧或加入目标录音前段，未表现出稳定净收益。真实发布框有多少不一致、数据增多后能否改善独立录音，仍需冻结统一的可见弹体边界并独立复核。两个面板只覆盖常规扫拍且单种子，GoPro 母片可重叠，支持帧和查询帧在同一录音中的适应成绩只作诊断。未以本轮结果替换主教师或改正式标签。
 
-首次启动在父模型评价前因继承 Train1800 数据集索引越界而停止，修复诊断 dataloader 继承索引后，从第 0 步完整重跑。末权重留在 5090 的此实验目录，各文件已按记录校验 SHA-256。 [失败日志](outputs/first-attempt/p1-parent.log) · [权重哈希](outputs/remote-raw-sha256.json) · [训练和复算脚本](../../../experiment/archive/camera-precision-cause-controls/)
+首次启动在父模型评价前因继承 Train1800 数据集索引越界而停止，修复诊断 dataloader 继承索引后，从第 0 步完整重跑。末权重留在 5090 的此实验目录，各文件已按记录校验 SHA-256。 [失败日志](../../../ARTIFACTS.md#workflow-local-artifacts) · [权重哈希](outputs/remote-raw-sha256.json) · [训练和复算脚本](../../../experiment/archive/camera-precision-cause-controls/)

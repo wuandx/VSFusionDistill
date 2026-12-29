@@ -1,0 +1,59 @@
+{
+  "stage": "G1-selftest",
+  "gpu": "NVIDIA GeForce RTX 5090 D v2",
+  "dataset_counts": {
+    "train": 2655,
+    "val": 885
+  },
+  "test885_accessed": false,
+  "ckpt_sha256_prefix": {
+    "coco_s": "4592a793b95f18f6",
+    "bcam_m": "4754fc17f04537f3"
+  },
+  "aniso384x640_fpn_shapes": [
+    [
+      4,
+      128,
+      80,
+      48
+    ],
+    [
+      4,
+      128,
+      40,
+      24
+    ],
+    [
+      4,
+      128,
+      20,
+      12
+    ]
+  ],
+  "aniso384x640_roundtrip_max_err_px": {
+    "441": 0.0,
+    "603": 0.0,
+    "780": 0.0
+  },
+  "polar_coord_checks": {
+    "polar2": {
+      "init_identity_max_diff": 0.0,
+      "extra_params": 6672,
+      "c1_grad_norm": 0.780228581567959,
+      "c2_grad_norm": 0.7910080527662869
+    },
+    "polar3": {
+      "init_identity_max_diff": 0.0,
+      "extra_params": 6720,
+      "c1_grad_norm": 0.7057266301389611,
+      "c2_grad_norm": 0.7127295467876487
+    }
+  },
+  "path_a_aniso_smoke": {
+    "det_loss": 62.3472,
+    "kd_loss_obj": 0.1,
+    "kd_loss_cls_zscore": 0.1102,
+    "mean_pairs": 0.25
+  },
+  "passed": true
+}

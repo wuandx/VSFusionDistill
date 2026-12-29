@@ -1,0 +1,454 @@
+{
+  "orig": {
+    "probe_steps": 400,
+    "first_step_with_active_kd": 8,
+    "final_row": {
+      "step": 380,
+      "student_cands_mean": 10.25,
+      "teacher_cands_mean": 9.0,
+      "pairs_mean": 8.75,
+      "active_frac": 1.0,
+      "loss_obj": 0.05093548446893692,
+      "loss_cls": 1.0184099674224854,
+      "kd_only_grad_norm": 15.040554961978483
+    },
+    "trace": [
+      {
+        "step": 0,
+        "student_cands_mean": 0.0,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 0.0,
+        "active_frac": 0.0,
+        "loss_obj": 0.0,
+        "loss_cls": 0.0,
+        "kd_only_grad_norm": 0.0
+      },
+      {
+        "step": 8,
+        "student_cands_mean": 0.75,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 0.75,
+        "active_frac": 0.5,
+        "loss_obj": 0.18905505537986755,
+        "loss_cls": 0.9681292176246643,
+        "kd_only_grad_norm": 37.529945038070075
+      },
+      {
+        "step": 20,
+        "student_cands_mean": 15.125,
+        "teacher_cands_mean": 8.875,
+        "pairs_mean": 7.625,
+        "active_frac": 1.0,
+        "loss_obj": 0.20562773942947388,
+        "loss_cls": 1.2735460996627808,
+        "kd_only_grad_norm": 39.82936634625512
+      },
+      {
+        "step": 40,
+        "student_cands_mean": 6.125,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 5.75,
+        "active_frac": 1.0,
+        "loss_obj": 0.2877312898635864,
+        "loss_cls": 2.1156742572784424,
+        "kd_only_grad_norm": 57.0286448743295
+      },
+      {
+        "step": 60,
+        "student_cands_mean": 4.625,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 4.125,
+        "active_frac": 1.0,
+        "loss_obj": 0.3066401481628418,
+        "loss_cls": 0.6551591157913208,
+        "kd_only_grad_norm": 11.467864108896396
+      },
+      {
+        "step": 80,
+        "student_cands_mean": 12.25,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 8.75,
+        "active_frac": 1.0,
+        "loss_obj": 0.17176660895347595,
+        "loss_cls": 1.449500322341919,
+        "kd_only_grad_norm": 6.712445811873073
+      },
+      {
+        "step": 100,
+        "student_cands_mean": 11.25,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 8.875,
+        "active_frac": 1.0,
+        "loss_obj": 0.17355769872665405,
+        "loss_cls": 0.5721029043197632,
+        "kd_only_grad_norm": 4.084630333521848
+      },
+      {
+        "step": 120,
+        "student_cands_mean": 10.625,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 8.75,
+        "active_frac": 1.0,
+        "loss_obj": 0.11162364482879639,
+        "loss_cls": 0.41399022936820984,
+        "kd_only_grad_norm": 4.5000687378234945
+      },
+      {
+        "step": 140,
+        "student_cands_mean": 11.375,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 8.75,
+        "active_frac": 1.0,
+        "loss_obj": 0.09067708998918533,
+        "loss_cls": 0.6023542284965515,
+        "kd_only_grad_norm": 4.22287556443064
+      },
+      {
+        "step": 160,
+        "student_cands_mean": 11.125,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 8.875,
+        "active_frac": 1.0,
+        "loss_obj": 0.11733338981866837,
+        "loss_cls": 0.15087544918060303,
+        "kd_only_grad_norm": 3.2566704870394165
+      },
+      {
+        "step": 180,
+        "student_cands_mean": 10.0,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 9.0,
+        "active_frac": 1.0,
+        "loss_obj": 0.11285392194986343,
+        "loss_cls": 0.025707468390464783,
+        "kd_only_grad_norm": 2.156469423698255
+      },
+      {
+        "step": 200,
+        "student_cands_mean": 8.875,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 8.125,
+        "active_frac": 1.0,
+        "loss_obj": 0.1222301721572876,
+        "loss_cls": 0.15577274560928345,
+        "kd_only_grad_norm": 4.141547810565583
+      },
+      {
+        "step": 220,
+        "student_cands_mean": 11.25,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 8.875,
+        "active_frac": 1.0,
+        "loss_obj": 0.07140389084815979,
+        "loss_cls": 0.6644412875175476,
+        "kd_only_grad_norm": 12.927941438992644
+      },
+      {
+        "step": 240,
+        "student_cands_mean": 9.125,
+        "teacher_cands_mean": 8.875,
+        "pairs_mean": 8.25,
+        "active_frac": 1.0,
+        "loss_obj": 0.10480920225381851,
+        "loss_cls": 0.26046764850616455,
+        "kd_only_grad_norm": 27.829873626854774
+      },
+      {
+        "step": 260,
+        "student_cands_mean": 9.375,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 8.375,
+        "active_frac": 1.0,
+        "loss_obj": 0.097866490483284,
+        "loss_cls": 0.0960550531744957,
+        "kd_only_grad_norm": 2.560610958157868
+      },
+      {
+        "step": 280,
+        "student_cands_mean": 11.5,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 9.0,
+        "active_frac": 1.0,
+        "loss_obj": 0.05408091843128204,
+        "loss_cls": 0.043229155242443085,
+        "kd_only_grad_norm": 1.399891875314591
+      },
+      {
+        "step": 300,
+        "student_cands_mean": 11.375,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 8.375,
+        "active_frac": 1.0,
+        "loss_obj": 0.048093877732753754,
+        "loss_cls": 0.07743481546640396,
+        "kd_only_grad_norm": 1.773865817331647
+      },
+      {
+        "step": 320,
+        "student_cands_mean": 9.375,
+        "teacher_cands_mean": 8.875,
+        "pairs_mean": 8.625,
+        "active_frac": 1.0,
+        "loss_obj": 0.07186681777238846,
+        "loss_cls": 0.1982744336128235,
+        "kd_only_grad_norm": 4.613420302929243
+      },
+      {
+        "step": 340,
+        "student_cands_mean": 10.625,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 9.0,
+        "active_frac": 1.0,
+        "loss_obj": 0.07108032703399658,
+        "loss_cls": 0.18147721886634827,
+        "kd_only_grad_norm": 15.366051795991757
+      },
+      {
+        "step": 360,
+        "student_cands_mean": 10.0,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 8.5,
+        "active_frac": 1.0,
+        "loss_obj": 0.03701381757855415,
+        "loss_cls": 0.4886057376861572,
+        "kd_only_grad_norm": 12.914054102595212
+      },
+      {
+        "step": 380,
+        "student_cands_mean": 10.25,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 8.75,
+        "active_frac": 1.0,
+        "loss_obj": 0.05093548446893692,
+        "loss_cls": 1.0184099674224854,
+        "kd_only_grad_norm": 15.040554961978483
+      }
+    ]
+  },
+  "zs": {
+    "probe_steps": 400,
+    "first_step_with_active_kd": 8,
+    "final_row": {
+      "step": 380,
+      "student_cands_mean": 10.625,
+      "teacher_cands_mean": 9.0,
+      "pairs_mean": 8.75,
+      "active_frac": 1.0,
+      "loss_obj": 0.06155438348650932,
+      "loss_cls": 0.04544144868850708,
+      "kd_only_grad_norm": 2.4625284643579426
+    },
+    "trace": [
+      {
+        "step": 0,
+        "student_cands_mean": 0.0,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 0.0,
+        "active_frac": 0.0,
+        "loss_obj": 0.0,
+        "loss_cls": 0.0,
+        "kd_only_grad_norm": 0.0
+      },
+      {
+        "step": 8,
+        "student_cands_mean": 3.0,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 2.875,
+        "active_frac": 0.75,
+        "loss_obj": 0.24316304922103882,
+        "loss_cls": 0.1565115749835968,
+        "kd_only_grad_norm": 19.393835019628494
+      },
+      {
+        "step": 20,
+        "student_cands_mean": 2.375,
+        "teacher_cands_mean": 8.875,
+        "pairs_mean": 2.375,
+        "active_frac": 0.75,
+        "loss_obj": 0.25478994846343994,
+        "loss_cls": 0.050840020179748535,
+        "kd_only_grad_norm": 10.654429289720904
+      },
+      {
+        "step": 40,
+        "student_cands_mean": 10.75,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 7.75,
+        "active_frac": 1.0,
+        "loss_obj": 0.20349255204200745,
+        "loss_cls": 0.08935340493917465,
+        "kd_only_grad_norm": 14.352563170919419
+      },
+      {
+        "step": 60,
+        "student_cands_mean": 11.875,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 9.0,
+        "active_frac": 1.0,
+        "loss_obj": 0.3073872923851013,
+        "loss_cls": 0.0556393526494503,
+        "kd_only_grad_norm": 4.918501579281059
+      },
+      {
+        "step": 80,
+        "student_cands_mean": 13.125,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 8.75,
+        "active_frac": 1.0,
+        "loss_obj": 0.20297273993492126,
+        "loss_cls": 0.10931029915809631,
+        "kd_only_grad_norm": 3.506527304702506
+      },
+      {
+        "step": 100,
+        "student_cands_mean": 12.375,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 9.0,
+        "active_frac": 1.0,
+        "loss_obj": 0.1375763714313507,
+        "loss_cls": 0.03120388090610504,
+        "kd_only_grad_norm": 2.1708145246174584
+      },
+      {
+        "step": 120,
+        "student_cands_mean": 14.0,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 9.0,
+        "active_frac": 1.0,
+        "loss_obj": 0.09408523142337799,
+        "loss_cls": 0.04638269543647766,
+        "kd_only_grad_norm": 1.8336294924673
+      },
+      {
+        "step": 140,
+        "student_cands_mean": 11.0,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 9.0,
+        "active_frac": 1.0,
+        "loss_obj": 0.12081513553857803,
+        "loss_cls": 0.057669833302497864,
+        "kd_only_grad_norm": 1.7785721214022625
+      },
+      {
+        "step": 160,
+        "student_cands_mean": 12.75,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 9.0,
+        "active_frac": 1.0,
+        "loss_obj": 0.11367759108543396,
+        "loss_cls": 0.04779980331659317,
+        "kd_only_grad_norm": 1.5475607890020249
+      },
+      {
+        "step": 180,
+        "student_cands_mean": 11.600000381469727,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 9.0,
+        "active_frac": 1.0,
+        "loss_obj": 0.09235937893390656,
+        "loss_cls": 0.0165973212569952,
+        "kd_only_grad_norm": 1.3513716897362122
+      },
+      {
+        "step": 200,
+        "student_cands_mean": 9.25,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 8.0,
+        "active_frac": 1.0,
+        "loss_obj": 0.06490831077098846,
+        "loss_cls": 0.017939474433660507,
+        "kd_only_grad_norm": 1.4592033540775724
+      },
+      {
+        "step": 220,
+        "student_cands_mean": 10.5,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 8.75,
+        "active_frac": 1.0,
+        "loss_obj": 0.0770689845085144,
+        "loss_cls": 0.021775968372821808,
+        "kd_only_grad_norm": 1.6196794162351271
+      },
+      {
+        "step": 240,
+        "student_cands_mean": 10.375,
+        "teacher_cands_mean": 8.875,
+        "pairs_mean": 8.625,
+        "active_frac": 1.0,
+        "loss_obj": 0.09474880993366241,
+        "loss_cls": 0.006671604700386524,
+        "kd_only_grad_norm": 1.4088047119324454
+      },
+      {
+        "step": 260,
+        "student_cands_mean": 10.0,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 8.75,
+        "active_frac": 1.0,
+        "loss_obj": 0.0693780928850174,
+        "loss_cls": 0.05158600956201553,
+        "kd_only_grad_norm": 1.3847773235448284
+      },
+      {
+        "step": 280,
+        "student_cands_mean": 11.875,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 9.0,
+        "active_frac": 1.0,
+        "loss_obj": 0.05281496420502663,
+        "loss_cls": 0.007270814385265112,
+        "kd_only_grad_norm": 1.0733399824262817
+      },
+      {
+        "step": 300,
+        "student_cands_mean": 10.875,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 8.875,
+        "active_frac": 1.0,
+        "loss_obj": 0.06648044288158417,
+        "loss_cls": 0.005645616911351681,
+        "kd_only_grad_norm": 1.5159178179670834
+      },
+      {
+        "step": 320,
+        "student_cands_mean": 9.25,
+        "teacher_cands_mean": 8.875,
+        "pairs_mean": 8.375,
+        "active_frac": 1.0,
+        "loss_obj": 0.08262719213962555,
+        "loss_cls": 0.012499485164880753,
+        "kd_only_grad_norm": 1.6050975920306718
+      },
+      {
+        "step": 340,
+        "student_cands_mean": 10.375,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 8.875,
+        "active_frac": 1.0,
+        "loss_obj": 0.054651375859975815,
+        "loss_cls": 0.02930939570069313,
+        "kd_only_grad_norm": 1.7092938790146375
+      },
+      {
+        "step": 360,
+        "student_cands_mean": 10.375,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 8.875,
+        "active_frac": 1.0,
+        "loss_obj": 0.05061757564544678,
+        "loss_cls": 0.09973713010549545,
+        "kd_only_grad_norm": 1.8573595870455675
+      },
+      {
+        "step": 380,
+        "student_cands_mean": 10.625,
+        "teacher_cands_mean": 9.0,
+        "pairs_mean": 8.75,
+        "active_frac": 1.0,
+        "loss_obj": 0.06155438348650932,
+        "loss_cls": 0.04544144868850708,
+        "kd_only_grad_norm": 2.4625284643579426
+      }
+    ]
+  }
+}

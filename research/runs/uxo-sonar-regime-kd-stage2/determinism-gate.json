@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-13",
+  "seed": 1,
+  "stop_after_steps": 362,
+  "runs": [
+    {
+      "tag": "det-orig-run1",
+      "ok": true,
+      "form": "orig",
+      "kd_scale": 1.0,
+      "seed": 1,
+      "deterministic": true,
+      "wall_seconds": 93.53491401672363,
+      "epochs": [
+        {
+          "epoch": 1,
+          "step": 181,
+          "loss": 10.4274,
+          "kd_obj": 0.1641,
+          "kd_cls": 0.5834,
+          "pairs": 7.5,
+          "act": 0.944,
+          "seconds": 33.0
+        },
+        {
+          "epoch": 2,
+          "step": 362,
+          "loss": 4.4844,
+          "kd_obj": 0.0817,
+          "kd_cls": 0.2643,
+          "pairs": 8.7,
+          "act": 1.0,
+          "seconds": 31.7
+        }
+      ],
+      "state_sha256": "ca6e907c8b1a69a17896af0224997cfba0323e4482f91086ffd4c642c6666b2e",
+      "nondeterministic_op_warnings": []
+    },
+    {
+      "tag": "det-orig-run2",
+      "ok": true,
+      "form": "orig",
+      "kd_scale": 1.0,
+      "seed": 1,
+      "deterministic": true,
+      "wall_seconds": 91.68055844306946,
+      "epochs": [
+        {
+          "epoch": 1,
+          "step": 181,
+          "loss": 10.4274,
+          "kd_obj": 0.1641,
+          "kd_cls": 0.5834,
+          "pairs": 7.5,
+          "act": 0.944,
+          "seconds": 33.1
+        },
+        {
+          "epoch": 2,
+          "step": 362,
+          "loss": 4.4844,
+          "kd_obj": 0.0817,
+          "kd_cls": 0.2643,
+          "pairs": 8.7,
+          "act": 1.0,
+          "seconds": 31.9
+        }
+      ],
+      "state_sha256": "ca6e907c8b1a69a17896af0224997cfba0323e4482f91086ffd4c642c6666b2e",
+      "nondeterministic_op_warnings": []
+    },
+    {
+      "tag": "det-zs-run1",
+      "ok": true,
+      "form": "zs",
+      "kd_scale": 1.0,
+      "seed": 1,
+      "deterministic": true,
+      "wall_seconds": 92.4104642868042,
+      "epochs": [
+        {
+          "epoch": 1,
+          "step": 181,
+          "loss": 9.5835,
+          "kd_obj": 0.1525,
+          "kd_cls": 0.0594,
+          "pairs": 8.0,
+          "act": 0.959,
+          "seconds": 33.3
+        },
+        {
+          "epoch": 2,
+          "step": 362,
+          "loss": 4.0511,
+          "kd_obj": 0.0686,
+          "kd_cls": 0.0235,
+          "pairs": 8.8,
+          "act": 1.0,
+          "seconds": 32.2
+        }
+      ],
+      "state_sha256": "58db7d9698231653c7082b9d696950d4e3ed51c4dc9085b3ef3c0877ea8f8309",
+      "nondeterministic_op_warnings": []
+    },
+    {
+      "tag": "det-zs-run2",
+      "ok": true,
+      "form": "zs",
+      "kd_scale": 1.0,
+      "seed": 1,
+      "deterministic": true,
+      "wall_seconds": 93.23394179344177,
+      "epochs": [
+        {
+          "epoch": 1,
+          "step": 181,
+          "loss": 9.5835,
+          "kd_obj": 0.1525,
+          "kd_cls": 0.0594,
+          "pairs": 8.0,
+          "act": 0.959,
+          "seconds": 33.5
+        },
+        {
+          "epoch": 2,
+          "step": 362,
+          "loss": 4.0511,
+          "kd_obj": 0.0686,
+          "kd_cls": 0.0235,
+          "pairs": 8.8,
+          "act": 1.0,
+          "seconds": 32.1
+        }
+      ],
+      "state_sha256": "58db7d9698231653c7082b9d696950d4e3ed51c4dc9085b3ef3c0877ea8f8309",
+      "nondeterministic_op_warnings": []
+    },
+    {
+      "tag": "nondet-orig-timing",
+      "ok": true,
+      "form": "orig",
+      "kd_scale": 1.0,
+      "seed": 1,
+      "deterministic": false,
+      "wall_seconds": 82.46564531326294,
+      "epochs": [
+        {
+          "epoch": 1,
+          "step": 181,
+          "loss": 10.176,
+          "kd_obj": 0.1576,
+          "kd_cls": 0.4811,
+          "pairs": 7.8,
+          "act": 0.962,
+          "seconds": 29.1
+        },
+        {
+          "epoch": 2,
+          "step": 362,
+          "loss": 4.2108,
+          "kd_obj": 0.0717,
+          "kd_cls": 0.1703,
+          "pairs": 8.7,
+          "act": 1.0,
+          "seconds": 28.0
+        }
+      ],
+      "state_sha256": "8bca6c3bd96ec1d81d94c5d2430a82c8eb25ac7f4cac7207139b6882d6f6a7fb",
+      "nondeterministic_op_warnings": []
+    }
+  ],
+  "verdicts": {
+    "orig": {
+      "comparable": true,
+      "state_identical": true,
+      "loss_identical": true,
+      "sha_run1": "ca6e907c8b1a69a17896af0224997cfba0323e4482f91086ffd4c642c6666b2e",
+      "sha_run2": "ca6e907c8b1a69a17896af0224997cfba0323e4482f91086ffd4c642c6666b2e",
+      "loss_run1": [
+        10.4274,
+        4.4844
+      ],
+      "loss_run2": [
+        10.4274,
+        4.4844
+      ],
+      "nondeterministic_ops": []
+    },
+    "zs": {
+      "comparable": true,
+      "state_identical": true,
+      "loss_identical": true,
+      "sha_run1": "58db7d9698231653c7082b9d696950d4e3ed51c4dc9085b3ef3c0877ea8f8309",
+      "sha_run2": "58db7d9698231653c7082b9d696950d4e3ed51c4dc9085b3ef3c0877ea8f8309",
+      "loss_run1": [
+        9.5835,
+        4.0511
+      ],
+      "loss_run2": [
+        9.5835,
+        4.0511
+      ],
+      "nondeterministic_ops": []
+    }
+  },
+  "timing": {
+    "nondeterministic_epoch_seconds": [
+      29.1,
+      28.0
+    ],
+    "deterministic_epoch_seconds": [
+      33.0,
+      31.7
+    ],
+    "ratio": 1.1330998248686515,
+    "gate3_threshold": 1.5,
+    "within_threshold": true
+  }
+}

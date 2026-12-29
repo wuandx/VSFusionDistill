@@ -1,0 +1,67 @@
+{
+  "experiment": "UXO-Wave8-SF-DQE-Pilot",
+  "b0_s0_sha256": "79d4a0d20412d7b346d9182aaa3270d559054443d99336206363d66de842e8f6",
+  "b0_sonaraug_s0_sha256": "ecd399458f4d358fa351ed688a35a09f5262396f4af61f5031c6bb3b39b64ab6",
+  "bcam_deg_sha256": "4ebeb585dfb1e70672a1286adf871ae27218ffddd17e9d0b250fe0487eff21d5",
+  "trainable_params": 52994,
+  "total_params": 17929906,
+  "split_isolation": {
+    "train_count": 1445,
+    "val_count": 1531,
+    "sample_overlap": 0,
+    "recording_overlap": 0,
+    "test_content_read": false
+  },
+  "freq_feature_physical_checks": {
+    "sample_id": "2023-09-20_171105_0622",
+    "black_frame_max_abs": 0.0,
+    "cast_vs_d0_freq3_max_diff": 0.0004825349897146225,
+    "d0_freq3": [
+      -0.5697,
+      1.0248,
+      -0.0246
+    ],
+    "cast_freq3": [
+      -0.57015,
+      1.02476,
+      -0.02412
+    ],
+    "marine_snow_freq3": [
+      0.34569,
+      0.36694,
+      -0.35259
+    ]
+  },
+  "zero_poison_gate": {
+    "dinf_max_diff": 0.0,
+    "camera_valid_false_max_diff": 0.0
+  },
+  "zero_box_obj_perturbation_gate": {
+    "active_cls_diff": 3.9489192962646484,
+    "active_bbox_diff": 0.0,
+    "active_obj_diff": 0.0
+  },
+  "eval_equivalence_gate": {
+    "gate_diff": 0.0,
+    "pred_score_diff": 0.0
+  },
+  "grad_flow_step0": {
+    "iqm_proj_spatial6_grad_norm": 0.0005872966139577329,
+    "iqm_proj_freq3_grad_norm": 0.0005395729676820338,
+    "iqm_proj_conf4_grad_norm": 0.0008120673592202365,
+    "cls_gate_beta_grad": 0.029982319101691246
+  },
+  "frozen_immutability": {
+    "sonar_max_delta": 0.0,
+    "camera_max_delta": 0.0
+  },
+  "latency_probe": {
+    "ms_per_frame": 26.261543800355867,
+    "fps": 38.07849255177638,
+    "sf_iqm_cpu_ms": 4.213665660354309,
+    "total_ms_with_sf_iqm": 30.475209460710175,
+    "total_fps_with_sf_iqm": 32.81355625428068
+  },
+  "test_content_read": false,
+  "passed": true
+}

@@ -1,0 +1,63 @@
+{
+  "role": "optical",
+  "config": {
+    "arm": "A0",
+    "classes": [
+      "ball_and_polyhedron",
+      "connected_polyhedron",
+      "fake_person",
+      "frustum",
+      "iron_ball",
+      "octahedron",
+      "uuv"
+    ],
+    "size": 640,
+    "epochs": 20,
+    "batch": 8,
+    "seed": 0,
+    "lr": 0.00125,
+    "synthetic": false,
+    "input_format": "bgr255",
+    "flip": true,
+    "bf16": true,
+    "workers": 4
+  },
+  "synthetic": false,
+  "updates": 30840,
+  "initial": "2692ef8e03b3c4c6690a86758c6aa2a28950458941dd2d8bee48cdb57ddb3118",
+  "teacher_start": null,
+  "teacher_end": null,
+  "state_sha256": "bf1cd281b29db5e208225f184514c59b97086dcd26be9dab58aa9eb101980260",
+  "export_sha256": "f1ba2f315565a1367eb0c8dff95abdb31630e6533182f3046a589c0693ae8130",
+  "reloaded": true,
+  "evaluation": "evaluation-1",
+  "primary": {
+    "mAP": 0.3344359159856266,
+    "AP50": 0.4094480125142875,
+    "AP75": 0.36651284820211055,
+    "APsmall": 0.14772277227722772,
+    "APmedium": 0.23188120351662792,
+    "APlarge": 0.34367947434837337,
+    "AR1": 0.39102947879967714,
+    "AR10": 0.4042417723008206,
+    "AR100": 0.4042417723008206,
+    "ARsmall": 0.16666666666666666,
+    "ARmedium": 0.27881192881192884,
+    "ARlarge": 0.41591009843840987,
+    "per_class_mAP": {
+      "ball_and_polyhedron": 0.0,
+      "connected_polyhedron": 0.25318279168206714,
+      "fake_person": 0.8466987544370687,
+      "frustum": 0.47512327271701477,
+      "iron_ball": 0.0,
+      "octahedron": 0.020075444939436658,
+      "uuv": 0.7459711481237989
+    },
+    "frames": 4082,
+    "targets": 4393,
+    "predictions": 4960,
+    "score_thr": 0.01,
+    "nms_iou": 0.65,
+    "max_dets": 100
+  }
+}
